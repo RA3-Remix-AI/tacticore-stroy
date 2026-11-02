@@ -1,0 +1,46 @@
+{
+  "status": "pass",
+  "reviewer": "/root/verifier",
+  "completed_at": "2026-10-30T18:21:29.939127+08:00",
+  "scope": "Final28-clip portable delivery ZIP and exact independently approved selection verification; original video bytes and formal files unmodified.",
+  "checks": {
+    "formal14_files_and_immutable_stage_receipt_unchanged": true,
+    "zip_crc_pass": true,
+    "zip_manifest_all_files_sha256_match": true,
+    "all28_expected_video_bytes_exact": true,
+    "three_approved_correction_digests_selected": true,
+    "four_failed_original_or_correction_digests_excluded": true,
+    "final_selection_and_all_motion_receipts_packaged": true,
+    "cost_report_latest_bytes_packaged": true,
+    "preview_all_local_links_exist": true,
+    "technical28_pass": true
+  },
+  "evidence": {
+    "zip_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/delivery/intro-cg-v2.3.2-storyboard-videos.zip",
+    "zip_bytes": 239712981,
+    "zip_sha256": "a2d89e04c1e0ad33df1431b2e6d79ed6a27e5a737f436110e45446c95b323aec",
+    "zip_entries": 101,
+    "video_entries": 28,
+    "html_local_links_checked": 126,
+    "manifest_files_verified": 100,
+    "evidence_records": 41,
+    "selected_quality_corrections": {
+      "V2S10": "a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12",
+      "V2S11": "c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4",
+      "V2S21": "e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617"
+    },
+    "excluded_failed_video_sha256": [
+      "3f22b3189b6f4ad2f4bd682483bdacdc264fbcb322d5a68182d0ed67234f916b",
+      "6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c",
+      "87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289",
+      "eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642"
+    ],
+    "packaged_duration_seconds_total": 166.848,
+    "cost_report": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/cost-report.json"
+  },
+  "limitations": [
+    "Artifact motion approvals are sampled decoded-video checks, not exhaustive frame-by-frame temporal validation.",
+    "Audio stream presence is verified; audio content has not been listened to or semantically approved.",
+    "This is28 storyboard video source clips, not an edited180-second final CG; final timeline assembly,30fps conform and separate VO/radio/music/SFX editing remain postproduction work."
+  ]
+}

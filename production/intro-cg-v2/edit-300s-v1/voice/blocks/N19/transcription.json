@@ -1,0 +1,176 @@
+{
+  "text": " The chief scientist was killed in an explosion. The surviving fragments could not complete the intended Hive Command System.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.78,
+      "text": " The chief scientist was killed in an explosion.",
+      "tokens": [
+        50364,
+        440,
+        9588,
+        12662,
+        390,
+        4652,
+        294,
+        364,
+        15673,
+        13,
+        50500
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2946332295735677,
+      "compression_ratio": 1.169811320754717,
+      "no_speech_prob": 0.01595422439277172,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.820820152759552
+        },
+        {
+          "word": " chief",
+          "start": 0.34,
+          "end": 0.64,
+          "probability": 0.6988033652305603
+        },
+        {
+          "word": " scientist",
+          "start": 0.64,
+          "end": 1.16,
+          "probability": 0.986213743686676
+        },
+        {
+          "word": " was",
+          "start": 1.16,
+          "end": 1.5,
+          "probability": 0.9968057870864868
+        },
+        {
+          "word": " killed",
+          "start": 1.5,
+          "end": 1.84,
+          "probability": 0.9966201782226562
+        },
+        {
+          "word": " in",
+          "start": 1.84,
+          "end": 2.02,
+          "probability": 0.9984173774719238
+        },
+        {
+          "word": " an",
+          "start": 2.02,
+          "end": 2.24,
+          "probability": 0.9947817921638489
+        },
+        {
+          "word": " explosion.",
+          "start": 2.24,
+          "end": 2.78,
+          "probability": 0.9978659749031067
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.66,
+      "end": 7.44,
+      "text": " The surviving fragments could not complete the intended Hive Command System.",
+      "tokens": [
+        50532,
+        440,
+        24948,
+        29197,
+        727,
+        406,
+        3566,
+        264,
+        10226,
+        389,
+        488,
+        17901,
+        8910,
+        13,
+        50752
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2946332295735677,
+      "compression_ratio": 1.169811320754717,
+      "no_speech_prob": 0.01595422439277172,
+      "words": [
+        {
+          "word": " The",
+          "start": 3.66,
+          "end": 3.82,
+          "probability": 0.9918652176856995
+        },
+        {
+          "word": " surviving",
+          "start": 3.82,
+          "end": 4.22,
+          "probability": 0.9981156587600708
+        },
+        {
+          "word": " fragments",
+          "start": 4.22,
+          "end": 4.76,
+          "probability": 0.9981979727745056
+        },
+        {
+          "word": " could",
+          "start": 4.76,
+          "end": 5.08,
+          "probability": 0.9912657141685486
+        },
+        {
+          "word": " not",
+          "start": 5.08,
+          "end": 5.36,
+          "probability": 0.9985145926475525
+        },
+        {
+          "word": " complete",
+          "start": 5.36,
+          "end": 5.76,
+          "probability": 0.994787335395813
+        },
+        {
+          "word": " the",
+          "start": 5.76,
+          "end": 6.02,
+          "probability": 0.9983031749725342
+        },
+        {
+          "word": " intended",
+          "start": 6.02,
+          "end": 6.44,
+          "probability": 0.9871872663497925
+        },
+        {
+          "word": " Hive",
+          "start": 6.44,
+          "end": 6.74,
+          "probability": 0.8830965757369995
+        },
+        {
+          "word": " Command",
+          "start": 6.74,
+          "end": 7.04,
+          "probability": 0.507758378982544
+        },
+        {
+          "word": " System.",
+          "start": 7.04,
+          "end": 7.44,
+          "probability": 0.6791150569915771
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

@@ -1,0 +1,52 @@
+{
+  "shot_id": "V2S21",
+  "status": "new_correction_downloaded_pending_actual_motion_review",
+  "excluded_first_draft": {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S21.mp4",
+    "sha256": "eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642",
+    "task_id": "async_video_f461dcc5a858d04ba0aad338e9dbfbff",
+    "reason": "First quality correction froze all V4 missiles; actual frames show only the distant floating-head attack. This explicitly authorized second correction uses the complete approved scene as a true first frame and a concise positive ordered action description."
+  },
+  "candidate_downloads": {
+    "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4": {
+      "response": {
+        "at": "2026-10-30T10:17:31.304814+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/outputs/V2S21.mp4",
+            "bytes": 12933276,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/outputs/V2S21.mp4",
+      "bytes": 12933276,
+      "sha256": "e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "6.048000"
+        }
+      }
+    }
+  },
+  "candidate_task_id": "async_video_7e160e58d88cfc25e46682179c205beb",
+  "automatic_final_selection": false,
+  "first_draft_retained": true
+}

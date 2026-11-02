@@ -1,0 +1,7 @@
+{
+  "id": "giga-air-v2",
+  "refs": [
+    "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v1.png"
+  ],
+  "prompt": "Edit this cinematic frame. Preserve EXACTLY the giant mechanical oni HEAD design, its full silhouette, plating, mast, mouth, eyes, camera perspective, foreground escort ship, ocean and sunrise lighting. Change ONLY the distant floating industrial island base at the far RIGHT: it must rest physically ON THE OCEAN SURFACE, with waterline, low pontoons and mist around its base. Remove all flying islands, airborne structures and clouds underneath buildings. Put the distant port skyline at the ocean horizon at correct eye-level perspective, small and blurred by sea haze. The colossal HEAD remains airborne, but all distant buildings and docks are sea-supported. Keep same 16:9 cinematic CGI image, no text or HUD."
+}

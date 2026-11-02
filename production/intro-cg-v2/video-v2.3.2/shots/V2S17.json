@@ -1,0 +1,400 @@
+{
+  "shot_id": "V2S17",
+  "title": "海形钢铁堡垒的缺口",
+  "input_fingerprint": "699c5e27515e99341421052994a2784e3cfdfc30c7d9d305a9f5d9de505d3dfd",
+  "status": "succeeded",
+  "created_at": "2026-10-30T09:44:28.368408+00:00",
+  "automatic_paid_retries": false,
+  "references": [
+    {
+      "order": 1,
+      "asset_id": "D23_AMBUSH_START",
+      "sha256": "a22be7d17023a1c406e0e9580ddda3c8292bfac9e6841f339a0754472e6e2c5d",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-ambush-start.png",
+      "uri": "hogi://image/mvuscuw0_adeda4d5a8d0e684.png",
+      "role": "唯一完整场景与动作起态"
+    },
+    {
+      "order": 2,
+      "asset_id": "U_GIGA_AIR",
+      "sha256": "7734c59dd4fff69cd6c7d9bbbd851d87342c04fb331f9341df2f72fde1a4864c",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+      "uri": "hogi://image/mvtp8nnj_5ec881e63dc7442b.png",
+      "role": "仅超级要塞无躯干鬼头空形"
+    },
+    {
+      "order": 3,
+      "asset_id": "U_IRON_SEA",
+      "sha256": "278e1b5b277ef83fa0eb1e47dd5d1dc7fc54fb5becccf8ec41732ea5247bb198",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+      "uri": "hogi://image/mvtp8t98_108c4752d98fcb2c.png",
+      "role": "仅钢铁堡垒低伏海形身份"
+    },
+    {
+      "order": 4,
+      "asset_id": "D23_DREADNOUGHT",
+      "sha256": "338a96fea12a2f8391cf407aa37a6a4cfc5cbcd77118ed6ed5862fbe6d81e403",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-dreadnought.jpg",
+      "uri": "hogi://image/mvusd11c_09b9de3c39583316.jpg",
+      "role": "仅无畏级舰体及三座导弹发射架身份"
+    }
+  ],
+  "generation_args": [
+    "video",
+    "generate",
+    "--model-id",
+    "52",
+    "--mode",
+    "omni2Video",
+    "--task-type",
+    "reference",
+    "--duration",
+    "6",
+    "--aspect-ratio",
+    "16:9",
+    "--resolution",
+    "720p",
+    "--prompt",
+    "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅超级要塞无躯干鬼头空形；第3张：仅钢铁堡垒低伏海形身份；第4张：仅无畏级舰体及三座导弹发射架身份。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：水线低机位，海形钢铁堡垒低伏近景，无畏舰在后方朝右直航，编队前沿水面尚完整；右远鬼头保持小比例。\n动作：右远一次攻击击中苏军编队前沿，形成一股水柱。\n镜头：轻随编队，命中时短促轻震，不切镜。\n落幅：水柱遮住部分苏舰，钢铁堡垒仍低伏水线。\n保持：攻击来自右远，仅一次命中前沿；钢铁堡垒不增防空武器，海水不透明剖切\n声音：一次远程攻击冲击与水柱落海。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+    "--image",
+    "hogi://image/mvuscuw0_adeda4d5a8d0e684.png",
+    "hogi://image/mvtp8nnj_5ec881e63dc7442b.png",
+    "hogi://image/mvtp8t98_108c4752d98fcb2c.png",
+    "hogi://image/mvusd11c_09b9de3c39583316.jpg"
+  ],
+  "dry_run": {
+    "at": "2026-10-30T09:44:48.702917+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅超级要塞无躯干鬼头空形；第3张：仅钢铁堡垒低伏海形身份；第4张：仅无畏级舰体及三座导弹发射架身份。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：水线低机位，海形钢铁堡垒低伏近景，无畏舰在后方朝右直航，编队前沿水面尚完整；右远鬼头保持小比例。\n动作：右远一次攻击击中苏军编队前沿，形成一股水柱。\n镜头：轻随编队，命中时短促轻震，不切镜。\n落幅：水柱遮住部分苏舰，钢铁堡垒仍低伏水线。\n保持：攻击来自右远，仅一次命中前沿；钢铁堡垒不增防空武器，海水不透明剖切\n声音：一次远程攻击冲击与水柱落海。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "imageUrl": [
+              "hogi://image/mvuscuw0_adeda4d5a8d0e684.png",
+              "hogi://image/mvtp8nnj_5ec881e63dc7442b.png",
+              "hogi://image/mvtp8t98_108c4752d98fcb2c.png",
+              "hogi://image/mvusd11c_09b9de3c39583316.jpg"
+            ],
+            "generateMode": "omni2Video",
+            "omni_reference_task_type": "reference",
+            "resolution": "720p",
+            "duration": 6,
+            "aspectRatio": "16:9"
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": true,
+                "video": true,
+                "audio": true,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [
+                "16:9",
+                "9:16",
+                "4:3",
+                "3:4",
+                "1:1",
+                "21:9",
+                "adaptive"
+              ],
+              "durations": [
+                "15",
+                "4-30"
+              ],
+              "sizes": [
+                "480p",
+                "720p",
+                "1080p"
+              ]
+            }
+          },
+          "media_type": "video",
+          "mcp_method_name": "generate_video_seedance25",
+          "model_id": 52,
+          "variant": null,
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvuscuw0_adeda4d5a8d0e684.png"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp8nnj_5ec881e63dc7442b.png"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp8t98_108c4752d98fcb2c.png"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvusd11c_09b9de3c39583316.jpg"
+            }
+          ],
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 132
+        },
+        "warnings": []
+      }
+    }
+  },
+  "prepared_request_fingerprint": "3034d2aaa28229f2e97f4a67804101579c9bb0b54bf5402a0faa16116c92ebe2",
+  "updated_at": "2026-10-30T09:54:31.182259+00:00",
+  "submission_started_at": "2026-10-30T09:48:17.416073+00:00",
+  "submission": {
+    "at": "2026-10-30T09:48:18.792408+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_video_faef3a32f6a797c2325d4d4c4508f8ab",
+        "local_task_id": "task_d1293907c5f72868",
+        "tool": "generate_video_seedance25",
+        "model": {
+          "key": "seedance25",
+          "model_id": 52,
+          "name": "Seedance 2.5"
+        },
+        "generation_mode": "omni2Video",
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "references": {
+          "images": [
+            "hogi://image/mvuscuw0_adeda4d5a8d0e684.png",
+            "hogi://image/mvtp8nnj_5ec881e63dc7442b.png",
+            "hogi://image/mvtp8t98_108c4752d98fcb2c.png",
+            "hogi://image/mvusd11c_09b9de3c39583316.jpg"
+          ],
+          "videos": [],
+          "audios": [],
+          "assets": []
+        },
+        "artifacts": [],
+        "request": {
+          "duration_seconds": 6,
+          "aspect_ratio": "16:9",
+          "resolution": "720p"
+        }
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_video_faef3a32f6a797c2325d4d4c4508f8ab --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_video_faef3a32f6a797c2325d4d4c4508f8ab",
+  "local_task_id": "task_d1293907c5f72868",
+  "latest_poll": {
+    "at": "2026-10-30T09:54:30.206628+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_d1293907c5f72868",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii video generate --image hogi://image/mvuscuw0_adeda4d5a8d0e684.png --image hogi://image/mvtp8nnj_5ec881e63dc7442b.png --image hogi://image/mvtp8t98_108c4752d98fcb2c.png --image hogi://image/mvusd11c_09b9de3c39583316.jpg --prompt \"红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅超级要塞无躯干鬼头空形；第3张：仅钢铁堡垒低伏海形身份；第4张：仅无畏级舰体及三座导弹发射架身份。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：水线低机位，海形钢铁堡垒低伏近景，无畏舰在后方朝右直航，编队前沿水面尚完整；右远鬼头保持小比例。\n动作：右远一次攻击击中苏军编队前沿，形成一股水柱。\n镜头：轻随编队，命中时短促轻震，不切镜。\n落幅：水柱遮住部分苏舰，钢铁堡垒仍低伏水线。\n保持：攻击来自右远，仅一次命中前沿；钢铁堡垒不增防空武器，海水不透明剖切\n声音：一次远程攻击冲击与水柱落海。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。\" --model-id 52 --duration 6 --aspect-ratio 16:9 --resolution 720p --mode omni2Video",
+          "toolName": "generate_video_seedance25",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅超级要塞无躯干鬼头空形；第3张：仅钢铁堡垒低伏海形身份；第4张：仅无畏级舰体及三座导弹发射架身份。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：水线低机位，海形钢铁堡垒低伏近景，无畏舰在后方朝右直航，编队前沿水面尚完整；右远鬼头保持小比例。\n动作：右远一次攻击击中苏军编队前沿，形成一股水柱。\n镜头：轻随编队，命中时短促轻震，不切镜。\n落幅：水柱遮住部分苏舰，钢铁堡垒仍低伏水线。\n保持：攻击来自右远，仅一次命中前沿；钢铁堡垒不增防空武器，海水不透明剖切\n声音：一次远程攻击冲击与水柱落海。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "model": "seedance25",
+            "modelId": 52,
+            "sourceImage": "hogi://image/mvuscuw0_adeda4d5a8d0e684.png",
+            "sourceImages": [
+              "hogi://image/mvuscuw0_adeda4d5a8d0e684.png",
+              "hogi://image/mvtp8nnj_5ec881e63dc7442b.png",
+              "hogi://image/mvtp8t98_108c4752d98fcb2c.png",
+              "hogi://image/mvusd11c_09b9de3c39583316.jpg"
+            ],
+            "sourceVideos": [],
+            "sourceAudios": [],
+            "generateMode": "omni2Video",
+            "mcpMethodName": "generate_video_seedance25",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "duration": 6,
+            "toolArgs": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅超级要塞无躯干鬼头空形；第3张：仅钢铁堡垒低伏海形身份；第4张：仅无畏级舰体及三座导弹发射架身份。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：水线低机位，海形钢铁堡垒低伏近景，无畏舰在后方朝右直航，编队前沿水面尚完整；右远鬼头保持小比例。\n动作：右远一次攻击击中苏军编队前沿，形成一股水柱。\n镜头：轻随编队，命中时短促轻震，不切镜。\n落幅：水柱遮住部分苏舰，钢铁堡垒仍低伏水线。\n保持：攻击来自右远，仅一次命中前沿；钢铁堡垒不增防空武器，海水不透明剖切\n声音：一次远程攻击冲击与水柱落海。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "imageUrl": [
+                "hogi://image/mvuscuw0_adeda4d5a8d0e684.png",
+                "hogi://image/mvtp8nnj_5ec881e63dc7442b.png",
+                "hogi://image/mvtp8t98_108c4752d98fcb2c.png",
+                "hogi://image/mvusd11c_09b9de3c39583316.jpg"
+              ],
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 6,
+              "aspectRatio": "16:9",
+              "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034"
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "video",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅超级要塞无躯干鬼头空形；第3张：仅钢铁堡垒低伏海形身份；第4张：仅无畏级舰体及三座导弹发射架身份。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：水线低机位，海形钢铁堡垒低伏近景，无畏舰在后方朝右直航，编队前沿水面尚完整；右远鬼头保持小比例。\n动作：右远一次攻击击中苏军编队前沿，形成一股水柱。\n镜头：轻随编队，命中时短促轻震，不切镜。\n落幅：水柱遮住部分苏舰，钢铁堡垒仍低伏水线。\n保持：攻击来自右远，仅一次命中前沿；钢铁堡垒不增防空武器，海水不透明剖切\n声音：一次远程攻击冲击与水柱落海。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "input": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅超级要塞无躯干鬼头空形；第3张：仅钢铁堡垒低伏海形身份；第4张：仅无畏级舰体及三座导弹发射架身份。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：水线低机位，海形钢铁堡垒低伏近景，无畏舰在后方朝右直航，编队前沿水面尚完整；右远鬼头保持小比例。\n动作：右远一次攻击击中苏军编队前沿，形成一股水柱。\n镜头：轻随编队，命中时短促轻震，不切镜。\n落幅：水柱遮住部分苏舰，钢铁堡垒仍低伏水线。\n保持：攻击来自右远，仅一次命中前沿；钢铁堡垒不增防空武器，海水不透明剖切\n声音：一次远程攻击冲击与水柱落海。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 6,
+              "aspectRatio": "16:9"
+            },
+            "references": [
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvuscuw0_adeda4d5a8d0e684.png"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvtp8nnj_5ec881e63dc7442b.png"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvtp8t98_108c4752d98fcb2c.png"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvusd11c_09b9de3c39583316.jpg"
+              }
+            ]
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "video",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://video/2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f.mp4"
+          ],
+          "createdAt": "2026-10-30T09:48:18.120Z",
+          "updatedAt": "2026-10-30T09:52:19.855Z",
+          "backendTaskId": "async_video_faef3a32f6a797c2325d4d4c4508f8ab",
+          "backendAssetId": "afd2f4d5-0bd5-4008-825d-afb1e5abce02",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T09:52:19.853Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://video/2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f.mp4"
+  ],
+  "downloads": {
+    "hogi://video/2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f.mp4": {
+      "response": {
+        "at": "2026-10-30T09:52:23.126674+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S17.mp4",
+            "bytes": 9051185,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S17.mp4",
+      "bytes": 9051185,
+      "sha256": "2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "6.080000"
+        }
+      }
+    }
+  },
+  "costs": {
+    "hogi://video/2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f.mp4": {
+      "at": "2026-10-30T09:54:31.182228+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://video/2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T09:48:19.352666+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:56.123434+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    }
+  }
+}

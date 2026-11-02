@@ -1,0 +1,114 @@
+{
+  "version": "2.3-strategy",
+  "status": "implemented_local_package",
+  "research_source": "../research/seedance25-asset-practice-v2.3.json",
+  "baseline_snapshot": "versions/v2.2-before-ra3-provenance-v2.3-20261030",
+  "formal_files_modified": true,
+  "invariants": {
+    "shots": 32,
+    "edit_seconds": 180,
+    "generated_shots": 28,
+    "generation_seconds": 165,
+    "voiceover_and_radio": "所有旁白逐字不变；除主进程明确授权V2S19的拟议无线电由转炮改开火外，其它radio逐字不变。",
+    "video_uploaded": false,
+    "video_submitted": false,
+    "story_bible_modified": false
+  },
+  "current_findings": {
+    "executable_prompt_characters": {
+      "min": 579,
+      "mean": 919,
+      "max": 1230
+    },
+    "issue": "现行prompt混有逐图审核、制作边界、重复起态与长规范；不能机械截断，否则会丢掉关键身份和动作约束。"
+  },
+  "prompt_contract": {
+    "execution_fields": [
+      "ordered_reference_roles",
+      "recognizable_RA3_anchors_when_needed",
+      "opening",
+      "one_primary_action",
+      "camera",
+      "end",
+      "sound",
+      "up_to_four_decisive_structural_constraints"
+    ],
+    "editorial_target": "约300–650汉字，允许有依据的例外；不是模型官方字数上限。",
+    "production_notes": [
+      "完整来源与分类",
+      "全部审核证据及使用限制",
+      "设定边界及故事背景",
+      "旧prompt追溯",
+      "配音/音乐/字幕计划",
+      "为什么选某参考/删除某参考",
+      "约束筛选理由"
+    ],
+    "required_constraint_routing": "逐条判断审核限制：当前镜运动/结构必须遵守的压缩进execution；已由首图固定且无需动作约束的记入production_notes，独立审查不能遗漏。",
+    "reference_policy": "项目继续1–5张，第一张唯一主空间，其他图仅主体或关键局部；这是项目选择，不误引为2.5通用最优数量。",
+    "semantic_mode": "现有canvas普通参考绑定不等于准确first_frame；未验证CLI首帧契约前不改变此描述。",
+    "timing": "2.5支持时间标记；当前短镜可继续不加密集时间点，明确是项目选择。"
+  },
+  "provenance_contract": {
+    "source_classes": {
+      "ra3_original": "可核对的RA3原作单位/角色/物件，记录原作名称与具体图源；变形单位海陆空形态分别建记录。",
+      "user_approved_remix": "用户已确认的Remix单位或角色；记录确认依据和冻结源图，始终注明衍生原创。",
+      "ra3_structure_based_story_prop": "剧情需要的道具/场景/匿名人物提案，由具体RA3结构或服装部件支撑；记录允许推演范围，明确不是原作已有单位或命名人物。"
+    },
+    "required_asset_fields": [
+      "id",
+      "source_class",
+      "sources[{path_or_url,visible_part,original_entity,verification}]",
+      "immutable_anchors",
+      "permitted_extrapolation",
+      "used_by_shots",
+      "actual_path",
+      "real_dimensions_and_format",
+      "independent_identity_review",
+      "independent_static_review"
+    ],
+    "conditional_fields": {
+      "user_approved_remix": "user_approval_evidence",
+      "ra3_structure_based_story_prop": "not_original_ra3_unit=true"
+    },
+    "no_auto_classification": "不凭红星/鹰徽/红白配色就归为原作；来源不明确时保持未决。",
+    "coverage": "所有可辨人物/载具/主道具纳入来源；旧图可作材质辅助，但不得替代明确原作结构锚。"
+  },
+  "integration_sequence": [
+    "冻结当前v2.2正式12文档及关联来源/审图记录，按实际文件重新hash",
+    "收到主进程具体资产和镜头替换表后建立provenance台账，不提前选择舰型或动作",
+    "按真实生成扩展名绑定draft refs，逐图静帧/身份独立PASS才解除pending",
+    "人工精写28个execution短prompt，保留32镜全部VO/radio与后期注释",
+    "同步storyboard camera/action/asset_ids、director连续正文及逐镜正文、资产清单、进度、完整旁白快照",
+    "独立审核内容/来源/短prompt关键约束/当前引用/无失败版本误用；生成视频开关保持false",
+    "审批完成后提升现行文件，更新storyboard引用hash和integration manifest",
+    "远端Oii同步取消：用户当前仅要求本地资产、提示词与引用。"
+  ],
+  "implementation": {
+    "script": "/Users/kelovp/Work/tacticore-stroy/scripts/finalize_v23.py",
+    "mapping": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/v2.3-final-mapping.json",
+    "capabilities": [
+      "冻结v2.2校验",
+      "实际格式与SHA256引用",
+      "逐镜执行提示词",
+      "导演全文及storyboard统一",
+      "来源与制作注释",
+      "旁白一致性与授权无线电例外核对",
+      "独立哈希审核后本地提升"
+    ],
+    "not_performed": [
+      "Oii项目操作",
+      "视频生成",
+      "远端画布同步"
+    ]
+  },
+  "deferred_decisions": [
+    "视频动作、时序及跨镜连续性需实际生成后核验；本轮不生成视频。"
+  ],
+  "authorized_radio_exception": {
+    "shot_id": "V2S19",
+    "before": "Развернуть орудия!／转炮！",
+    "after": "Огонь!／开火！",
+    "reason": "原作无畏级武器纠错为单枚V4发射"
+  },
+  "next_stage": "Only upon separate video-production instruction; no video task submitted by this local artifact workflow."
+}

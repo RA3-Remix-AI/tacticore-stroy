@@ -1,0 +1,151 @@
+{
+  "text": " Every machine was an answer to an old weakness. Every government believed it was ready for another war.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.1,
+      "text": " Every machine was an answer to an old weakness. Every government believed it was ready for another war.",
+      "tokens": [
+        50364,
+        2048,
+        3479,
+        390,
+        364,
+        1867,
+        281,
+        364,
+        1331,
+        12772,
+        13,
+        2048,
+        2463,
+        7847,
+        309,
+        390,
+        1919,
+        337,
+        1071,
+        1516,
+        13,
+        50712
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.18708461263905402,
+      "compression_ratio": 1.1704545454545454,
+      "no_speech_prob": 0.019886737689375877,
+      "words": [
+        {
+          "word": " Every",
+          "start": 0.0,
+          "end": 0.58,
+          "probability": 0.9056679606437683
+        },
+        {
+          "word": " machine",
+          "start": 0.58,
+          "end": 1.06,
+          "probability": 0.985123336315155
+        },
+        {
+          "word": " was",
+          "start": 1.06,
+          "end": 1.36,
+          "probability": 0.9973728656768799
+        },
+        {
+          "word": " an",
+          "start": 1.36,
+          "end": 1.58,
+          "probability": 0.9934684038162231
+        },
+        {
+          "word": " answer",
+          "start": 1.58,
+          "end": 1.86,
+          "probability": 0.998561680316925
+        },
+        {
+          "word": " to",
+          "start": 1.86,
+          "end": 2.1,
+          "probability": 0.9985209107398987
+        },
+        {
+          "word": " an",
+          "start": 2.1,
+          "end": 2.38,
+          "probability": 0.9936918020248413
+        },
+        {
+          "word": " old",
+          "start": 2.38,
+          "end": 2.68,
+          "probability": 0.9973400235176086
+        },
+        {
+          "word": " weakness.",
+          "start": 2.68,
+          "end": 3.2,
+          "probability": 0.9993482232093811
+        },
+        {
+          "word": " Every",
+          "start": 4.2,
+          "end": 4.32,
+          "probability": 0.9972763657569885
+        },
+        {
+          "word": " government",
+          "start": 4.32,
+          "end": 4.82,
+          "probability": 0.9806674718856812
+        },
+        {
+          "word": " believed",
+          "start": 4.82,
+          "end": 5.36,
+          "probability": 0.9960358738899231
+        },
+        {
+          "word": " it",
+          "start": 5.36,
+          "end": 5.5,
+          "probability": 0.9919567108154297
+        },
+        {
+          "word": " was",
+          "start": 5.5,
+          "end": 5.78,
+          "probability": 0.9989125728607178
+        },
+        {
+          "word": " ready",
+          "start": 5.78,
+          "end": 6.04,
+          "probability": 0.9993112087249756
+        },
+        {
+          "word": " for",
+          "start": 6.04,
+          "end": 6.4,
+          "probability": 0.9990118741989136
+        },
+        {
+          "word": " another",
+          "start": 6.4,
+          "end": 6.74,
+          "probability": 0.9977210164070129
+        },
+        {
+          "word": " war.",
+          "start": 6.74,
+          "end": 7.1,
+          "probability": 0.9963525533676147
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

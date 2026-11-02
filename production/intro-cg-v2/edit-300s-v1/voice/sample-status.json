@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "type": "task_status",
+  "data": {
+    "task": {
+      "id": "task_48897f5624ec9ebc",
+      "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+      "command": "oiioii audio elevenlabs --prompt \"[serious] The wars of the old world never ended. In twenty twenty-three, intelligence entered the arms race.\" --model-id 68",
+      "toolName": "generate_music_elevenlabs",
+      "inputArgs": {
+        "provider": "async_generation_openapi",
+        "prompt": "[serious] The wars of the old world never ended. In twenty twenty-three, intelligence entered the arms race.",
+        "model": "elevenlabs",
+        "modelId": 68,
+        "variant": "elevenlabs-tts-v4",
+        "mcpMethodName": "generate_music_elevenlabs",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "mode": "text",
+        "referenceAudioCount": 0,
+        "referenceImageCount": 0,
+        "toolArgs": {
+          "custom": false,
+          "instrumental": false
+        }
+      },
+      "pendingSubmission": {
+        "transport": "openapi",
+        "mediaType": "audio",
+        "prompt": "[serious] The wars of the old world never ended. In twenty twenty-three, intelligence entered the arms race.",
+        "model": "elevenlabs-tts-v4",
+        "input": {
+          "prompt": "[serious] The wars of the old world never ended. In twenty twenty-three, intelligence entered the arms race.",
+          "version": "v4",
+          "speaker": {
+            "id": "IRHApOXLvnW57QJPQH2P",
+            "languages": [
+              "en"
+            ],
+            "accent": "American"
+          },
+          "stability": 0.65
+        },
+        "references": []
+      },
+      "backendBaseUrl": "https://api.oiioii.ai",
+      "backendTransport": "openapi",
+      "mediaType": "audio",
+      "status": "succeeded",
+      "resourceUris": [
+        "hogi://audio/9f1b7e58da1806a438edc91ba291b933b24a3035b7ddbc106ecbbb40409bed8d.mp3"
+      ],
+      "createdAt": "2026-10-30T10:31:24.122Z",
+      "updatedAt": "2026-10-30T10:32:30.497Z",
+      "backendTaskId": "async_audio_97ac70f7e583d06178f580bb31db4601",
+      "backendAssetId": "6ef75a08-8641-4557-a03e-18527c65a675",
+      "progress": 100,
+      "lastSyncedAt": "2026-10-30T10:32:30.494Z"
+    }
+  }
+}

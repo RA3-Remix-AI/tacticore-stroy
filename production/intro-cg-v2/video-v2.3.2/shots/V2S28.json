@@ -1,0 +1,331 @@
+{
+  "shot_id": "V2S28",
+  "title": "没有输的宣传，更多的拨款",
+  "input_fingerprint": "66eebd224c9ff1dacd6749d8d61313dcf05237ceeeb9d9729faa08a66629b65c",
+  "status": "succeeded",
+  "created_at": "2026-10-30T09:45:52.376739+00:00",
+  "automatic_paid_retries": false,
+  "references": [
+    {
+      "order": 1,
+      "asset_id": "E_PROFIT_V3",
+      "sha256": "44d2a5a3b4731f7df7b0dff0a5a11b1fe0496959842caa203817d91563c27244",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-profit-v3.png",
+      "uri": "hogi://image/mvtpa1ml_e46412505049c680.png",
+      "role": "唯一完整场景与动作起态"
+    }
+  ],
+  "generation_args": [
+    "video",
+    "generate",
+    "--model-id",
+    "52",
+    "--mode",
+    "omni2Video",
+    "--task-type",
+    "reference",
+    "--duration",
+    "4",
+    "--aspect-ratio",
+    "16:9",
+    "--resolution",
+    "720p",
+    "--prompt",
+    "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：空白合同纸与无字印章在真实桌面近景，后方三种宣传颜色仅作虚焦物件。\n动作：一只匿名成年人的手使印章垂直落下，墨迹形成没有可读字符的物理印痕。\n镜头：机位固定；唯一清楚的运动是印章落下。\n落幅：印章离纸后画面停住；追加拨款和没有输等文字后期加入，不画三方共同签署一份合同。\n保持：悬章垂直落下一次，印痕无可读字；不增加三方共用设施或联合合同标识\n声音：印章闷响；三方宣传广播只作极低不可辨背景，不与旁白争词。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+    "--image",
+    "hogi://image/mvtpa1ml_e46412505049c680.png"
+  ],
+  "dry_run": {
+    "at": "2026-10-30T09:45:53.207298+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：空白合同纸与无字印章在真实桌面近景，后方三种宣传颜色仅作虚焦物件。\n动作：一只匿名成年人的手使印章垂直落下，墨迹形成没有可读字符的物理印痕。\n镜头：机位固定；唯一清楚的运动是印章落下。\n落幅：印章离纸后画面停住；追加拨款和没有输等文字后期加入，不画三方共同签署一份合同。\n保持：悬章垂直落下一次，印痕无可读字；不增加三方共用设施或联合合同标识\n声音：印章闷响；三方宣传广播只作极低不可辨背景，不与旁白争词。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "imageUrl": [
+              "hogi://image/mvtpa1ml_e46412505049c680.png"
+            ],
+            "generateMode": "omni2Video",
+            "omni_reference_task_type": "reference",
+            "resolution": "720p",
+            "duration": 4,
+            "aspectRatio": "16:9"
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": true,
+                "video": true,
+                "audio": true,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [
+                "16:9",
+                "9:16",
+                "4:3",
+                "3:4",
+                "1:1",
+                "21:9",
+                "adaptive"
+              ],
+              "durations": [
+                "15",
+                "4-30"
+              ],
+              "sizes": [
+                "480p",
+                "720p",
+                "1080p"
+              ]
+            }
+          },
+          "media_type": "video",
+          "mcp_method_name": "generate_video_seedance25",
+          "model_id": 52,
+          "variant": null,
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtpa1ml_e46412505049c680.png"
+            }
+          ],
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 88
+        },
+        "warnings": []
+      }
+    }
+  },
+  "prepared_request_fingerprint": "b9ff933317891c74c23e9bd6d9d9e1edf635f5aaf2cd4a29590d85cfa028b019",
+  "updated_at": "2026-10-30T09:54:39.127865+00:00",
+  "submission_started_at": "2026-10-30T09:48:26.091230+00:00",
+  "submission": {
+    "at": "2026-10-30T09:48:27.631488+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_video_bf628c7f63c6f51f81a659244f9e19af",
+        "local_task_id": "task_6e9d675778585984",
+        "tool": "generate_video_seedance25",
+        "model": {
+          "key": "seedance25",
+          "model_id": 52,
+          "name": "Seedance 2.5"
+        },
+        "generation_mode": "omni2Video",
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "references": {
+          "images": [
+            "hogi://image/mvtpa1ml_e46412505049c680.png"
+          ],
+          "videos": [],
+          "audios": [],
+          "assets": []
+        },
+        "artifacts": [],
+        "request": {
+          "duration_seconds": 4,
+          "aspect_ratio": "16:9",
+          "resolution": "720p"
+        }
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_video_bf628c7f63c6f51f81a659244f9e19af --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_video_bf628c7f63c6f51f81a659244f9e19af",
+  "local_task_id": "task_6e9d675778585984",
+  "latest_poll": {
+    "at": "2026-10-30T09:54:38.304661+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_6e9d675778585984",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii video generate --image hogi://image/mvtpa1ml_e46412505049c680.png --prompt \"红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：空白合同纸与无字印章在真实桌面近景，后方三种宣传颜色仅作虚焦物件。\n动作：一只匿名成年人的手使印章垂直落下，墨迹形成没有可读字符的物理印痕。\n镜头：机位固定；唯一清楚的运动是印章落下。\n落幅：印章离纸后画面停住；追加拨款和没有输等文字后期加入，不画三方共同签署一份合同。\n保持：悬章垂直落下一次，印痕无可读字；不增加三方共用设施或联合合同标识\n声音：印章闷响；三方宣传广播只作极低不可辨背景，不与旁白争词。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。\" --model-id 52 --duration 4 --aspect-ratio 16:9 --resolution 720p --mode omni2Video",
+          "toolName": "generate_video_seedance25",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：空白合同纸与无字印章在真实桌面近景，后方三种宣传颜色仅作虚焦物件。\n动作：一只匿名成年人的手使印章垂直落下，墨迹形成没有可读字符的物理印痕。\n镜头：机位固定；唯一清楚的运动是印章落下。\n落幅：印章离纸后画面停住；追加拨款和没有输等文字后期加入，不画三方共同签署一份合同。\n保持：悬章垂直落下一次，印痕无可读字；不增加三方共用设施或联合合同标识\n声音：印章闷响；三方宣传广播只作极低不可辨背景，不与旁白争词。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "model": "seedance25",
+            "modelId": 52,
+            "sourceImage": "hogi://image/mvtpa1ml_e46412505049c680.png",
+            "sourceImages": [
+              "hogi://image/mvtpa1ml_e46412505049c680.png"
+            ],
+            "sourceVideos": [],
+            "sourceAudios": [],
+            "generateMode": "omni2Video",
+            "mcpMethodName": "generate_video_seedance25",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "duration": 4,
+            "toolArgs": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：空白合同纸与无字印章在真实桌面近景，后方三种宣传颜色仅作虚焦物件。\n动作：一只匿名成年人的手使印章垂直落下，墨迹形成没有可读字符的物理印痕。\n镜头：机位固定；唯一清楚的运动是印章落下。\n落幅：印章离纸后画面停住；追加拨款和没有输等文字后期加入，不画三方共同签署一份合同。\n保持：悬章垂直落下一次，印痕无可读字；不增加三方共用设施或联合合同标识\n声音：印章闷响；三方宣传广播只作极低不可辨背景，不与旁白争词。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "imageUrl": [
+                "hogi://image/mvtpa1ml_e46412505049c680.png"
+              ],
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 4,
+              "aspectRatio": "16:9",
+              "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034"
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "video",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：空白合同纸与无字印章在真实桌面近景，后方三种宣传颜色仅作虚焦物件。\n动作：一只匿名成年人的手使印章垂直落下，墨迹形成没有可读字符的物理印痕。\n镜头：机位固定；唯一清楚的运动是印章落下。\n落幅：印章离纸后画面停住；追加拨款和没有输等文字后期加入，不画三方共同签署一份合同。\n保持：悬章垂直落下一次，印痕无可读字；不增加三方共用设施或联合合同标识\n声音：印章闷响；三方宣传广播只作极低不可辨背景，不与旁白争词。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "input": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：空白合同纸与无字印章在真实桌面近景，后方三种宣传颜色仅作虚焦物件。\n动作：一只匿名成年人的手使印章垂直落下，墨迹形成没有可读字符的物理印痕。\n镜头：机位固定；唯一清楚的运动是印章落下。\n落幅：印章离纸后画面停住；追加拨款和没有输等文字后期加入，不画三方共同签署一份合同。\n保持：悬章垂直落下一次，印痕无可读字；不增加三方共用设施或联合合同标识\n声音：印章闷响；三方宣传广播只作极低不可辨背景，不与旁白争词。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 4,
+              "aspectRatio": "16:9"
+            },
+            "references": [
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvtpa1ml_e46412505049c680.png"
+              }
+            ]
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "video",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://video/3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790.mp4"
+          ],
+          "createdAt": "2026-10-30T09:48:26.822Z",
+          "updatedAt": "2026-10-30T09:52:49.591Z",
+          "backendTaskId": "async_video_bf628c7f63c6f51f81a659244f9e19af",
+          "backendAssetId": "1081b552-ce8e-45f4-b11f-84c0ff0e42f3",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T09:52:49.590Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://video/3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790.mp4"
+  ],
+  "downloads": {
+    "hogi://video/3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790.mp4": {
+      "response": {
+        "at": "2026-10-30T09:52:51.155817+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S28.mp4",
+            "bytes": 2227466,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S28.mp4",
+      "bytes": 2227466,
+      "sha256": "3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "4.064000"
+        }
+      }
+    }
+  },
+  "costs": {
+    "hogi://video/3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790.mp4": {
+      "at": "2026-10-30T09:54:39.127820+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://video/3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790.mp4",
+              "status": "charged",
+              "chargedAmount": -88,
+              "chargedAt": "2026-10-30T09:48:27.970297+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:52:01.479667+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 88,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 4,
+                "duration": 4,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 4s，分辨率 720p = 88 盒饭",
+              "consumed_points": 88
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    }
+  }
+}

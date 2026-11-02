@@ -1,0 +1,354 @@
+{
+  "shot_id": "V2S13",
+  "title": "同期：苏联舰队整备离港",
+  "input_fingerprint": "f05c95d4a50f18150b157ad65aca4a322b955df06e9e096be02e65a9bf1f413d",
+  "status": "succeeded",
+  "created_at": "2026-10-30T09:44:18.094746+00:00",
+  "automatic_paid_retries": false,
+  "references": [
+    {
+      "order": 1,
+      "asset_id": "B_SOVIET_DEPART",
+      "sha256": "2b005100b1cd373fe1528fa861fb3640b831c111bc4db09565a695fc7edae2cf",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-soviet-depart-v2.png",
+      "uri": "hogi://image/mvtp9rx2_0095bc2971149266.png",
+      "role": "唯一完整场景与动作起态"
+    },
+    {
+      "order": 2,
+      "asset_id": "U_IRON_SEA",
+      "sha256": "278e1b5b277ef83fa0eb1e47dd5d1dc7fc54fb5becccf8ec41732ea5247bb198",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+      "uri": "hogi://image/mvtp8t98_108c4752d98fcb2c.png",
+      "role": "仅钢铁堡垒低伏海形身份"
+    }
+  ],
+  "generation_args": [
+    "video",
+    "generate",
+    "--model-id",
+    "52",
+    "--mode",
+    "omni2Video",
+    "--task-type",
+    "reference",
+    "--duration",
+    "4",
+    "--aspect-ratio",
+    "16:9",
+    "--resolution",
+    "720p",
+    "--prompt",
+    "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅钢铁堡垒低伏海形身份。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：苏联军港岸侧低机位，前景系泊桩与已收回的缆绳，海形Iron在中景。\n动作：海形钢铁堡垒低速驶离港口，尾流开始拉长。\n镜头：沿岸缓慢侧移，跟随主舰向港口出口前进，不绕舰。\n落幅：主舰与防波堤之间形成拉长尾流，岸边红星徽记仍可辨。\n保持：钢铁堡垒海形低伏，腿部分浸水，不站立水面\n声音：低沉舰体动力、浪拍码头与缆绳轻响；无阅兵欢呼或军靴方阵声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+    "--image",
+    "hogi://image/mvtp9rx2_0095bc2971149266.png",
+    "hogi://image/mvtp8t98_108c4752d98fcb2c.png"
+  ],
+  "dry_run": {
+    "at": "2026-10-30T09:44:27.130443+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅钢铁堡垒低伏海形身份。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：苏联军港岸侧低机位，前景系泊桩与已收回的缆绳，海形Iron在中景。\n动作：海形钢铁堡垒低速驶离港口，尾流开始拉长。\n镜头：沿岸缓慢侧移，跟随主舰向港口出口前进，不绕舰。\n落幅：主舰与防波堤之间形成拉长尾流，岸边红星徽记仍可辨。\n保持：钢铁堡垒海形低伏，腿部分浸水，不站立水面\n声音：低沉舰体动力、浪拍码头与缆绳轻响；无阅兵欢呼或军靴方阵声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "imageUrl": [
+              "hogi://image/mvtp9rx2_0095bc2971149266.png",
+              "hogi://image/mvtp8t98_108c4752d98fcb2c.png"
+            ],
+            "generateMode": "omni2Video",
+            "omni_reference_task_type": "reference",
+            "resolution": "720p",
+            "duration": 4,
+            "aspectRatio": "16:9"
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": true,
+                "video": true,
+                "audio": true,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [
+                "16:9",
+                "9:16",
+                "4:3",
+                "3:4",
+                "1:1",
+                "21:9",
+                "adaptive"
+              ],
+              "durations": [
+                "15",
+                "4-30"
+              ],
+              "sizes": [
+                "480p",
+                "720p",
+                "1080p"
+              ]
+            }
+          },
+          "media_type": "video",
+          "mcp_method_name": "generate_video_seedance25",
+          "model_id": 52,
+          "variant": null,
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp9rx2_0095bc2971149266.png"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp8t98_108c4752d98fcb2c.png"
+            }
+          ],
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 88
+        },
+        "warnings": []
+      }
+    }
+  },
+  "prepared_request_fingerprint": "b81d15650bc5e53d492ad188cff412b2929eaff4183b07acfec27546e154d6b6",
+  "updated_at": "2026-10-30T09:54:27.232513+00:00",
+  "submission_started_at": "2026-10-30T09:48:14.002465+00:00",
+  "submission": {
+    "at": "2026-10-30T09:48:15.844436+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_video_f7539f83235af6fa1f9850f780968be5",
+        "local_task_id": "task_f658acdaade5f66a",
+        "tool": "generate_video_seedance25",
+        "model": {
+          "key": "seedance25",
+          "model_id": 52,
+          "name": "Seedance 2.5"
+        },
+        "generation_mode": "omni2Video",
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "references": {
+          "images": [
+            "hogi://image/mvtp9rx2_0095bc2971149266.png",
+            "hogi://image/mvtp8t98_108c4752d98fcb2c.png"
+          ],
+          "videos": [],
+          "audios": [],
+          "assets": []
+        },
+        "artifacts": [],
+        "request": {
+          "duration_seconds": 4,
+          "aspect_ratio": "16:9",
+          "resolution": "720p"
+        }
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_video_f7539f83235af6fa1f9850f780968be5 --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_video_f7539f83235af6fa1f9850f780968be5",
+  "local_task_id": "task_f658acdaade5f66a",
+  "latest_poll": {
+    "at": "2026-10-30T09:54:26.328481+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_f658acdaade5f66a",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii video generate --image hogi://image/mvtp9rx2_0095bc2971149266.png --image hogi://image/mvtp8t98_108c4752d98fcb2c.png --prompt \"红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅钢铁堡垒低伏海形身份。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：苏联军港岸侧低机位，前景系泊桩与已收回的缆绳，海形Iron在中景。\n动作：海形钢铁堡垒低速驶离港口，尾流开始拉长。\n镜头：沿岸缓慢侧移，跟随主舰向港口出口前进，不绕舰。\n落幅：主舰与防波堤之间形成拉长尾流，岸边红星徽记仍可辨。\n保持：钢铁堡垒海形低伏，腿部分浸水，不站立水面\n声音：低沉舰体动力、浪拍码头与缆绳轻响；无阅兵欢呼或军靴方阵声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。\" --model-id 52 --duration 4 --aspect-ratio 16:9 --resolution 720p --mode omni2Video",
+          "toolName": "generate_video_seedance25",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅钢铁堡垒低伏海形身份。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：苏联军港岸侧低机位，前景系泊桩与已收回的缆绳，海形Iron在中景。\n动作：海形钢铁堡垒低速驶离港口，尾流开始拉长。\n镜头：沿岸缓慢侧移，跟随主舰向港口出口前进，不绕舰。\n落幅：主舰与防波堤之间形成拉长尾流，岸边红星徽记仍可辨。\n保持：钢铁堡垒海形低伏，腿部分浸水，不站立水面\n声音：低沉舰体动力、浪拍码头与缆绳轻响；无阅兵欢呼或军靴方阵声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "model": "seedance25",
+            "modelId": 52,
+            "sourceImage": "hogi://image/mvtp9rx2_0095bc2971149266.png",
+            "sourceImages": [
+              "hogi://image/mvtp9rx2_0095bc2971149266.png",
+              "hogi://image/mvtp8t98_108c4752d98fcb2c.png"
+            ],
+            "sourceVideos": [],
+            "sourceAudios": [],
+            "generateMode": "omni2Video",
+            "mcpMethodName": "generate_video_seedance25",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "duration": 4,
+            "toolArgs": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅钢铁堡垒低伏海形身份。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：苏联军港岸侧低机位，前景系泊桩与已收回的缆绳，海形Iron在中景。\n动作：海形钢铁堡垒低速驶离港口，尾流开始拉长。\n镜头：沿岸缓慢侧移，跟随主舰向港口出口前进，不绕舰。\n落幅：主舰与防波堤之间形成拉长尾流，岸边红星徽记仍可辨。\n保持：钢铁堡垒海形低伏，腿部分浸水，不站立水面\n声音：低沉舰体动力、浪拍码头与缆绳轻响；无阅兵欢呼或军靴方阵声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "imageUrl": [
+                "hogi://image/mvtp9rx2_0095bc2971149266.png",
+                "hogi://image/mvtp8t98_108c4752d98fcb2c.png"
+              ],
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 4,
+              "aspectRatio": "16:9",
+              "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034"
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "video",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅钢铁堡垒低伏海形身份。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：苏联军港岸侧低机位，前景系泊桩与已收回的缆绳，海形Iron在中景。\n动作：海形钢铁堡垒低速驶离港口，尾流开始拉长。\n镜头：沿岸缓慢侧移，跟随主舰向港口出口前进，不绕舰。\n落幅：主舰与防波堤之间形成拉长尾流，岸边红星徽记仍可辨。\n保持：钢铁堡垒海形低伏，腿部分浸水，不站立水面\n声音：低沉舰体动力、浪拍码头与缆绳轻响；无阅兵欢呼或军靴方阵声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "input": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅钢铁堡垒低伏海形身份。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：苏联军港岸侧低机位，前景系泊桩与已收回的缆绳，海形Iron在中景。\n动作：海形钢铁堡垒低速驶离港口，尾流开始拉长。\n镜头：沿岸缓慢侧移，跟随主舰向港口出口前进，不绕舰。\n落幅：主舰与防波堤之间形成拉长尾流，岸边红星徽记仍可辨。\n保持：钢铁堡垒海形低伏，腿部分浸水，不站立水面\n声音：低沉舰体动力、浪拍码头与缆绳轻响；无阅兵欢呼或军靴方阵声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 4,
+              "aspectRatio": "16:9"
+            },
+            "references": [
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvtp9rx2_0095bc2971149266.png"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvtp8t98_108c4752d98fcb2c.png"
+              }
+            ]
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "video",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://video/ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055.mp4"
+          ],
+          "createdAt": "2026-10-30T09:48:14.781Z",
+          "updatedAt": "2026-10-30T09:52:13.661Z",
+          "backendTaskId": "async_video_f7539f83235af6fa1f9850f780968be5",
+          "backendAssetId": "a4e1931d-5cae-46d4-a622-bd49b90bd6ff",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T09:52:13.659Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://video/ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055.mp4"
+  ],
+  "downloads": {
+    "hogi://video/ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055.mp4": {
+      "response": {
+        "at": "2026-10-30T09:52:17.146955+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S13.mp4",
+            "bytes": 8088973,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S13.mp4",
+      "bytes": 8088973,
+      "sha256": "ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "4.064000"
+        }
+      }
+    }
+  },
+  "costs": {
+    "hogi://video/ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055.mp4": {
+      "at": "2026-10-30T09:54:27.232438+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://video/ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055.mp4",
+              "status": "charged",
+              "chargedAmount": -88,
+              "chargedAt": "2026-10-30T09:48:15.871486+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:34.799048+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 88,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 4,
+                "duration": 4,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 4s，分辨率 720p = 88 盒饭",
+              "consumed_points": 88
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    }
+  }
+}

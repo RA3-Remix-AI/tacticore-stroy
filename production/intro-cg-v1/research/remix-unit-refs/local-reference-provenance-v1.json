@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "purpose": "外部工作区单位原模/实机参考的本地打包副本及原路径",
+  "copies": [
+    {
+      "original_local_path": "/Users/kelovp/Work/remix-website/public/materials/remix037/models/IronFortress.png",
+      "packaged_relative_path": "research/remix-unit-refs/remix037-source-iron-fortress-mesh.png",
+      "sha256": "59bf16fd4d499d4e7a8b56ab66d59ded0d84d5d43ea703f7d74cfca37c65354e",
+      "note": "原单位参考复制入包；保留源路径，不含任何凭证或下载签名。"
+    },
+    {
+      "original_local_path": "/Users/kelovp/Work/remix-website/public/materials/showcase/iron-fortress.jpg",
+      "packaged_relative_path": "research/remix-unit-refs/remix-historical-iron-fortress-gameplay.jpg",
+      "sha256": "855c8d97a025d045cc5a2b70fa9c5211b44044358ce2b01fd5c42c5cd5bc44a7",
+      "note": "原单位参考复制入包；保留源路径，不含任何凭证或下载签名。"
+    },
+    {
+      "original_local_path": "/Users/kelovp/Work/remix-website/public/materials/showcase/zeus.jpg",
+      "packaged_relative_path": "research/remix-unit-refs/remix-historical-zeus-gameplay.jpg",
+      "sha256": "d43fb7af9c3de547b62c39271b2b035f7181fcc719523ff56f31c96dc3e28f46",
+      "note": "原单位参考复制入包；保留源路径，不含任何凭证或下载签名。"
+    },
+    {
+      "original_local_path": "/Users/kelovp/Work/remix-website/public/materials/remix037/models/GigaAir.png",
+      "packaged_relative_path": "research/remix-unit-refs/remix037-source-giga-air-mesh.png",
+      "sha256": "26f81adb5056b028860c7f1dc780118d13d195f2552c032c56cb301c22db4f92",
+      "note": "原单位参考复制入包；保留源路径，不含任何凭证或下载签名。"
+    },
+    {
+      "original_local_path": "/Users/kelovp/Work/remix-website/public/materials/remix037/models/GigaFortress.png",
+      "packaged_relative_path": "research/remix-unit-refs/remix037-source-giga-sea-mesh.png",
+      "sha256": "2962c76240f9c7f5d5394f507ae92a2e11a192bbc85e1f8e24896fa698b2911d",
+      "note": "原单位参考复制入包；保留源路径，不含任何凭证或下载签名。"
+    }
+  ]
+}

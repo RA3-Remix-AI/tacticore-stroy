@@ -1,0 +1,104 @@
+{
+  "text": " Arsenals closed gaps. Social pressures drove all three back to war.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.8,
+      "text": " Arsenals closed gaps. Social pressures drove all three back to war.",
+      "tokens": [
+        50364,
+        41218,
+        1124,
+        5395,
+        15031,
+        13,
+        9909,
+        23573,
+        13226,
+        439,
+        1045,
+        646,
+        281,
+        1516,
+        13,
+        50612
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.29458096448112936,
+      "compression_ratio": 0.9710144927536232,
+      "no_speech_prob": 0.030485190451145172,
+      "words": [
+        {
+          "word": " Arsenals",
+          "start": 0.0,
+          "end": 0.8,
+          "probability": 0.6997060328722
+        },
+        {
+          "word": " closed",
+          "start": 0.8,
+          "end": 1.2,
+          "probability": 0.9905305504798889
+        },
+        {
+          "word": " gaps.",
+          "start": 1.2,
+          "end": 1.7,
+          "probability": 0.9906178116798401
+        },
+        {
+          "word": " Social",
+          "start": 2.08,
+          "end": 2.48,
+          "probability": 0.9971805810928345
+        },
+        {
+          "word": " pressures",
+          "start": 2.48,
+          "end": 2.96,
+          "probability": 0.9637258648872375
+        },
+        {
+          "word": " drove",
+          "start": 2.96,
+          "end": 3.34,
+          "probability": 0.9980584979057312
+        },
+        {
+          "word": " all",
+          "start": 3.34,
+          "end": 3.74,
+          "probability": 0.9972990155220032
+        },
+        {
+          "word": " three",
+          "start": 3.74,
+          "end": 4.06,
+          "probability": 0.9530725479125977
+        },
+        {
+          "word": " back",
+          "start": 4.06,
+          "end": 4.36,
+          "probability": 0.9955085515975952
+        },
+        {
+          "word": " to",
+          "start": 4.36,
+          "end": 4.66,
+          "probability": 0.9986422657966614
+        },
+        {
+          "word": " war.",
+          "start": 4.66,
+          "end": 4.8,
+          "probability": 0.9974597096443176
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "097daf8a801374a7a54e310be41e8cbdf6c385f30352f47bc3d88bd489162bca"
+}

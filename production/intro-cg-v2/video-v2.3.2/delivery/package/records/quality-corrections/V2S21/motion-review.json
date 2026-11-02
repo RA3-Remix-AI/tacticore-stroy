@@ -1,0 +1,38 @@
+{
+  "status": "fail",
+  "shot_id": "V2S21",
+  "reviewer": "/root/video_qa independent actual video reviewer; not V21 revision author",
+  "created_at": "2026-10-30T18:03:40.158921+08:00",
+  "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21/outputs/V2S21.mp4",
+  "video_sha256": "6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c",
+  "actual_view_completed": true,
+  "method": "Actual inspection of 18 decoded frames at 3fps plus full 1280x720 frames at 0.1,2.7,3.1,5.7 seconds.",
+  "evidence": [
+    "All three V4 missiles are visibly still on their racks at the beginning, through the attack, and at 5.7 seconds. No selected missile leaves and there is no empty rack at the end.",
+    "The single visible attack originates at the right distant floating head; it travels over/past the Soviet ship toward the Allied near-miss area.",
+    "The previous multiple-launch/rack-raising failure is absent in samples, but the required single V4 launch is now missing, so the corrected action cannot pass."
+  ],
+  "contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S21-correction-dense.jpg",
+  "full_resolution_frames": [
+    "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S21-corrected-0.1.png",
+    "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S21-corrected-2.7.png",
+    "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S21-corrected-3.1.png",
+    "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S21-corrected-5.7.png"
+  ],
+  "technical": {
+    "video": [
+      [
+        1280,
+        720,
+        "24/1",
+        "6.041667"
+      ]
+    ],
+    "audio_track_count": 1
+  },
+  "approved_for_selection": false,
+  "limitations": [
+    "Sampled video frames only; no full frame-by-frame review or audio listening."
+  ],
+  "original_and_candidate_unmodified": true
+}

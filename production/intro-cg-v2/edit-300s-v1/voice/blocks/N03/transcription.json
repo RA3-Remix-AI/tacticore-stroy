@@ -1,0 +1,164 @@
+{
+  "text": " The Soviets moved their computing power into orbit. Sunlight for energy, radiators to carry the heat away.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.12,
+      "text": " The Soviets moved their computing power into orbit.",
+      "tokens": [
+        50364,
+        440,
+        41354,
+        4259,
+        641,
+        15866,
+        1347,
+        666,
+        13991,
+        13,
+        50504
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.29592019540292247,
+      "compression_ratio": 1.1521739130434783,
+      "no_speech_prob": 0.008091192692518234,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.6631994843482971
+        },
+        {
+          "word": " Soviets",
+          "start": 0.34,
+          "end": 0.76,
+          "probability": 0.8469930291175842
+        },
+        {
+          "word": " moved",
+          "start": 0.76,
+          "end": 1.1,
+          "probability": 0.9861228466033936
+        },
+        {
+          "word": " their",
+          "start": 1.1,
+          "end": 1.38,
+          "probability": 0.9945869445800781
+        },
+        {
+          "word": " computing",
+          "start": 1.38,
+          "end": 1.78,
+          "probability": 0.9951720833778381
+        },
+        {
+          "word": " power",
+          "start": 1.78,
+          "end": 2.16,
+          "probability": 0.9955604076385498
+        },
+        {
+          "word": " into",
+          "start": 2.16,
+          "end": 2.44,
+          "probability": 0.9970349073410034
+        },
+        {
+          "word": " orbit.",
+          "start": 2.44,
+          "end": 3.12,
+          "probability": 0.9970797896385193
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.76,
+      "end": 6.88,
+      "text": " Sunlight for energy, radiators to carry the heat away.",
+      "tokens": [
+        50540,
+        6163,
+        2764,
+        337,
+        2281,
+        11,
+        16335,
+        3391,
+        281,
+        3985,
+        264,
+        3738,
+        1314,
+        13,
+        50724
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.29592019540292247,
+      "compression_ratio": 1.1521739130434783,
+      "no_speech_prob": 0.008091192692518234,
+      "words": [
+        {
+          "word": " Sunlight",
+          "start": 3.76,
+          "end": 4.08,
+          "probability": 0.9826836884021759
+        },
+        {
+          "word": " for",
+          "start": 4.08,
+          "end": 4.3,
+          "probability": 0.9915146827697754
+        },
+        {
+          "word": " energy,",
+          "start": 4.3,
+          "end": 4.76,
+          "probability": 0.9665402770042419
+        },
+        {
+          "word": " radiators",
+          "start": 5.5,
+          "end": 5.8,
+          "probability": 0.9864044487476349
+        },
+        {
+          "word": " to",
+          "start": 5.8,
+          "end": 6.08,
+          "probability": 0.9971761703491211
+        },
+        {
+          "word": " carry",
+          "start": 6.08,
+          "end": 6.24,
+          "probability": 0.9988024234771729
+        },
+        {
+          "word": " the",
+          "start": 6.24,
+          "end": 6.48,
+          "probability": 0.9935358762741089
+        },
+        {
+          "word": " heat",
+          "start": 6.48,
+          "end": 6.64,
+          "probability": 0.9986540079116821
+        },
+        {
+          "word": " away.",
+          "start": 6.64,
+          "end": 6.88,
+          "probability": 0.9983025789260864
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

@@ -1,0 +1,277 @@
+{
+  "version": "2.3",
+  "entries": [
+    {
+      "id": "D23_PARADE_MASTER",
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-parade-axis-master.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg"
+      ],
+      "prompt": "Use case: stylized-concept, cinematic pre-rendered Red Alert 3 opening CG. Create ONE 16:9 detailed scene/action-start asset. Image 1 fixes the SAME waterborne island, same left-to-right parade axis, ship lanes, ship and aircraft scales and geography. Image 2 only fixes the sea-form Giga Fortress four broad hull lobes and central tall pagoda tower. Image 3 only fixes distant airborne Giga Fortress as a floating mechanical oni HEAD with NO BODY. Image 4 only fixes single-top-rotor small aircraft shape. Image 5 only references original Empire debut CG's heavy filmic chiaroscuro, industrial layered depth and smoky atmosphere; do not copy its motion blur.\nRetain this single wide harbor scene: low waterline camera, near ship bow partly framing lower-left, one complete sea-form Giga in middle-right at medium range with clear complete waterline; immense physical floating city behind, legs/base meeting water, deck soldier ranks only tiny scale cues. A small formation of the exact single-rotor drones passes upper-left toward right, one tiny distant floating oni head high right. Clear rightward open water to continue slow straight cruise.\nUpgrade rendering to expensive story CG: large heavy matte naval armor, controlled worn edges, deep plate seams, bolts, hydraulic detail and runoff stains that respect the original silhouettes, salt water spray, real displacement, layered volumetric harbor haze, warm low sun from right, cold reflected sky fill, crushed-blacks avoided, restrained crimson accents on off-white/charcoal armor. Use dramatic low camera, 35mm feature-film lens, natural lens response, dense atmospheric depth; no hyper-saturated toy look, no illustration, no poster, no collage, no labels or added text. Ships are not firing, no battle, island not airborne, no unit transformations. Keep near-to-far size relations believable. Image to be consumed as shot V2S07/15 starting scene; geometry and silhouettes must stay readable.",
+      "used_by_shots": [
+        "V2S07",
+        "V2S15"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-parade-master.png",
+      "provider": "built-in image_gen",
+      "original_generated_path": "/Users/kelovp/.codex/generated_images/01a18aae-1964-7062-a837-e0a3357be735/exec-50619a97-dd28-4f5a-afda-67c0a1eb9b13.png",
+      "status": "generated_pending_independent_review",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "bytes": 2883454,
+      "sha256": "afae195cec226955a8a3cbf5514bb856b19ad2072615465c2815d037f6d69858",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-parade-axis-master.jpg",
+          "role": "scene/action target"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+          "role": "specified identity or cinematic style only"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "specified identity or cinematic style only"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg",
+          "role": "specified identity or cinematic style only"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg",
+          "role": "specified identity or cinematic style only"
+        }
+      ],
+      "review_status": "pass",
+      "independent_review_record": "local-scene-review.json#D23_PARADE_MASTER",
+      "current_use": true
+    },
+    {
+      "id": "D23_INFANTRY_START",
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-infantry-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg"
+      ],
+      "prompt": "Use case: stylized-concept, ONE 16:9 cinematic pre-rendered Red Alert 3 scene, starting image for a marching shot. Reference 1 sets the heavy floating-island deck architecture, rows, scene only. Reference 2 EXACTLY fixes Archer Maiden design: horned helmet, tan segmented torso, black/white layered shoulder-leg armor, crimson shoulder collar, angular compound bow, tall back flag. Reference 3 EXACTLY fixes Imperial Warrior: exposed face under short-brim helmet/neck guard, pale chest twin red sun discs with central black vent, loose khaki sleeves and trousers, wrapped shins, split-toe footwear, green sling, white-black long carbine and sheathed katana. Reference 4 gives the original Empire debut CG's massive industrial depth/chiaroscuro, not motion blur.\nFrame from formation's front-left at adult chest height, 40mm cinema lens. ONE Archer Maiden in near-left third and three clearly visible Imperial Warriors in middle-right row, then separate ranks receding to far right. All march screen-right with the SAME step phase, lowered bows and safely lowered/slung rifles; no aiming, no sword drawing, no firing. Main two foreground figures head-to-boots readable with a little floor margin, clear space in front toward right. Background tall industrial floating-island decks and distant non-readable marching ranks create giant scale without any new protagonist or leader. Do not copy generic sealed white-armored soldiers from image 1: EVERY readable ordinary soldier uses exact image 3 costume. Bows and rifles stay separate, no merged hands or shared weapons.\nUpgrade to feature-film CG: heavy woven tan cloth, layered armor thickness, leather stitching, restrained chipped white/red painted metal, real skin under helmets. Low warm sun from screen right cuts through cold blue harbor haze, wet steel deck reflecting a soft warm strip, controlled smoke and layered silhouettes, faces readable in cool fill; physically plausible shadows, cinematic contrast, selective focus still keeping principal uniforms and hands readable. No game screenshot look, no toy plastic, no anime, no collage, no text/labels/UI/watermarks.",
+      "used_by_shots": [
+        "V2S09"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start.png",
+      "provider": "built-in image_gen",
+      "original_generated_path": "/Users/kelovp/.codex/generated_images/01a18aae-1964-7062-a837-e0a3357be735/exec-be2e6a3c-39be-4815-a3f4-72405a7364c4.png",
+      "status": "superseded_direction_mismatch",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "bytes": 2731537,
+      "sha256": "adfc7d4a7600359881f37c5c85491272395caba7692c15ab6647fd9e543ac4b2",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-infantry-v2.png",
+          "role": "scene/action target"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+          "role": "specified identity or cinematic style only"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg",
+          "role": "specified identity or cinematic style only"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg",
+          "role": "specified identity or cinematic style only"
+        }
+      ],
+      "review_status": "fail_for_current_axis",
+      "independent_review_record": "local-scene-review.json#D23_INFANTRY_START",
+      "current_use": false
+    },
+    {
+      "id": "D23_NAVAL_START",
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-naval-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg"
+      ],
+      "prompt": "Use case: stylized-concept. Generate ONE 16:9 feature-film pre-rendered Red Alert 3 Empire naval parade CG starting scene. Ref1 ONLY supplies harbor water layout, relative ship scales, composition. Ref2 EXACT sea-form Giga Fortress identity with FOUR broad distinct radial hull lobes and tall central pagoda tower, low connected waterborne hull; it is the primary large ship. Ref3 fixes ONE small Crimson Fin hydrofoil in left foreground, long pointed white-red hull with open near torpedo side bay and foil struts contacting water. Ref4 ONLY fixes background Razor Cruiser silhouette, do not inherit snow or image effects. Ref5 style only: original Empire debut CG industrial weight and cinematic layered light.\nCamera medium-high front three-quarter, 45mm lens, deliberately a little above water to clearly distinguish FOUR wide Giga hull lobes radiating from central tower, no airborne head here. Whole giant ship readable with margin; foreshortening appropriate. Ship advances slowly screen-left (same as Ref1 Giga orientation); small hydrofoil left foreground on parallel lane, two distant Razor escorts separate against haze; no copying Giga into every escort, no extra foreground hero vessels, no collisions. Warm low sun screen right with cold blue ambient fill, low mountain/island horizon and luminous sea mist receding. Heavy dense off-white/red naval armor, substantial layered plate edges, seams, restrained chips and salt streaks, specular wetline, foaming displacement at each lobe. Keep structural identity more important than decorative greebles.\nIntended high-budget 2008 military science-fiction film CG upgraded in realistic material quality; dramatic restrained color, rich shadow detail, localized bloom only, fine ocean spray and volumetric depth, no cheap plastic, no painterly style. Peaceful parade, no fire, no missiles, no sea-to-air transformation; units remain in water. No text, labels, watermark, collage.",
+      "used_by_shots": [
+        "V2S10"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-naval-start.png",
+      "provider": "built-in image_gen",
+      "original_generated_path": "/Users/kelovp/.codex/generated_images/01a18aae-1964-7062-a837-e0a3357be735/exec-d1fdda45-5a21-469e-ae23-6ca60c05f9be.png",
+      "status": "generated_pending_independent_review",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "bytes": 3095048,
+      "sha256": "dcfdcf9fbc46d267cb0681ec06fc1b272cc5c0d4c579e851a909ce6ff274572e",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-naval-v2.png",
+          "role": "scene/action target"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+          "role": "specified identity or cinematic style only"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+          "role": "specified identity or cinematic style only"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+          "role": "specified identity or cinematic style only"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg",
+          "role": "specified identity or cinematic style only"
+        }
+      ],
+      "review_status": "pass",
+      "independent_review_record": "local-scene-review.json#D23_NAVAL_START",
+      "current_use": true
+    },
+    {
+      "id": "D23_INFANTRY_START_R2",
+      "replaces": "D23_INFANTRY_START",
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg"
+      ],
+      "prompt": "Precise direction correction for this ONE 16:9 Red Alert3 cinematic marching scene. Image1 is the edit target. Images2/3 only fix Archer Maiden and Imperial Warrior body/weapon design. Change the staging of ALL marching soldiers so they physically face SCREEN RIGHT and walk toward SCREEN RIGHT: heads look right, noses point right, toes lead right, bodies shown side/front-right three-quarter. Compose foremost Archer in the RIGHT THIRD with substantial clear marching space to her RIGHT, three Imperial Warriors receding behind her diagonally toward LEFT. The camera is on their front-right side now. Do NOT just mirror the whole image: retain the SAME harbor architecture, sun at screen-right, same rising-sun cloth flag graphics, handedness, leather straps and weapon mounting sides as original designs. Rebuild soldiers individually in right-facing poses; maintain same costumes, equipment, counts, quality, wet deck, warm rimlight, cold fill, layered depth.\nExplicit formation direction: [rear/background soldiers on left] --> [foremost archer at right] --> [empty exit space at far right]. Feet in consistent synchronized step. Bow held safely down, carbine slung safely, katana sheathed, no shooting. Full main figures head-to-boots with margin. Keep textures and movie quality. No text, symbols explaining direction, arrows, collage, labels or watermark. This must be a clean movie frame, no diagram.",
+      "used_by_shots": [
+        "V2S09"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start-r2.png",
+      "provider": "built-in image_gen",
+      "original_generated_path": "/Users/kelovp/.codex/generated_images/01a18aae-1964-7062-a837-e0a3357be735/exec-d9f91fa2-75e6-4cad-b2d6-98b25aa1308a.png",
+      "status": "generated_pending_independent_review",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "bytes": 2796135,
+      "sha256": "f57264f0c41dd116bf40ae7ad6af551f170171b2bef1a9ef017ff9b9f2b3449a",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start.png",
+          "role": "scene/action target"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+          "role": "specified identity or cinematic style only"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg",
+          "role": "specified identity or cinematic style only"
+        }
+      ],
+      "review_status": "pass",
+      "independent_review_record": "local-scene-review.json#D23_INFANTRY_START_R2",
+      "current_use": true
+    },
+    {
+      "id": "D23_AIR_START",
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-parade-start.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg"
+      ],
+      "prompt": "Use case: stylized-concept. ONE 16:9 cinematic Red Alert3 opening-CG air-parade scene, usable as stable action starting frame. Image1 fixes harbor, skyline, unit layers and sea-level island background. Image2 exactly fixes small aircraft body: single CENTRAL TOP rotor with one rotor disk, long narrow vertical pod, yellow two-lobed front, red-white central armor, four thin articulated hanging appendages. Image3 exactly fixes Giga AIR form: gigantic mechanical oni HEAD alone, sharp cheek fins, upper pagoda, blue eyes and blue mouth core; no humanoid torso, no legs. Image4 style only is original Empire debut CG, no motion blur copy.\nRecompose to low upward 50mm feature-film camera: one complete small rotorcraft in left foreground, second at medium distance upper-middle, third farther behind, clearly separate depth ranks. Main craft is side/front-right three-quarter, its yellow forward visor clearly aimed toward SCREEN RIGHT; all small craft proceed screen-left to screen-right with a wide unobstructed flight path. Show one top rotor disk per small craft, its tips fitting in frame with margin, subtle rotational blur only. Preserve four appendages, never change them to two helicopter skids or spider legs on the ground. Far upper-right ONE Giga mechanical head, visibly much farther away and smaller in image than foreground rotorcraft; it belongs to an immense giant scale through atmospheric perspective. Sea horizon lower third, anchored floating-island superstructure in background-right with physical pilings at waterline.\nIncrease cinematic weight and tactile materials: dense worn gray metal linkages and real joint pins, matte offwhite/red plates, restrained yellow canopy, controlled blue emission; warm low sun from right/back sharply rimlights foreground armor, cool blue harbor fill opens dark shadows. Salt mist and layered industrial haze, long-lens spatial compression, sparse light shafts, subtly textured filmic tone mapping. Balanced readable outlines, lower saturation than toy render, no excessive bloom or tiny engraving. Calm formation no firing/no transformations. No extra planes, no twin rotors, no rotor-wing jet conversion. No titles, labels, text, UI, collage or watermarks.",
+      "used_by_shots": [
+        "V2S11"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-air-start.png",
+      "provider": "built-in image_gen",
+      "original_generated_path": "/Users/kelovp/.codex/generated_images/01a18aae-1964-7062-a837-e0a3357be735/exec-c6bee67e-1612-4fde-827b-5a8d9da52312.png",
+      "status": "generated_pending_independent_review",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "bytes": 2390889,
+      "sha256": "d88b122a1fbad64d3d61e9dae867070ccf213b745da6775a9ec17e56e8f34e08",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-parade-start.jpg",
+          "role": "scene/action target"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg",
+          "role": "specified identity or cinematic style only"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "specified identity or cinematic style only"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg",
+          "role": "specified identity or cinematic style only"
+        }
+      ],
+      "review_status": "pass",
+      "independent_review_record": "local-scene-review.json#D23_AIR_START",
+      "current_use": true
+    },
+    {
+      "id": "D23_CRIMSON_START",
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-naval-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg"
+      ],
+      "prompt": "Use case: stylized-concept. ONE 16:9 high-budget Red Alert3 cinematic hydrofoil shot, V2S12 action-start. Image1 is the exact approved Remix Crimson Fin identity and camera-side reference: long needle-point white hull, red upper longitudinal accent, black lower belly, small low cockpit, one OPEN NEAR-SIDE torpedo bay showing one large black torpedo with red band, dark hydrofoil struts touching water and small white-red foil tips; preserve design and equipment, do not add large deck turrets. Image2 ONLY fixes warm late-afternoon Empire naval parade sea, sun screen-right, low mountain horizon, distant white-red fleet lanes; don't copy its full fleet shot composition. Image3 ONLY cinematic industrial weight/lighting influence, do not copy blur or flying machines.\nA close front-left three-quarter, almost waterline 40mm cinema lens. ONE complete Crimson Fin occupies lower-middle from sharp nose at screen-left to rear at screen-right, all hull tips visible with modest margin. Match Image1 silhouette, open near-side bay, torpedo secure and static, no firing. It is already foiling lightly with foils contacting real waves, modest bow spray, straight trailing wake from stern to right, plenty of water ahead of its nose to left for straight acceleration. Two very small separated same-type craft far back for scale, not a duplicate foreground row. Large sea-form fleet remains only indistinct distance shapes behind; never obscure main hydrofoil.\nMovie-quality weathered painted metal with edge thickness, bolt seats, restrained naval grime and salt streaks; open torpedo bay mechanics and foil-water contact readable. Warm low sun from upper right/back, cold deep blue ocean/sky fill, atmospheric gold mist receding to distant harbor. Physically textured water, dense heavy craft rather than plastic model, rich darks without losing detail, controlled highlights, subtle film grain, no illustration look. Single clean scene, no collage, text, UI, labels or watermarks, no airborne craft or submarine cutaway.",
+      "used_by_shots": [
+        "V2S12"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-crimson-start.png",
+      "provider": "built-in image_gen",
+      "original_generated_path": "/Users/kelovp/.codex/generated_images/01a18aae-1964-7062-a837-e0a3357be735/exec-f538c0ee-a146-4475-9dd0-75b0e1c5d252.png",
+      "status": "generated_pending_independent_review",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "bytes": 2540267,
+      "sha256": "c97596f25298c0d5b9861a5f8165ba444164e8853f063f72ccccea7b6057338e",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+          "role": "scene/action target"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-naval-v2.png",
+          "role": "specified identity or cinematic style only"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg",
+          "role": "specified identity or cinematic style only"
+        }
+      ],
+      "review_status": "pass",
+      "independent_review_record": "local-scene-review.json#D23_CRIMSON_START",
+      "current_use": true
+    }
+  ]
+}

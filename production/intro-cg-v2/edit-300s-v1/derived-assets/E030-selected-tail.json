@@ -1,0 +1,9 @@
+{
+  "input": {
+    "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S17.mp4",
+    "source_sha256": "2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f",
+    "time": 5.966666666666667,
+    "method": "decoded selected prior-shot endframe, no regeneration"
+  },
+  "sha256": "0d735026bfc0aa36ea427230b1e5c7a9c93357122b475fdeeee37fa663db8607"
+}

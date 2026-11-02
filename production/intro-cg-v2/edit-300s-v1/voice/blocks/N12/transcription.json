@@ -1,0 +1,178 @@
+{
+  "text": " The Empire struck from long range. In its sea configuration, Iron Fortress had no air defense. Soviet losses mounted.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.4,
+      "text": " The Empire struck from long range. In its sea configuration,",
+      "tokens": [
+        50364,
+        440,
+        12197,
+        13159,
+        490,
+        938,
+        3613,
+        13,
+        682,
+        1080,
+        4158,
+        11694,
+        11,
+        50592
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.17078412812331628,
+      "compression_ratio": 1.17,
+      "no_speech_prob": 0.00754828006029129,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.38,
+          "probability": 0.8929144740104675
+        },
+        {
+          "word": " Empire",
+          "start": 0.38,
+          "end": 0.86,
+          "probability": 0.4291117489337921
+        },
+        {
+          "word": " struck",
+          "start": 0.86,
+          "end": 1.36,
+          "probability": 0.9911563396453857
+        },
+        {
+          "word": " from",
+          "start": 1.36,
+          "end": 1.72,
+          "probability": 0.9945248365402222
+        },
+        {
+          "word": " long",
+          "start": 1.72,
+          "end": 2.04,
+          "probability": 0.9743383526802063
+        },
+        {
+          "word": " range.",
+          "start": 2.04,
+          "end": 2.5,
+          "probability": 0.8399853706359863
+        },
+        {
+          "word": " In",
+          "start": 3.08,
+          "end": 3.2,
+          "probability": 0.991715133190155
+        },
+        {
+          "word": " its",
+          "start": 3.2,
+          "end": 3.4,
+          "probability": 0.9592565298080444
+        },
+        {
+          "word": " sea",
+          "start": 3.4,
+          "end": 3.72,
+          "probability": 0.8819659352302551
+        },
+        {
+          "word": " configuration,",
+          "start": 3.72,
+          "end": 4.4,
+          "probability": 0.9800571203231812
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.9,
+      "end": 8.76,
+      "text": " Iron Fortress had no air defense. Soviet losses mounted.",
+      "tokens": [
+        50592,
+        13720,
+        11002,
+        735,
+        632,
+        572,
+        1988,
+        7654,
+        13,
+        11348,
+        15352,
+        19138,
+        13,
+        50824
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.17078412812331628,
+      "compression_ratio": 1.17,
+      "no_speech_prob": 0.00754828006029129,
+      "words": [
+        {
+          "word": " Iron",
+          "start": 4.9,
+          "end": 5.08,
+          "probability": 0.9815717339515686
+        },
+        {
+          "word": " Fortress",
+          "start": 5.08,
+          "end": 5.52,
+          "probability": 0.9906574785709381
+        },
+        {
+          "word": " had",
+          "start": 5.52,
+          "end": 5.76,
+          "probability": 0.9944029450416565
+        },
+        {
+          "word": " no",
+          "start": 5.76,
+          "end": 6.06,
+          "probability": 0.9980410933494568
+        },
+        {
+          "word": " air",
+          "start": 6.06,
+          "end": 6.28,
+          "probability": 0.9927496910095215
+        },
+        {
+          "word": " defense.",
+          "start": 6.28,
+          "end": 6.66,
+          "probability": 0.8132220506668091
+        },
+        {
+          "word": " Soviet",
+          "start": 7.38,
+          "end": 7.78,
+          "probability": 0.9941032528877258
+        },
+        {
+          "word": " losses",
+          "start": 7.78,
+          "end": 8.26,
+          "probability": 0.9941413998603821
+        },
+        {
+          "word": " mounted.",
+          "start": 8.26,
+          "end": 8.76,
+          "probability": 0.974501371383667
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

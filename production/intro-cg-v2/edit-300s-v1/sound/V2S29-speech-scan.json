@@ -1,0 +1,89 @@
+{
+  "id": "V2S29",
+  "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S29.mp4",
+  "sha256": "f6a96350c381e86b4fb5dba127fe7767394baa333e0b59154d14eb1da04e6790",
+  "text": " We have no way out. The storm is coming. We have no way out. Go ahead!",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.0,
+      "text": " We have no way out.",
+      "tokens": [
+        50364,
+        492,
+        362,
+        572,
+        636,
+        484,
+        13,
+        50464
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.6581116380362675,
+      "compression_ratio": 1.1475409836065573,
+      "no_speech_prob": 0.054909847676754
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.0,
+      "end": 4.0,
+      "text": " The storm is coming.",
+      "tokens": [
+        50464,
+        440,
+        7679,
+        307,
+        1348,
+        13,
+        50564
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.6581116380362675,
+      "compression_ratio": 1.1475409836065573,
+      "no_speech_prob": 0.054909847676754
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.0,
+      "end": 6.0,
+      "text": " We have no way out.",
+      "tokens": [
+        50564,
+        492,
+        362,
+        572,
+        636,
+        484,
+        13,
+        50664
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.6581116380362675,
+      "compression_ratio": 1.1475409836065573,
+      "no_speech_prob": 0.054909847676754
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 6.0,
+      "end": 8.0,
+      "text": " Go ahead!",
+      "tokens": [
+        50664,
+        1037,
+        2286,
+        0,
+        50764
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.6581116380362675,
+      "compression_ratio": 1.1475409836065573,
+      "no_speech_prob": 0.054909847676754
+    }
+  ],
+  "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+}

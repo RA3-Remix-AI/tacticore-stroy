@@ -1,0 +1,101 @@
+{
+  "text": " Soldiers bore the failures. Human will restrained AI.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.0,
+      "text": " Soldiers bore the failures.",
+      "tokens": [
+        50364,
+        20064,
+        4890,
+        26002,
+        264,
+        20774,
+        13,
+        50472
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3404994852402631,
+      "compression_ratio": 0.8983050847457628,
+      "no_speech_prob": 0.04121187701821327,
+      "words": [
+        {
+          "word": " Soldiers",
+          "start": 0.0,
+          "end": 0.86,
+          "probability": 0.8898307979106903
+        },
+        {
+          "word": " bore",
+          "start": 0.86,
+          "end": 1.2,
+          "probability": 0.9719606041908264
+        },
+        {
+          "word": " the",
+          "start": 1.2,
+          "end": 1.52,
+          "probability": 0.996384859085083
+        },
+        {
+          "word": " failures.",
+          "start": 1.52,
+          "end": 2.0,
+          "probability": 0.9909963607788086
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.5,
+      "end": 4.5,
+      "text": " Human will restrained AI.",
+      "tokens": [
+        50472,
+        10294,
+        486,
+        25508,
+        2001,
+        7318,
+        13,
+        50596
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3404994852402631,
+      "compression_ratio": 0.8983050847457628,
+      "no_speech_prob": 0.04121187701821327,
+      "words": [
+        {
+          "word": " Human",
+          "start": 2.5,
+          "end": 2.74,
+          "probability": 0.9910026788711548
+        },
+        {
+          "word": " will",
+          "start": 2.74,
+          "end": 3.2,
+          "probability": 0.9193105697631836
+        },
+        {
+          "word": " restrained",
+          "start": 3.2,
+          "end": 4.1,
+          "probability": 0.989319771528244
+        },
+        {
+          "word": " AI.",
+          "start": 4.1,
+          "end": 4.5,
+          "probability": 0.7778012156486511
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "7eba19e7572559572f7e305a7886bd18f1937140e0fccd65d80c2dffe2a3286c"
+}

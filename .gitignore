@@ -6,3 +6,16 @@ __pycache__/
 *.pyc
 /tmp/
 /out/
+
+# Rebuildable production intermediates and duplicate delivery bundles
+production/**/*.zip
+production/**/render/
+production/**/logs/
+production/**/*.log
+production/**/*.lock
+production/**/delivery/stems/
+production/intro-cg-v2/delivery/
+production/intro-cg-v1/delivery/
+production/intro-cg-v1/public/
+# Downloaded third-party reference footage; provenance remains in research
+production/**/archive-cleanup/

@@ -1,0 +1,221 @@
+{
+  "method": "decoded48k2ch floatPCM;20ms voice-active threshold-35dBFS; sameexactscene windows; instrumental diagnostics notsubjectivelistening",
+  "cues": [
+    {
+      "id": "V2S03",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -36.28378134811561,
+      "new_unducked_rms_dbfs": -30.429627988072504,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": -8.75,
+      "voice_gap_duck_db": -1.14
+    },
+    {
+      "id": "V2S04",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -35.17517013347501,
+      "new_unducked_rms_dbfs": -31.913847130172876,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": -5.71,
+      "voice_gap_duck_db": -0.84
+    },
+    {
+      "id": "V2S05",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -35.683111260625026,
+      "new_unducked_rms_dbfs": -31.480282612064375,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": -7.2,
+      "voice_gap_duck_db": -0.76
+    },
+    {
+      "id": "V2S07",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -31.911905669881577,
+      "new_unducked_rms_dbfs": -28.797785522955675,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": -7.06,
+      "voice_gap_duck_db": -0.27
+    },
+    {
+      "id": "V2S08",
+      "old_rms_dbfs": -37.6748929531024,
+      "new_ducked_rms_dbfs": -29.627681869827622,
+      "new_unducked_rms_dbfs": -29.627651135806342,
+      "increase_db": 8.05,
+      "voice_active_duck_db": null,
+      "voice_gap_duck_db": -0.0
+    },
+    {
+      "id": "V2S09",
+      "old_rms_dbfs": -48.63291733121375,
+      "new_ducked_rms_dbfs": -27.515744842639464,
+      "new_unducked_rms_dbfs": -25.47733123347145,
+      "increase_db": 21.12,
+      "voice_active_duck_db": -7.11,
+      "voice_gap_duck_db": -0.38
+    },
+    {
+      "id": "V2S10",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -28.41096592406607,
+      "new_unducked_rms_dbfs": -28.41094796227644,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": null,
+      "voice_gap_duck_db": -0.0
+    },
+    {
+      "id": "V2S11",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -29.290437293287212,
+      "new_unducked_rms_dbfs": -29.290428235864262,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": null,
+      "voice_gap_duck_db": -0.0
+    },
+    {
+      "id": "V2S12",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -30.81007687908229,
+      "new_unducked_rms_dbfs": -29.974251422684294,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": -8.35,
+      "voice_gap_duck_db": -0.1
+    },
+    {
+      "id": "V2S13",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -30.925041546892725,
+      "new_unducked_rms_dbfs": -27.401962698078954,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": -8.01,
+      "voice_gap_duck_db": -0.28
+    },
+    {
+      "id": "V2S14",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -30.683571302436214,
+      "new_unducked_rms_dbfs": -28.22743960089698,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": -6.93,
+      "voice_gap_duck_db": -0.32
+    },
+    {
+      "id": "V2S15",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -29.521913667281588,
+      "new_unducked_rms_dbfs": -29.168900058377545,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": -3.87,
+      "voice_gap_duck_db": -0.03
+    },
+    {
+      "id": "V2S16",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -33.312485175113984,
+      "new_unducked_rms_dbfs": -28.42268311885664,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": -7.58,
+      "voice_gap_duck_db": -1.0
+    },
+    {
+      "id": "V2S17",
+      "old_rms_dbfs": -40.86286924833119,
+      "new_ducked_rms_dbfs": -28.311695458064392,
+      "new_unducked_rms_dbfs": -24.549427761896546,
+      "increase_db": 12.55,
+      "voice_active_duck_db": -6.42,
+      "voice_gap_duck_db": -0.86
+    },
+    {
+      "id": "V2S18",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -31.638101195350504,
+      "new_unducked_rms_dbfs": -28.75969581343694,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": -6.36,
+      "voice_gap_duck_db": -0.79
+    },
+    {
+      "id": "V2S19",
+      "old_rms_dbfs": -37.70207018988817,
+      "new_ducked_rms_dbfs": -27.774966184184777,
+      "new_unducked_rms_dbfs": -24.481246698331848,
+      "increase_db": 9.93,
+      "voice_active_duck_db": -7.05,
+      "voice_gap_duck_db": -0.83
+    },
+    {
+      "id": "V2S20",
+      "old_rms_dbfs": -36.581570979405186,
+      "new_ducked_rms_dbfs": -24.575633415330156,
+      "new_unducked_rms_dbfs": -22.681721620240786,
+      "increase_db": 12.01,
+      "voice_active_duck_db": -6.44,
+      "voice_gap_duck_db": -0.3
+    },
+    {
+      "id": "V2S21",
+      "old_rms_dbfs": -38.05689364471134,
+      "new_ducked_rms_dbfs": -27.189044585876196,
+      "new_unducked_rms_dbfs": -23.984993029297364,
+      "increase_db": 10.87,
+      "voice_active_duck_db": -6.4,
+      "voice_gap_duck_db": -0.9
+    },
+    {
+      "id": "V2S22",
+      "old_rms_dbfs": -46.31300019302736,
+      "new_ducked_rms_dbfs": -31.570405646120363,
+      "new_unducked_rms_dbfs": -29.002961399761116,
+      "increase_db": 14.74,
+      "voice_active_duck_db": -6.48,
+      "voice_gap_duck_db": -0.24
+    },
+    {
+      "id": "V2S23",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -31.230624081859098,
+      "new_unducked_rms_dbfs": -28.4246705041817,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": -8.12,
+      "voice_gap_duck_db": -0.43
+    },
+    {
+      "id": "V2S24",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -34.73732211328566,
+      "new_unducked_rms_dbfs": -29.047724320692808,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": -8.1,
+      "voice_gap_duck_db": -1.04
+    },
+    {
+      "id": "V2S26",
+      "old_rms_dbfs": -240.0,
+      "new_ducked_rms_dbfs": -32.161153549297936,
+      "new_unducked_rms_dbfs": -28.17071850248407,
+      "increase_db": "previously_muted",
+      "voice_active_duck_db": -7.12,
+      "voice_gap_duck_db": -0.43
+    },
+    {
+      "id": "V2S27",
+      "old_rms_dbfs": -58.243463083138074,
+      "new_ducked_rms_dbfs": -35.43212266906309,
+      "new_unducked_rms_dbfs": -30.89033800170911,
+      "increase_db": 22.81,
+      "voice_active_duck_db": -6.55,
+      "voice_gap_duck_db": -0.86
+    },
+    {
+      "id": "V2S28",
+      "old_rms_dbfs": -43.6312084667732,
+      "new_ducked_rms_dbfs": -31.56489013114932,
+      "new_unducked_rms_dbfs": -30.632591228489193,
+      "increase_db": 12.07,
+      "voice_active_duck_db": -1.89,
+      "voice_gap_duck_db": -0.18
+    }
+  ]
+}

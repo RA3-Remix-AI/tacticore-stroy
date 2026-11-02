@@ -1,0 +1,53 @@
+{
+  "text": " The Soviet fleet sailed.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.58,
+      "text": " The Soviet fleet sailed.",
+      "tokens": [
+        50364,
+        440,
+        11348,
+        19396,
+        49339,
+        13,
+        50452
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.4267687201499939,
+      "compression_ratio": 0.8,
+      "no_speech_prob": 0.032833125442266464,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.7082335948944092
+        },
+        {
+          "word": " Soviet",
+          "start": 0.3,
+          "end": 0.7,
+          "probability": 0.9264659285545349
+        },
+        {
+          "word": " fleet",
+          "start": 0.7,
+          "end": 1.1,
+          "probability": 0.8394739627838135
+        },
+        {
+          "word": " sailed.",
+          "start": 1.1,
+          "end": 1.58,
+          "probability": 0.9914120435714722
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "4cb84e3b1aa84c6467ad6888bbeeb68f6223226715f8f1c719e14755b9a7ad5a"
+}

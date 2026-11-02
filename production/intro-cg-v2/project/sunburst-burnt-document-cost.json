@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "type": "points_cost",
+  "data": {
+    "entries": [
+      {
+        "uri": "hogi://image/6efd1bc05af2048ba256bf45172ed5fed93e884316354c7c34dd7d0c7ed27ced.jpg",
+        "status": "charged",
+        "chargedAmount": -7,
+        "chargedAt": "2026-10-29T14:57:11.890565+00:00",
+        "generation": {
+          "mcpMethodName": "generate_image_gpt_image2",
+          "model": "2.5-sunburst",
+          "type": "1",
+          "success": true,
+          "createdAt": "2026-10-29T14:58:07.408492+00:00"
+        },
+        "pricingBreakdown": {
+          "amount": 7,
+          "pricingId": 59,
+          "pricingName": "GPT-Image2.5 Sunburst",
+          "pricingNameAliases": [],
+          "reason": "AI生图服务",
+          "tier": "member",
+          "unitPrice": 7,
+          "isVideoGeneration": false,
+          "audioPricingMode": "fixed",
+          "usesAudioDurationPricing": false,
+          "referenceVideoDuration": 0,
+          "resolution": "2K",
+          "model": "2.5-sunburst",
+          "mcpMethodName": "generate_image_gpt_image2"
+        },
+        "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+        "consumed_points": 7
+      }
+    ],
+    "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+  }
+}

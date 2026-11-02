@@ -1,0 +1,115 @@
+{
+  "text": " Soviet computing went orbital. Powered by sunlight, cooled by radiation.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.22,
+      "text": " Soviet computing went orbital.",
+      "tokens": [
+        50364,
+        11348,
+        15866,
+        1437,
+        27677,
+        13,
+        50496
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3697321540430972,
+      "compression_ratio": 0.972972972972973,
+      "no_speech_prob": 0.03918425366282463,
+      "words": [
+        {
+          "word": " Soviet",
+          "start": 0.0,
+          "end": 0.64,
+          "probability": 0.9284976720809937
+        },
+        {
+          "word": " computing",
+          "start": 0.64,
+          "end": 1.2,
+          "probability": 0.9691240787506104
+        },
+        {
+          "word": " went",
+          "start": 1.2,
+          "end": 1.52,
+          "probability": 0.998515784740448
+        },
+        {
+          "word": " orbital.",
+          "start": 1.52,
+          "end": 2.22,
+          "probability": 0.9509849548339844
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.78,
+      "end": 5.44,
+      "text": " Powered by sunlight, cooled by radiation.",
+      "tokens": [
+        50496,
+        7086,
+        292,
+        538,
+        18379,
+        11,
+        27491,
+        538,
+        12420,
+        13,
+        50646
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3697321540430972,
+      "compression_ratio": 0.972972972972973,
+      "no_speech_prob": 0.03918425366282463,
+      "words": [
+        {
+          "word": " Powered",
+          "start": 2.78,
+          "end": 3.18,
+          "probability": 0.9930222630500793
+        },
+        {
+          "word": " by",
+          "start": 3.18,
+          "end": 3.46,
+          "probability": 0.9987034797668457
+        },
+        {
+          "word": " sunlight,",
+          "start": 3.46,
+          "end": 3.8,
+          "probability": 0.9895845055580139
+        },
+        {
+          "word": " cooled",
+          "start": 4.3,
+          "end": 4.64,
+          "probability": 0.9808252453804016
+        },
+        {
+          "word": " by",
+          "start": 4.64,
+          "end": 4.96,
+          "probability": 0.9984945058822632
+        },
+        {
+          "word": " radiation.",
+          "start": 4.96,
+          "end": 5.44,
+          "probability": 0.9988415837287903
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "efe0e07b8d49446d830b0cabf8ac337cad25bd895762caa83751e421f0e36389"
+}

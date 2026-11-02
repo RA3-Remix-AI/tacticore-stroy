@@ -1,0 +1,2098 @@
+{
+  "version": "2.2",
+  "created_at": "2026-10-30",
+  "status": "generated_independently_reviewed_and_integrated",
+  "scope": "配角身份、场景空间、道具结构和动作起态扩充；不改故事蓝本与现行主清单。",
+  "invariants": {
+    "shot_count": 32,
+    "duration_seconds": 180,
+    "maximum_references_per_shot": 5,
+    "video_submitted": false,
+    "new_canon": false
+  },
+  "generation_policy": {
+    "preferred": "built-in image_gen",
+    "rate_limit_fallback": "oiioii-cli GPT-Image2.5 Sunburst model_id 59, explicitly authorized by user",
+    "single_frame_only": true,
+    "current_action": "static_assets_complete_video_not_submitted"
+  },
+  "reuse_decisions": [
+    "现有V2S20/22/24/25四张补充起态已通过静帧审核，不重复生成。",
+    "03/04/05/26/27/28/29/30/31九个原单参考镜均补场景或动作/道具辅助参考。",
+    "海战新图统一B轴及冷灰阴天；配角身份只能锁定外观，不成为已确认历史人物。",
+    "E_PROFIT v3已有完整悬印起态，审核后直接替换v2；不新增无必要的手章图片。V2S28允许保留单张完整参考，不为增加数量而增加图片。",
+    "P_MASTER v3存在喷气飞机与旋翼参考冲突，新X_PARADE_AXIS_MASTER统一；P_AIR主次尺度错误以X_ROTOR_PARADE_START修正。"
+  ],
+  "assets": [
+    {
+      "id": "X_ORBIT_FOLDED",
+      "category": "scene_start",
+      "role": "散热翼展开前局部，区分太阳能板与散热翼",
+      "used_by_shots": [
+        "V2S03"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-orbit-v2.png"
+      ],
+      "prompt": "参考分工：第1张：主要既有场景/主体构型：bg-orbit-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n保留参考卫星外壳、实体徽记、支架和地球位置，重构为背光装甲近景及侧向中景：一组深色辐射散热翼收拢在机械铰链处，留出完整展开空间；蓝色太阳能板独立并已展开，绝不把它画成待展开散热翼。远方只有少量卫星节点，没有悬浮数据线、烟雾或对流冷却效果。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-orbit-folded.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-orbit-v2.png",
+          "role": "主要既有场景/主体构型：bg-orbit-v2.png"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-orbit-folded.jpg",
+      "resource_uri": "hogi://image/27852a08cedb0f2a6ba1d3b4165cb4e9abff8b5eb40e78b15ecd1d201f0d825f.jpg",
+      "sha256": "27852a08cedb0f2a6ba1d3b4165cb4e9abff8b5eb40e78b15ecd1d201f0d825f",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_ORBIT_FOLDED",
+        "status": "pass",
+        "evidence": "深色折叠散热翼与铰链清楚，独立蓝色太阳能板已展开；背景卫星、地球和阳光处于同一空间，无数据连线。",
+        "use_constraints": "散热翼近景起态，蓝色板不可误作待展开散热翼"
+      }
+    },
+    {
+      "id": "X_DEEPSEA_FLOW",
+      "category": "scene_start",
+      "role": "深海换热格栅与密封计算舱局部，水流可读",
+      "used_by_shots": [
+        "V2S04"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-deepsea-v2.png"
+      ],
+      "prompt": "参考分工：第1张：主要既有场景/主体构型：bg-deepsea-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n同一密封深海计算设施，机位在一组出水格栅外侧，前景实体管线，中景完整出水格栅和封闭舱体，远景另一列舱体及小型ROV。格栅前少量海洋悬浮颗粒清楚但还未形成强水流；预留沿格栅向画面右侧扩散的空间。保留既有白蓝材质和实体鹰徽，不露出泡水服务器，不暗示这就是120公里秘密基地。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-deepsea-flow.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-deepsea-v2.png",
+          "role": "主要既有场景/主体构型：bg-deepsea-v2.png"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-deepsea-flow.jpg",
+      "resource_uri": "hogi://image/a6db79b5cf83f8df174d07f7aa95c09f11f95f664f3937e83b52d723b67ca4a5.jpg",
+      "sha256": "a6db79b5cf83f8df174d07f7aa95c09f11f95f664f3937e83b52d723b67ca4a5",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_DEEPSEA_FLOW",
+        "status": "pass",
+        "evidence": "密封白蓝舱体、实体鹰徽、完整出水格栅与前景管线清楚，少量悬浮颗粒但无强流；单一深海空间。",
+        "use_constraints": "水流需从格栅向右侧展开；小ROV偏前景，不继承其精确位置"
+      }
+    },
+    {
+      "id": "X_CHIP_INSERT",
+      "category": "scene_start",
+      "role": "封装芯片入座前起态，锁定夹爪芯片插座三者关系",
+      "used_by_shots": [
+        "V2S05"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-nanofab-v2.png"
+      ],
+      "prompt": "参考分工：第1张：主要既有场景/主体构型：bg-nanofab-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n同一白红洁净产线的近景，机械夹爪稳稳夹持一枚与现有芯片相同的封装芯片，距匹配的空插座约一个芯片厚度，接点对齐但尚未接触。芯片、夹爪两指、空插座同时清楚，晶圆只在背景虚化；不把晶圆变芯片，不凭空增加手。真实微观机械尺度，单一插入轴线。 芯片平面必须水平且与水平插座平行，针脚向下，严禁保留参考中竖直悬片姿态。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-chip-insert.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-nanofab-v2.png",
+          "role": "主要既有场景/主体构型：bg-nanofab-v2.png"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-chip-insert.jpg",
+      "resource_uri": "hogi://image/cd6a40f3ecb011323a70a39eec22221c8ffd820d7943e1b1b9b1b08a3f30719a.jpg",
+      "sha256": "cd6a40f3ecb011323a70a39eec22221c8ffd820d7943e1b1b9b1b08a3f30719a",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_CHIP_INSERT",
+        "status": "pass",
+        "evidence": "芯片平行悬于水平插槽上，夹爪夹侧边、引脚向下且存在清楚间隙，符合未插入起态；晶圆仅作背景。",
+        "use_constraints": "只进行垂直落下插入，不旋转芯片"
+      }
+    },
+    {
+      "id": "X_SOVIET_INVESTIGATOR",
+      "category": "supporting_character",
+      "role": "苏联登陆与调查配角身份，仅一人复用护具/手套",
+      "used_by_shots": [
+        "V2S23",
+        "V2S24",
+        "V2S25"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/lab-door-start-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-landing-v2.png"
+      ],
+      "prompt": "参考分工：第1张：主要既有场景/主体构型：lab-door-start-v1.png。第2张：辅助指定主体结构/衣装：b-landing-v2.png；不复制该图背景。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n生成一名匿名成年苏联登陆兵的单人全身三分之四正面身份参考，中性灰暗设备走廊，头盔、橄榄绿作战服、普通防护背心、黑色手套和手电，与参考门口人物的体型和装备语汇一致。双脚和双手完整可见，步枪下垂安全指向地面；不新增英雄脸、等级标识或特种装备。未来23只作远中景，24只保留边缘剪影，25只锁定手套。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-investigator.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/lab-door-start-v1.png",
+          "role": "主要既有场景/主体构型：lab-door-start-v1.png"
+        },
+        {
+          "order": 2,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-landing-v2.png",
+          "role": "辅助指定主体结构/衣装：b-landing-v2.png；不复制该图背景"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-investigator.jpg",
+      "resource_uri": "hogi://image/9cf6259761fbf74634c5be5588a54c1f55408088e40ff72059a00b4194926060.jpg",
+      "sha256": "9cf6259761fbf74634c5be5588a54c1f55408088e40ff72059a00b4194926060",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_SOVIET_INVESTIGATOR",
+        "status": "pass",
+        "evidence": "完整成年单人、橄榄服/钢盔/黑手套/手电，与门口参考一致；双手双脚可见。",
+        "use_constraints": "仅人物装备身份，非具体历史职务"
+      }
+    },
+    {
+      "id": "X_EMPIRE_LANDING_TROOPER",
+      "category": "supporting_character",
+      "role": "升阳另一登陆队的成年配角身份",
+      "used_by_shots": [
+        "V2S23"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-landing-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/imperial-warrior-2018.jpg"
+      ],
+      "prompt": "参考分工：第1张：主要既有场景/主体构型：b-landing-v2.png。第2张：辅助指定主体结构/衣装：imperial-warrior-2018.jpg；不复制该图背景。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n单名匿名成年升阳登陆兵，完整单人全身三分之四姿态，灰色中性码头背景；依据现有帝国武士参考保持轻型白红护甲和头盔轮廓，不凭小图发明复杂背包或科技。双脚、武器与手清楚，武器低持，平静待登陆姿态。不是女性主角神崎凛、不带军官领章，不与苏联角色同画面。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-empire-landing-trooper.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-landing-v2.png",
+          "role": "主要既有场景/主体构型：b-landing-v2.png"
+        },
+        {
+          "order": 2,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/imperial-warrior-2018.jpg",
+          "role": "辅助指定主体结构/衣装：imperial-warrior-2018.jpg；不复制该图背景"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-empire-landing-trooper.jpg",
+      "resource_uri": "hogi://image/1af05e4164984a358f378ed4810e9f6fb4976329b0f3346b01fa1f216c21c535.jpg",
+      "sha256": "1af05e4164984a358f378ed4810e9f6fb4976329b0f3346b01fa1f216c21c535",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_EMPIRE_LANDING_TROOPER",
+        "status": "pass",
+        "evidence": "完整成年白红甲兵、下垂步枪与靴手套可辨。",
+        "use_constraints": "仅角色身份允许使用，必须排除落日大基地和艇队背景；不是登陆镜完整场景"
+      }
+    },
+    {
+      "id": "X_ADULT_TEST_SUBJECT",
+      "category": "supporting_character",
+      "role": "匿名成年普通士兵受试者身份，锁定袖口/手部",
+      "used_by_shots": [
+        "V2S27"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-human-constraint-v2.png"
+      ],
+      "prompt": "参考分工：第1张：主要既有场景/主体构型：e-human-constraint-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n提取参考前景的橄榄色无徽制服、帆布背带和裸手，构成一名匿名成年普通士兵坐在同型试验椅上的完整单人中全景。双手松弛放在扶手上、手指尚未握紧控制柄。脸可保持低头或侧影、不是三位主角；没有头部植入装置、伤口或新增实验术式。服装手腕皮肤与参考保持一致，空椅与灰冷实验室仅为背景。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-adult-test-subject.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-human-constraint-v2.png",
+          "role": "主要既有场景/主体构型：e-human-constraint-v2.png"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-adult-test-subject.jpg",
+      "resource_uri": "hogi://image/eb13eb1deaef6926ef373aea41d7c01edc0f76522e502a9a70562843077ef51e.jpg",
+      "sha256": "eb13eb1deaef6926ef373aea41d7c01edc0f76522e502a9a70562843077ef51e",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_ADULT_TEST_SUBJECT",
+        "status": "pass",
+        "evidence": "成年无徽橄榄制服士兵坐同型试验椅，双手自然搭扶手，非英雄脸，无植入伤口。",
+        "use_constraints": "仅静帧身份，非动作验收"
+      }
+    },
+    {
+      "id": "X_ANONYMOUS_TECHNICIAN",
+      "category": "supporting_character",
+      "role": "试验环境匿名成年技术员身份，远景可跨镜复用",
+      "used_by_shots": [
+        "V2S26",
+        "V2S27"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-human-constraint-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-machine-retreat-v2.png"
+      ],
+      "prompt": "参考分工：第1张：主要既有场景/主体构型：e-human-constraint-v2.png。第2张：辅助指定主体结构/衣装：e-machine-retreat-v2.png；不复制该图背景。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n单名成年技术员中全景，白色实验服、素色内衣、深色长裤、普通工作鞋，保持参考27右后方人员的朴素实验工作人员语汇。中性灰色观察间，人物微侧身看无字实体仪表，双手自然；面孔不作为叙事重点，不添加姓名徽章、军衔、武器或已知科学家身份。此图仅锁定匿名工作服与人体比例，不确立具体职责责任或与2035人员的身份延续。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-anonymous-technician.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-human-constraint-v2.png",
+          "role": "主要既有场景/主体构型：e-human-constraint-v2.png"
+        },
+        {
+          "order": 2,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-machine-retreat-v2.png",
+          "role": "辅助指定主体结构/衣装：e-machine-retreat-v2.png；不复制该图背景"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-anonymous-technician.jpg",
+      "resource_uri": "hogi://image/4b530e3da5619f9c903ddabe41fe42fbcaf4ac497e0720bc955449e5c874a286.jpg",
+      "sha256": "4b530e3da5619f9c903ddabe41fe42fbcaf4ac497e0720bc955449e5c874a286",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_ANONYMOUS_TECHNICIAN",
+        "status": "pass",
+        "evidence": "成年白衣侧背身、素色内衣深裤工作鞋，实体仪表和冷灰观察间，无姓名军衔。",
+        "use_constraints": "仅静帧身份，非动作验收"
+      }
+    },
+    {
+      "id": "X_ALLIED_ESCORT_ID",
+      "category": "supporting_vehicle",
+      "role": "盟军撤离舰稳定身份与货舱位置",
+      "used_by_shots": [
+        "V2S16",
+        "V2S18",
+        "V2S19",
+        "V2S21",
+        "V2S22"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-retreat-v2.png"
+      ],
+      "prompt": "参考分工：第1张：主要既有场景/主体构型：b-retreat-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n从参考中仅提取同一艘白蓝盟军舰的完整外形，冷灰阴天海上三分之四右后方中远景，整舰不裁切，保持舰桥、双联炮、桅杆、起重机、船尾矩形货舱及鹰徽位置与数量。武器不开火，尾舱门打开但没有夸张新装卸设备；不出现苏联舰队或基地，单舰适度海浪。用于身份锁定而非给单位新增正式名称、型号或能力。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-escort-id.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-retreat-v2.png",
+          "role": "主要既有场景/主体构型：b-retreat-v2.png"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-escort-id.jpg",
+      "resource_uri": "hogi://image/ce18c5c04db5fab5d4197ca8523bc4d84924e05eddc43b9e619fc2a139105e62.jpg",
+      "sha256": "ce18c5c04db5fab5d4197ca8523bc4d84924e05eddc43b9e619fc2a139105e62",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_ALLIED_ESCORT_ID",
+        "status": "pass",
+        "evidence": "完整撤离舰艏尾、舰桥、后货舱/起重机及鹰徽一致，灰天单一海景。",
+        "use_constraints": "身份参考，不作为转向起态"
+      }
+    },
+    {
+      "id": "X_SOVIET_GUNSHIP_ID",
+      "category": "supporting_vehicle",
+      "role": "苏联水面舰双联炮塔与甲板局部身份；仅V2S19细节可用，整舰身份由R2提供",
+      "used_by_shots": [
+        "V2S19"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-break-v2.png"
+      ],
+      "prompt": "参考分工：第1张：主要既有场景/主体构型：b-break-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n只提取原参考近景苏联水面炮舰的舰体/舰炮结构，整艘单舰三分之四侧后方，灰天海面，暗红与旧金属重工业材质。锁定原炮管数与炮塔轮廓，炮口无火焰、无炮弹、无烟，炮塔朝中性前向。删除原图一切水下Iron插图、视窗、拼贴和多画幅，背景仅空海。不得改成钢铁堡垒，也不给新舰命名或添加功能。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id.png",
+      "priority": 1,
+      "status": "static_visual_review_failed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-break-v2.png",
+          "role": "主要既有场景/主体构型：b-break-v2.png"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id.jpg",
+      "resource_uri": "hogi://image/fb39ea5ed86aa334d178225c3d7ca7dc7cd35bc6a095b9b30e0b4753d43ee95d.jpg",
+      "sha256": "fb39ea5ed86aa334d178225c3d7ca7dc7cd35bc6a095b9b30e0b4753d43ee95d",
+      "review_status": "fail",
+      "review_evidence": {
+        "id": "X_SOVIET_GUNSHIP_ID",
+        "status": "fail",
+        "evidence": "仅炮塔和局部甲板近景，船艏/船尾/完整舰桥与整船比例均缺失，不能锁完整舰身份。",
+        "use_constraints": "需要补完整单舰三分之四图；本图只可另作炮塔参考",
+        "restricted_use": {
+          "status": "pass",
+          "scope": "V2S19 turret identity only",
+          "evidence": "双联炮/炮塔/红星与甲板局部清楚，无开火；不能代表整船或战场。"
+        },
+        "role_specific_approvals": [
+          {
+            "shot_id": "V2S19",
+            "role": "turret_detail_only",
+            "status": "pass",
+            "evidence": "单一双联主炮、炮塔红星与局部甲板细节明确，未开火；仅批准炮塔构型，不代表完整舰体。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "X_AMBUSH_BEFORE_HIT",
+      "category": "scene_start",
+      "role": "苏军受击前起态，远方威胁与近场水面",
+      "used_by_shots": [
+        "V2S17"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-ambush-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png"
+      ],
+      "prompt": "参考分工：第1张：主要既有场景/主体构型：b-ambush-v2.png。第2张：辅助指定主体结构/衣装：iron-fortress-sea-v1.png；不复制该图背景。第3张：辅助指定主体结构/衣装：giga-air-v2.png；不复制该图背景。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n单一接近水面低机位，近中景苏联舰群和海形Iron低伏水线，保留暗红重甲及横展六足轮廓，不站立、不加防空。远方画面右上仅极小的完整无躯干机械鬼头作为威胁源。最靠近舰队前沿的目标水面在中心偏右保持完整，尚无爆炸、水柱、弹道或碎片；阴天冷灰海况与撤离图一致，给一次水柱爆发留足画面空间。绝不剖面/画中画。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-ambush-before-hit.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-ambush-v2.png",
+          "role": "主要既有场景/主体构型：b-ambush-v2.png"
+        },
+        {
+          "order": 2,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+          "role": "辅助指定主体结构/衣装：iron-fortress-sea-v1.png；不复制该图背景"
+        },
+        {
+          "order": 3,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "辅助指定主体结构/衣装：giga-air-v2.png；不复制该图背景"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-ambush-before-hit.jpg",
+      "resource_uri": "hogi://image/c01402eebc5eea74b4c2e8d7fad294959dc950aa6d170c16b57f46597a1d9957.jpg",
+      "sha256": "c01402eebc5eea74b4c2e8d7fad294959dc950aa6d170c16b57f46597a1d9957",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_AMBUSH_BEFORE_HIT",
+        "status": "pass",
+        "evidence": "与海形原图比对，低伏六足/暗红重甲与前排构型延续；完整灰海单一视角，远右上小型无躯干机械头，前方水面未爆炸无弹道。",
+        "use_constraints": "用于V2S17水面受击起态和相对空间；背景舰仅作尺度，具体炮舰身份由R2锁定"
+      }
+    },
+    {
+      "id": "X_HAMMER_COMMAND_START",
+      "category": "scene_start",
+      "role": "铁锤同身份同制服的2038动作起态",
+      "used_by_shots": [
+        "V2S29"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/source.png"
+      ],
+      "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为铁锤本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图冷暖装甲光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。视线略向前下方观察，尚未抬眼，双肩稳固；留出后续仅抬眼向前的自然空间。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-hammer-command-start.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/source.png",
+          "role": "唯一主体身份与服装锁定"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-hammer-command-start.jpg",
+      "resource_uri": "hogi://image/612ffd9c2725cdec85a4fc75ffffa3cf7def8ea4300681b9911b81bdea9c95a9.jpg",
+      "sha256": "612ffd9c2725cdec85a4fc75ffffa3cf7def8ea4300681b9911b81bdea9c95a9",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_HAMMER_COMMAND_START",
+        "status": "pass",
+        "evidence": "与原source比对，同一脸型疤痕/发型/红肩甲/胸甲与耳机，原场地语汇保留，视线向左下略低，尚可抬眼。",
+        "use_constraints": "只抬眼，不增加动作；背景不是新增剧情基地"
+      }
+    },
+    {
+      "id": "X_BASTION_COMMAND_START",
+      "category": "scene_start",
+      "role": "伊芙琳·卡特同身份同制服的2038动作起态",
+      "used_by_shots": [
+        "V2S30"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png"
+      ],
+      "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为伊芙琳·卡特本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图冷光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。目光落在画面下方虚焦的实体台面边缘，尚未抬向前方；人物姿态安静，不添加操作动作或可读屏幕。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-bastion-command-start.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+          "role": "唯一主体身份与服装锁定"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-bastion-command-start.jpg",
+      "resource_uri": "hogi://image/45a14edcf89c48cef8c43f8012495936d7dce98c70c28469920742794591d804.jpg",
+      "sha256": "45a14edcf89c48cef8c43f8012495936d7dce98c70c28469920742794591d804",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_BASTION_COMMAND_START",
+        "status": "pass",
+        "evidence": "与原source比对，年龄/卷灰发/脸型及深色高领肩甲一致，目光落下，实体台面虚焦；原冷色场地无新事件。",
+        "use_constraints": "原手持设备在画外不代表删除；镜头限上半身抬眼"
+      }
+    },
+    {
+      "id": "X_GHOST_COMMAND_START",
+      "category": "scene_start",
+      "role": "神崎凛同身份同制服的2038动作起态",
+      "used_by_shots": [
+        "V2S31"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png"
+      ],
+      "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为神崎凛本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图暖边光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。保持原侧向海面观察的头部方向，视线仍朝侧方，尚未转向画外战线；没有新增敌人、敌舰或战斗动作。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-ghost-command-start.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png",
+          "role": "唯一主体身份与服装锁定"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-ghost-command-start.jpg",
+      "resource_uri": "hogi://image/4d9436fc7d8001e59edbbed47b764c7b973e199e10622dd311a8cc48ddf8e5a4.jpg",
+      "sha256": "4d9436fc7d8001e59edbbed47b764c7b973e199e10622dd311a8cc48ddf8e5a4",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_GHOST_COMMAND_START",
+        "status": "pass",
+        "evidence": "与原source比对，同一短发/脸型/披风/耳机/原有琥珀色头侧与腰部设备；侧向目光未正对观众，场地和暖边光延续。",
+        "use_constraints": "腰部原有实体屏幕可保留，但不读文字或扩展成悬浮UI；只转向画外"
+      }
+    },
+    {
+      "id": "X_ROTOR_IDENTITY",
+      "category": "supporting_vehicle",
+      "role": "原CG未命名旋翼小机身份，锁定可见轮廓而不命名",
+      "used_by_shots": [],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-34s.jpg"
+      ],
+      "prompt": "参考分工：第1张：主要既有场景/主体构型：ra3-parade-air-37s.jpg。第2张：辅助指定主体结构/衣装：ra3-parade-air-34s.jpg；不复制该图背景。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n提取参考1左上完整可见小型旋翼机、参考2只补侧向比例。单架完整未命名旋翼小机在中性阴天海上空域，中远景，保持单旋翼、狭长下垂机身及细长侧下支架/腿状结构，主体尺寸足以锁定外轮廓但不假造近景内部机械。无喷气发动机改型、无固定翼替代、无新增武器或标记；不命名为VX或天狗，不把参考右侧巨型鬼头当作旋翼机。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity.png",
+      "priority": 1,
+      "status": "static_visual_review_failed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg",
+          "role": "主要既有场景/主体构型：ra3-parade-air-37s.jpg"
+        },
+        {
+          "order": 2,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-34s.jpg",
+          "role": "辅助指定主体结构/衣装：ra3-parade-air-34s.jpg；不复制该图背景"
+        }
+      ],
+      "replacement_asset_id": "X_ROTOR_IDENTITY_R2",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity.jpg",
+      "resource_uri": "hogi://image/9ec0ba845075585bb81ac3a458bddbee20f5d285b43ef98e16adfa1d210e1f23.jpg",
+      "sha256": "9ec0ba845075585bb81ac3a458bddbee20f5d285b43ef98e16adfa1d210e1f23",
+      "review_status": "fail",
+      "review_evidence": {
+        "id": "X_ROTOR_IDENTITY",
+        "status": "fail",
+        "evidence": "错误生成双侧旋翼和宽横翼；要求及37秒左上参考均为单旋翼、狭长下垂机身。不能传播为旋翼身份。",
+        "use_constraints": "仅静帧身份，非动作验收"
+      }
+    },
+    {
+      "id": "X_ONI_FOOT_START",
+      "category": "scene_start",
+      "role": "鬼王抬足尚未落地的低机位起态",
+      "used_by_shots": [
+        "V2S08"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg"
+      ],
+      "prompt": "参考分工：第1张：主要既有场景/主体构型：p-land-v2.png。第2张：辅助指定主体结构/衣装：king-oni-2018.jpg；不复制该图背景。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n参考1只锁定甲板材质、行军轴线和其他队列；参考2锁定拳臂鬼王足部、腿与装甲比例。路沿极低机位，近景一只鬼王机械足离甲板约半个足高，脚底与地面有清楚间隙，另一支撑足着地；给向画面右前方落足留足空间。鬼王足部和腿完整结构可读，后方海啸履带与钢铁浪人分离队列虚化延伸，绝不改成持剑鬼王、穿地或脚底已经落稳。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-oni-foot-start.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png",
+          "role": "主要既有场景/主体构型：p-land-v2.png"
+        },
+        {
+          "order": 2,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+          "role": "辅助指定主体结构/衣装：king-oni-2018.jpg；不复制该图背景"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-oni-foot-start.jpg",
+      "resource_uri": "hogi://image/190b80a610840f9fd4f65d930cd62e642a9d7f65303fd532a6ca8fd1bc605ba8.jpg",
+      "sha256": "190b80a610840f9fd4f65d930cd62e642a9d7f65303fd532a6ca8fd1bc605ba8",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_ONI_FOOT_START",
+        "status": "pass",
+        "evidence": "机械足清楚悬空、另一足支撑，前右落足空间完整；拳臂未改剑，后方履带/人形队列独立，同一甲板无拼贴。",
+        "use_constraints": "近景足部起态，只做一次落足；背景队列不扩展新单位"
+      }
+    },
+    {
+      "id": "X_SOVIET_GUNSHIP_ID_R2",
+      "category": "supporting_vehicle",
+      "role": "苏联匿名水面炮舰完整整舰身份修复版，锁定前甲板双联炮与紧凑舰桥",
+      "used_by_shots": [
+        "V2S16",
+        "V2S17",
+        "V2S21"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id.jpg"
+      ],
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id.jpg",
+          "role": "仅锁定恰好两炮管的双联炮塔、红星和红/橄榄材质；重构完整整舰远距视角"
+        }
+      ],
+      "prompt": "单张16:9横幅红警3预渲染电影CG，实体舰船工业材质；唯一参考图仅锁定双联炮塔的结构，不继承其甲板近景摄影机。\n必须保持同一双联炮塔、恰好2根炮管、红星图案与红色/橄榄绿旧金属材质。重构为舰外高处远距离观察一整艘匿名苏联水面炮舰，船首至船尾全部完整入画，船体占画宽约65%，四周至少15%水面留白。\n单舰朝画面左前方，三分之四侧后视，能读出完整船艏、船身侧面、船尾、吃水线和尾流。前甲板只有一座参考中的同型双联主炮，后方是一座比例紧凑的舰桥；船体是本片视觉提案，不命名为任何官方舰级。\n阴灰天、冷灰海面，舰炮没有开火，炮口无焰无烟无弹道。不要额外巨炮、三联炮、六足或钢铁堡垒轮廓；不要全屏炮塔特写，不裁断舰体，不复制参考背景，不要画中画、剖面图、拼贴、文字、UI或水印。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id-r2.png",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "priority": 0,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "approved_parent_repair_20261030",
+      "repair_of": "X_SOVIET_GUNSHIP_ID",
+      "repair_reason": "原图仅炮塔甲板近景，不能证明整舰轮廓；原图保留V2S19炮塔细节用途。",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id-r2.jpg",
+      "resource_uri": "hogi://image/6cc66930efc4cbf1b6142ff0139129e98217eabc993ef4438a295e564627d1e4.jpg",
+      "sha256": "6cc66930efc4cbf1b6142ff0139129e98217eabc993ef4438a295e564627d1e4",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_SOVIET_GUNSHIP_ID_R2",
+        "status": "pass",
+        "evidence": "完整船艏到船尾单舰，前甲板单座双联主炮、红星、舰桥桅杆一致，轮廓周围有水面留白，无开火/六足/拼贴。",
+        "use_constraints": "仅整舰身份，非战场轴线或动作验收"
+      }
+    },
+    {
+      "id": "X_ROTOR_IDENTITY_R2",
+      "category": "supporting_vehicle",
+      "role": "原CG左上小型单中央旋翼单位身份修复版",
+      "used_by_shots": [
+        "V2S07",
+        "V2S11",
+        "V2S15"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg"
+      ],
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg",
+          "role": "只提取左上x100—280/y70—270小机轮廓；忽略中央巨型机甲全部身体"
+        }
+      ],
+      "prompt": "单张16:9高质量红警3预渲染电影CG，单架未命名小型旋翼飞行单位的完整三分之四侧视身份参考。\n唯一输入图中，只提取左上角约x100—280、y70—270的小型飞行单位；完全忽略占画面中央的巨型人形机甲，不取其任何肩部、胸部或躯干结构。\n主机必须只有一根中央竖直旋翼轴和一个顶部水平旋翼盘，不得双翼端旋翼，不得并列双旋翼。\n机身是狭长、垂直下垂的红白构型，两侧下方只有原小机可见的细长支架／足；全部比例来自小机可见轮廓，不额外添加炮、翅膀、喷气发动机或巨型机甲装甲。\n生成单架完整小机，占画面宽约40%，机身、完整旋翼盘与下支架全部入画，不裁切。背景只有简单阴云天空，无海岛、舰队或其他机械。物理结构清楚，保持原机简洁轮廓。\n不要双侧旋翼、宽厚机甲胸肩、拼贴、画中画、文字、UI、水印或型号标注。不擅自命名VX或天狗。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.png",
+      "target_extension_policy": "preserve actual downloaded format",
+      "priority": 0,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "approved_parent_repair_20261030",
+      "repair_of": "X_ROTOR_IDENTITY",
+      "repair_reason": "旧生成物错误使用双侧旋翼及巨型机甲胸肩，不能作为飞行小机身份。",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg",
+      "resource_uri": "hogi://image/348b564e711ba5955003196bc2ec0358be801a2126bec313989b3f6c0d1fed1d.jpg",
+      "sha256": "348b564e711ba5955003196bc2ec0358be801a2126bec313989b3f6c0d1fed1d",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_ROTOR_IDENTITY_R2",
+        "status": "pass",
+        "evidence": "单一顶部旋翼轴/盘，红白窄长下垂机身和细支架完整可读，未继承巨大机甲胸肩，无双翼端旋翼；同一阴云天空。",
+        "use_constraints": "身份通过；桨叶运动模糊接近左画缘，后续场景须为整个旋翼留边，不按此近裁构图"
+      }
+    },
+    {
+      "id": "X_COALITION_AXIS",
+      "category": "scene_start",
+      "role": "联合舰队接近灰天空间，建立后续B轴",
+      "used_by_shots": [
+        "V2S16",
+        "V2S18",
+        "V2S19"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-approach-v2.png",
+        "X_ALLIED_ESCORT_ID",
+        "X_SOVIET_GUNSHIP_ID_R2"
+      ],
+      "prompt": "参考分工：第1张：完整航路、舰群空间基准；以文字要求统一灰天。第2张：盟军配角舰完整身份，不复制其海面。第3张：苏联配角炮舰完整身份，不复制其海面。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n以参考1的两条航路与舰群分离关系为布局，统一成阴云、冷灰水色和低雾；此时尚未开战，不要火焰浓烟。苏联舰群位于画面中部偏右一条航路，白蓝盟军舰群在左侧并行航路；两队间有足够水面，前方右远处是独立礁区而非阅兵岛。低空广角，所有舰艏沿共同斜向前进，海形Iron保持低伏横展六足构型，宙斯若见仅远处空中剪影。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-coalition-axis.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [
+        "X_ALLIED_ESCORT_ID",
+        "X_SOVIET_GUNSHIP_ID_R2"
+      ],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-approach-v2.png",
+          "role": "完整航路、舰群空间基准；以文字要求统一灰天"
+        },
+        {
+          "order": 2,
+          "reference": "X_ALLIED_ESCORT_ID",
+          "role": "盟军配角舰完整身份，不复制其海面"
+        },
+        {
+          "order": 3,
+          "reference": "X_SOVIET_GUNSHIP_ID_R2",
+          "role": "苏联配角炮舰R2完整整舰身份，不复制背景"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-coalition-axis.jpg",
+      "resource_uri": "hogi://image/fba3c18cb4b10128b1f20ee73bd1f63e113923fd373e17dbd2c03fc7650ca003.jpg",
+      "sha256": "fba3c18cb4b10128b1f20ee73bd1f63e113923fd373e17dbd2c03fc7650ca003",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_COALITION_AXIS",
+        "status": "pass",
+        "evidence": "冷灰阴天同一海面，左侧白蓝鹰徽盟舰、右侧暗红双联炮苏舰分列并行，前右独立礁区明确；海形Iron低姿横展六足，未开战无火烟或拼贴。",
+        "use_constraints": "锁B轴航路和冷灰天气；Iron在前左而非苏舰右列，只保留两舰群分离关系，不将机械腿站立化；远处飞舰保持剪影"
+      }
+    },
+    {
+      "id": "X_GUN_TURN_START",
+      "category": "scene_start",
+      "role": "苏军炮后纯场景起态，转炮向左但未发射",
+      "used_by_shots": [
+        "V2S19"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-break-v2.png",
+        "X_SOVIET_GUNSHIP_ID",
+        "X_ALLIED_ESCORT_ID"
+      ],
+      "prompt": "参考分工：第1张：炮后机位/炮塔与甲板，必须删除原插图和已开火状态。第2张：近景苏联炮舰身份。第3张：左远方盟舰身份。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n单个苏联水面炮塔后侧低机位，炮塔座、原炮管数量和湿钢甲板清楚，炮口目前朝画面中前方，左侧留出可转炮的空间。远中景左侧白蓝盟军舰正在偏离航路；右远处只少量既有战斗余烟。炮塔未开火、没有膛口焰、没有弹道；不画水下Iron，不做双景窗或插图。全图同一水平海面和冷灰阴天，同一B轴不跨轴。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-gun-turn-start.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [
+        "X_SOVIET_GUNSHIP_ID",
+        "X_ALLIED_ESCORT_ID"
+      ],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-break-v2.png",
+          "role": "炮后机位/炮塔与甲板，必须删除原插图和已开火状态"
+        },
+        {
+          "order": 2,
+          "reference": "X_SOVIET_GUNSHIP_ID",
+          "role": "近景苏联炮舰身份"
+        },
+        {
+          "order": 3,
+          "reference": "X_ALLIED_ESCORT_ID",
+          "role": "左远方盟舰身份"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-gun-turn-start.jpg",
+      "resource_uri": "hogi://image/b5e997320fcce4714e85236cfa475d259a042a14e4c969aa68a54fe7b95ca486.jpg",
+      "sha256": "b5e997320fcce4714e85236cfa475d259a042a14e4c969aa68a54fe7b95ca486",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_GUN_TURN_START",
+        "status": "pass",
+        "evidence": "连续同一甲板炮后侧视角，双联主炮、旋转座与湿钢甲板可读；炮口未开火，无弹道/水下Iron/插图；白蓝盟舰在左前方偏离，右远处既有余烟，冷灰海面连贯。",
+        "use_constraints": "起态炮管朝中前偏左，尚无开火；后续向更左侧盟舰转炮后按V2S19既定动作仅开火一次，不增加额外炮击，不拼贴。"
+      }
+    },
+    {
+      "id": "X_LANDING_TWO_REEFS",
+      "category": "scene_start",
+      "role": "两个独立实验岛礁入口与登陆艇关系",
+      "used_by_shots": [
+        "V2S23"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-landing-v2.png",
+        "X_SOVIET_INVESTIGATOR",
+        "X_EMPIRE_LANDING_TROOPER"
+      ],
+      "prompt": "参考分工：第1张：双岸地理构图，删除原巨大远岛军事设施。第2张：近岸苏联队列衣装和体型。第3张：远岸升阳队列衣装和体型。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n海面上方斜俯广角，两处面积有限的天然礁岛被明确宽水道隔开。近处岛礁局部露出实验基地钢壁及一个小入口，远处另一礁岛仅小型独立钢门，不是升阳军事基地：无大塔楼、巨大旗帜或基地建筑。近侧苏联登陆艇、远侧升阳登陆艇各朝自己的岸线收速，艇头尚未碰岸、跳板收起，船内少量成年普通士兵作比例。两队绝不共享同一门或并肩，冷灰海况与上一镜一致。 冷灰阴天，绝不继承第3张升阳士兵身份参考中的落日、大基地、巨幅旗帜或军港建筑，第三张仅锁衣装与人体比例。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-landing-two-reefs.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [
+        "X_SOVIET_INVESTIGATOR",
+        "X_EMPIRE_LANDING_TROOPER"
+      ],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-landing-v2.png",
+          "role": "双岸地理构图，删除原巨大远岛军事设施"
+        },
+        {
+          "order": 2,
+          "reference": "X_SOVIET_INVESTIGATOR",
+          "role": "近岸苏联队列衣装和体型"
+        },
+        {
+          "order": 3,
+          "reference": "X_EMPIRE_LANDING_TROOPER",
+          "role": "远岸升阳队列衣装和体型"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-landing-two-reefs.jpg",
+      "resource_uri": "hogi://image/b657ccd263d5c87764ff417c92dfb82cc11a282f0524f4fa4cc535eb2a52978e.jpg",
+      "sha256": "b657ccd263d5c87764ff417c92dfb82cc11a282f0524f4fa4cc535eb2a52978e",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_LANDING_TWO_REEFS",
+        "status": "pass",
+        "evidence": "两礁间宽水道清楚，近岸苏兵与远岸白红兵各艇各门；艇尚未碰岸、跳板收起，远礁无巨型基地旗帜。",
+        "use_constraints": "冷灰地理场景，两队分别接近各自岸线，不汇流同门"
+      }
+    },
+    {
+      "id": "X_PLATFORM_RETREAT_START",
+      "category": "scene_start",
+      "role": "试验平台尚暴露，后退路径与掩体清楚",
+      "used_by_shots": [
+        "V2S26"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-machine-retreat-v2.png",
+        "X_ANONYMOUS_TECHNICIAN"
+      ],
+      "prompt": "参考分工：第1张：平台、掩体与观察室完整身份/环境，调整为暴露起态。第2张：窗后远景匿名技术员衣装体型。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n保持参考同一台履带试验平台的车体、传感器和武器结构，炮口不射击。将它置于防护墙右侧外露区域，距左侧墙后安全位置约一车长；画面左侧留宽阔无遮挡车道，车辆前朝右、后部朝左，准备沿原车辙倒退入左侧掩体。上方观察室仍在同一侧，窗内匿名技术员只能作远景小人；远方右侧少量局部战斗，不新增大战役、阵营徽记或英雄。起态不能已经藏好。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-platform-retreat-start.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [
+        "X_ANONYMOUS_TECHNICIAN"
+      ],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-machine-retreat-v2.png",
+          "role": "平台、掩体与观察室完整身份/环境，调整为暴露起态"
+        },
+        {
+          "order": 2,
+          "reference": "X_ANONYMOUS_TECHNICIAN",
+          "role": "窗后远景匿名技术员衣装体型"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-platform-retreat-start.jpg",
+      "resource_uri": "hogi://image/be52c429974aeb6b6e154182cd9aff76b7e498bf3afad32f05605d854c63fc4a.jpg",
+      "sha256": "be52c429974aeb6b6e154182cd9aff76b7e498bf3afad32f05605d854c63fc4a",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_PLATFORM_RETREAT_START",
+        "status": "pass",
+        "evidence": "完整履带平台在墙右外露区域，后部红灯朝左，左侧安全通道留空；观察室远景白衣成年人，炮口未射击。",
+        "use_constraints": "只沿既有轴线向左后退；不生成新增战役，远处火点仅背景"
+      }
+    },
+    {
+      "id": "X_HAND_RELAXED_START",
+      "category": "scene_start",
+      "role": "成年士兵裸手松弛到握紧的精确起态",
+      "used_by_shots": [
+        "V2S27"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-human-constraint-v2.png",
+        "X_ADULT_TEST_SUBJECT"
+      ],
+      "prompt": "参考分工：第1张：近景扶手/控制柄/手腕材质与镜位。第2张：成年受试者同制服袖口及裸手身份，只截取手部。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n严格保留参考同一扶手、黑色实体控制柄、橄榄色无徽制服袖口、裸手皮肤与近景镜位。仅把手指调整为放松伸展、轻悬在控制柄旁：指尖尚未环抱柄体，拇指与食指之间留清楚空隙，腕部自然靠扶手，五指解剖正确。后方空椅及远处白大褂技术员位置延续，背景虚化。无植入装置、伤口或新UI。随后主动作只握紧，不旋转控制柄。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-hand-relaxed-start.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [
+        "X_ADULT_TEST_SUBJECT"
+      ],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-human-constraint-v2.png",
+          "role": "近景扶手/控制柄/手腕材质与镜位"
+        },
+        {
+          "order": 2,
+          "reference": "X_ADULT_TEST_SUBJECT",
+          "role": "成年受试者同制服袖口及裸手身份，只截取手部"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-hand-relaxed-start.jpg",
+      "resource_uri": "hogi://image/1e3798eb91e44b5b2fae99b3979e2825b7750bbaac6fdeb557deb987de3e73c2.jpg",
+      "sha256": "1e3798eb91e44b5b2fae99b3979e2825b7750bbaac6fdeb557deb987de3e73c2",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_HAND_RELAXED_START",
+        "status": "pass",
+        "evidence": "成年裸手自然搭扶手，拇指和四指与控制柄留间隙、未环抱，五指可读；同橄榄袖口，背景空椅技术员虚化。",
+        "use_constraints": "只握紧控制柄，不扭转；不增加植入或伤口"
+      }
+    },
+    {
+      "id": "X_PARADE_AXIS_MASTER",
+      "category": "scene_start",
+      "role": "统一升阳阅兵海陆空A轴，旋翼编队替代错误喷气飞机",
+      "used_by_shots": [
+        "V2S07",
+        "V2S15"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-master-v3.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+        "X_ROTOR_IDENTITY_R2"
+      ],
+      "prompt": "参考分工：第1张：海上工业浮岛完整空间，替换错误喷气机。第2张：海形Giga身份，不混空形。第3张：未命名旋翼小机身份。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n以参考1为唯一完整海上工业浮岛场景与光照，真实海面基座/水线，海军航道、陆上队列、空中航线层次分离。严格保持参考2海形超级要塞的低伏四向舷体和中央塔楼，不能嫁接机械鬼头。只把参考1可能存在的喷气飞机全部换为参考3已锁定轮廓的未命名单旋翼小机，不发明VX名称。空中鬼头仍仅极远景慢速巡航，近景旋翼沿画面左向右A轴。无开火，舰群与陆队同向赴前线，低空广角可读三个层次。 旋翼小机必须按R2身份参考，只能单个顶部中央旋翼盘，禁止复制失败旧版的双侧旋翼或巨型机甲肩胸。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-parade-axis-master.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [
+        "X_ROTOR_IDENTITY_R2"
+      ],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-master-v3.png",
+          "role": "海上工业浮岛完整空间，替换错误喷气机"
+        },
+        {
+          "order": 2,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+          "role": "海形Giga身份，不混空形"
+        },
+        {
+          "order": 3,
+          "reference": "X_ROTOR_IDENTITY_R2",
+          "role": "修复后单中央旋翼小机完整身份，不取失败旧版双旋翼/机甲肩胸"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-parade-axis-master.jpg",
+      "resource_uri": "hogi://image/bb393a9e1edb2b529f8c20fbd03b7f27cc5aa13eff702efe6725094a909ba9bf.jpg",
+      "sha256": "bb393a9e1edb2b529f8c20fbd03b7f27cc5aa13eff702efe6725094a909ba9bf",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_PARADE_AXIS_MASTER",
+        "status": "pass",
+        "evidence": "海上工业浮岛真实水线，近处海形四向低伏舷体/中央塔楼、极远空中鬼头明确分离，单顶部旋翼编队无喷气固定翼，海陆空层次可读。",
+        "use_constraints": "仅场景A轴；边缘旋翼可局部出画，但视频主体经过时保持单旋翼形态"
+      }
+    },
+    {
+      "id": "X_ROTOR_PARADE_START",
+      "category": "scene_start",
+      "role": "近景旋翼主动作、远景鬼头慢速的航空起态",
+      "used_by_shots": [
+        "V2S11"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-air-v2.png",
+        "X_ROTOR_IDENTITY_R2",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png"
+      ],
+      "prompt": "参考分工：第1张：海面浮岛/光照，不继承原鬼头近景占比。第2张：近景单旋翼小机主体身份。第3张：远景无躯干Giga鬼头身份。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n参考1仅作海面浮岛和天气材质，重新分配主体尺度。近景左侧是参考2已锁定未命名单旋翼小机编队，完整旋翼盘和细长下垂机身可见，准备左向右掠过画面；右侧预留行进空间。参考3无躯干机械鬼头缩小到远景高空，明显比近机更远但物理尺度巨大，低层海上浮岛始终贴水线，不漂在天上。没有喷气机、固定翼改型、已命名VX或机型变形，没有混拼背景。 旋翼小机必须按R2身份参考，只能单个顶部中央旋翼盘，禁止复制失败旧版的双侧旋翼或巨型机甲肩胸。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-parade-start.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [
+        "X_ROTOR_IDENTITY_R2"
+      ],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-air-v2.png",
+          "role": "海面浮岛/光照，不继承原鬼头近景占比"
+        },
+        {
+          "order": 2,
+          "reference": "X_ROTOR_IDENTITY_R2",
+          "role": "修复后单中央旋翼小机完整身份，不取失败旧版双旋翼/机甲肩胸"
+        },
+        {
+          "order": 3,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "远景无躯干Giga鬼头身份"
+        }
+      ],
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-parade-start.jpg",
+      "resource_uri": "hogi://image/17a446c72520497c24fe76276b242ac730647896c27a8999e34ffb2d14392aa2.jpg",
+      "sha256": "17a446c72520497c24fe76276b242ac730647896c27a8999e34ffb2d14392aa2",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_ROTOR_PARADE_START",
+        "status": "pass",
+        "evidence": "近左单旋翼窄机身编队符合R2，右侧留空间；右后鬼头被大气透视区隔为远层且无躯干，浮岛贴真实海面水线。",
+        "use_constraints": "鬼头视觉仍较大但必须保持远层低速；运动主体仅近机左向右，不拉近鬼头"
+      }
+    },
+    {
+      "id": "X_CROSSFIRE_AXIS",
+      "category": "scene_start",
+      "role": "苏升分别攻击盟军的单幅完整空间，非四张背景拼贴",
+      "used_by_shots": [],
+      "refs": [
+        "X_COALITION_AXIS",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png"
+      ],
+      "prompt": "参考分工：第1张：统一B轴海域与两方舰群关系。第2张：局部露钢礁体身份，仅放一处。第3张：升阳右远方空形威胁身份。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n一个连续高斜角广角海面：白蓝盟军舰队在画面左方朝左退，苏联舰队居中，升阳舰群与空中无躯干鬼头极小地位于右远方。三群分离的真实尺度与射向可读，但开场尚未画新一轮炮火。近中景仅一处自然礁岩局部露出钢壁，保留其水线和门体比例，不放巨大军事基地或阅兵台。统一灰天低雾、浪向，禁止多视窗、不同海平面、苏升混编或阵营互换。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-crossfire-axis.png",
+      "priority": 1,
+      "status": "static_visual_review_failed",
+      "canon_status": "visual_proposal_only",
+      "approval": "pending_parent_review",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [
+        "X_COALITION_AXIS"
+      ],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "X_COALITION_AXIS",
+          "role": "统一B轴海域与两方舰群关系"
+        },
+        {
+          "order": 2,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+          "role": "局部露钢礁体身份，仅放一处"
+        },
+        {
+          "order": 3,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "升阳右远方空形威胁身份"
+        }
+      ],
+      "replacement_asset_id": "X_CROSSFIRE_AXIS_R2",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-crossfire-axis.jpg",
+      "resource_uri": "hogi://image/e4870cbbf2b59cc7c70039e10f54cbb9d0060a7a8ec32a05050bd4eb5aad05d2.jpg",
+      "sha256": "e4870cbbf2b59cc7c70039e10f54cbb9d0060a7a8ec32a05050bd4eb5aad05d2",
+      "review_status": "fail",
+      "review_evidence": {
+        "id": "X_CROSSFIRE_AXIS",
+        "status": "fail",
+        "evidence": "冷灰海面、左盟中苏右远升阳、单礁钢壁与无火起态成立，但左侧盟舰船艏全部朝画面右前，与中苏舰同向，未形成要求的朝左撤退，关键B轴方向错误。",
+        "use_constraints": "需R2将盟舰完整船艏转向画面左侧并保留左退航迹，其余阵营/礁壁空间保持；不得用于V2S21正式参考"
+      }
+    },
+    {
+      "id": "X_ALLIED_TURN_START",
+      "category": "scene_start",
+      "role": "盟舰尚未左转的右后方固定机位，统一B轴灰天",
+      "used_by_shots": [],
+      "refs": [
+        "X_COALITION_AXIS",
+        "X_ALLIED_ESCORT_ID"
+      ],
+      "dependencies": [
+        "X_COALITION_AXIS",
+        "X_ALLIED_ESCORT_ID"
+      ],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "X_COALITION_AXIS",
+          "role": "唯一B轴海域、天气、苏盟位置与航向基准"
+        },
+        {
+          "order": 2,
+          "reference": "X_ALLIED_ESCORT_ID",
+          "role": "近景盟舰身份、尾舱、炮位与鹰徽；不复制其背景"
+        }
+      ],
+      "prompt": "单张16:9横幅、红警3预渲染电影CG，真实机械重量、湿钢材、冷灰阴云海面；不是拼贴或多视窗。\n参考1锁定唯一B轴海域、天气、苏盟位置与初始航向，参考2只锁定同一艘白蓝盟军舰的完整身份。\n摄影机固定在盟舰右后方偏低位置，舰尾、右舷、尚未开火的炮位与舰桥同时可读，完整舰体主体不截断。\n此刻盟舰仍沿原并行航路前进，舰艏尚未左转，尾流沿船轴笔直，画面左侧留出即将避战转出的宽水面；不画已转出的弧形尾流。\n苏军舰群处于右侧远背景，有一处既有受击余烟和较小远水柱，绝不把火力打在盟舰上；远礁仅维持海域定位，无阅兵台或大型基地。\n盟舰炮口无火焰、弹道或烟；舰型、炮管数、尾舱及鹰徽严格依参考2。\n全图一个海平面、统一阴天光照和前中后景，不跨轴、不将阵营左右互换。无可读文字、UI、水印、近景人物或三位主角。\n此图只表现单次向画面左方避战转弯开始前的完整起态。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start.png",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "priority": 1,
+      "status": "static_visual_review_failed",
+      "canon_status": "visual_proposal_only",
+      "approval": "approved_parent_direction_20261030",
+      "replacement_asset_id": "X_ALLIED_TURN_START_R2",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start.jpg",
+      "resource_uri": "hogi://image/9c1da66291014f99e2c63d8c0ef2306e0f8b613fbc1c51f41d372022575aad21.jpg",
+      "sha256": "9c1da66291014f99e2c63d8c0ef2306e0f8b613fbc1c51f41d372022575aad21",
+      "review_status": "fail",
+      "review_evidence": {
+        "id": "X_ALLIED_TURN_START",
+        "status": "fail",
+        "evidence": "完整近盟舰后视、直尾流、未开火与右侧苏舰位置成立；但近舰尾部鹰徽/货舱朝右下、艏朝左上，右苏舰艏朝右下，近盟舰与苏舰已反向，违反转弯前同向并行起态。",
+        "use_constraints": "需R2保留近盟舰后视，同时重构右远苏舰为舰尾朝镜头、舰艏朝左上同向前进；左侧留转向空间，不得继承coalition正面艏图视角。"
+      }
+    },
+    {
+      "id": "X_CROSSFIRE_AXIS_R2",
+      "category": "scene_start",
+      "role": "B轴交叉火力场景修复版：盟舰向左撤离，苏升原地理位置不变",
+      "used_by_shots": [
+        "V2S21"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-crossfire-axis.jpg"
+      ],
+      "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。参考图是唯一主空间，保持完整机位、苏联中部舰群、右远升阳、冷灰阴天海面及唯一暴露钢壁礁石的位置和形状不变。只将画面左侧全部白蓝盟舰物理转为船首朝画面左侧、船尾朝画面右侧，保持同一舰型；清楚呈现前尖船首和后部起重机、矩形尾舱，表达向左撤离，尾流必须位于它们的右后方。不得整体镜像或水平翻转画面，不得把苏舰转向、移位或改型，不得移动右远升阳。不得增加炮火、火光、水柱、弹道或烟云。本图是交叉火力发生前的完整静帧起态。不得拼贴、多窗、增加文字、UI、水印、人物或新剧情元素。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-crossfire-axis-r2.png",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "parent_approved_direct_single_image_repair",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-crossfire-axis.jpg",
+          "role": "唯一完整场景；仅修正左侧白蓝盟舰船头方向，其余机位、船型、地理与起态不变"
+        }
+      ],
+      "repairs": "X_CROSSFIRE_AXIS",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-crossfire-axis-r2.jpg",
+      "resource_uri": "hogi://image/2ad2301926687326c9dfa5818d4809b56c378b18e7be06d3e960e69a25f3d4ef.jpg",
+      "sha256": "2ad2301926687326c9dfa5818d4809b56c378b18e7be06d3e960e69a25f3d4ef",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_CROSSFIRE_AXIS_R2",
+        "status": "pass",
+        "evidence": "左盟舰艏已朝左、舰尾及航迹向右后，中央苏舰朝右前和右远升阳保持原位；前右单礁钢壁、冷灰海况及无新火/水柱起态保留，无整体镜像。",
+        "use_constraints": "盟舰继续向左撤退，苏与升阳各自从中右向左开火；不统一编队或交换左右。"
+      }
+    },
+    {
+      "id": "X_ALLIED_TURN_START_R2",
+      "category": "scene_start",
+      "role": "盟舰右后方转向前起态修复版：远苏舰与近盟舰同向直航",
+      "used_by_shots": [],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start.jpg"
+      ],
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start.jpg",
+          "role": "唯一完整场景；近盟舰与机位完全不动，仅远苏舰调整为同向直航"
+        }
+      ],
+      "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。保持近景盟舰右后方机位、白蓝舰体、尾部鹰徽、货舱、直线尾流以及冷灰阴天水面完全不变。仅调整右远方红色苏联舰队的物理航向：每艘苏舰同样舰尾朝镜头/画面右下，尖船艏朝画面左上，与近景盟舰当前航向平行。此时两支舰队均尚未转向，全部直线前进，无弯曲尾流，不增加炮火、水柱、烟云或弹道。不得翻转整张图，不换阵营，不改近远船体身份、炮塔或舰桥构型。画面左侧继续留出盟舰下一刻转出的空间。本图是盟舰随后向画面左方转弯之前的完整静帧起态，不提前转弯。无文字、UI、水印、拼贴、多窗或新人物。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start-r2.png",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "priority": 1,
+      "status": "static_visual_review_failed",
+      "canon_status": "visual_proposal_only",
+      "approval": "parent_approved_direct_single_image_repair",
+      "repairs": "X_ALLIED_TURN_START",
+      "replacement_asset_id": "X_ALLIED_TURN_START_R3",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start-r2.jpg",
+      "resource_uri": "hogi://image/9e74fc35ed3761f1b91f1f23b7cc4015114e51863156dc3c44a0af72c493990f.jpg",
+      "sha256": "9e74fc35ed3761f1b91f1f23b7cc4015114e51863156dc3c44a0af72c493990f",
+      "review_status": "fail",
+      "review_evidence": {
+        "id": "X_ALLIED_TURN_START_R2",
+        "status": "fail",
+        "evidence": "局部修订未改变关键航向：右侧苏舰仍尖艏/前双联炮在右下、舰桥烟囱在左上；近盟舰尾舱鹰徽在右下而艏左上。两阵营仍反向，不能判为转弯前同向并行。",
+        "use_constraints": "需R3清楚重构右侧苏舰为方形舰艉朝镜头/右下，舰艏向左上离去；建议全新局部重绘并缩远苏舰，勿再次复制前侧船艏图。"
+      }
+    },
+    {
+      "id": "X_ALLIED_TURN_START_R3",
+      "category": "scene_start",
+      "role": "盟舰右后起态R3：远苏舰删除重绘背面与向右下直尾流，明确同向前进",
+      "used_by_shots": [
+        "V2S18"
+      ],
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start-r2.jpg"
+      ],
+      "dependencies": [],
+      "reference_roles": [
+        {
+          "order": 1,
+          "reference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start-r2.jpg",
+          "role": "唯一完整场景，保留近景盟舰和灰天海面，彻底重绘右远苏舰为背面同向船群"
+        }
+      ],
+      "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。必须精确保留近景白蓝盟舰、后舱鹰徽、直尾流、右后方摄影机位和灰天海面，完全不修改这些区域。彻底删除原图所有右侧红色苏舰，不要翻转原舰模型。然后在更远处右侧航路重新绘制3艘小比例苏舰的背面：只能看见清晰宽平的矩形舰艉、后甲板及背对镜头的舰桥；尖船艏位于远端，被舰桥遮挡，三舰朝共同的画面左上消失点航行。三道笔直尾流必须从舰艉向画面右下前景延伸。不要出现迎面尖船艏，不要出现朝镜头的双联炮管。苏舰保持小比例，只需红色/橄榄色轮廓及后向航迹辨认阵营，不增加或设计新武器。两支舰队同向平行直航，尚未转弯；近景盟舰随后才向画面左侧转弯。本图不画弯曲尾流，不新增炮火、水柱、烟云、UI、文字、水印、人物、拼贴或多窗。禁止整体镜像或改动近景盟舰。",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start-r3.png",
+      "target_extension_policy": "provisional .png; preserve actual returned format and synchronize path on download",
+      "priority": 1,
+      "status": "static_visual_review_passed",
+      "canon_status": "visual_proposal_only",
+      "approval": "parent_approved_direct_single_image_repair",
+      "repairs": "X_ALLIED_TURN_START_R2",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start-r3.jpg",
+      "resource_uri": "hogi://image/6336d07e53fcaebff57b0c0e99b46b32097e59915d1d522c6bd84aa834a8032b.jpg",
+      "sha256": "6336d07e53fcaebff57b0c0e99b46b32097e59915d1d522c6bd84aa834a8032b",
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "X_ALLIED_TURN_START_R3",
+        "status": "pass",
+        "evidence": "近盟舰后视、尾舱鹰徽和完整船体保留；右远三艘小苏舰现为平宽舰艉朝镜头，直尾流延伸右下，艏指左上，与近盟舰同向。炮口无火，未有转弯弧线。",
+        "use_constraints": "批准近盟舰单次左转及右远三苏舰同向空间；左后其它盟舰仅作远景尺度，不复制其朝镜头船艏方向，应在视频中保持同向航行且不增转向动作。"
+      }
+    }
+  ],
+  "shot_reference_drafts": [
+    {
+      "shot_id": "V2S03",
+      "title": "苏联：把工厂的头脑送上轨道",
+      "duration_seconds": 6,
+      "generation_duration_seconds": 6,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_ORBIT_FOLDED",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-orbit-folded.jpg",
+          "role": "本镜完整场景/动作起态；散热翼展开前局部，区分太阳能板与散热翼",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "BG_ORBIT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-orbit-v2.png",
+          "role": "仅卫星装甲、实体红星和散热材料；不继承展开状态、地球构图或星群布局",
+          "exists": true
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG，1280×720、16:9，实体机械有重量、阵营色克制、空间层次清楚。单个连续镜头，只有一个主动作，不跨轴、瞬移或切镜。\n画面断言：地球弧面上，计算卫星与巨大散热翼排成纵深，太阳能板对光；远端卫星已有细小星间链路。 近景卫星装甲上清楚可辨的实体苏联红星徽记，与红/橄榄绿重工业外壳建立苏联身份；不靠漂浮标签。\n参考图分工：第1张为本镜完整场景/动作起态；散热翼展开前局部，区分太阳能板与散热翼。第2张为苏联轨道计算设施。近处单颗卫星与远处有序星群；地球弧线为背景。。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：近景卫星背光装甲边缘，地球占下方。\n连续动作：近景一组辐射散热翼缓慢展开至工作位置。\n镜头：缓慢侧移越过支架，不绕卫星一整圈。\n落幅：完整散热翼与远方卫星纵深同时可读。\n接镜与方向：此处是技术路线概述，年份范围2023后，不给具体轨道参数。\n约束：蓝色太阳能板与深色辐射散热翼分离；日照、热控、轨道尺度，禁止数据激光线与冰雪冷却。\n声音意图：真空不外放爆炸；机械声是贴附式主观声，底层保持近真空静默。\n旁白、无线电、配乐、字幕均由后期独立分轨。模型不生成可读文字、字幕、UI、水印、对白或配乐。阵营徽记是实体涂装；无武器变形、部件增减、地面穿透。\nv2.2动作与参考约束：第一张散热翼收拢，蓝色太阳能板已展开且不参与本动作；只展开深色散热翼。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S04",
+      "title": "盟军：深海的计算城市",
+      "duration_seconds": 6,
+      "generation_duration_seconds": 6,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_DEEPSEA_FLOW",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-deepsea-flow.jpg",
+          "role": "本镜完整场景/动作起态；深海换热格栅与密封计算舱局部，水流可读",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "BG_DEEPSEA",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-deepsea-v2.png",
+          "role": "仅密封计算舱、换热格栅与电缆材质；不复制全景或增添维护ROV",
+          "exists": true
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG，1280×720、16:9，实体机械有重量、阵营色克制、空间层次清楚。单个连续镜头，只有一个主动作，不跨轴、瞬移或切镜。\n画面断言：海水中的大型封闭算力舱一层层延伸，供能与换热管线真实连接；远处“伽马质子”供能装置只给模糊工程体，不定义其物理结构。 最近的密封计算舱绘有清楚可辨的盟军鹰徽，白蓝工程结构形成实体阵营识别；不只靠冷色光。\n参考图分工：第1张为本镜完整场景/动作起态；深海换热格栅与密封计算舱局部，水流可读。第2张为盟军深海计算设施。前景维护ROV，中景密封计算舱与实体电缆，远景供能和热交换。。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：深海计算舱外侧检修通道高度。\n连续动作：近景换热回路开始稳定循环，局部水流沿出水格栅扩散。\n镜头：平稳横移掠过一组舱体与实物管线。\n落幅：舱体纵深与有方向的换热水流。\n接镜与方向：技术路线总览；不能把这座算力集群自动等同后面的120公里秘密实验基地。\n约束：不是120km秘密人体实验基地；不画外露服务器泡水、核爆、魔法能量球。\n声音意图：低压机械共振、水流与壳体轻响。\n旁白、无线电、配乐、字幕均由后期独立分轨。模型不生成可读文字、字幕、UI、水印、对白或配乐。阵营徽记是实体涂装；无武器变形、部件增减、地面穿透。\nv2.2动作与参考约束：第一张完整换热格栅前仅稀疏悬浮颗粒，动作只让水流沿格栅扩散。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S05",
+      "title": "升阳：更小的芯片",
+      "duration_seconds": 5,
+      "generation_duration_seconds": 5,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_CHIP_INSERT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-chip-insert.jpg",
+          "role": "本镜完整场景/动作起态；封装芯片入座前起态，锁定夹爪芯片插座三者关系",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "BG_NANOFAB",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-nanofab-v2.png",
+          "role": "仅白红制程设备、晶圆与夹爪材质；不改变第一张水平芯片与插座关系",
+          "exists": true
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG，1280×720、16:9，实体机械有重量、阵营色克制、空间层次清楚。单个连续镜头，只有一个主动作，不跨轴、瞬移或切镜。\n画面断言：洁净工艺区中的纳米制程晶圆，微型机械臂与封装件形成尺度差；物理制造真实可辨，不用漂浮电路魔法。 白红制程设备上有清楚可辨的升阳旭日徽记，微距夹爪之外仍能看到规模化纳米产线；不是通用芯片广告。\n参考图分工：第1张为本镜完整场景/动作起态；封装芯片入座前起态，锁定夹爪芯片插座三者关系。第2张为升阳芯片制程突破。近景晶圆与机械手，中景白红制程设备，远景洁净厂房。。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：晶圆边缘微距，能见夹爪与载座。\n连续动作：机械夹爪把一枚新封装芯片放入载座。\n镜头：极轻沿载座方向推近，物体动作主导镜头。\n落幅：芯片稳稳落座，背后是大规模整齐工位。\n接镜与方向：具体突破年份不写死；此时不出现已改造的凛。\n约束：原子/纳米制程以真实设备和晶圆表达，不画城市微缩或液态万能纳米；无具名主角。\n声音意图：洁净工艺气流、精密夹爪锁止声。\n旁白、无线电、配乐、字幕均由后期独立分轨。模型不生成可读文字、字幕、UI、水印、对白或配乐。阵营徽记是实体涂装；无武器变形、部件增减、地面穿透。\nv2.2动作与参考约束：水平芯片对准水平空插座，先保持平行再垂直下落，不从竖直姿态变形插入。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S07",
+      "title": "浮岛2.0：海上城市醒来",
+      "duration_seconds": 7,
+      "generation_duration_seconds": 7,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_PARADE_AXIS_MASTER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-parade-axis-master.jpg",
+          "role": "本镜完整场景/动作起态；统一升阳阅兵海陆空A轴，旋翼编队替代错误喷气飞机",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_GIGA_SEA",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+          "role": "升阳超级要塞海形身份",
+          "exists": true
+        },
+        {
+          "order": 3,
+          "asset_id": "U_GIGA_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "升阳超级要塞空形身份",
+          "exists": true
+        },
+        {
+          "order": 4,
+          "asset_id": "X_ROTOR_IDENTITY_R2",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg",
+          "role": "原CG左上小型单中央旋翼单位身份修复版",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG，1280×720、16:9，实体机械有重量、阵营色克制、空间层次清楚。单个连续镜头，只有一个主动作，不跨轴、瞬移或切镜。\n画面断言：2035。真正由海水支撑的工业浮岛铺开，码头、阅兵道路、海军纵列和高空通道组成多层空间。没有空中漂浮的建筑岛。 只有即将开赴前线的升阳部队参加：舰列朝外海展开，后方装载区与收束的补给队显示战备，不是三方庆典。\n参考图分工：第1张为本镜完整场景/动作起态；统一升阳阅兵海陆空A轴，旋翼编队替代错误喷气飞机。第2张为升阳超级要塞海形身份。第3张为升阳超级要塞空形身份。第4张为原CG左上小型单中央旋翼单位身份修复版。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：海面低处，前景是近舰船艏与浪线。\n连续动作：海面第一列升阳舰艇沿外港通道驶过浮岛正面。\n镜头：沿港外侧缓慢升高并向前滑，越过前景舰体的边缘。\n落幅：整个浮岛、海军航道、陆上阅兵主轴和空域层次同时建立。\n接镜与方向：阅兵主轴A：所有正向队列默认画面左向右；港口始终落在同一侧。\n约束：岛不飞；不是一排相同巨型鬼头；图中编组属视觉提案，不确立单位数目。；海面低伏多向舷体、中央塔楼、真实吃水与尾流；不嫁接空形鬼头。；完整机械鬼头、口部能量区、头冠与侧鳍；无躯干四肢；远处岛基座在海面。；宽肩厚躯、短角、粗壮拳臂与双足；与持刀机甲轮廓不同。 不是超级要塞悬浮鬼头，不增配长刀或巨炮。；大型黑红弓、长背旗、分节装甲和细长头饰；人类体型。 037防空/对地定位不同于当前AI专职防空；不改成无人机甲或擅定真实年龄。\n声音意图：重舰动力、风、波浪与远处同步步点；欢呼保持遥远。\n旁白、无线电、配乐、字幕均由后期独立分轨。模型不生成可读文字、字幕、UI、水印、对白或配乐。阵营徽记是实体涂装；无武器变形、部件增减、地面穿透。\nv2.2动作与参考约束：第一张为本镜起态；严格保持其空间轴线和光照，其他图只锁外观。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S08",
+      "title": "陆上重装：地面承重",
+      "duration_seconds": 6,
+      "generation_duration_seconds": 6,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_ONI_FOOT_START",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-oni-foot-start.jpg",
+          "role": "本镜完整场景/动作起态；鬼王抬足尚未落地的低机位起态",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "R_KING",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+          "role": "鬼王原始造型参考",
+          "exists": true
+        },
+        {
+          "order": 3,
+          "asset_id": "P_LAND",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png",
+          "role": "仅其余甲板队列的履带、持刀浪人与分片装甲造型；不继承队列机位或主角脚部状态",
+          "exists": true
+        },
+        {
+          "order": 4,
+          "asset_id": "R_RONIN",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+          "role": "钢铁浪人原始造型参考",
+          "exists": true
+        },
+        {
+          "order": 5,
+          "asset_id": "R_TSUNAMI",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+          "role": "海啸坦克原始造型参考",
+          "exists": true
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；鬼王抬足尚未落地的低机位起态。第2张为鬼王原始造型参考。第3张为升阳甲板重装方阵。履带海啸、拳臂鬼王、持刀浪人及铳鬼分不同队列。。第4张为钢铁浪人原始造型参考。第5张为海啸坦克原始造型参考。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：路沿低机位，近景一只机械足与路面纹理。\n连续动作：近景鬼王完成一次沉重踏步，后方履带纵队保持行进。\n镜头：景别/起点 路沿低机位，近景一只机械足与路面纹理。 轨迹 随前景足的运动轻微侧滑，保持重装列队主轴。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 鬼王上半身与后方多列车辆进入同一纵深。\n前中后层：前景鬼王机械足／中景完整拳臂机甲／后景海啸与浪人/铳鬼分列。\n落幅：鬼王上半身与后方多列车辆进入同一纵深。\n接镜与方向：沿A轴左向右，不跨到车队另一边。\n身份/武器锁定：四种轮廓有分别；原图不清的背部不补特写；不擅新增T4等级。；宽肩厚躯、短角、粗壮拳臂与双足；与持刀机甲轮廓不同。 不是超级要塞悬浮鬼头，不增配长刀或巨炮。；细长双角头冠、武士肩甲、长直刀、双足；比鬼王瘦长。 不等同刀魁；不自行增加跳跃技能或改成空中鬼头。；白红层叠武士甲、金色弯角、鬼面胸甲、巨型竖持加特林、人形双足。 概念画不是037完整多角度原模；不把火箭和加特林任意同时堆满。；低矮窄车体、单炮、宽侧履带/浮箱，原图是水上俯视与尾流。 只核图中形态，不发明完整陆海变形动画；截图蓝色可能为玩家色。\n生成声音意图：机械足重击、液压、履带与旗索；地面震动比爆炸更重。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：近足尚未触地，支撑足着地，完成一次落足；不让已落地的脚再次穿过地面。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S11",
+      "title": "空军：从海面到天空",
+      "duration_seconds": 6,
+      "generation_duration_seconds": 6,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_ROTOR_PARADE_START",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-parade-start.jpg",
+          "role": "本镜完整场景/动作起态；近景旋翼主动作、远景鬼头慢速的航空起态",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "X_ROTOR_IDENTITY_R2",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg",
+          "role": "原CG左上小型单中央旋翼单位身份修复版",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "U_GIGA_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "升阳超级要塞空形身份",
+          "exists": true
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；近景旋翼主动作、远景鬼头慢速的航空起态。第2张为原CG左上小型单中央旋翼单位身份修复版。第3张为升阳超级要塞空形身份。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：下方海上浮岛水线与天际线稳定，近景是原CG可见轮廓的旋翼小机。\n连续动作：小型旋翼编队沿A轴左向右掠过，旋翼真实旋转；远处巨大Giga空形以更慢速度持续巡航，始终是无躯干机械头。\n镜头：景别/起点 浮岛海面外侧抬头角，建筑留在下方水线。 轨迹 轻微向上跟随前景编队，天际线不倾斜。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 飞机离开近景，远方编队仍持续经过。\n前中后层：前景旋翼小编队／中景海岛上空航线／远景慢速Giga鬼头，海岛始终在水线。\n落幅：前景旋翼编队离开近处，远空鬼头队列与海平线仍在。\n接镜与方向：升阳飞机仍左向右；不用180度滚转换轴。\n身份/武器锁定：不是漂浮城市；海翼潜航图不变飞机，不未经图证命名VX/喷气天狗。；完整机械鬼头、口部能量区、头冠与侧鳍；无躯干四肢；远处岛基座在海面。；完整单旋翼、狭长下垂机身与细长侧下支架/腿状结构；37秒帧左上。 不凭记忆命名VX或天狗；此帧主体是机甲仰视，不是飞行Giga；旋翼单位只参考左上完整小机体。 32秒图有运动模糊，33/34秒小旋翼机是补充视角，不作精确英雄模型依据。\n生成声音意图：一次明确的接近—掠过—远去航空声，尾段留海风。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：近景小型旋翼编队沿A轴左向右掠过；远方鬼头更慢。不得用喷气机替代或把鬼头拉到近景。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S15",
+      "title": "浮岛大阅兵的顶点",
+      "duration_seconds": 8,
+      "generation_duration_seconds": 8,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_PARADE_AXIS_MASTER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-parade-axis-master.jpg",
+          "role": "本镜完整场景/动作起态；统一升阳阅兵海陆空A轴，旋翼编队替代错误喷气飞机",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "X_ROTOR_IDENTITY_R2",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg",
+          "role": "原CG左上小型单中央旋翼单位身份修复版",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "U_GIGA_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "升阳超级要塞空形身份",
+          "exists": true
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG，1280×720、16:9，实体机械有重量、阵营色克制、空间层次清楚。单个连续镜头，只有一个主动作，不跨轴、瞬移或切镜。\n画面断言：回到升阳：近景阅兵军列、中层超级要塞/海军方阵、高空航空编队汇在同一巨大海面总景。超级要塞空中机械头如出现，必须是一颗无躯干的头，海面岛台不飞。 这一总景是升阳出征前的最后集结，航道出口指向外海，不出现苏盟检阅队伍。\n参考图分工：第1张为本镜完整场景/动作起态；统一升阳阅兵海陆空A轴，旋翼编队替代错误喷气飞机。第2张为原CG左上小型单中央旋翼单位身份修复版。第3张为升阳超级要塞空形身份。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：与第一张X_PARADE_AXIS_MASTER一致的港外视角，起点略高但方向相同。\n连续动作：一支近景航空编队持续横越总画面；海陆队列保持有重量的背景流动。\n镜头：缓慢后移并抬升，露出更多航道与陆上纵深；镜头不能替代前景飞机的真实掠过。\n落幅：浮岛和层层军阵占满全幅，地平线出现大片安静外海。\n接镜与方向：回A轴左向右；画面末端外海与下一镜建立距离，用年代/位置字幕明确跳转。\n约束：岛不飞；不是一排相同巨型鬼头；图中编组属视觉提案，不确立单位数目。；完整机械鬼头、口部能量区、头冠与侧鳍；无躯干四肢；远处岛基座在海面。；完整单旋翼、狭长下垂机身与细长侧下支架/腿状结构；37秒帧左上。 不凭记忆命名VX或天狗；此帧主体是机甲仰视，不是飞行Giga；旋翼单位只参考左上完整小机体。 32秒图有运动模糊，33/34秒小旋翼机是补充视角，不作精确英雄模型依据。\n声音意图：海陆空三层引擎与远处步点；不把所有音源都推到同一响度。\n旁白、无线电、配乐、字幕均由后期独立分轨。模型不生成可读文字、字幕、UI、水印、对白或配乐。阵营徽记是实体涂装；无武器变形、部件增减、地面穿透。\nv2.2动作与参考约束：同一X_PARADE_AXIS_MASTER海陆空空间，航空主动作统一为旋翼小机，禁止换回喷气机。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S16",
+      "title": "距离：一百二十公里外",
+      "duration_seconds": 6,
+      "generation_duration_seconds": 6,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_COALITION_AXIS",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-coalition-axis.jpg",
+          "role": "本镜完整场景/动作起态；联合舰队接近灰天空间，建立后续B轴",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_IRON_SEA",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+          "role": "苏联钢铁堡垒海形身份",
+          "exists": true
+        },
+        {
+          "order": 3,
+          "asset_id": "U_ZEUS",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png",
+          "role": "盟军宙斯空舰身份",
+          "exists": true
+        },
+        {
+          "order": 4,
+          "asset_id": "X_ALLIED_ESCORT_ID",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-escort-id.jpg",
+          "role": "盟军撤离舰稳定身份与货舱位置",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 5,
+          "asset_id": "X_SOVIET_GUNSHIP_ID_R2",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id-r2.jpg",
+          "role": "苏联匿名水面炮舰完整整舰身份修复版，锁定前甲板双联炮与紧凑舰桥",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；联合舰队接近灰天空间，建立后续B轴。第2张为苏联钢铁堡垒海形身份。第3张为盟军宙斯空舰身份。第4张为盟军撤离舰稳定身份与货舱位置。第5张为苏联匿名水面炮舰完整整舰身份修复版，锁定前甲板双联炮与紧凑舰桥。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：舰队前侧斜角低空广角，空旷海域远大于舰体。\n连续动作：联合舰队沿两条相邻航路接近礁区。\n镜头：景别/起点 舰队前侧斜角低空广角，空旷海域远大于舰体。 轨迹 沿两列中间的外侧平稳前进，能读出不同阵营的间距。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 远方礁体位于盟军航路旁，仍像普通地貌。\n前中后层：前景两列不同阵营舰队的外侧／中景相邻航路／远景普通礁体，不见阅兵台。\n落幅：远方礁体位于盟军航路旁，仍像普通地貌。\n接镜与方向：战场B轴另建：苏盟初始向画面右方前进；升阳伏击火力来自右侧远处；盟军退却将反向向左。\n身份/武器锁定：海形钢铁堡垒保持潜航姿态；盟军水面舰队不把宙斯空舰画入水里。；低伏六足横展潜航构型、短前口；不站立海面、不发明防空或额外鱼雷发射。；银蓝扁长舰体、双叉舰首、圆形蓝核心和向下喷流；不是水面舰。\n生成声音意图：海上动力、警戒雷达的低调单次提示音。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：第一张为本镜起态；严格保持其空间轴线和光照，其他图只锁外观。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S17",
+      "title": "海形钢铁堡垒的缺口",
+      "duration_seconds": 6,
+      "generation_duration_seconds": 6,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_AMBUSH_BEFORE_HIT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-ambush-before-hit.jpg",
+          "role": "本镜完整场景/动作起态；苏军受击前起态，远方威胁与近场水面",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_GIGA_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "升阳超级要塞空形身份",
+          "exists": true
+        },
+        {
+          "order": 3,
+          "asset_id": "U_IRON_SEA",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+          "role": "苏联钢铁堡垒海形身份",
+          "exists": true
+        },
+        {
+          "order": 4,
+          "asset_id": "X_SOVIET_GUNSHIP_ID_R2",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id-r2.jpg",
+          "role": "苏联匿名水面炮舰完整整舰身份修复版，锁定前甲板双联炮与紧凑舰桥",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；苏军受击前起态，远方威胁与近场水面。第2张为升阳超级要塞空形身份。第3张为苏联钢铁堡垒海形身份。第4张为苏联匿名水面炮舰完整整舰身份修复版，锁定前甲板双联炮与紧凑舰桥。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：半水线/接近水面的苏军编队前侧机位；海形Iron低伏水线、机械腿部分浸水，不使用剖面或透明海水，远方头颅极小。\n连续动作：一轮远程攻击命中苏军编队前沿并激起巨大水柱。\n镜头：景别/起点 半水线/接近水面的苏军编队前侧机位；海形Iron低伏水线、机械腿部分浸水，不使用剖面或透明海水，远方头颅极小。 轨迹 轻微随舰队前行，命中时仅有受冲击的短促抖动。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 水柱遮住一部分苏舰，海形Iron仍没有突然长出防空武器。\n前中后层：近水下海形Iron／中景苏军水面前沿与水柱／右远方极小Giga空形。\n落幅：水柱遮住一部分苏舰，海形Iron仍没有突然长出防空武器。\n接镜与方向：B轴：来袭从右向左，苏军仍朝右。\n身份/武器锁定：钢铁堡垒海形不对空还击；不定义射程/伤害或描绘未知超武机制。；完整机械鬼头、口部能量区、头冠与侧鳍；无躯干四肢；远处岛基座在海面。；低伏六足横展潜航构型、短前口；不站立海面、不发明防空或额外鱼雷发射。\n生成声音意图：右侧先有遥远能量低鸣，近景水柱、金属冲击与水下闷响；无线电在前1秒，旁白后入。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：起态无命中水柱，威胁来自极远右侧鬼头；一次命中后才产生水柱，海形Iron低伏水线不站立。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S18",
+      "title": "盟军不能打",
+      "duration_seconds": 5,
+      "generation_duration_seconds": 5,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_ALLIED_TURN_START_R3",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start-r3.jpg",
+          "role": "本镜唯一完整场景与动作起态；近盟舰和右远小比例苏舰背面同向直航，盟舰尚未向左转",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "X_ALLIED_ESCORT_ID",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-escort-id.jpg",
+          "role": "仅近景盟舰外形、炮位、尾舱和徽记身份；不复制海面或机位",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为盟舰尚未左转的右后方固定机位，统一B轴灰天。第2张为仅近景盟舰外形、炮位、尾舱和徽记身份；不复制海面或机位。第3张为仅远方苏军相对位置、海域与阴天光照；第一张机位不可改变。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：盟舰右后方机位，船尾与尚未开火的炮位可读。\n连续动作：一艘盟军主舰转出原航路，向画面左方退走。\n镜头：景别/起点 盟舰右后方机位，船尾与尚未开火的炮位可读。 轨迹 保持战场同侧，小幅跟随这次有限转向。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 盟舰舰尾朝外，撤离尾流形成与苏军推进相反的方向。\n前中后层：前景盟舰船尾与炮位／中景反向尾流／后景苏军受击区，位置不互换。\n落幅：盟舰舰尾朝外，撤离尾流形成与苏军推进相反的方向。\n接镜与方向：B轴不跨线；盟军反向向左是叙事信息，不用剪辑翻转掩盖。\n身份/武器锁定：避战不等于已确认预谋陷害；匿名命令声音后期另配，不归三位主角。；海形钢铁堡垒保持潜航姿态；盟军水面舰队不把宙斯空舰画入水里。\n生成声音意图：炮位寂静、引擎升转、拖长的海浪；前0.8秒无线电，旁白后入。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：第一张已是盟舰右后固定机位，禁止从主空间重新生成视角。舰艏起初未左转、尾流笔直，随后一次平滑向画面左方转出航路，逐渐形成弧形尾流；盟舰始终不开火，右侧远方苏军受击区保持位置。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S19",
+      "title": "苏联把退却当成背叛",
+      "duration_seconds": 5,
+      "generation_duration_seconds": 5,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_GUN_TURN_START",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-gun-turn-start.jpg",
+          "role": "本镜完整场景/动作起态；苏军炮后纯场景起态，转炮向左但未发射",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "X_SOVIET_GUNSHIP_ID",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id.jpg",
+          "role": "仅双联炮塔、炮座、红星与局部湿甲板；此图不提供整舰身份或船体比例",
+          "exists": true,
+          "review_status": "role_specific_static_visual_review_passed",
+          "status": "existing_visual_reference_restricted_role",
+          "global_review_status": "static_visual_review_failed",
+          "role_specific_approval": {
+            "shot_id": "V2S19",
+            "role": "turret_detail_only",
+            "status": "pass",
+            "evidence": "单一双联主炮、炮塔红星与局部甲板细节明确，未开火；仅批准炮塔构型，不代表完整舰体。"
+          }
+        },
+        {
+          "order": 3,
+          "asset_id": "X_ALLIED_ESCORT_ID",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-escort-id.jpg",
+          "role": "盟军撤离舰稳定身份与货舱位置",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 4,
+          "asset_id": "X_COALITION_AXIS",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-coalition-axis.jpg",
+          "role": "仅核对远处两舰群的相对位置；不复制全景、海面、天气或机位，第一张是唯一主空间",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；苏军炮后纯场景起态，转炮向左但未发射。第2张为苏联匿名水面炮舰身份，不让海形Iron承担未定义武器。第3张为盟军撤离舰稳定身份与货舱位置。第4张为联合舰队接近灰天空间，建立后续B轴。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：匿名苏军水面舰炮后侧，右侧远方仍有升阳攻击余光。\n连续动作：苏军水面舰完成转炮并向左侧盟军打一轮炮击。\n镜头：景别/起点 匿名苏军水面舰炮后侧，右侧远方仍有升阳攻击余光。 轨迹 沿炮身有限转向小幅跟摇，不跨战场轴线。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 炮口朝左，一次火光后远处盟舰旁出现水柱。\n前中后层：前景苏军水面炮与甲板／中景左向盟舰／远景右侧升阳余光。\n落幅：炮口朝左，一次火光后远处盟舰旁出现水柱。\n接镜与方向：B轴：苏联居中，向左打盟军；升阳依旧在右，不能剪成苏联向升阳反击。\n身份/武器锁定：不画苏升长期结盟、盟军阴谋证据，海形堡垒不擅发明鱼雷/防空武器。；海形钢铁堡垒保持潜航姿态；盟军水面舰队不把宙斯空舰画入水里。\n生成声音意图：炮塔电机先入，一次重炮，余响带金属共振；无线电短促在旁白前。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：起态炮口无火焰，炮塔从中前方向左侧盟舰缓慢转动后仅开火一次。无水下Iron插图。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S21",
+      "title": "默契，不是新同盟",
+      "duration_seconds": 6,
+      "generation_duration_seconds": 6,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_CROSSFIRE_AXIS_R2",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-crossfire-axis-r2.jpg",
+          "role": "本镜唯一完整场景与动作起态；左侧盟舰已朝左撤离，苏军居中、升阳在右远，尚未交叉开火",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "X_SOVIET_GUNSHIP_ID_R2",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id-r2.jpg",
+          "role": "苏联匿名水面炮舰完整整舰身份修复版，锁定前甲板双联炮与紧凑舰桥",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "X_ALLIED_ESCORT_ID",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-escort-id.jpg",
+          "role": "盟军撤离舰稳定身份与货舱位置",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 4,
+          "asset_id": "U_GIGA_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "升阳超级要塞空形身份",
+          "exists": true
+        },
+        {
+          "order": 5,
+          "asset_id": "S_REEF",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+          "role": "仅已露钢壁的岩层与金属材质局部；不复制另一处海景、改变礁体位置或新增揭露动作",
+          "exists": true
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；苏升分别攻击盟军的单幅完整空间，非四张背景拼贴。第2张为苏联匿名水面炮舰完整整舰身份修复版，锁定前甲板双联炮与紧凑舰桥。第3张为盟军撤离舰稳定身份与货舱位置。第4张为升阳超级要塞空形身份。第5张为浮礁露钢壁场景；只作为具体揭露镜参考。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：同一B轴高斜角：盟舰在左撤，苏军居中，升阳在右远处；仅一处近礁裸露钢壁。\n连续动作：苏与升阳分别一轮炮火向同一段左侧盟舰撤离航线汇聚，火力源各自独立，舰队不互换位置。\n镜头：景别/起点 战场同侧较高斜角，盟军左、苏军中、升阳右同时成立。 轨迹 轻轻前移，保持三方位置与裸露礁体可读。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 盟军两侧水柱夹起，退路仍在左侧。\n前中后层：左侧盟军退路／中部苏军／右远升阳，一处露钢礁体提供地理锚。\n落幅：盟舰两侧水柱升起，仍向左留有退路；没有握手、新盟旗或统一指挥。\n接镜与方向：保留B轴，苏升火力从中/右向左；此局部共同目标不出现握手、盟约或统一编队旗号。\n身份/武器锁定：不画苏升长期结盟、盟军阴谋证据，海形堡垒不擅发明鱼雷/防空武器。；钢铁堡垒海形不对空还击；不定义射程/伤害或描绘未知超武机制。；避战不等于已确认预谋陷害；匿名命令声音后期另配，不归三位主角。；岩层被击开露出钢铁外壁，不直接炸透整个地下基地。\n生成声音意图：错位但同向的两轮火炮、盟舰近失弹水柱、急促引擎。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：起态三方位置固定：盟左、苏中、升右远；苏升分别开火，禁止同舰共炮或把舰队互换。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S22",
+      "title": "盟军带走一部分",
+      "duration_seconds": 7,
+      "generation_duration_seconds": 7,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "B_EVAC_CARGO_START",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-evac-cargo-start-v1.png",
+          "role": "本镜完整场景/动作起态；同舰舱内视角、箱体尚在门槛外的装载起态",
+          "exists": true
+        },
+        {
+          "order": 2,
+          "asset_id": "X_ALLIED_ESCORT_ID",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-escort-id.jpg",
+          "role": "仅同一艘舰的货舱开口、舰尾和起重机身份；不复制海面背景，也不改变第一张舱内镜位",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；同舰舱内视角、箱体尚在门槛外的装载起态。第2张为盟军撤离舰稳定身份与货舱位置。第3张为盟军奉命避战。盟军舰艇偏离交战轴线，苏军受击区留在背景，隐藏设施不立即全露。。第4张为地下实验基地发现；入口/走廊空间参考。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：以第一张的舱内低机位开场，密封科研箱位于门槛外的低台车上，绞索已连接，尚未拖入舱内。\n连续动作：一个无可读文字的封闭科研箱沿实体导轨被拖入舱内，机械接触、重力与遮挡连续。\n镜头：景别/起点 舱门内侧低位，能看见科研标记箱与外部撤离海面。 轨迹 顺导轨后退很小距离，箱子进入时遮住一部分镜头。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 箱子进舱，远处爆炸仍在舱门外。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：箱体越过门槛部分遮镜，门外仍是原方向海浪与远方炮火；不展示箱内样本或暗示数据全毁。\n接镜与方向：撤离继续朝B轴左方，不反向回到伏击火力；室内镜借舱门外海水维持方向。\n身份/武器锁定：避战不等于已确认预谋陷害；匿名命令声音后期另配，不归三位主角。；不把所有实验对象画成儿童，不从静帧确定精确设施关系或科研人员责任。\n生成声音意图：卷扬/导轨、箱体碰锁、运输艇机噪与门外闷炮。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：第一张为本镜起态；严格保持其空间轴线和光照，其他图只锁外观。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S23",
+      "title": "两处岛礁，两份残卷",
+      "duration_seconds": 6,
+      "generation_duration_seconds": 6,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_LANDING_TWO_REEFS",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-landing-two-reefs.jpg",
+          "role": "本镜完整场景/动作起态；两个独立实验岛礁入口与登陆艇关系",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "X_SOVIET_INVESTIGATOR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-investigator.jpg",
+          "role": "苏联登陆与调查配角身份，仅一人复用护具/手套",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "X_EMPIRE_LANDING_TROOPER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-empire-landing-trooper.jpg",
+          "role": "升阳另一登陆队的成年配角身份",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 4,
+          "asset_id": "S_REEF",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+          "role": "仅已露钢壁的岩层与金属材质局部；不复制另一处海景、改变礁体位置或新增揭露动作",
+          "exists": true
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；两个独立实验岛礁入口与登陆艇关系。第2张为苏联登陆与调查配角身份，仅一人复用护具/手套。第3张为升阳另一登陆队的成年配角身份。第4张为浮礁露钢壁场景；只作为具体揭露镜参考。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：海面上方斜俯广角，两处岸线之间有明确水面间隔。\n连续动作：两支登陆艇队分别在各自岸线前收速靠岸。\n镜头：景别/起点 海面上方斜俯广角，两处岸线之间有明确水面间隔。 轨迹 缓慢前移，始终保留两个互不相同的接近口。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 两边艇队各自抵岸，登陆路径分离。\n前中后层：前景海面／中景两个分离岸线的不同登陆队／后景独立岛礁，无合并正门。\n落幅：两边艇队各自抵岸，登陆路径分离。\n接镜与方向：此镜为入口地理重建，不把屏幕左右直接当全球东西；后期以各入口小字东区/西区辨识。\n身份/武器锁定：不造互通隧道、水深、三主角带队；东区样本+数据归苏，西区数据归升。；岩层被击开露出钢铁外壁，不直接炸透整个地下基地。\n生成声音意图：艇队降速、靠岸水花、远炮逐渐远去。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：两处小实验礁岛之间有宽水道，苏升各自靠岸，跳板尚未放下；不生成升阳大型基地或两队共门。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S24",
+      "title": "未来科技的地下生意",
+      "duration_seconds": 5,
+      "generation_duration_seconds": 5,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "LAB_DOOR_START",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/lab-door-start-v1.png",
+          "role": "本镜完整场景/动作起态；实验室隔离门半闭起态",
+          "exists": true
+        },
+        {
+          "order": 2,
+          "asset_id": "X_SOVIET_INVESTIGATOR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-investigator.jpg",
+          "role": "苏联登陆与调查配角身份，仅一人复用护具/手套",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "S_LAB",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/lab-discovery-v1.png",
+          "role": "仅门框、冷金属墙壁和走廊材质；不复制旧入口布局或改变第一张隔离门开度",
+          "exists": true
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；实验室隔离门半闭起态。第2张为苏联登陆与调查配角身份，仅一人复用护具/手套。第3张为地下实验基地发现；入口/走廊空间参考。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：以第一张门口眼高视角开场，隔离门叶遮住大部分开口，窄缝仅露出空实验设备；一位匿名成年调查者在画面边缘。\n连续动作：同一扇无文字的隔离门叶缓慢滑开，匿名士兵灯束扫过空椅、空圆筒与设施；不补儿童伤害。\n镜头：景别/起点 沿用LAB_EXISTING图的走廊/门口视角，眼高，不贴近受害者。 轨迹 只随门打开向前推进极少距离。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 门框内实验设备与空床形成完整空间。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：门框内设备和空试验位成为完整空间，只保留一方视角，不合成苏升共同控制同一门。\n接镜与方向：东/西任一方视角均可，但镜内不混放苏升两队并肩控制同一门。\n身份/武器锁定：不把所有实验对象画成儿童，不从静帧确定精确设施关系或科研人员责任。\n生成声音意图：门锁、空调、远处设备泵声；不配儿童尖叫。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：单人身份图只约束边缘剪影衣装；保持门与空设备为主，不加入正面人物表演。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S25",
+      "title": "蜂巢没有建成",
+      "duration_seconds": 5,
+      "generation_duration_seconds": 5,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "LAB_BURNT_DOCUMENT_START",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/lab-burnt-document-start-v1.jpg",
+          "role": "本镜完整场景/动作起态；烧损无字研究资料、半卷纸页和成年调查者手套起态",
+          "exists": true
+        },
+        {
+          "order": 2,
+          "asset_id": "X_SOVIET_INVESTIGATOR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-investigator.jpg",
+          "role": "仅黑色手套材质与指部结构；绝不引用全身、面孔、头盔、武器或其背景",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；烧损无字研究资料、半卷纸页和成年调查者手套起态。第2张为苏联登陆与调查配角身份，仅一人复用护具/手套。第3张为地下实验基地发现；入口/走廊空间参考。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：第一张斜俯物证近景中，烧损无字纸页在金属桌上半卷，一只匿名成年调查者的手套靠近卷边，尚未摊平。\n连续动作：一只匿名成年调查者的手套将纸页轻轻摊平，纸边碎屑自然落下，无图表动画或镜内打字。\n镜头：景别/起点 物证桌上方斜角，烧损页原本半卷。 轨迹 轻微向纸页滑近，不进入动态图表。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 “原目标：蜂巢中枢／未实现”与烧损缺页同时可读。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：页边缺损和空白区保持可读形状；总科学家死亡与原案未实现的文字全部留后期叠加。\n接镜与方向：物证插镜不代表死亡地点或具体死亡时刻；仅回顾冲突后已知结果。\n身份/武器锁定：不把所有实验对象画成儿童，不从静帧确定精确设施关系或科研人员责任。\n生成声音意图：烧焦纸张、手套与金属桌轻响。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：人物身份图只约束黑手套，禁止把人物全身搬进桌面近景；纸中心无字，文字后期。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S26",
+      "title": "机器学会避战",
+      "duration_seconds": 5,
+      "generation_duration_seconds": 5,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_PLATFORM_RETREAT_START",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-platform-retreat-start.jpg",
+          "role": "本镜完整场景/动作起态；试验平台尚暴露，后退路径与掩体清楚",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "E_MACHINE_RETREAT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-machine-retreat-v2.png",
+          "role": "仅试验平台车体、履带与外壳细节；不继承旧图已贴掩体的位置和朝向",
+          "exists": true
+        },
+        {
+          "order": 3,
+          "asset_id": "X_ANONYMOUS_TECHNICIAN",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-anonymous-technician.jpg",
+          "role": "试验环境匿名成年技术员身份，远景可跨镜复用",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；试验平台尚暴露，后退路径与掩体清楚。第2张为机器AI回避战争。可见机械载具偏离交战路线，远方有限局部战斗，试验观察环境是后景。。第3张为试验环境匿名成年技术员身份，远景可跨镜复用。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：平台侧面稍低机位，前方远火只在画面右侧。\n连续动作：一台自主试验机械平台向后退到掩体背后。\n镜头：景别/起点 平台侧面稍低机位，前方远火只在画面右侧。 轨迹 镜头基本不动，让平台从暴露位置退入左侧遮蔽。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 平台停在掩体内，前方战场离它更远。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：平台停在掩体内，前方战场离它更远。\n接镜与方向：新时间段以2035—2038字幕明确；局部战线另建方向，不冒充同一120km海战延续三年。\n身份/武器锁定：不将回避原因定为恐惧/儿童记忆；2035—38局部战争，不新增全球全面战争。\n生成声音意图：间歇无线电、机械倒退、远处零散炮声；指令前0.8秒，旁白随后。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：履带平台前朝右、后朝左，沿清空车道倒退约一车长进入左侧掩体；观察者保持背景，不新增观察者主动作。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S27",
+      "title": "人的意志成为约束",
+      "duration_seconds": 5,
+      "generation_duration_seconds": 5,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_HAND_RELAXED_START",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-hand-relaxed-start.jpg",
+          "role": "本镜完整场景/动作起态；成年士兵裸手松弛到握紧的精确起态",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "X_ADULT_TEST_SUBJECT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-adult-test-subject.jpg",
+          "role": "匿名成年普通士兵受试者身份，锁定袖口/手部",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "X_ANONYMOUS_TECHNICIAN",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-anonymous-technician.jpg",
+          "role": "试验环境匿名成年技术员身份，远景可跨镜复用",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 4,
+          "asset_id": "E_HUMAN_CONSTRAINT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-human-constraint-v2.png",
+          "role": "仅同型控制柄、椅背和设备材质；不继承旧图半握手势、人物脸或空间构图",
+          "exists": true
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；成年士兵裸手松弛到握紧的精确起态。第2张为匿名成年普通士兵受试者身份，锁定袖口/手部。第3张为试验环境匿名成年技术员身份，远景可跨镜复用。第4张为人体寄宿演进与意志约束。普通成年士兵受试的封闭设备/失败痕迹，稳定阶段指挥界面由人控制。。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：成年士兵手部和制服袖口近景，环境在背景虚化。\n连续动作：士兵的手从松弛到用力握紧黑色控制柄。\n镜头：景别/起点 成年士兵手部和制服袖口近景，环境在背景虚化。 轨迹 极轻侧滑，保持真实手部与黑色控制柄接触；不绕到植入手术伤口。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 手握紧，背景模块仍然稳定，人的主动性成为画面重点。\n前中后层：前景成年人的手与制服袖口／中景黑色控制柄／后景封闭设备与空试验位。\n落幅：手握紧，背景模块仍然稳定，人的主动性成为画面重点。\n接镜与方向：时间仍为2035—2038，不给三位植入具体年份，不接成同一个儿童长成主角。\n身份/武器锁定：不表现儿童变成三主角，不暴露伤害细节，不全人格复制/多人格定论，不将试验全锁2038后。\n生成声音意图：呼吸、衣料、手掌握柄摩擦与低频设备声。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：裸手起初放松，五指未环抱控制柄，随后只握紧，不旋转柄、不新增植入操作；技术员不抢主动作。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S28",
+      "title": "没有输的宣传，更多的拨款",
+      "duration_seconds": 3,
+      "generation_duration_seconds": 4,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "E_PROFIT_V3",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-profit-v3.png",
+          "role": "本镜完整场景/动作起态；军工获利悬印完整场景v3",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；军工获利悬印完整场景v3。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：空白合同纸与无字印章在真实桌面近景，后方三种宣传颜色仅作虚焦物件。\n连续动作：一只匿名成年人的手使印章垂直落下，墨迹形成没有可读字符的物理印痕。\n镜头：景别/起点 合同纸面近景，三种宣传颜色只在后方虚焦。 轨迹 机位固定；唯一清楚的运动是印章落下。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 墨印盖住纸面空白，镜尾停住。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：印章离纸后画面停住；追加拨款和没有输等文字后期加入，不画三方共同签署一份合同。\n接镜与方向：政治经济后果的剪辑插镜，不定义三方共享同一份合同或同一财政机构。\n身份/武器锁定：不使用实际政党/政治人物或发明具体刺杀；战争没有赢家与产业获利同时成立。\n生成声音意图：印章闷响；三方宣传广播只作极低不可辨背景，不与旁白争词。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：使用已经审核的e-profit-v3完整悬印场景，手与印章只垂直落下；不加三方徽记、国家共用设施或可读合同。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S29",
+      "title": "2038：铁锤",
+      "duration_seconds": 8,
+      "generation_duration_seconds": 8,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_HAMMER_COMMAND_START",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-hammer-command-start.jpg",
+          "role": "本镜完整场景/动作起态；铁锤同身份同制服的2038动作起态",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "C_HAMMER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/source.png",
+          "role": "hammer单人身份、面貌、制服",
+          "exists": true
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；铁锤同身份同制服的2038动作起态。第2张为hammer单人身份、面貌、制服。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：沿用现有hammer主图光线与脸部方向，中近景。\n连续动作：铁锤从观察前方到缓慢抬眼，形成坚定的前视。\n镜头：景别/起点 沿用现有hammer主图光线与脸部方向，中近景。 轨迹 轻微靠近，不跨脸、不改变面孔；背景军列虚焦。 速度 非常缓慢的人像微移，始终保留相近脸部景别与五官结构。 终点 视线稳定在画外战场，身份字保持在安全区。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：视线稳定在画外战场，身份字保持在安全区。\n接镜与方向：2038首次明确人物身份；此后两人保持相近脸部景别，以动作与声音区分。\n身份/武器锁定：只用单人原图作为人物身份；禁止三视图、多人面板、口型对白、换脸或把三人定为2035具体下令者。；仅此单一成年人物；脸、发型、肤色、性别、军服、手部与道具不改；不换成纯机器人，不新增可见植入物。嘴部保持自然闭合，无模型内对白或配音口型，角色短句可后期作画外/无线电提案。\n生成声音意图：前沿风声与低调短距通信；旁白约0.4—4.8秒，角色台词约5.5—7.2秒。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：第一张为本镜起态；严格保持其空间轴线和光照，其他图只锁外观。 人物脸、年龄、制服、徽章与装备严格锁定source原图，禁止新义体、植入装置、发光眼或副官；仅原定眼神动作。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S30",
+      "title": "堡垒：守住下一步",
+      "duration_seconds": 8,
+      "generation_duration_seconds": 8,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_BASTION_COMMAND_START",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-bastion-command-start.jpg",
+          "role": "本镜完整场景/动作起态；伊芙琳·卡特同身份同制服的2038动作起态",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "C_BASTION",
+          "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+          "role": "bastion单人身份、面貌、制服",
+          "exists": true
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；伊芙琳·卡特同身份同制服的2038动作起态。第2张为bastion单人身份、面貌、制服。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：沿用bastion现有主图面孔与冷光，中近景。\n连续动作：卡特平静地把视线从近处台面抬向前方。\n镜头：景别/起点 沿用bastion现有主图面孔与冷光，中近景。 轨迹 极轻沿侧面滑动，不越过鼻梁中线。 速度 非常缓慢的人像微移，始终保留相近脸部景别与五官结构。 终点 她保持沉着，画外的下一步仍未揭开。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：她保持沉着，画外的下一步仍未揭开。\n接镜与方向：新地点，用声音与色温区别；不做苏军给盟军下令的声画接法。\n身份/武器锁定：只用单人原图作为人物身份；禁止三视图、多人面板、口型对白、换脸或把三人定为2035具体下令者。；仅此单一成年人物；脸、发型、肤色、性别、军服、手部与道具不改；不换成纯机器人，不新增可见植入物。嘴部保持自然闭合，无模型内对白或配音口型，角色短句可后期作画外/无线电提案。\n生成声音意图：室内设备与远处低风压，旁白前半、台词后半，二者不重叠。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：第一张为本镜起态；严格保持其空间轴线和光照，其他图只锁外观。 人物脸、年龄、制服、徽章与装备严格锁定source原图，禁止新义体、植入装置、发光眼或副官；仅原定眼神动作。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    },
+    {
+      "shot_id": "V2S31",
+      "title": "幽灵：始终有退路",
+      "duration_seconds": 8,
+      "generation_duration_seconds": 8,
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "X_GHOST_COMMAND_START",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-ghost-command-start.jpg",
+          "role": "本镜完整场景/动作起态；神崎凛同身份同制服的2038动作起态",
+          "exists": true,
+          "review_status": "static_visual_review_passed",
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "C_GHOST",
+          "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png",
+          "role": "ghost单人身份、面貌、制服",
+          "exists": true
+        }
+      ],
+      "prompt_zh_draft": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第1张为本镜完整场景/动作起态；神崎凛同身份同制服的2038动作起态。第2张为ghost单人身份、面貌、制服。第一张为唯一主空间，其余仅锁指定主体/物件，不继承背景或文字。\n开场：沿用ghost既有主图面貌与暖边光，中近景。\n连续动作：凛从侧向海面缓缓转眼看向画外战线。\n镜头：景别/起点 沿用ghost既有主图面貌与暖边光，中近景。 轨迹 轻微前移，保留原人物朝向和衣装，不绕到未有参考的后脑植入物。 速度 非常缓慢的人像微移，始终保留相近脸部景别与五官结构。 终点 目光落定后保持约一秒，让人物身份读完。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：目光落定后保持约一秒，让人物身份读完。\n接镜与方向：独立升阳地点，脸部轴线与前镜做视觉呼应，但不建立三人同室或联合作战。\n身份/武器锁定：只用单人原图作为人物身份；禁止三视图、多人面板、口型对白、换脸或把三人定为2035具体下令者。；仅此单一成年人物；脸、发型、肤色、性别、军服、手部与道具不改；不换成纯机器人，不新增可见植入物。嘴部保持自然闭合，无模型内对白或配音口型，角色短句可后期作画外/无线电提案。\n生成声音意图：海风、舰桥低鸣、一次简短确认声；角色台词约2—4.5秒，其余留声场。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。\nv2.2动作与参考约束：第一张为本镜起态；严格保持其空间轴线和光照，其他图只锁外观。 人物脸、年龄、制服、徽章与装备严格锁定source原图，禁止新义体、植入装置、发光眼或副官；仅原定眼神动作。",
+      "ready_for_submission": false,
+      "status": "draft_waiting_images_and_visual_review"
+    }
+  ],
+  "unchanged_shot_ids": [
+    "V2S01",
+    "V2S02",
+    "V2S06",
+    "V2S09",
+    "V2S10",
+    "V2S12",
+    "V2S13",
+    "V2S14",
+    "V2S20",
+    "V2S32"
+  ],
+  "asset_count": 29,
+  "approval": "parent_approved",
+  "generation_order": [
+    "X_ORBIT_FOLDED",
+    "X_DEEPSEA_FLOW",
+    "X_CHIP_INSERT",
+    "X_SOVIET_INVESTIGATOR",
+    "X_EMPIRE_LANDING_TROOPER",
+    "X_ADULT_TEST_SUBJECT",
+    "X_ANONYMOUS_TECHNICIAN",
+    "X_ALLIED_ESCORT_ID",
+    "X_SOVIET_GUNSHIP_ID",
+    "X_AMBUSH_BEFORE_HIT",
+    "X_HAMMER_COMMAND_START",
+    "X_BASTION_COMMAND_START",
+    "X_GHOST_COMMAND_START",
+    "X_ROTOR_IDENTITY",
+    "X_ONI_FOOT_START",
+    "X_SOVIET_GUNSHIP_ID_R2",
+    "X_ROTOR_IDENTITY_R2",
+    "X_COALITION_AXIS",
+    "X_GUN_TURN_START",
+    "X_LANDING_TWO_REEFS",
+    "X_PLATFORM_RETREAT_START",
+    "X_HAND_RELAXED_START",
+    "X_PARADE_AXIS_MASTER",
+    "X_ROTOR_PARADE_START",
+    "X_CROSSFIRE_AXIS",
+    "X_ALLIED_TURN_START",
+    "X_CROSSFIRE_AXIS_R2",
+    "X_ALLIED_TURN_START_R2",
+    "X_ALLIED_TURN_START_R3"
+  ],
+  "scope_counts": {
+    "original_planned_purposes": 24,
+    "repair_versions": 5,
+    "total_image_specs": 29
+  },
+  "repair_version_count": 5
+}

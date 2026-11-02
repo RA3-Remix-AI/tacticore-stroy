@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:44:11.766124+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvusc8q9_dda00c0ef93fd7c2.png",
+      "file_uri": "hogi://image/mvusc8q9_dda00c0ef93fd7c2.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "d23-air-start.png",
+      "size": 2390889,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvusc8q9_dda00c0ef93fd7c2.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

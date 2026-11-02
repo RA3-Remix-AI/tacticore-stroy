@@ -1,0 +1,193 @@
+{
+  "reviewer": "/root/video_qa independent video sampled-frame reviewer",
+  "created_at": "2026-10-30T17:54:10.891379+08:00",
+  "status": "complete_one_failed_first_draft",
+  "scope": [
+    "V2S04",
+    "V2S05",
+    "V2S07",
+    "V2S08",
+    "V2S11",
+    "V2S12",
+    "V2S13",
+    "V2S14",
+    "V2S15",
+    "V2S16",
+    "V2S17"
+  ],
+  "method": "Actually viewed six decoded video frames per available clip; V2S11 additionally 12-frame 2fps sequence. No original videos modified. No listening or full-frame-by-frame approval.",
+  "entries": [
+    {
+      "shot_id": "V2S04",
+      "status": "pass",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S04.mp4",
+      "source_sha256": "ea958648a4306c989b686e1da46c941724e31fe48f3bba4d591385260abab515",
+      "actual_view_completed": true,
+      "frame_sample_count": 6,
+      "sample_times": "duration * [0.03,0.218,0.406,0.594,0.782,0.970]",
+      "evidence": [
+        "格栅外水流从微弱到稳定多束外扩；壳体保持密封，未见壳体破裂或爆炸。",
+        "平稳侧移逐渐露出后排舱体和海床，空间连续；无可读文字、水印。"
+      ],
+      "contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S04.jpg"
+    },
+    {
+      "shot_id": "V2S05",
+      "status": "pass",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S05.mp4",
+      "source_sha256": "d6f62f2ca983a83086d63bba2eeb53617b7449d0476f6223741aa41ee9004d37",
+      "actual_view_completed": true,
+      "frame_sample_count": 6,
+      "sample_times": "duration * [0.03,0.218,0.406,0.594,0.782,0.970]",
+      "evidence": [
+        "夹爪持水平芯片向下落座后张开并抬离，芯片留在水平载座中；没有明显穿透。",
+        "主体动作主导，后排工位稳定；无可读文字、水印。"
+      ],
+      "contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S05.jpg"
+    },
+    {
+      "shot_id": "V2S07",
+      "status": "pass",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S07.mp4",
+      "source_sha256": "206b7ec1b4439da59d169b0ef8cc035626ec40154d700097d7d15038f667edc7",
+      "actual_view_completed": true,
+      "frame_sample_count": 6,
+      "sample_times": "duration * [0.03,0.218,0.406,0.594,0.782,0.970]",
+      "contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S07.jpg",
+      "evidence": [
+        "由近舰船艏与浪线起，镜头上升向前越过前舰边缘后露浮岛、舰艇航道、军阵与空域。",
+        "海形中央塔楼与远空鬼头保持分离，浮岛与海形有稳定水线；近景舰艇有与海浪一致的前进位移。",
+        "机型可见中央旋翼，没有混同为喷气机；抽样未见文字水印。"
+      ]
+    },
+    {
+      "shot_id": "V2S08",
+      "status": "pass",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S08.mp4",
+      "source_sha256": "be7c6eeb95d0e5747fb917d900755037a3c43f6737ef90251c76809fe8d81251",
+      "actual_view_completed": true,
+      "frame_sample_count": 6,
+      "sample_times": "duration * [0.03,0.218,0.406,0.594,0.782,0.970]",
+      "evidence": [
+        "近侧悬空机械足下落、溅水，随后呈双足承重和上半身拳臂；后景可辨履带车辆与独立持刀单位。",
+        "鬼王仍双拳双足，未变持刀浪人，车辆未变腿；抽样中没有明显融合。",
+        "抽样不能确认每一帧支撑足无微滑或所有远景履带运动，需完整播放终审。"
+      ],
+      "contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S08.jpg"
+    },
+    {
+      "shot_id": "V2S11",
+      "status": "fail",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S11.mp4",
+      "source_sha256": "3f22b3189b6f4ad2f4bd682483bdacdc264fbcb322d5a68182d0ed67234f916b",
+      "actual_view_completed": true,
+      "frame_sample_count": 12,
+      "sample_times": "2fps 0-5.5s",
+      "evidence": [
+        "前半旋翼小机经过，但约2.5秒处远层鬼头与新近景鬼头发生可见溶变重影。",
+        "后半鬼头放大到占据画幅主体，违背远层低速、不能拉近的明确约束；不是保持原空间的一镜连续运动。",
+        "12帧2fps加密序列确认问题，建议重做此镜；未修改原视频。"
+      ],
+      "contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S11.jpg",
+      "dense_contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S11-dense.jpg"
+    },
+    {
+      "shot_id": "V2S12",
+      "status": "pass",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S12.mp4",
+      "source_sha256": "6b0d2c3ec45076a9206ddbb158643ef75c59d60530f4586469630682ae695360",
+      "actual_view_completed": true,
+      "frame_sample_count": 6,
+      "sample_times": "duration * [0.03,0.218,0.406,0.594,0.782,0.970]",
+      "contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S12.jpg",
+      "evidence": [
+        "艇首始终朝左并沿左前方向加速离开画面，留连续尾流；水翼持续接水，未飞起或翻转。",
+        "可见鱼雷舱全程保持打开，鱼雷留舱，未发射或关舱；船体主轮廓保持稳定。"
+      ]
+    },
+    {
+      "shot_id": "V2S13",
+      "status": "pass",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S13.mp4",
+      "source_sha256": "ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055",
+      "actual_view_completed": true,
+      "frame_sample_count": 6,
+      "sample_times": "duration * [0.03,0.218,0.406,0.594,0.782,0.970]",
+      "evidence": [
+        "低伏钢铁堡垒沿港口向外移动，码头视差与水线尾流变化可读。",
+        "机腿保持部分浸水，没有站立在海面上；红星涂装和无畏港口环境稳定。"
+      ],
+      "contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S13.jpg"
+    },
+    {
+      "shot_id": "V2S14",
+      "status": "pass",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S14.mp4",
+      "source_sha256": "6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5",
+      "actual_view_completed": true,
+      "frame_sample_count": 6,
+      "sample_times": "duration * [0.03,0.218,0.406,0.594,0.782,0.970]",
+      "contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S14.jpg",
+      "evidence": [
+        "前景护航艇沿码头向外行进，首尾与海水持续接触，尾流增长；舰体保持白蓝外观。",
+        "宙斯持续处于远空，双叉舰首与蓝色核心可辨，缓慢同向移动；未落水，护航艇未飞起。",
+        "背景固定鹰徽和港区设施保持稳定，抽样未见可读文字水印。"
+      ]
+    },
+    {
+      "shot_id": "V2S15",
+      "status": "pass",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S15.mp4",
+      "source_sha256": "1d97cd0b8736960d1333346c7ecc73b587a7ce5cbd590596e1c4c8225209c3dd",
+      "actual_view_completed": true,
+      "frame_sample_count": 6,
+      "sample_times": "duration * [0.03,0.218,0.406,0.594,0.782,0.970]",
+      "evidence": [
+        "近景旋翼编队有真实穿越，机体从左近掠过后离开；后移抬升镜头露出更广浮岛、军阵和航道。",
+        "浮岛保持接水；远鬼头保留空中无躯干形态，未见混同海形。",
+        "旋翼数量按抽样近机可辨中央旋翼；远层小机细节不作逐帧结论。"
+      ],
+      "contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S15.jpg"
+    },
+    {
+      "shot_id": "V2S16",
+      "status": "pass",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S16.mp4",
+      "source_sha256": "2b490a0a6f50f373713c7ce35319714c4fdee980c3bd7a2534b515bdc6c90da5",
+      "actual_view_completed": true,
+      "frame_sample_count": 6,
+      "sample_times": "duration * [0.03,0.218,0.406,0.594,0.782,0.970]",
+      "contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S16.jpg",
+      "evidence": [
+        "冷灰阴天下两支舰列分别在近左/中右朝右航行，海上尾流连续、航道未交换。",
+        "突击驱逐舰保留一门舰首炮与完整桅杆，无开火；无畏舰三枚导弹全留架，无点火或发射。",
+        "宙斯保持远空，钢铁堡垒保持右后低伏水线，未站立或新增防空武器。"
+      ]
+    },
+    {
+      "shot_id": "V2S17",
+      "status": "pass",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S17.mp4",
+      "source_sha256": "2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f",
+      "actual_view_completed": true,
+      "frame_sample_count": 6,
+      "sample_times": "duration * [0.03,0.218,0.406,0.594,0.782,0.970]",
+      "evidence": [
+        "右远鬼头发出一次斜向攻击，命中编队前沿水面后形成单股大水柱，遮住部分后方舰体。",
+        "钢铁堡垒始终低伏水线，未增防空武器；海面没有剖切透明，未见第二次命中。"
+      ],
+      "contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S17.jpg"
+    }
+  ],
+  "limitations": [
+    "仅实际解码时间序列抽帧检查，不能替代全片播放、逐帧运动检查或声音听审。",
+    "pass只代表抽样画面未见阻止分镜素材使用的明显缺陷，并非最终CG终审。"
+  ],
+  "completed_at": "2026-10-30T17:58:09.300843+08:00",
+  "counts": {
+    "pass": 10,
+    "warning": 0,
+    "fail": 1,
+    "pending_download": 0
+  }
+}

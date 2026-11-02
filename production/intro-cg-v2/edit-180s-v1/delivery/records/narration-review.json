@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "reviewer": "/root",
+  "narration_sha256": "03164c6332eecbe20b518b67f69b4a30fce5a14b08953ed61f848e6cf4f4811f",
+  "checks": [
+    "27 original Chinese narrations verbatim",
+    "fixed180s shot windows preserved",
+    "English faithfully conveys original facts with concise cinematic wording",
+    "V25 explosion/death/threefractured/nohive andV28 warprofit concise tofit",
+    "no newcanon or addedradio"
+  ],
+  "limitations": "Actual audio duration and ASR require postgeneration review.",
+  "timing_repair_review": {
+    "status": "pass",
+    "reviewer": "/root",
+    "changed_english_only": [
+      "V2S02",
+      "V2S28"
+    ],
+    "rationale": "Concise faithful English retains2023,reasoningAI reachedthreepowers; armsprofitsdespitenowinners. Exact originalChinese andallshotwindows unchanged."
+  }
+}

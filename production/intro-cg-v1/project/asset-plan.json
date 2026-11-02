@@ -1,0 +1,480 @@
+{
+  "version": "0.1.0",
+  "title": "REMIX-AI｜浮岛之后",
+  "status": "planning_only",
+  "sourceAssets": [
+    {
+      "id": "archive-comp",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "durationSecondsProvided": 226,
+      "reviewStatus": "selected_windows_visually_verified_by_source_agent",
+      "candidateInformationProvided": "0–约51.5秒为阅兵，约53.6秒后为入侵CG/战争后续；此信息只供研究，不直接写入单镜in/out。",
+      "verifiedWindowsSeconds": [
+        [
+          14,
+          22
+        ],
+        [
+          23,
+          29
+        ],
+        [
+          31,
+          44
+        ],
+        [
+          45,
+          49
+        ],
+        [
+          74,
+          84
+        ],
+        [
+          131,
+          138
+        ],
+        [
+          184,
+          198
+        ],
+        [
+          200,
+          207
+        ]
+      ]
+    },
+    {
+      "id": "archive-trailer",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-uprising-official-trailer.mp4",
+      "durationSecondsProvided": 130.9,
+      "reviewStatus": "unreviewed_for_this_script"
+    },
+    {
+      "id": "archive-parade",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-empire-floating-island-parade-720p.mp4",
+      "durationSecondsProvided": 51.65,
+      "reviewStatus": "unreviewed_for_this_script"
+    },
+    {
+      "id": "hammer-motion",
+      "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/motion.mp4",
+      "durationSecondsProvided": 6.583333,
+      "reviewStatus": "existing_catalog_asset",
+      "usage": "完整片段+尾帧保持到7秒，静音画面"
+    },
+    {
+      "id": "bastion-motion",
+      "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/motion.mp4",
+      "durationSecondsProvided": 6.583333,
+      "reviewStatus": "existing_catalog_asset",
+      "usage": "完整片段+尾帧保持到7秒，静音画面"
+    },
+    {
+      "id": "ghost-motion",
+      "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/motion.mp4",
+      "durationSecondsProvided": 6.583333,
+      "reviewStatus": "existing_catalog_asset",
+      "usage": "完整片段+尾帧保持到7秒，静音画面"
+    }
+  ],
+  "missingAssets": [
+    {
+      "id": "R05",
+      "shotIds": [
+        "S05"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "一份标记2023的AI研究档案分为三个阵营持有副本，使用实体档案与扫描线动效。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "不是曳取技术传播；此时不是自主意识AI，不画儿童或人体芯片。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R06",
+      "shotIds": [
+        "S06"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "三种算力路线各以实体档案短切，集群向前线传输的信号受干扰中断，旁置新军备封存档案；不做任意服务器气氛插图。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "算力路线不直接证明单位外形；不把宙斯或超级要塞定成T4；不发明协议机制。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R08",
+      "shotIds": [
+        "S08"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "海图上苏联红线与盟军蓝线短暂并行，驶向升阳琥珀色隐蔽区域。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "不画长期同盟条约；单向苏联不信任，不指定三位主角下达开战命令。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R09",
+      "shotIds": [
+        "S09"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "海图以浮岛为相对原点，仅标注120km距离关系和基地所在海域，伏击圈在舰队到达前出现。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "示意图不提供真实方向、海岸、水深、兵力数量；伏击为争主动权，非已知曳取而夺宝。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R10",
+      "shotIds": [
+        "S10"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "超远威胁由画外来袭线与苏军舰队受击关系表达；不展示未经确认的超级要塞具体形态。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "不发明具体射程、武装或超级要塞等级；不是某段官方战役的真实战果。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R11",
+      "shotIds": [
+        "S11"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "钢铁堡垒只以标注单位的重型舰影／战术符号呈现，海上状态防空扇区缺口与来袭线交会。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "不设计未确认单位全身外观；仅海中模式无防空，不推及全部形态或苏军。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R12",
+      "shotIds": [
+        "S12"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "盟军航迹避开交火区域，匿名电文显出“不能打”；基地标识短暂对观众显示。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "观众可知基地动机，苏军此刻尚未知内幕；无线电文案为剧本化提案，不指认下令者。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R13",
+      "shotIds": [
+        "S13"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "红色苏军航迹的攻击方向由升阳改指盟军，蓝线同时处于两方火力之间。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "不让铁锤扮演这名未定身份的指挥官；不把盟军确有预谋陷害作为事实。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "G14",
+      "shotIds": [
+        "S14"
+      ],
+      "plannedType": "original_cg_needed",
+      "status": "not_created",
+      "visual_assertion": "火箭弹掀开浮礁表层，冷硬钢板在尘雾里显露；这一个细节触发发现。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "必须看得出浮礁到钢板的揭露关系；不做无关海战爆炸替代，不展示穿透全基地。"
+      ],
+      "firstPreviewMethod": "用动态重建：浮礁岩层遮罩被火箭轨迹击开，露出具有高光与接缝的钢板；全屏海雾、冲击和视差构图。它是审阅重建，不冒称新3D实拍CG。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R15",
+      "shotIds": [
+        "S15"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "同一钢壁反光对应两方侦察视角，战术图中未知区域切换为被发现的基地。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "不在此刻显示苏升早已掌握儿童意识或完整曳取技术；只理解避战与隐藏设施有关。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R16",
+      "shotIds": [
+        "S16"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "两方不同颜色攻击线共同指向蓝色盟军区域，绝不合并阵营图标。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "不是正式苏升同盟；不画统一指挥链，局部合作不代表技术共享。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R17",
+      "shotIds": [
+        "S17"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "蓝色舰队航迹退出战区，运离物品用封闭箱与数据载体剪影表达，另一部分档案留在暗处。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "不规定撤离人数、样本年龄或毁灭比例；不说盟军丢失所有技术。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R18",
+      "shotIds": [
+        "S18"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "苏联东区登陆路线与发现的封闭样本／数据箱、被控制的科研人员档案合成取证画面。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "不指认铁锤带队；不指定俘虏有罪程度，不画互联隧道、水深或实验对象细节。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R19",
+      "shotIds": [
+        "S19"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "升阳西区资料转移与盟军残缺留存并列，三方各持不同缺页档案。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "不增加升阳实物样本；三方均残缺，不是共享一套完整副本。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R20",
+      "shotIds": [
+        "S20"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "匿名科学家档案转为已死亡状态，缺页的技术计划在爆炸余波声中熄暗。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "不展示凶手或暗杀，不连接到某次已指定攻击；“无法”限当时方案与残缺资料。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R21",
+      "shotIds": [
+        "S21"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "三阵营宣传画面都显示“没有输”，前景财政拨款／军工订单继续堆叠。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "不改成三方决定性大胜；不画公众已经知晓技术或三方联合研发。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R22",
+      "shotIds": [
+        "S22"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "保密原方案用一个未完成中枢向子端派令的暗色工程草图，随即切断；三份残缺研究分离。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "原目标不是现役能力，蜂巢是类比不正式项目名；不将三主角画成多人格。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R23",
+      "shotIds": [
+        "S23"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "封存的儿童训练档案淡出，机器行军航迹退出，随后切到无身份士兵试验床与失败记录。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "不展示虐待伤害细节；不把儿童→三主角相连，不说AI避战源于儿童记忆，三段时间只作既定演进非精确串行年份。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    },
+    {
+      "id": "R24",
+      "shotIds": [
+        "S24"
+      ],
+      "plannedType": "tactical_reconstruction",
+      "status": "not_created",
+      "visual_assertion": "局部战区的有限信号消退，芯片封装与人类指挥官身份档案结合，年份切为2038。",
+      "referenceSources": [
+        "docs/story-bible.md v0.9"
+      ],
+      "forbidden_misreadings": [
+        "不把2038当全部试验起点；不是纯AI、不是全知控制；不新增三人家世或确认全人格复制。"
+      ],
+      "firstPreviewMethod": "确定性绘制的战术航迹、档案取证与实体关系重建；添加景深、视差、海雾与节奏化剪辑，避免静态说明卡堆叠。",
+      "finalUpgrade": "经叙事与造型审阅后，再考虑原创场景plate或完整3D/视频生成镜头；本次无成品。",
+      "outputPath": null
+    }
+  ],
+  "missingCount": 19,
+  "priorities": [
+    {
+      "priority": 1,
+      "ids": [
+        "R09",
+        "R11",
+        "R12",
+        "G14",
+        "R18",
+        "R19"
+      ],
+      "reason": "保证120km伏击、海上防空缺陷、避战动机、暴露触发及资料分区一眼可懂。"
+    },
+    {
+      "priority": 2,
+      "ids": [
+        "R20",
+        "R22",
+        "R23",
+        "R24"
+      ],
+      "reason": "保证数据残缺→原目标失败→试验演化→人类融合体的因果。"
+    },
+    {
+      "priority": 3,
+      "ids": [
+        "R05",
+        "R06",
+        "R08",
+        "R10",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R21"
+      ],
+      "reason": "衔接与战斗节奏。"
+    }
+  ],
+  "reviewOrder": [
+    "素材研究逐镜看片并填写archive源时间",
+    "制作优先级1的战术关系代表帧与击礁重建",
+    "按逐镜VO生成临时旁白，检查实际占时",
+    "完整180秒animatic，标清档案引用与战术重建",
+    "独立叙事核对＋视听节奏审阅后迭代"
+  ],
+  "audioPlan": {
+    "music": "原创或许可明确的低频工业军乐，战役段留海浪炮击与电台空隙。",
+    "sfx": "需补海浪、舰体、远炮、火箭、碎石与金属、电台噪声、档案机械声。",
+    "archiveAudio": "默认移除原对白/原音乐，按最终素材情况决定必要环境声；不靠原台词承载新剧情。",
+    "radioProposal": "S12可选匿名无线电“保护设施，禁止交火”；尚未录制，不能归到任何三位主角或具名将领。"
+  },
+  "deliveryTruth": "这些是制作需求，不表示新plate、3D单位、CG或重建视频已生成；outputPath未有文件时保持null。",
+  "sourceReviewUpdate": "2026-10-29：研究代理确认compilation局部窗，S01/S02/S03/S07已填；S04待盟军纯CG补片，起义预告游戏画面不能冒充CG。"
+}

@@ -1,0 +1,44 @@
+{
+  "status": "approved_for_first_edit",
+  "reviewer": "/root",
+  "policy": "Retain selected nonverbal native action effects at restrained gain. Speech-bearing commander clips29–31 muted, archive mixes muted. Automated medium speech scan only; no claim of listening review. Canned Thanks-for-watching outputs with no_speech_prob>.75 treated as ASR noise hallucination, not confirmed dialogue.",
+  "source_scan": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/sound/native-speech-scan.json",
+  "cues": [
+    {
+      "shot_id": "V2S08",
+      "gain_db": -14
+    },
+    {
+      "shot_id": "V2S09",
+      "gain_db": -14
+    },
+    {
+      "shot_id": "V2S17",
+      "gain_db": -16
+    },
+    {
+      "shot_id": "V2S19",
+      "gain_db": -15
+    },
+    {
+      "shot_id": "V2S20",
+      "gain_db": -14
+    },
+    {
+      "shot_id": "V2S21",
+      "gain_db": -16
+    },
+    {
+      "shot_id": "V2S22",
+      "gain_db": -18
+    },
+    {
+      "shot_id": "V2S27",
+      "gain_db": -20
+    },
+    {
+      "shot_id": "V2S28",
+      "gain_db": -17
+    }
+  ]
+}

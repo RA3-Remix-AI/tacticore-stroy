@@ -1,0 +1,24 @@
+{
+  "prompt": "[serious] The wars of the old world never ended. In twenty twenty-three, intelligence entered the arms race.",
+  "args": [
+    "/Users/kelovp/.local/bin/oiioii",
+    "--workspace",
+    "1208b938-26a8-4843-8e39-3f06e320f034",
+    "--json",
+    "audio",
+    "elevenlabs",
+    "--model-id",
+    "68",
+    "--speaker-id",
+    "IRHApOXLvnW57QJPQH2P",
+    "--speaker-language",
+    "en",
+    "--speaker-accent",
+    "American",
+    "--stability",
+    "0.65",
+    "--prompt",
+    "[serious] The wars of the old world never ended. In twenty twenty-three, intelligence entered the arms race."
+  ],
+  "user_authorized": "English cinematic narration in 300s edit"
+}

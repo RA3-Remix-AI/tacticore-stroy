@@ -1,0 +1,264 @@
+{
+  "text": " Jamming drove the search for autonomy. Autonomous machines began to avoid battle. Ordinary soldiers paid for failed human trials. Human will became the restraint on AI.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.54,
+      "text": " Jamming drove the search for autonomy.",
+      "tokens": [
+        50364,
+        10372,
+        2810,
+        13226,
+        264,
+        3164,
+        337,
+        27278,
+        13,
+        50514
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1660790332528048,
+      "compression_ratio": 1.302325581395349,
+      "no_speech_prob": 0.008160652592778206,
+      "words": [
+        {
+          "word": " Jamming",
+          "start": 0.0,
+          "end": 0.74,
+          "probability": 0.9746242463588715
+        },
+        {
+          "word": " drove",
+          "start": 0.74,
+          "end": 1.22,
+          "probability": 0.9955421090126038
+        },
+        {
+          "word": " the",
+          "start": 1.22,
+          "end": 1.48,
+          "probability": 0.994743824005127
+        },
+        {
+          "word": " search",
+          "start": 1.48,
+          "end": 1.66,
+          "probability": 0.9982550740242004
+        },
+        {
+          "word": " for",
+          "start": 1.66,
+          "end": 2.02,
+          "probability": 0.9986816048622131
+        },
+        {
+          "word": " autonomy.",
+          "start": 2.02,
+          "end": 2.54,
+          "probability": 0.9630494713783264
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.34,
+      "end": 5.88,
+      "text": " Autonomous machines began to avoid battle.",
+      "tokens": [
+        50514,
+        6049,
+        12481,
+        563,
+        8379,
+        4283,
+        281,
+        5042,
+        4635,
+        13,
+        50664
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1660790332528048,
+      "compression_ratio": 1.302325581395349,
+      "no_speech_prob": 0.008160652592778206,
+      "words": [
+        {
+          "word": " Autonomous",
+          "start": 3.34,
+          "end": 3.84,
+          "probability": 0.9954518874486288
+        },
+        {
+          "word": " machines",
+          "start": 3.84,
+          "end": 4.36,
+          "probability": 0.9877760410308838
+        },
+        {
+          "word": " began",
+          "start": 4.36,
+          "end": 4.7,
+          "probability": 0.9901083707809448
+        },
+        {
+          "word": " to",
+          "start": 4.7,
+          "end": 5.0,
+          "probability": 0.9995074272155762
+        },
+        {
+          "word": " avoid",
+          "start": 5.0,
+          "end": 5.36,
+          "probability": 0.9986791014671326
+        },
+        {
+          "word": " battle.",
+          "start": 5.36,
+          "end": 5.88,
+          "probability": 0.9956010580062866
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 6.58,
+      "end": 9.7,
+      "text": " Ordinary soldiers paid for failed human trials.",
+      "tokens": [
+        50664,
+        29388,
+        4066,
+        8892,
+        4835,
+        337,
+        7612,
+        1952,
+        12450,
+        13,
+        50864
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1660790332528048,
+      "compression_ratio": 1.302325581395349,
+      "no_speech_prob": 0.008160652592778206,
+      "words": [
+        {
+          "word": " Ordinary",
+          "start": 6.58,
+          "end": 7.06,
+          "probability": 0.9966225624084473
+        },
+        {
+          "word": " soldiers",
+          "start": 7.06,
+          "end": 7.58,
+          "probability": 0.9822268486022949
+        },
+        {
+          "word": " paid",
+          "start": 7.58,
+          "end": 8.04,
+          "probability": 0.9946609139442444
+        },
+        {
+          "word": " for",
+          "start": 8.04,
+          "end": 8.44,
+          "probability": 0.999202311038971
+        },
+        {
+          "word": " failed",
+          "start": 8.44,
+          "end": 8.8,
+          "probability": 0.9972559809684753
+        },
+        {
+          "word": " human",
+          "start": 8.8,
+          "end": 9.18,
+          "probability": 0.9981301426887512
+        },
+        {
+          "word": " trials.",
+          "start": 9.18,
+          "end": 9.7,
+          "probability": 0.9978819489479065
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 10.64,
+      "end": 13.14,
+      "text": " Human will became the restraint on AI.",
+      "tokens": [
+        50864,
+        10294,
+        486,
+        3062,
+        264,
+        49281,
+        322,
+        7318,
+        13,
+        51014
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1660790332528048,
+      "compression_ratio": 1.302325581395349,
+      "no_speech_prob": 0.008160652592778206,
+      "words": [
+        {
+          "word": " Human",
+          "start": 10.64,
+          "end": 10.9,
+          "probability": 0.9776545166969299
+        },
+        {
+          "word": " will",
+          "start": 10.9,
+          "end": 11.3,
+          "probability": 0.9407609105110168
+        },
+        {
+          "word": " became",
+          "start": 11.3,
+          "end": 11.74,
+          "probability": 0.991071879863739
+        },
+        {
+          "word": " the",
+          "start": 11.74,
+          "end": 12.0,
+          "probability": 0.9974199533462524
+        },
+        {
+          "word": " restraint",
+          "start": 12.0,
+          "end": 12.46,
+          "probability": 0.9916676878929138
+        },
+        {
+          "word": " on",
+          "start": 12.46,
+          "end": 12.8,
+          "probability": 0.9945758581161499
+        },
+        {
+          "word": " AI.",
+          "start": 12.8,
+          "end": 13.14,
+          "probability": 0.7246227860450745
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

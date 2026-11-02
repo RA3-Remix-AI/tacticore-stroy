@@ -1,0 +1,15 @@
+{
+  "at": "2026-10-30T09:56:56.244363+00:00",
+  "selected_shots": [
+    "V2S14"
+  ],
+  "runtime_shots": 28,
+  "statuses": {
+    "succeeded": 28
+  },
+  "errors": [],
+  "generation_count_planned": 28,
+  "generation_seconds_planned": 165,
+  "estimated_points_historical": 3630,
+  "automatic_paid_retries": false
+}

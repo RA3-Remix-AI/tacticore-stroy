@@ -1,0 +1,256 @@
+{
+  "id": "N12",
+  "input_fingerprint": "1c04570617e2517d331a7210fed3e9159ab3ebcb57b9f7527407abf3de6a4680",
+  "status": "succeeded",
+  "created_at": "2026-10-30T10:42:08.202867+00:00",
+  "target_start": 169.3,
+  "target_end": 180.1,
+  "speaker_id": "IRHApOXLvnW57QJPQH2P",
+  "automatic_paid_retries": false,
+  "generation_args": [
+    "audio",
+    "elevenlabs",
+    "--model-id",
+    "68",
+    "--speaker-id",
+    "IRHApOXLvnW57QJPQH2P",
+    "--speaker-language",
+    "en",
+    "--speaker-accent",
+    "american",
+    "--stability",
+    "0.65",
+    "--prompt",
+    "[serious] The Empire struck from long range. In its sea configuration, Iron Fortress had no air defense. Soviet losses mounted."
+  ],
+  "dry_run": {
+    "at": "2026-10-30T10:42:08.989974+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "[serious] The Empire struck from long range. In its sea configuration, Iron Fortress had no air defense. Soviet losses mounted.",
+            "version": "v4",
+            "speaker": {
+              "id": "IRHApOXLvnW57QJPQH2P",
+              "languages": [
+                "en"
+              ],
+              "accent": "american"
+            },
+            "stability": 0.65
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": false,
+                "video": false,
+                "audio": false,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [],
+              "durations": [],
+              "sizes": []
+            }
+          },
+          "media_type": "audio",
+          "mcp_method_name": "generate_music_elevenlabs",
+          "model_id": 68,
+          "variant": "elevenlabs-tts-v4",
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 0.2
+        },
+        "warnings": []
+      }
+    }
+  },
+  "submission_started_at": "2026-10-30T10:43:50.214402+00:00",
+  "script_review_sha256": "1460ba3636ecfab84f193355a7e97da4bb7db005c30c88bb71e0c2277d24ebb2",
+  "submission": {
+    "at": "2026-10-30T10:43:51.962295+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_audio_f1ad7103dc1e31ee5eb0fc8987290e54",
+        "local_task_id": "task_170a25f94c1e5c6f",
+        "tool": "generate_music_elevenlabs",
+        "model": {
+          "key": "elevenlabs",
+          "model_id": 68,
+          "name": "ElevenLabs V4",
+          "variant": "elevenlabs-tts-v4"
+        },
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "artifacts": []
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_audio_f1ad7103dc1e31ee5eb0fc8987290e54 --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_audio_f1ad7103dc1e31ee5eb0fc8987290e54",
+  "local_task_id": "task_170a25f94c1e5c6f",
+  "latest_poll": {
+    "at": "2026-10-30T10:45:12.508943+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_170a25f94c1e5c6f",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii audio elevenlabs --prompt \"[serious] The Empire struck from long range. In its sea configuration, Iron Fortress had no air defense. Soviet losses mounted.\" --model-id 68",
+          "toolName": "generate_music_elevenlabs",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "[serious] The Empire struck from long range. In its sea configuration, Iron Fortress had no air defense. Soviet losses mounted.",
+            "model": "elevenlabs",
+            "modelId": 68,
+            "variant": "elevenlabs-tts-v4",
+            "mcpMethodName": "generate_music_elevenlabs",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "mode": "text",
+            "referenceAudioCount": 0,
+            "referenceImageCount": 0,
+            "toolArgs": {
+              "custom": false,
+              "instrumental": false
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "audio",
+            "prompt": "[serious] The Empire struck from long range. In its sea configuration, Iron Fortress had no air defense. Soviet losses mounted.",
+            "model": "elevenlabs-tts-v4",
+            "input": {
+              "prompt": "[serious] The Empire struck from long range. In its sea configuration, Iron Fortress had no air defense. Soviet losses mounted.",
+              "version": "v4",
+              "speaker": {
+                "id": "IRHApOXLvnW57QJPQH2P",
+                "languages": [
+                  "en"
+                ],
+                "accent": "american"
+              },
+              "stability": 0.65
+            },
+            "references": []
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "audio",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://audio/e4163da292f5c6d68f0b2fbad3fbc76bfc57dfc5443de95654958325260c5c08.mp3"
+          ],
+          "createdAt": "2026-10-30T10:43:51.297Z",
+          "updatedAt": "2026-10-30T10:45:12.334Z",
+          "backendTaskId": "async_audio_f1ad7103dc1e31ee5eb0fc8987290e54",
+          "backendAssetId": "c39355a5-bfbd-4f01-860f-0699dd912ab3",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T10:45:12.331Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://audio/e4163da292f5c6d68f0b2fbad3fbc76bfc57dfc5443de95654958325260c5c08.mp3"
+  ],
+  "download": {
+    "response": {
+      "at": "2026-10-30T10:45:13.792219+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "record_open",
+        "data": {
+          "uri": "hogi://audio/e4163da292f5c6d68f0b2fbad3fbc76bfc57dfc5443de95654958325260c5c08.mp3",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/voice/blocks/N12/raw.mp3",
+          "bytes": 149099,
+          "mime_type": "audio/mpeg",
+          "opened": false
+        }
+      }
+    },
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/voice/blocks/N12/raw.mp3",
+    "sha256": "e4163da292f5c6d68f0b2fbad3fbc76bfc57dfc5443de95654958325260c5c08",
+    "uri": "hogi://audio/e4163da292f5c6d68f0b2fbad3fbc76bfc57dfc5443de95654958325260c5c08.mp3"
+  },
+  "normalized": {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/voice/blocks/N12/normalized.wav",
+    "sha256": "0e674a6af90016a928a4ede88edd9869401cb88d9df5c52f14a52d33a3cea5cd",
+    "duration": 9.235354,
+    "minimum_required_speed": 1,
+    "fits_window_within_1_08": true,
+    "audio_processing": "48k stereo24bit PCM,highpass65Hz,loudnorm-18LUFS; no time stretch"
+  },
+  "cost": {
+    "at": "2026-10-30T10:45:15.267529+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "points_cost",
+      "data": {
+        "entries": [
+          {
+            "uri": "hogi://audio/e4163da292f5c6d68f0b2fbad3fbc76bfc57dfc5443de95654958325260c5c08.mp3",
+            "status": "charged",
+            "chargedAmount": -1,
+            "chargedAt": "2026-10-30T10:44:11.008384+00:00",
+            "generation": {
+              "mcpMethodName": "generate_music_elevenlabs",
+              "model": "v4",
+              "type": "3",
+              "success": true,
+              "createdAt": "2026-10-30T10:44:10.515048+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 1,
+              "pricingId": 68,
+              "pricingName": "ElevenLabs V4",
+              "pricingNameAliases": [],
+              "reason": "AI生音乐服务",
+              "tier": "member",
+              "unitPrice": 0.2,
+              "isVideoGeneration": false,
+              "audioPricingMode": "per_second",
+              "usesAudioDurationPricing": true,
+              "billedDuration": 9.247,
+              "duration": 9.247,
+              "referenceVideoDuration": 0,
+              "model": "v4",
+              "mcpMethodName": "generate_music_elevenlabs"
+            },
+            "pricingExplanation": "ElevenLabs V4：会员单价 0.2 盒饭/秒 × 实际音频时长 9.247s = 1 盒饭",
+            "consumed_points": 1
+          }
+        ],
+        "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+      }
+    }
+  }
+}

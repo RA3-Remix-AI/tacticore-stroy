@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "type": "record_open",
+  "data": {
+    "uri": "hogi://audio/9f1b7e58da1806a438edc91ba291b933b24a3035b7ddbc106ecbbb40409bed8d.mp3",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/voice/voice-sample.mp3",
+    "bytes": 113155,
+    "mime_type": "audio/mpeg",
+    "opened": false
+  }
+}

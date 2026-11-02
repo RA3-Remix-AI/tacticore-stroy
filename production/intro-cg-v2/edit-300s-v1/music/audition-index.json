@@ -1,0 +1,56 @@
+[
+  {
+    "cue": "M01",
+    "title": "The Calm Before...",
+    "source_in": 3,
+    "source_out": 15,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/auditions/M01-source-window-12s.mp3",
+    "sha256": "31e7d2c1d891f552dd860a28cebe4a73942360e9196135d852f7582a3ddf20fa",
+    "purpose": "Quick source-window audition without final cue gain/VO duck; not approval."
+  },
+  {
+    "cue": "M02",
+    "title": "The Download",
+    "source_in": 7,
+    "source_out": 19,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/auditions/M02-source-window-12s.mp3",
+    "sha256": "24794dabae461e3965cdf6a31d6a5f5a3f6c11fa6a43c5176ecf215a953d9115",
+    "purpose": "Quick source-window audition without final cue gain/VO duck; not approval."
+  },
+  {
+    "cue": "M03",
+    "title": "Hell March 3",
+    "source_in": 25,
+    "source_out": 37,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/auditions/M03-source-window-12s.mp3",
+    "sha256": "dd4d6b80cfe9b509ab932b373520c08a4aa65471b794dd4eced3604e23353f5f",
+    "purpose": "Quick source-window audition without final cue gain/VO duck; not approval."
+  },
+  {
+    "cue": "M04",
+    "title": "Abolishment",
+    "source_in": 8,
+    "source_out": 20,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/auditions/M04-source-window-12s.mp3",
+    "sha256": "8e57eb80f03255368bf98e3c0822f455b4ab11cd51c4829262f9ae26544caf37",
+    "purpose": "Quick source-window audition without final cue gain/VO duck; not approval."
+  },
+  {
+    "cue": "M05",
+    "title": "Lying in Wait",
+    "source_in": 8,
+    "source_out": 20,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/auditions/M05-source-window-12s.mp3",
+    "sha256": "33b88a71054f12bbae52d7e326f0821a59f3dc276483719f7a111c6fc7b972af",
+    "purpose": "Quick source-window audition without final cue gain/VO duck; not approval."
+  },
+  {
+    "cue": "M06",
+    "title": "The Calm Before...",
+    "source_in": 32,
+    "source_out": 44,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/auditions/M06-source-window-12s.mp3",
+    "sha256": "31c555c73f81c299178892d0d29f04285317e6382cb398167d790244f76aa950",
+    "purpose": "Quick source-window audition without final cue gain/VO duck; not approval."
+  }
+]

@@ -1,0 +1,240 @@
+{
+  "tasks": [
+    {
+      "id": "V2S09",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S09/state.json",
+      "task_id": "async_audio_62d26d9d4a4cfb8e86ddf9036da76ade",
+      "charged_points": 1,
+      "raw_sha256": "af4067f698497d4f8728fa0e13db44ce126ed9940034e5925d2a621bf22e9b89"
+    },
+    {
+      "id": "V2S07",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S07/state.json",
+      "task_id": "async_audio_050748105cdb25e8d92d4a78972b5a2c",
+      "charged_points": 1,
+      "raw_sha256": "9e146fe8732c3d008d42fa4305d9376759f6bbdc18e7b40641e41e480248d9ac"
+    },
+    {
+      "id": "V2S01",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S01/state.json",
+      "task_id": "async_audio_8f85552bbed7a796bc47af9c62101dcc",
+      "charged_points": 1,
+      "raw_sha256": "ff535792869267a4fd738ac0a695364a8137f502a7ad90d0cb55e49165eb1995"
+    },
+    {
+      "id": "V2S06",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S06/state.json",
+      "task_id": "async_audio_0a87cffebd145a496c96c2333c636ae5",
+      "charged_points": 1,
+      "raw_sha256": "300952c7b25b68c6a072f240b0049e984f67c16a658f076e3c8d2e440a7eb7d1"
+    },
+    {
+      "id": "V2S30",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S30/state.json",
+      "task_id": "async_audio_5f7d2f5e70384e76294e7cd60fbdc4d9",
+      "charged_points": 1,
+      "raw_sha256": "cb7a8f23f966dbb980fe77a36d94ff5357c833d501e941fd66377ec8fb1f0e07"
+    },
+    {
+      "id": "V2S15",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S15/state.json",
+      "task_id": "async_audio_15b2c23d866e1d4fa9438d58aa0e8694",
+      "charged_points": 1,
+      "raw_sha256": "747f7f6ce22c779af99d00527ec7a0280a86b743376390f2df62d4d521098386"
+    },
+    {
+      "id": "V2S12",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S12/state.json",
+      "task_id": "async_audio_6ccc95028cf9da973363c8944db5a821",
+      "charged_points": 1,
+      "raw_sha256": "a9624ea9d27293b931324716486c1c8a3fbc6aa8a4729abe14196afb33c6976c"
+    },
+    {
+      "id": "V2S24",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S24/state.json",
+      "task_id": "async_audio_d7d09fadf899f31c6b5d2a69832fc46b",
+      "charged_points": 1,
+      "raw_sha256": "cc87bc93c5ce441715ae1772544a1169997058c39bf8a7f08bf8ddc8c3173da2"
+    },
+    {
+      "id": "V2S23",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S23/state.json",
+      "task_id": "async_audio_a0e9877ad13ce03a02246dcbd2006ef0",
+      "charged_points": 1,
+      "raw_sha256": "cb0e7991c1e3f35cc7c65ff9530ad42b41371bbe1a5dc6e70772937b27555419"
+    },
+    {
+      "id": "V2S22",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S22/state.json",
+      "task_id": "async_audio_4223a191924af3bd6065130ea05357df",
+      "charged_points": 1,
+      "raw_sha256": "cc6b127215812d30029d900592c9ee3bf44db1bcaaafdc311209b205e382774b"
+    },
+    {
+      "id": "V2S25",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S25/state.json",
+      "task_id": "async_audio_4ff86427789cf3f3f90273a8dccdfd3b",
+      "charged_points": 1,
+      "raw_sha256": "1631a0cfed5454fd605331a967a573cfcf720115c217d6eb9641128a78d13811"
+    },
+    {
+      "id": "V2S13",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S13/state.json",
+      "task_id": "async_audio_9bf98d22abc9f17d64a0010fe21efaa8",
+      "charged_points": 1,
+      "raw_sha256": "781f7fbe36c3af4dd0623aa0299bdae2c6c0d9ad58492d41db828a6b23e1bb7d"
+    },
+    {
+      "id": "V2S14",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S14/state.json",
+      "task_id": "async_audio_c6f7d1225fe4e5392986214c2845b1cb",
+      "charged_points": 1,
+      "raw_sha256": "aafbdbd01dc2b0b9e875af900634efccaa0778a223b60d961b8dce5b32630083"
+    },
+    {
+      "id": "V2S03",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S03/state.json",
+      "task_id": "async_audio_205be4bd11baf0fffc4e3fdabdec4ce7",
+      "charged_points": 1,
+      "raw_sha256": "c7dad08a0f33c0bc59ea0e68db4142cbc3ca735f3dee58febdd0cacb04538af9"
+    },
+    {
+      "id": "V2S04",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S04/state.json",
+      "task_id": "async_audio_4755bde590f68e5951ff22b12d2455e5",
+      "charged_points": 1,
+      "raw_sha256": "dac74bf3e77d80579210388467805101c7a4314b721461f0ebcac93e4d67f57e"
+    },
+    {
+      "id": "V2S05",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S05/state.json",
+      "task_id": "async_audio_00d15a640fe6e1d8c2aea250b5b80968",
+      "charged_points": 1,
+      "raw_sha256": "71ee7dee82f465e181fa4f52dbd85bb6f4c420dfaedd2af1e8bfaef49c676383"
+    },
+    {
+      "id": "V2S02",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S02/state.json",
+      "task_id": "async_audio_a2379bd94b82a8c2cd42f06453d4da73",
+      "charged_points": 1,
+      "raw_sha256": "0e1c5bb6c8d071e25cf15e4a5ee564f9a698e1fbeb864bba6560bfe890f44763"
+    },
+    {
+      "id": "V2S16",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S16/state.json",
+      "task_id": "async_audio_09d3ab620388273f364b29ce95f1967a",
+      "charged_points": 1,
+      "raw_sha256": "ebbf22b6cd2dac959e73c526422e793a9be332eeb6bdad325ddfe0d8e750cfbc"
+    },
+    {
+      "id": "V2S29",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S29/state.json",
+      "task_id": "async_audio_9628301c8a08243a0bdb78b81eea9086",
+      "charged_points": 1,
+      "raw_sha256": "bb85f3f01e657ae2243ab3db0f120413b152689971129ddd864ad73e88056255"
+    },
+    {
+      "id": "V2S20",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S20/state.json",
+      "task_id": "async_audio_cfc60a0e07c7c6677e437bf2c4fe5677",
+      "charged_points": 1,
+      "raw_sha256": "eda6a9dd0a46ee1b01e5672f9ef9c497130b9b99aaaa54fdbd2a89ecf9bc1b98"
+    },
+    {
+      "id": "V2S27",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S27/state.json",
+      "task_id": "async_audio_d52b5facc217d3886ae889af9f9abc18",
+      "charged_points": 1,
+      "raw_sha256": "1566fda22bada4f840899ce0d196647fb251d86015b832cbc3de9a8da3a3f622"
+    },
+    {
+      "id": "V2S18",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S18/state.json",
+      "task_id": "async_audio_d6b5f8ab3ffa7bba124ebe5134bc9e08",
+      "charged_points": 1,
+      "raw_sha256": "0c60f9045e96ee5c34a478e5a7d5d64c342b69e0222c094b5c7d2760a4169809"
+    },
+    {
+      "id": "V2S26",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S26/state.json",
+      "task_id": "async_audio_2c2dd3c9de591934851d0bb90fed29db",
+      "charged_points": 1,
+      "raw_sha256": "2b7781c277a05d01a67758058b656bfa75966c659431735eea3edd170c2e73f5"
+    },
+    {
+      "id": "V2S19",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S19/state.json",
+      "task_id": "async_audio_961523b68f9805f54ba59cd80850e25d",
+      "charged_points": 1,
+      "raw_sha256": "5a8d0d19c1555517811e5c6825b43f313d926c731cd4347005322352fedd1cde"
+    },
+    {
+      "id": "V2S21",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S21/state.json",
+      "task_id": "async_audio_ed7138926ccff81615788e03cf7fa125",
+      "charged_points": 1,
+      "raw_sha256": "81a153aff0f6bdc84088b46244f464a6c5a0ac0c785e90e0f995292e36150e09"
+    },
+    {
+      "id": "V2S17",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S17/state.json",
+      "task_id": "async_audio_b934dd066a6f79f13c90c8aa7df324a4",
+      "charged_points": 1,
+      "raw_sha256": "7b110f7f353ae1583ccd178e5c09b7dd0cfa3c4cc2ba4d58eccd8326d6e1da24"
+    },
+    {
+      "id": "V2S28",
+      "current": true,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S28/state.json",
+      "task_id": "async_audio_e216d5c57244f5f725343a5f207dee2e",
+      "charged_points": 1,
+      "raw_sha256": "8cee69d21ace379e5f96e44718e7fbe8747774fe59d12974265151a569c6aced"
+    },
+    {
+      "id": "V2S02",
+      "current": false,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/paid-originals/V2S02/state.json",
+      "task_id": "async_audio_8f5b46199b178ea9761367c1edfd7903",
+      "charged_points": 1,
+      "raw_sha256": "3aa7fc0e15e9682bbc60691f0ff333f1a0fda4cc8d6868acd62a35b92751ab50"
+    },
+    {
+      "id": "V2S28",
+      "current": false,
+      "state_path": "production/intro-cg-v2/edit-180s-v1/voice/paid-originals/V2S28/state.json",
+      "task_id": "async_audio_94794056ec0bb539a935e0859a6cc358",
+      "charged_points": 1,
+      "raw_sha256": "340302b67a631ae468c71ff01be26eee03696a969b3c956104b61d4e185c4c1f"
+    }
+  ],
+  "total_actual_points": 29,
+  "paid_tasks": 29,
+  "originals_preserved": true,
+  "automatic_paid_retries": false
+}

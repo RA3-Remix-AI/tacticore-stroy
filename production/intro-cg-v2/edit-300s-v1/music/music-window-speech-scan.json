@@ -1,0 +1,403 @@
+{
+  "method": "Whisper medium autodetect language, skip high-no-speech/low-confidence segments",
+  "entries": [
+    {
+      "id": "M01",
+      "title": "The Calm Before...",
+      "language": "en",
+      "text": " The End",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 2.0,
+          "text": " The End",
+          "tokens": [
+            50364,
+            440,
+            6967,
+            50464
+          ],
+          "temperature": 0,
+          "avg_logprob": -1.877265167236328,
+          "compression_ratio": 0.4666666666666667,
+          "no_speech_prob": 0.47827020287513733
+        }
+      ],
+      "scope": "Automated music-window speech scan; not subjective listening approval"
+    },
+    {
+      "id": "M02",
+      "title": "The Download",
+      "language": "en",
+      "text": "",
+      "segments": [],
+      "scope": "Automated music-window speech scan; not subjective listening approval"
+    },
+    {
+      "id": "M03",
+      "title": "Hell March 3",
+      "language": "en",
+      "text": " I'm gonna be a hero I'm gonna be a hero I'm gonna be a hero I'm gonna be a hero I'm gonna be a hero I'm gonna be a hero I'm gonna be a hero I'm gonna be a hero I'm gonna be a hero I'm gonna be a hero I'm gonna be a hero I'm gonna be a hero I'm gonna be a hero I'm gonna be a hero",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 3000,
+          "start": 30.0,
+          "end": 32.0,
+          "text": " I'm gonna be a hero",
+          "tokens": [
+            50364,
+            286,
+            478,
+            799,
+            312,
+            257,
+            5316,
+            50464
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.2147475794741982,
+          "compression_ratio": 9.0,
+          "no_speech_prob": 0.9212095737457275
+        },
+        {
+          "id": 1,
+          "seek": 3000,
+          "start": 32.0,
+          "end": 34.0,
+          "text": " I'm gonna be a hero",
+          "tokens": [
+            50464,
+            286,
+            478,
+            799,
+            312,
+            257,
+            5316,
+            50564
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.2147475794741982,
+          "compression_ratio": 9.0,
+          "no_speech_prob": 0.9212095737457275
+        },
+        {
+          "id": 2,
+          "seek": 3000,
+          "start": 34.0,
+          "end": 36.0,
+          "text": " I'm gonna be a hero",
+          "tokens": [
+            50564,
+            286,
+            478,
+            799,
+            312,
+            257,
+            5316,
+            50664
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.2147475794741982,
+          "compression_ratio": 9.0,
+          "no_speech_prob": 0.9212095737457275
+        },
+        {
+          "id": 3,
+          "seek": 3000,
+          "start": 36.0,
+          "end": 38.0,
+          "text": " I'm gonna be a hero",
+          "tokens": [
+            50664,
+            286,
+            478,
+            799,
+            312,
+            257,
+            5316,
+            50764
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.2147475794741982,
+          "compression_ratio": 9.0,
+          "no_speech_prob": 0.9212095737457275
+        },
+        {
+          "id": 4,
+          "seek": 3000,
+          "start": 38.0,
+          "end": 40.0,
+          "text": " I'm gonna be a hero",
+          "tokens": [
+            50764,
+            286,
+            478,
+            799,
+            312,
+            257,
+            5316,
+            50864
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.2147475794741982,
+          "compression_ratio": 9.0,
+          "no_speech_prob": 0.9212095737457275
+        },
+        {
+          "id": 5,
+          "seek": 3000,
+          "start": 40.0,
+          "end": 42.0,
+          "text": " I'm gonna be a hero",
+          "tokens": [
+            50864,
+            286,
+            478,
+            799,
+            312,
+            257,
+            5316,
+            50964
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.2147475794741982,
+          "compression_ratio": 9.0,
+          "no_speech_prob": 0.9212095737457275
+        },
+        {
+          "id": 6,
+          "seek": 3000,
+          "start": 42.0,
+          "end": 44.0,
+          "text": " I'm gonna be a hero",
+          "tokens": [
+            50964,
+            286,
+            478,
+            799,
+            312,
+            257,
+            5316,
+            51064
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.2147475794741982,
+          "compression_ratio": 9.0,
+          "no_speech_prob": 0.9212095737457275
+        },
+        {
+          "id": 7,
+          "seek": 3000,
+          "start": 44.0,
+          "end": 46.0,
+          "text": " I'm gonna be a hero",
+          "tokens": [
+            51064,
+            286,
+            478,
+            799,
+            312,
+            257,
+            5316,
+            51164
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.2147475794741982,
+          "compression_ratio": 9.0,
+          "no_speech_prob": 0.9212095737457275
+        },
+        {
+          "id": 8,
+          "seek": 3000,
+          "start": 46.0,
+          "end": 48.0,
+          "text": " I'm gonna be a hero",
+          "tokens": [
+            51164,
+            286,
+            478,
+            799,
+            312,
+            257,
+            5316,
+            51264
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.2147475794741982,
+          "compression_ratio": 9.0,
+          "no_speech_prob": 0.9212095737457275
+        },
+        {
+          "id": 9,
+          "seek": 3000,
+          "start": 48.0,
+          "end": 50.0,
+          "text": " I'm gonna be a hero",
+          "tokens": [
+            51264,
+            286,
+            478,
+            799,
+            312,
+            257,
+            5316,
+            51364
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.2147475794741982,
+          "compression_ratio": 9.0,
+          "no_speech_prob": 0.9212095737457275
+        },
+        {
+          "id": 10,
+          "seek": 3000,
+          "start": 50.0,
+          "end": 52.0,
+          "text": " I'm gonna be a hero",
+          "tokens": [
+            51364,
+            286,
+            478,
+            799,
+            312,
+            257,
+            5316,
+            51464
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.2147475794741982,
+          "compression_ratio": 9.0,
+          "no_speech_prob": 0.9212095737457275
+        },
+        {
+          "id": 11,
+          "seek": 3000,
+          "start": 52.0,
+          "end": 54.0,
+          "text": " I'm gonna be a hero",
+          "tokens": [
+            51464,
+            286,
+            478,
+            799,
+            312,
+            257,
+            5316,
+            51564
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.2147475794741982,
+          "compression_ratio": 9.0,
+          "no_speech_prob": 0.9212095737457275
+        },
+        {
+          "id": 12,
+          "seek": 3000,
+          "start": 54.0,
+          "end": 56.0,
+          "text": " I'm gonna be a hero",
+          "tokens": [
+            51564,
+            286,
+            478,
+            799,
+            312,
+            257,
+            5316,
+            51664
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.2147475794741982,
+          "compression_ratio": 9.0,
+          "no_speech_prob": 0.9212095737457275
+        },
+        {
+          "id": 13,
+          "seek": 3000,
+          "start": 56.0,
+          "end": 58.0,
+          "text": " I'm gonna be a hero",
+          "tokens": [
+            51664,
+            286,
+            478,
+            799,
+            312,
+            257,
+            5316,
+            51764
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.2147475794741982,
+          "compression_ratio": 9.0,
+          "no_speech_prob": 0.9212095737457275
+        }
+      ],
+      "scope": "Automated music-window speech scan; not subjective listening approval"
+    },
+    {
+      "id": "M04",
+      "title": "Abolishment",
+      "language": "en",
+      "text": " The End.",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 2.0,
+          "text": " The End.",
+          "tokens": [
+            50364,
+            440,
+            6967,
+            13,
+            50464
+          ],
+          "temperature": 0,
+          "avg_logprob": -1.81560214360555,
+          "compression_ratio": 0.5,
+          "no_speech_prob": 0.3395775258541107
+        }
+      ],
+      "scope": "Automated music-window speech scan; not subjective listening approval"
+    },
+    {
+      "id": "M05",
+      "title": "Lying in Wait",
+      "language": "en",
+      "text": " Music playing",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 7.0,
+          "text": " Music playing",
+          "tokens": [
+            50364,
+            7609,
+            2433,
+            50714
+          ],
+          "temperature": 0,
+          "avg_logprob": -1.9620576858520509,
+          "compression_ratio": 0.6190476190476191,
+          "no_speech_prob": 0.48788177967071533
+        }
+      ],
+      "scope": "Automated music-window speech scan; not subjective listening approval"
+    },
+    {
+      "id": "M06",
+      "title": "The Calm Before...",
+      "language": "en",
+      "text": "",
+      "segments": [],
+      "scope": "Automated music-window speech scan; not subjective listening approval"
+    }
+  ]
+}

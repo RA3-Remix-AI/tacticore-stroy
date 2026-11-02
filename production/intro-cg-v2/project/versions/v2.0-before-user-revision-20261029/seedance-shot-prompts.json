@@ -1,0 +1,2769 @@
+{
+  "version": "2.0-draft",
+  "createdAt": "2026-10-29",
+  "storyBaselineVersion": "0.9",
+  "storyboardPath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/storyboard.json",
+  "storyboardSha256": "03acd0f419b6683e5eaba2c3ff81f9e9c280f700f85cd5732f8853505c8c2d27",
+  "status": "prepared_for_independent_review_no_submission",
+  "defaults": {
+    "model_id": 52,
+    "model_key": "seedance25",
+    "variant": null,
+    "resolution": "720p",
+    "aspect_ratio": "16:9",
+    "generate_mode": "omni2Video",
+    "task_type": "reference",
+    "minimumGenerationSeconds": 4,
+    "maximumGenerationSeconds": 30,
+    "maxPracticalReferenceImages": 5
+  },
+  "pricing": {
+    "modelId": 52,
+    "modelKey": "seedance25",
+    "variant": null,
+    "resolution": "720p",
+    "estimatedPointsPerGeneratedSecond": 22,
+    "source": "独立verifier本轮实时目录/points quote：5秒720p=110，8秒=176；具体记录文件待其回传。",
+    "quoteStatus": "live_quote_confirmed_by_independent_verifier",
+    "estimateOnly": true,
+    "hardBudget": false,
+    "includesRetries": false,
+    "includesImageCost": false,
+    "includesReferenceVideoSurcharge": false,
+    "generatedSeconds": 165,
+    "estimatedPoints": 3630,
+    "generatedShotCount": 28,
+    "formula": "165 generated seconds × 22 points/second = 3630 (for current 32-shot draft)",
+    "actualPoints": 0,
+    "notThePrice": "不使用2.0 Pro17旧价14或目录base20。"
+  },
+  "generationThisRound": {
+    "uploads": 0,
+    "submissions": 0,
+    "outputs": 0,
+    "actualPoints": 0
+  },
+  "referenceSemantics": {
+    "default": "omni2Video普通有序场景/身份图，不承诺准确首帧；第一张场景，其后主体身份，最多5。",
+    "firstframe": "仅在完整单图已包含全部所需人物/单位与场景且起态吻合时才可切换准确首帧语义；本包未选择firstframe2Video。",
+    "syntax": "第一张/第二张等自然中文；不使用未经CLI确认@Image1或@图片1。",
+    "people": "仅单人source原图，不使用三视图；source背景即本人完整环境，不往试验耗材镜塞主角脸。"
+  },
+  "officialCliDocumentationRead": "/Users/kelovp/.local/share/oiioii-cli/npm/lib/node_modules/@oiioii/cli/README.md # Video Generation",
+  "exactSecondCuesAvoided": true,
+  "shots": [
+    {
+      "id": "V2S01",
+      "title": "旧战争没有终点",
+      "edit_start": 0,
+      "cut_duration_seconds": 5,
+      "plan_type": "archive_reuse",
+      "generation_duration_seconds": 0,
+      "estimated_points": 0,
+      "source_windows": [
+        {
+          "source_id": "ra3-cg-compilation-720p",
+          "clip_id": "soviet-heavy-armor",
+          "source_in": 131,
+          "source_out": 136,
+          "use": "eligible_direct_archive",
+          "reason": "只作长期战争示意，不能命名为钢铁堡垒。",
+          "audio": "mute_original_mix"
+        }
+      ],
+      "prompt_zh": null,
+      "reference_images": [],
+      "status": "reuse_ready_no_video_generation",
+      "audio_post": {
+        "environment": "新配履带、远炮和低沉风声。",
+        "music": "低弦与单个低鼓，无凯旋旋律。",
+        "transition": "履带低频延续入下一镜的舰队动力。",
+        "mix_rule": "旁白/无线电错开；原作混合音轨不用作独立音效，默认静音。"
+      },
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S02",
+      "title": "2023：同一份秘密",
+      "edit_start": 5,
+      "cut_duration_seconds": 5,
+      "plan_type": "archive_reuse",
+      "generation_duration_seconds": 0,
+      "estimated_points": 0,
+      "source_windows": [
+        {
+          "source_id": "ra3-cg-compilation-720p",
+          "clip_id": "empire-invasion-air-sea",
+          "source_in": 74,
+          "source_out": 79,
+          "use": "eligible_direct_archive",
+          "reason": "画面是升阳，旁白说三方技术扩散；不冒充盟军飞机或2023新机型。",
+          "audio": "mute_original_mix"
+        }
+      ],
+      "prompt_zh": null,
+      "reference_images": [],
+      "status": "reuse_ready_no_video_generation",
+      "audio_post": {
+        "environment": "海风、远处航空引擎；不用原台词。",
+        "music": "加入细密节拍，预示机器参与战争。",
+        "transition": "航空引擎的长音匹配下一镜轨道机械低鸣。",
+        "mix_rule": "旁白/无线电错开；原作混合音轨不用作独立音效，默认静音。"
+      },
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S03",
+      "title": "苏联：把工厂的头脑送上轨道",
+      "edit_start": 10,
+      "cut_duration_seconds": 6,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 6,
+      "trim_plan": "生成6秒连续镜头，剪辑保留6秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 132,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "BG_ORBIT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-orbit-v2.png",
+          "role": "完整轨道场景＋卫星实体构型",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "BG_ORBIT需核当前图是否已完全展开；如已展开，这张只是造型/环境参考，不能firstframe硬锁同时要求重新展开。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "近景卫星背光装甲边缘，地球占下方。",
+        "path": "缓慢侧移越过支架，不绕卫星一整圈。",
+        "end": "完整散热翼与远方卫星纵深同时可读。",
+        "motivation": "让算力路线成为可触摸的工业工程，而非抽象数据线。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "先看近景背光装甲和支架，散热翼处于可展开姿态。",
+      "continuous_action": "只让一组深色辐射散热翼缓慢转开到工作角度；太阳能板与远处卫星保持各自形状，星群由轨道相对运动形成视差。",
+      "ending": "完整深色散热翼、独立蓝色太阳能板和远方星群同时可读，不出现发光通信线。",
+      "depth_layers": "前景卫星支架与散热翼／中景完整卫星本体／远景地球弧线与星群。",
+      "cut_continuity": "此处是技术路线概述，年份范围2023后，不给具体轨道参数。",
+      "identity_and_weapon_constraints": [
+        "蓝色太阳能板与深色辐射散热翼分离；日照、热控、轨道尺度，禁止数据激光线与冰雪冷却。"
+      ],
+      "audio": {
+        "generation_intent": "真空无空气传播声。可请求克制的主观贴附式机械/结构传导低响，外部宇宙绝不出现空气风啸或爆炸轰鸣。",
+        "voiceover_post": "苏联把算力送上轨道，用太阳供能，用辐射散热。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "低弦加入冷色合成持续音。",
+        "transition_post": "镜尾保留一拍静默，切水下低频。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "不说靠太空低温对流散热；不表现所有前线动作必须实时上云。"
+      ],
+      "missing_asset_ids": [],
+      "status": "planned_reference_files_exist_not_motion_verified",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为完整轨道场景＋卫星实体构型。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：先看近景背光装甲和支架，散热翼处于可展开姿态。\n连续动作：只让一组深色辐射散热翼缓慢转开到工作角度；太阳能板与远处卫星保持各自形状，星群由轨道相对运动形成视差。\n镜头：景别/起点 近景卫星背光装甲边缘，地球占下方。 轨迹 缓慢侧移越过支架，不绕卫星一整圈。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 完整散热翼与远方卫星纵深同时可读。\n前中后层：前景卫星支架与散热翼／中景完整卫星本体／远景地球弧线与星群。\n落幅：完整深色散热翼、独立蓝色太阳能板和远方星群同时可读，不出现发光通信线。\n接镜与方向：此处是技术路线概述，年份范围2023后，不给具体轨道参数。\n身份/武器锁定：蓝色太阳能板与深色辐射散热翼分离；日照、热控、轨道尺度，禁止数据激光线与冰雪冷却。\n生成声音意图：真空无空气传播声。可请求克制的主观贴附式机械/结构传导低响，外部宇宙绝不出现空气风啸或爆炸轰鸣。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S04",
+      "title": "盟军：深海的计算城市",
+      "edit_start": 16,
+      "cut_duration_seconds": 6,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 6,
+      "trim_plan": "生成6秒连续镜头，剪辑保留6秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 132,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "BG_DEEPSEA",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-deepsea-v2.png",
+          "role": "完整深海计算场景＋换热舱结构",
+          "exists": false,
+          "status": "planned_not_generated"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "深海计算舱外侧检修通道高度。",
+        "path": "平稳横移掠过一组舱体与实物管线。",
+        "end": "舱体纵深与有方向的换热水流。",
+        "motivation": "以冷、水、尺度建立盟军选择，和轨道暖日光形成感官反差。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "深海计算舱外侧检修通道高度。",
+      "continuous_action": "近景换热回路开始稳定循环，局部水流沿出水格栅扩散。",
+      "ending": "舱体纵深与有方向的换热水流。",
+      "depth_layers": "前景实物管线或维护设施／中景计算舱与换热格栅／远景有序深海舱列。",
+      "cut_continuity": "技术路线总览；不能把这座算力集群自动等同后面的120公里秘密实验基地。",
+      "identity_and_weapon_constraints": [
+        "不是120km秘密人体实验基地；不画外露服务器泡水、核爆、魔法能量球。"
+      ],
+      "audio": {
+        "generation_intent": "低压机械共振、水流与壳体轻响。",
+        "voiceover_post": "盟军以伽马质子供能，把庞大集群藏进深海。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "保持低音，加入稀薄高弦。",
+        "transition_post": "冷色格栅纹理匹配下镜芯片晶格。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "深海集群与秘密人体实验基地的关系未定，不做连通隧道或同一地址。"
+      ],
+      "missing_asset_ids": [
+        "BG_DEEPSEA"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为完整深海计算场景＋换热舱结构。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：深海计算舱外侧检修通道高度。\n连续动作：近景换热回路开始稳定循环，局部水流沿出水格栅扩散。\n镜头：景别/起点 深海计算舱外侧检修通道高度。 轨迹 平稳横移掠过一组舱体与实物管线。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 舱体纵深与有方向的换热水流。\n前中后层：前景实物管线或维护设施／中景计算舱与换热格栅／远景有序深海舱列。\n落幅：舱体纵深与有方向的换热水流。\n接镜与方向：技术路线总览；不能把这座算力集群自动等同后面的120公里秘密实验基地。\n身份/武器锁定：不是120km秘密人体实验基地；不画外露服务器泡水、核爆、魔法能量球。\n生成声音意图：低压机械共振、水流与壳体轻响。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S05",
+      "title": "升阳：更小的芯片",
+      "edit_start": 22,
+      "cut_duration_seconds": 5,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 5,
+      "trim_plan": "生成5秒连续镜头，剪辑保留5秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 110,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "BG_NANOFAB",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-nanofab-v2.png",
+          "role": "完整洁净制造空间＋机械夹爪/芯片载座",
+          "exists": false,
+          "status": "planned_not_generated"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "工艺原图若缺芯片载座起态，使用同景局部构图调整；不得把一整片晶圆变成一枚封装芯片。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "晶圆边缘微距，能见夹爪与载座。",
+        "path": "极轻沿载座方向推近，物体动作主导镜头。",
+        "end": "芯片稳稳落座，背后是大规模整齐工位。",
+        "motivation": "从庞大的前两家算力设施切入升阳的“小”，让反超有视觉理由。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "机械夹爪持一枚实际封装芯片悬在载座上方；第一图如只有晶圆视角，它仅供工艺环境，非精确开场帧。",
+      "continuous_action": "夹爪沿导向平稳下移，芯片边缘对准载座，接触后夹爪松开并轻退。",
+      "ending": "芯片固定在载座内；后景工位仍有纵深，不变成漂浮城市或大脑。",
+      "depth_layers": "前景夹爪与芯片载座／中景工艺设备／远景整齐工位。",
+      "cut_continuity": "具体突破年份不写死；此时不出现已改造的凛。",
+      "identity_and_weapon_constraints": [
+        "原子/纳米制程以真实设备和晶圆表达，不画城市微缩或液态万能纳米；无具名主角。"
+      ],
+      "audio": {
+        "generation_intent": "洁净工艺气流、精密夹爪锁止声。",
+        "voiceover_post": "神崎凛家族的纳米制程，让升阳反超。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "节奏变得精确，出现阅兵主题最短的动机。",
+        "transition_post": "芯片落座的清脆一击匹配装甲列队的踏点。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "“几十倍”是基线设定，可在字幕备选注明同等物料与能源下算力提升；不虚构精确倍数。"
+      ],
+      "missing_asset_ids": [
+        "BG_NANOFAB"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为完整洁净制造空间＋机械夹爪/芯片载座。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：机械夹爪持一枚实际封装芯片悬在载座上方；第一图如只有晶圆视角，它仅供工艺环境，非精确开场帧。\n连续动作：夹爪沿导向平稳下移，芯片边缘对准载座，接触后夹爪松开并轻退。\n镜头：景别/起点 晶圆边缘微距，能见夹爪与载座。 轨迹 极轻沿载座方向推近，物体动作主导镜头。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 芯片稳稳落座，背后是大规模整齐工位。\n前中后层：前景夹爪与芯片载座／中景工艺设备／远景整齐工位。\n落幅：芯片固定在载座内；后景工位仍有纵深，不变成漂浮城市或大脑。\n接镜与方向：具体突破年份不写死；此时不出现已改造的凛。\n身份/武器锁定：原子/纳米制程以真实设备和晶圆表达，不画城市微缩或液态万能纳米；无具名主角。\n生成声音意图：洁净工艺气流、精密夹爪锁止声。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S06",
+      "title": "补齐短板，再次走向战争",
+      "edit_start": 27,
+      "cut_duration_seconds": 5,
+      "plan_type": "archive_reuse",
+      "generation_duration_seconds": 0,
+      "estimated_points": 0,
+      "source_windows": [
+        {
+          "source_id": "ra3-cg-compilation-720p",
+          "clip_id": "empire-armor",
+          "source_in": 24,
+          "source_out": 29,
+          "use": "eligible_direct_archive",
+          "reason": "只作军备动员前史；不把源地理标为新浮岛战场。",
+          "audio": "mute_original_mix"
+        }
+      ],
+      "prompt_zh": null,
+      "reference_images": [],
+      "status": "reuse_ready_no_video_generation",
+      "audio_post": {
+        "environment": "履带与车体撞击节奏。",
+        "music": "阅兵主题从低音生长，镜尾吸一口气。",
+        "transition": "履带节拍不断，切宏大海面空间时打开立体声宽度。",
+        "mix_rule": "旁白/无线电错开；原作混合音轨不用作独立音效，默认静音。"
+      },
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S07",
+      "title": "浮岛2.0：海上城市醒来",
+      "edit_start": 32,
+      "cut_duration_seconds": 7,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 7,
+      "trim_plan": "生成7秒连续镜头，剪辑保留7秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 154,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "P_MASTER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-master-v2.png",
+          "role": "首要海陆空完整场景、空间比例与A轴",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_GIGA_SEA",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+          "role": "仅海形要塞身份，不搬入其旧场景",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "U_GIGA_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "仅上空鬼头身份，保持空海分层",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 4,
+          "asset_id": "R_KING",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+          "role": "甲板鬼王身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 5,
+          "asset_id": "R_ARCHER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+          "role": "甲板弓与背旗身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "海面低处，前景是近舰船艏与浪线。",
+        "path": "沿港外侧缓慢升高并向前滑，越过前景舰体的边缘。",
+        "end": "整个浮岛、海军航道、陆上阅兵主轴和空域层次同时建立。",
+        "motivation": "一次真正的大总景先给玩家空间与数量，再进入近景。",
+        "speed": "缓慢抬升/后移，连续匀速，主体比相机更快，不能靠纯缩放假造规模。"
+      },
+      "opening": "海面低处，前景是近舰船艏与浪线。",
+      "continuous_action": "海面第一列升阳舰艇沿外港通道驶过浮岛正面。",
+      "ending": "整个浮岛、海军航道、陆上阅兵主轴和空域层次同时建立。",
+      "depth_layers": "前景近舰艏浪／中景海上浮岛基座与舰列／后景甲板军阵和上空要塞，三条通道分离。",
+      "cut_continuity": "阅兵主轴A：所有正向队列默认画面左向右；港口始终落在同一侧。",
+      "identity_and_weapon_constraints": [
+        "岛不飞；不是一排相同巨型鬼头；图中编组属视觉提案，不确立单位数目。",
+        "海面低伏多向舷体、中央塔楼、真实吃水与尾流；不嫁接空形鬼头。",
+        "完整机械鬼头、口部能量区、头冠与侧鳍；无躯干四肢；远处岛基座在海面。",
+        "宽肩厚躯、短角、粗壮拳臂与双足；与持刀机甲轮廓不同。 不是超级要塞悬浮鬼头，不增配长刀或巨炮。",
+        "大型黑红弓、长背旗、分节装甲和细长头饰；人类体型。 037防空/对地定位不同于当前AI专职防空；不改成无人机甲或擅定真实年龄。"
+      ],
+      "audio": {
+        "generation_intent": "重舰动力、风、波浪与远处同步步点；欢呼保持遥远。",
+        "voiceover_post": "2035，升阳重启浮岛阅兵。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "铜管主题正式展开，仪式性而非胜利结算。",
+        "transition_post": "低鼓进入可计数的行进节拍。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [
+        "2035／浮岛2.0"
+      ],
+      "canon_limits": [
+        "阅兵“2.0”指AI换代军备阶段，不是曳取2.0。"
+      ],
+      "missing_asset_ids": [
+        "P_MASTER"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为首要海陆空完整场景、空间比例与A轴。第二张为仅海形要塞身份，不搬入其旧场景。第三张为仅上空鬼头身份，保持空海分层。第四张为甲板鬼王身份。第五张为甲板弓与背旗身份。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：海面低处，前景是近舰船艏与浪线。\n连续动作：海面第一列升阳舰艇沿外港通道驶过浮岛正面。\n镜头：景别/起点 海面低处，前景是近舰船艏与浪线。 轨迹 沿港外侧缓慢升高并向前滑，越过前景舰体的边缘。 速度 缓慢抬升/后移，连续匀速，主体比相机更快，不能靠纯缩放假造规模。 终点 整个浮岛、海军航道、陆上阅兵主轴和空域层次同时建立。\n前中后层：前景近舰艏浪／中景海上浮岛基座与舰列／后景甲板军阵和上空要塞，三条通道分离。\n落幅：整个浮岛、海军航道、陆上阅兵主轴和空域层次同时建立。\n接镜与方向：阅兵主轴A：所有正向队列默认画面左向右；港口始终落在同一侧。\n身份/武器锁定：岛不飞；不是一排相同巨型鬼头；图中编组属视觉提案，不确立单位数目。；海面低伏多向舷体、中央塔楼、真实吃水与尾流；不嫁接空形鬼头。；完整机械鬼头、口部能量区、头冠与侧鳍；无躯干四肢；远处岛基座在海面。；宽肩厚躯、短角、粗壮拳臂与双足；与持刀机甲轮廓不同。 不是超级要塞悬浮鬼头，不增配长刀或巨炮。；大型黑红弓、长背旗、分节装甲和细长头饰；人类体型。 037防空/对地定位不同于当前AI专职防空；不改成无人机甲或擅定真实年龄。\n生成声音意图：重舰动力、风、波浪与远处同步步点；欢呼保持遥远。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S08",
+      "title": "陆上重装：地面承重",
+      "edit_start": 39,
+      "cut_duration_seconds": 6,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 6,
+      "trim_plan": "生成6秒连续镜头，剪辑保留6秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 132,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "P_LAND",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png",
+          "role": "首要完整甲板纵队与行进空间",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "R_KING",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+          "role": "主近景鬼王拳臂/足部身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "R_RONIN",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+          "role": "次列持刀浪人",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 4,
+          "asset_id": "R_CENTURION",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/centurion-2019.jpg",
+          "role": "次列加特林铳鬼",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 5,
+          "asset_id": "R_TSUNAMI",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+          "role": "后排低矮履带海啸",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "路沿低机位，近景一只机械足与路面纹理。",
+        "path": "随前景足的运动轻微侧滑，保持重装列队主轴。",
+        "end": "鬼王上半身与后方多列车辆进入同一纵深。",
+        "motivation": "让观众先感到重量，再理解数量。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "路沿低机位，近景一只机械足与路面纹理。",
+      "continuous_action": "近景鬼王完成一次沉重踏步，后方履带纵队保持行进。",
+      "ending": "鬼王上半身与后方多列车辆进入同一纵深。",
+      "depth_layers": "前景鬼王机械足／中景完整拳臂机甲／后景海啸与浪人/铳鬼分列。",
+      "cut_continuity": "沿A轴左向右，不跨到车队另一边。",
+      "identity_and_weapon_constraints": [
+        "四种轮廓有分别；原图不清的背部不补特写；不擅新增T4等级。",
+        "宽肩厚躯、短角、粗壮拳臂与双足；与持刀机甲轮廓不同。 不是超级要塞悬浮鬼头，不增配长刀或巨炮。",
+        "细长双角头冠、武士肩甲、长直刀、双足；比鬼王瘦长。 不等同刀魁；不自行增加跳跃技能或改成空中鬼头。",
+        "白红层叠武士甲、金色弯角、鬼面胸甲、巨型竖持加特林、人形双足。 概念画不是037完整多角度原模；不把火箭和加特林任意同时堆满。",
+        "低矮窄车体、单炮、宽侧履带/浮箱，原图是水上俯视与尾流。 只核图中形态，不发明完整陆海变形动画；截图蓝色可能为玩家色。"
+      ],
+      "audio": {
+        "generation_intent": "机械足重击、液压、履带与旗索；地面震动比爆炸更重。",
+        "voiceover_post": "",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "低鼓与步点同步，铜管不盖住落脚瞬间。",
+        "transition_post": "重机械步点匹配下一镜密集军靴声。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "鬼王/海啸/钢铁浪人以本轮真实图像参考锁定；没有真参考的部件不自由生造。"
+      ],
+      "missing_asset_ids": [
+        "P_LAND"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为首要完整甲板纵队与行进空间。第二张为主近景鬼王拳臂/足部身份。第三张为次列持刀浪人。第四张为次列加特林铳鬼。第五张为后排低矮履带海啸。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：路沿低机位，近景一只机械足与路面纹理。\n连续动作：近景鬼王完成一次沉重踏步，后方履带纵队保持行进。\n镜头：景别/起点 路沿低机位，近景一只机械足与路面纹理。 轨迹 随前景足的运动轻微侧滑，保持重装列队主轴。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 鬼王上半身与后方多列车辆进入同一纵深。\n前中后层：前景鬼王机械足／中景完整拳臂机甲／后景海啸与浪人/铳鬼分列。\n落幅：鬼王上半身与后方多列车辆进入同一纵深。\n接镜与方向：沿A轴左向右，不跨到车队另一边。\n身份/武器锁定：四种轮廓有分别；原图不清的背部不补特写；不擅新增T4等级。；宽肩厚躯、短角、粗壮拳臂与双足；与持刀机甲轮廓不同。 不是超级要塞悬浮鬼头，不增配长刀或巨炮。；细长双角头冠、武士肩甲、长直刀、双足；比鬼王瘦长。 不等同刀魁；不自行增加跳跃技能或改成空中鬼头。；白红层叠武士甲、金色弯角、鬼面胸甲、巨型竖持加特林、人形双足。 概念画不是037完整多角度原模；不把火箭和加特林任意同时堆满。；低矮窄车体、单炮、宽侧履带/浮箱，原图是水上俯视与尾流。 只核图中形态，不发明完整陆海变形动画；截图蓝色可能为玩家色。\n生成声音意图：机械足重击、液压、履带与旗索；地面震动比爆炸更重。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S09",
+      "title": "步兵：整齐的人与机器",
+      "edit_start": 45,
+      "cut_duration_seconds": 6,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 6,
+      "trim_plan": "生成6秒连续镜头，剪辑保留6秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 132,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "P_INFANTRY",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-infantry-v2.png",
+          "role": "首要完整步兵甲板场景",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "R_ARCHER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+          "role": "近景弓箭少女完整原模",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "R_WARRIOR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/imperial-warrior-2018.jpg",
+          "role": "远中景武士比例；不放大猜细节",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 4,
+          "asset_id": "R_TANKBUSTER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tank-buster-2018.jpg",
+          "role": "远中景坦克杀手比例；不放大猜细节",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "队列侧前方胸口高度，近景不拍领导人。",
+        "path": "与第一排等速横移，后排在视差中显出连续深度。",
+        "end": "前排走过，新的前排接续，没有队伍终点。",
+        "motivation": "用有纪律的真人尺度承接上一镜巨物尺度，避免全部都像无人巨舰。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "队列侧前方胸口高度，近景不拍领导人。",
+      "continuous_action": "前景一排士兵以同一步点向前行进。",
+      "ending": "前排走过，新的前排接续，没有队伍终点。",
+      "depth_layers": "前景一排成年人和弓旗／中景后续步兵／后景甲板设施与重机甲尺度。",
+      "cut_continuity": "延续A轴左向右，武器朝向一致，别镜像复制旗帜。",
+      "identity_and_weapon_constraints": [
+        "保留人类步兵，不能全部改成机甲；无新增实验儿童或主角带队。",
+        "大型黑红弓、长背旗、分节装甲和细长头饰；人类体型。 037防空/对地定位不同于当前AI专职防空；不改成无人机甲或擅定真实年龄。",
+        "小型人类步兵，头盔、手持武器可辨，画中比例很小。 不能从此小图发明近景完整甲片、背部和武器机械结构。",
+        "小型宽帽轮廓持重型武器步兵，细结构因比例不清。 只用于远中景，不据此锁定2035具体战绩。"
+      ],
+      "audio": {
+        "generation_intent": "军靴、布料、枪械吊带轻响；无线电只在开头约0.7秒，旁白随后入。",
+        "voiceover_post": "AI换代之后，这不再是旧时代的军队。",
+        "radio_post_proposal": {
+          "text": "保持间距。",
+          "status": "dramatization_proposal_not_canon",
+          "speaker": "匿名岗位，不指定三位主角"
+        },
+        "music_post": "主题维持，军鼓更清楚。",
+        "transition_post": "步点和下一镜船体拍浪在低频对接。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "P_INFANTRY须用真实单位参考；如果某新单位参考暂缺，先用已核定帝国武士阵列，不把未知外形写死。"
+      ],
+      "missing_asset_ids": [
+        "P_INFANTRY"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为首要完整步兵甲板场景。第二张为近景弓箭少女完整原模。第三张为远中景武士比例；不放大猜细节。第四张为远中景坦克杀手比例；不放大猜细节。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：队列侧前方胸口高度，近景不拍领导人。\n连续动作：前景一排士兵以同一步点向前行进。\n镜头：景别/起点 队列侧前方胸口高度，近景不拍领导人。 轨迹 与第一排等速横移，后排在视差中显出连续深度。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 前排走过，新的前排接续，没有队伍终点。\n前中后层：前景一排成年人和弓旗／中景后续步兵／后景甲板设施与重机甲尺度。\n落幅：前排走过，新的前排接续，没有队伍终点。\n接镜与方向：延续A轴左向右，武器朝向一致，别镜像复制旗帜。\n身份/武器锁定：保留人类步兵，不能全部改成机甲；无新增实验儿童或主角带队。；大型黑红弓、长背旗、分节装甲和细长头饰；人类体型。 037防空/对地定位不同于当前AI专职防空；不改成无人机甲或擅定真实年龄。；小型人类步兵，头盔、手持武器可辨，画中比例很小。 不能从此小图发明近景完整甲片、背部和武器机械结构。；小型宽帽轮廓持重型武器步兵，细结构因比例不清。 只用于远中景，不据此锁定2035具体战绩。\n生成声音意图：军靴、布料、枪械吊带轻响；无线电只在开头约0.7秒，旁白随后入。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S10",
+      "title": "海军：展开的超级要塞",
+      "edit_start": 51,
+      "cut_duration_seconds": 7,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 7,
+      "trim_plan": "生成7秒连续镜头，剪辑保留7秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 154,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "P_NAVAL",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-naval-v2.png",
+          "role": "首要海军完整航道与光线",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_GIGA_SEA",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+          "role": "中央完整海形身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "U_CRIMSON",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+          "role": "近景赤鳍前身身份，鱼雷固定",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 4,
+          "asset_id": "R_RAZOR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+          "role": "旧版剃刀中层舰体",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 5,
+          "asset_id": "R_SEAWING",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/sea-wing-submerged-2018.jpg",
+          "role": "海翼仅低层潜航剪影",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "中高位前侧斜角，能读出四瓣与中央塔。",
+        "path": "保持完整轮廓缓慢平行跟随，不绕行。",
+        "end": "平台向右前方行进，纵深中重复舰列与尾流仍在延伸。",
+        "motivation": "在一镜里读清Remix巨物与海权规模，动作只保留航行。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "中高位前侧斜角，能读出四瓣与中央塔。",
+      "continuous_action": "中央超级要塞以低速向前巡航。",
+      "ending": "平台向右前方行进，纵深中重复舰列与尾流仍在延伸。",
+      "depth_layers": "前景小艇和浪纹／中景完整海形Giga／后景重复舰列，不能一幅全是相同鬼头。",
+      "cut_continuity": "海上阅兵仍沿A轴；别把平台从画面右边突然移到左边。",
+      "identity_and_weapon_constraints": [
+        "海空形态不混合；旧称剃刀不擅重命名薙刀或将军；不同队列不穿模。",
+        "海面低伏多向舷体、中央塔楼、真实吃水与尾流；不嫁接空形鬼头。",
+        "白红黑单尖纺锤艇体、侧舱鱼雷、水翼、喷水尾流；不飞行、不瞬移。",
+        "窄长中体、前伸舰艏、侧面外展短舷体与低矮多层舰桥、贴水尾流。 旧图注称剃刀，不未经版本核对就等同后版薙刀；更不能当将军战列舰。",
+        "低伏蓝色蝠翼式潜航轮廓，中部艇身、左右宽翼与水迹。 仅核水中态；绝不由潜航图反推完整空形和变形过程。"
+      ],
+      "audio": {
+        "generation_intent": "低速动力、连续排浪与远舰汽笛。",
+        "voiceover_post": "",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "铜管长音留出巨物动力低频。",
+        "transition_post": "海浪峰值接下一镜航空掠过的风压。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "超级要塞此镜不海空变形；2019等版本差异只用于造型提案，具体武器机制不由本镜确认。"
+      ],
+      "missing_asset_ids": [
+        "P_NAVAL"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为首要海军完整航道与光线。第二张为中央完整海形身份。第三张为近景赤鳍前身身份，鱼雷固定。第四张为旧版剃刀中层舰体。第五张为海翼仅低层潜航剪影。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：中高位前侧斜角，能读出四瓣与中央塔。\n连续动作：中央超级要塞以低速向前巡航。\n镜头：景别/起点 中高位前侧斜角，能读出四瓣与中央塔。 轨迹 保持完整轮廓缓慢平行跟随，不绕行。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 平台向右前方行进，纵深中重复舰列与尾流仍在延伸。\n前中后层：前景小艇和浪纹／中景完整海形Giga／后景重复舰列，不能一幅全是相同鬼头。\n落幅：平台向右前方行进，纵深中重复舰列与尾流仍在延伸。\n接镜与方向：海上阅兵仍沿A轴；别把平台从画面右边突然移到左边。\n身份/武器锁定：海空形态不混合；旧称剃刀不擅重命名薙刀或将军；不同队列不穿模。；海面低伏多向舷体、中央塔楼、真实吃水与尾流；不嫁接空形鬼头。；白红黑单尖纺锤艇体、侧舱鱼雷、水翼、喷水尾流；不飞行、不瞬移。；窄长中体、前伸舰艏、侧面外展短舷体与低矮多层舰桥、贴水尾流。 旧图注称剃刀，不未经版本核对就等同后版薙刀；更不能当将军战列舰。；低伏蓝色蝠翼式潜航轮廓，中部艇身、左右宽翼与水迹。 仅核水中态；绝不由潜航图反推完整空形和变形过程。\n生成声音意图：低速动力、连续排浪与远舰汽笛。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S11",
+      "title": "空军：从海面到天空",
+      "edit_start": 58,
+      "cut_duration_seconds": 6,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 6,
+      "trim_plan": "生成6秒连续镜头，剪辑保留6秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 132,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "P_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-air-v2.png",
+          "role": "首要完整升阳航空空间与海上地平线",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_GIGA_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "上层慢速鬼头要塞，不能当普通飞机",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "R_ROTOR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg",
+          "role": "前景较快旋翼小编队；只依37秒帧左上完整机体，不命名VX",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "浮岛海面外侧抬头角，建筑留在下方水线。",
+        "path": "轻微向上跟随前景编队，天际线不倾斜。",
+        "end": "飞机离开近景，远方编队仍持续经过。",
+        "motivation": "用速度与高度打开海军后的第三个维度。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "下方海上浮岛水线与天际线稳定，近景是原CG可见轮廓的旋翼小机。",
+      "continuous_action": "小型旋翼编队沿A轴左向右掠过，旋翼真实旋转；远处巨大Giga空形以更慢速度持续巡航，始终是无躯干机械头。",
+      "ending": "前景旋翼编队离开近处，远空鬼头队列与海平线仍在。",
+      "depth_layers": "前景旋翼小编队／中景海岛上空航线／远景慢速Giga鬼头，海岛始终在水线。",
+      "cut_continuity": "升阳飞机仍左向右；不用180度滚转换轴。",
+      "identity_and_weapon_constraints": [
+        "不是漂浮城市；海翼潜航图不变飞机，不未经图证命名VX/喷气天狗。",
+        "完整机械鬼头、口部能量区、头冠与侧鳍；无躯干四肢；远处岛基座在海面。",
+        "完整单旋翼、狭长下垂机身与细长侧下支架/腿状结构；37秒帧左上。 不凭记忆命名VX或天狗；此帧主体是机甲仰视，不是飞行Giga；旋翼单位只参考左上完整小机体。 32秒图有运动模糊，33/34秒小旋翼机是补充视角，不作精确英雄模型依据。"
+      ],
+      "audio": {
+        "generation_intent": "一次明确的接近—掠过—远去航空声，尾段留海风。",
+        "voiceover_post": "",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "短暂减弱铜管，让掠过声穿过声场。",
+        "transition_post": "航空声尾巴向右移出，与下一镜赤鳍同向启动感衔接。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "P_AIR先等真实参考，不用泛化现代战机凑成升阳机型。"
+      ],
+      "missing_asset_ids": [
+        "P_AIR"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为首要完整升阳航空空间与海上地平线。第二张为上层慢速鬼头要塞，不能当普通飞机。第三张为前景较快旋翼小编队；只依37秒帧左上完整机体，不命名VX。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：下方海上浮岛水线与天际线稳定，近景是原CG可见轮廓的旋翼小机。\n连续动作：小型旋翼编队沿A轴左向右掠过，旋翼真实旋转；远处巨大Giga空形以更慢速度持续巡航，始终是无躯干机械头。\n镜头：景别/起点 浮岛海面外侧抬头角，建筑留在下方水线。 轨迹 轻微向上跟随前景编队，天际线不倾斜。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 飞机离开近景，远方编队仍持续经过。\n前中后层：前景旋翼小编队／中景海岛上空航线／远景慢速Giga鬼头，海岛始终在水线。\n落幅：前景旋翼编队离开近处，远空鬼头队列与海平线仍在。\n接镜与方向：升阳飞机仍左向右；不用180度滚转换轴。\n身份/武器锁定：不是漂浮城市；海翼潜航图不变飞机，不未经图证命名VX/喷气天狗。；完整机械鬼头、口部能量区、头冠与侧鳍；无躯干四肢；远处岛基座在海面。；完整单旋翼、狭长下垂机身与细长侧下支架/腿状结构；37秒帧左上。 不凭记忆命名VX或天狗；此帧主体是机甲仰视，不是飞行Giga；旋翼单位只参考左上完整小机体。 32秒图有运动模糊，33/34秒小旋翼机是补充视角，不作精确英雄模型依据。\n生成声音意图：一次明确的接近—掠过—远去航空声，尾段留海风。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S12",
+      "title": "自动化前身：赤鳍穿过阅兵航线",
+      "edit_start": 64,
+      "cut_duration_seconds": 6,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 6,
+      "trim_plan": "生成6秒连续镜头，剪辑保留6秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 132,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "P_NAVAL",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-naval-v2.png",
+          "role": "首要海面场景与连续航道",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_CRIMSON",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+          "role": "赤鳍主艇完整身份与已打开近侧舱盖",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "沿用赤鳍现有图的前侧贴浪角度与打开的近侧鱼雷舱。",
+        "path": "平缓并行跟随，速度略落后于主艇。",
+        "end": "主艇逐渐越过镜头前方，留下连续两道细尾流。",
+        "motivation": "以已有原创单位轮廓给2038埋视觉记忆，主动作只保留航行。",
+        "speed": "并行相机略慢于主艇，主艇实位移带动遮挡与尾流。"
+      },
+      "opening": "沿用赤鳍现有图的前侧贴浪角度与打开的近侧鱼雷舱。",
+      "continuous_action": "主艇平滑直线加速，水翼持续切水。",
+      "ending": "主艇逐渐越过镜头前方，留下连续两道细尾流。",
+      "depth_layers": "前景浪线／中景完整赤鳍／远景大舰与岛岸，连续真实尾流。",
+      "cut_continuity": "A轴左向右；跟随原图时如原首朝左须整组镜头重新统一，不可单独镜像船体细节。",
+      "identity_and_weapon_constraints": [
+        "海空形态不混合；旧称剃刀不擅重命名薙刀或将军；不同队列不穿模。",
+        "白红黑单尖纺锤艇体、侧舱鱼雷、水翼、喷水尾流；不飞行、不瞬移。"
+      ],
+      "audio": {
+        "generation_intent": "水喷推进、薄翼切水与近景浪花。",
+        "voiceover_post": "每一方，都以为自己补齐了短板。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "主题开始出现低音不协和，表面仍盛大。",
+        "transition_post": "水翼切水的脆响匹配下一镜钢铁足落地。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "2035的早期平台前身是本轮导演/造型提案，不写入canon；不表示已具自主意识、曳取或人体融合技术。",
+        "近侧鱼雷舱保持参考图已打开，鱼雷固定，不额外演出发射。"
+      ],
+      "missing_asset_ids": [
+        "P_NAVAL"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为首要海面场景与连续航道。第二张为赤鳍主艇完整身份与已打开近侧舱盖。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：沿用赤鳍现有图的前侧贴浪角度与打开的近侧鱼雷舱。\n连续动作：主艇平滑直线加速，水翼持续切水。\n镜头：景别/起点 沿用赤鳍现有图的前侧贴浪角度与打开的近侧鱼雷舱。 轨迹 平缓并行跟随，速度略落后于主艇。 速度 并行相机略慢于主艇，主艇实位移带动遮挡与尾流。 终点 主艇逐渐越过镜头前方，留下连续两道细尾流。\n前中后层：前景浪线／中景完整赤鳍／远景大舰与岛岸，连续真实尾流。\n落幅：主艇逐渐越过镜头前方，留下连续两道细尾流。\n接镜与方向：A轴左向右；跟随原图时如原首朝左须整组镜头重新统一，不可单独镜像船体细节。\n身份/武器锁定：海空形态不混合；旧称剃刀不擅重命名薙刀或将军；不同队列不穿模。；白红黑单尖纺锤艇体、侧舱鱼雷、水翼、喷水尾流；不飞行、不瞬移。\n生成声音意图：水喷推进、薄翼切水与近景浪花。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S13",
+      "title": "同期：红场的答案",
+      "edit_start": 70,
+      "cut_duration_seconds": 3,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 4,
+      "trim_plan": "生成4秒后选取连续3秒；以实际动作完整性定切点，不默认强制抽帧或倒放。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 88,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "U_IRON_LAND",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-land-v1.png",
+          "role": "完整湿硬路面场景＋钢铁堡垒身份；是军备近景不是红场全景",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_CAST",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cast-anchor-v1.png",
+          "role": "后景铸锚身份，忽略其泥地天气",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "沿用Iron陆地图原低机位与日出湿硬路面；背景旗帜保持苏式。",
+        "path": "极轻侧向跟拍，三炮与支撑足清楚。",
+        "end": "前足重新落地，后方回收车轮廓仍可见。",
+        "motivation": "用三秒的另一面军容证实“三方都有胜算”，不抢浮岛主场。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "沿用Iron陆地图原低机位与日出湿硬路面；背景旗帜保持苏式。",
+      "continuous_action": "钢铁堡垒完成一次缓慢承重前移。",
+      "ending": "前足重新落地，后方回收车轮廓仍可见。",
+      "depth_layers": "前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。",
+      "cut_continuity": "插入地点字幕后可独立建立苏军行进方向；切回升阳时由音乐而非假空间接续。",
+      "identity_and_weapon_constraints": [
+        "六足节肢底盘、三联长炮、暗红重甲；不变履带、人形或给对空火力。",
+        "低矮履带、U形回收门架、绞盘钢缆；不改成坦克大炮，回收须物理牵引。"
+      ],
+      "audio": {
+        "generation_intent": "落脚与远处履带，铸锚不再加一个主动牵引动作。",
+        "voiceover_post": "红场，也在展示新的答案。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "阅兵主题短转苏式低铜管音色，节拍不变。",
+        "transition_post": "落脚低频延续到宙斯推进器。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [
+        "同期／苏联阅兵"
+      ],
+      "canon_limits": [
+        "蓝本同期红场阅兵已确认；复用现有港区Iron图只作为军备近景，不能让原图港口被说成红场地理实拍。若必须显示红场全貌再另拍，目前不新增。",
+        "铸锚2035前身为制作提案，未指明自主AI。"
+      ],
+      "missing_asset_ids": [],
+      "status": "planned_reference_files_exist_not_motion_verified",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为完整湿硬路面场景＋钢铁堡垒身份；是军备近景不是红场全景。第二张为后景铸锚身份，忽略其泥地天气。第一张本身包含完整场景和主主体；它不是孤立机甲海报。各图背景冲突时只采用第一张的光线与空间，后续图只锁对应身份。\n开场：沿用Iron陆地图原低机位与日出湿硬路面；背景旗帜保持苏式。\n连续动作：钢铁堡垒完成一次缓慢承重前移。\n镜头：景别/起点 沿用Iron陆地图原低机位与日出湿硬路面；背景旗帜保持苏式。 轨迹 极轻侧向跟拍，三炮与支撑足清楚。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 前足重新落地，后方回收车轮廓仍可见。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：前足重新落地，后方回收车轮廓仍可见。\n接镜与方向：插入地点字幕后可独立建立苏军行进方向；切回升阳时由音乐而非假空间接续。\n身份/武器锁定：六足节肢底盘、三联长炮、暗红重甲；不变履带、人形或给对空火力。；低矮履带、U形回收门架、绞盘钢缆；不改成坦克大炮，回收须物理牵引。\n生成声音意图：落脚与远处履带，铸锚不再加一个主动牵引动作。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S14",
+      "title": "同期：盟军的答案",
+      "edit_start": 73,
+      "cut_duration_seconds": 3,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 4,
+      "trim_plan": "生成4秒后选取连续3秒；以实际动作完整性定切点，不默认强制抽帧或倒放。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 88,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "U_ZEUS",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png",
+          "role": "完整高空场景＋主空舰身份；暖光与朝向主导",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_COLD",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cold-prism-v1.png",
+          "role": "若镜头能见海面仅作远下方艇体身份，绝不飞到天空",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "现有Zeus图的高空前侧斜俯角、暖日光。",
+        "path": "平稳小幅平行跟随，不开场切到舰底。",
+        "end": "双叉与圆形核心保持完整，低处海军只作尺度。",
+        "motivation": "用可辨新重舰给盟军新的自信，不擅定“诺曼底北美支援”的航向。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "现有Zeus图的高空前侧斜俯角、暖日光。",
+      "continuous_action": "宙斯保持同一航向前飞。",
+      "ending": "双叉与圆形核心保持完整，低处海军只作尺度。",
+      "depth_layers": "前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。",
+      "cut_continuity": "独立同期地点；不建立北美至诺曼底的已定路线。",
+      "identity_and_weapon_constraints": [
+        "银蓝扁长舰体、双叉舰首、圆形蓝核心和向下喷流；不是水面舰。",
+        "贴海宽楔船艏、银蓝低甲板、左右近防塔；不是宙斯或能无限抗打的护盾舰。"
+      ],
+      "audio": {
+        "generation_intent": "持续推进器与高空气流。",
+        "voiceover_post": "盟军，也完成了宙斯战舰。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "同节拍转冷色弦乐，再回升阳主题。",
+        "transition_post": "推进器长音在切回浮岛时被舰队汽笛接住。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [
+        "同期／盟军支援集结"
+      ],
+      "canon_limits": [
+        "宙斯等级未定，不写T4。寒棱2035前身为造型提案，非原作已定名单位。"
+      ],
+      "missing_asset_ids": [],
+      "status": "planned_reference_files_exist_not_motion_verified",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为完整高空场景＋主空舰身份；暖光与朝向主导。第二张为若镜头能见海面仅作远下方艇体身份，绝不飞到天空。第一张本身包含完整场景和主主体；它不是孤立机甲海报。各图背景冲突时只采用第一张的光线与空间，后续图只锁对应身份。\n开场：现有Zeus图的高空前侧斜俯角、暖日光。\n连续动作：宙斯保持同一航向前飞。\n镜头：景别/起点 现有Zeus图的高空前侧斜俯角、暖日光。 轨迹 平稳小幅平行跟随，不开场切到舰底。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 双叉与圆形核心保持完整，低处海军只作尺度。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：双叉与圆形核心保持完整，低处海军只作尺度。\n接镜与方向：独立同期地点；不建立北美至诺曼底的已定路线。\n身份/武器锁定：银蓝扁长舰体、双叉舰首、圆形蓝核心和向下喷流；不是水面舰。；贴海宽楔船艏、银蓝低甲板、左右近防塔；不是宙斯或能无限抗打的护盾舰。\n生成声音意图：持续推进器与高空气流。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S15",
+      "title": "浮岛大阅兵的顶点",
+      "edit_start": 76,
+      "cut_duration_seconds": 8,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 8,
+      "trim_plan": "生成8秒连续镜头，剪辑保留8秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 176,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "P_MASTER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-master-v2.png",
+          "role": "首要同一港外海陆空完整空间，P_FINALE只是此景延展",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_GIGA_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "上层鬼头身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "R_ROTOR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg",
+          "role": "前景掠过旋翼小机，不猜新机型",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "与P_MASTER一致的港外视角，起点略高但方向相同。",
+        "path": "缓慢后移并抬升，露出更多航道与陆上纵深；镜头不能替代前景飞机的真实掠过。",
+        "end": "浮岛和层层军阵占满全幅，地平线出现大片安静外海。",
+        "motivation": "把场面推到峰值，再在广阔外海给战争留出一个尚未被看见的方向。",
+        "speed": "缓慢抬升/后移，连续匀速，主体比相机更快，不能靠纯缩放假造规模。"
+      },
+      "opening": "与P_MASTER一致的港外视角，起点略高但方向相同。",
+      "continuous_action": "一支近景航空编队持续横越总画面；海陆队列保持有重量的背景流动。",
+      "ending": "浮岛和层层军阵占满全幅，地平线出现大片安静外海。",
+      "depth_layers": "前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。",
+      "cut_continuity": "回A轴左向右；画面末端外海与下一镜建立距离，用年代/位置字幕明确跳转。",
+      "identity_and_weapon_constraints": [
+        "岛不飞；不是一排相同巨型鬼头；图中编组属视觉提案，不确立单位数目。",
+        "完整机械鬼头、口部能量区、头冠与侧鳍；无躯干四肢；远处岛基座在海面。",
+        "完整单旋翼、狭长下垂机身与细长侧下支架/腿状结构；37秒帧左上。 不凭记忆命名VX或天狗；此帧主体是机甲仰视，不是飞行Giga；旋翼单位只参考左上完整小机体。 32秒图有运动模糊，33/34秒小旋翼机是补充视角，不作精确英雄模型依据。"
+      ],
+      "audio": {
+        "generation_intent": "海陆空三层引擎与远处步点；不把所有音源都推到同一响度。",
+        "voiceover_post": "没人准备退让。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "前5秒最盛大，最后3秒抽走铜管只留鼓和低弦。",
+        "transition_post": "远方风声先行进入下一海域；硬切时音乐停止一拍。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "P_FINALE可用P_MASTER同景延展或复用，不必独立生图。",
+        "升阳实际阅兵镜头合计46秒，苏盟同期插镜另6秒，章总52秒。"
+      ],
+      "missing_asset_ids": [
+        "P_MASTER"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为首要同一港外海陆空完整空间，P_FINALE只是此景延展。第二张为上层鬼头身份。第三张为前景掠过旋翼小机，不猜新机型。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：与P_MASTER一致的港外视角，起点略高但方向相同。\n连续动作：一支近景航空编队持续横越总画面；海陆队列保持有重量的背景流动。\n镜头：景别/起点 与P_MASTER一致的港外视角，起点略高但方向相同。 轨迹 缓慢后移并抬升，露出更多航道与陆上纵深；镜头不能替代前景飞机的真实掠过。 速度 缓慢抬升/后移，连续匀速，主体比相机更快，不能靠纯缩放假造规模。 终点 浮岛和层层军阵占满全幅，地平线出现大片安静外海。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：浮岛和层层军阵占满全幅，地平线出现大片安静外海。\n接镜与方向：回A轴左向右；画面末端外海与下一镜建立距离，用年代/位置字幕明确跳转。\n身份/武器锁定：岛不飞；不是一排相同巨型鬼头；图中编组属视觉提案，不确立单位数目。；完整机械鬼头、口部能量区、头冠与侧鳍；无躯干四肢；远处岛基座在海面。；完整单旋翼、狭长下垂机身与细长侧下支架/腿状结构；37秒帧左上。 不凭记忆命名VX或天狗；此帧主体是机甲仰视，不是飞行Giga；旋翼单位只参考左上完整小机体。 32秒图有运动模糊，33/34秒小旋翼机是补充视角，不作精确英雄模型依据。\n生成声音意图：海陆空三层引擎与远处步点；不把所有音源都推到同一响度。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S16",
+      "title": "距离：一百二十公里外",
+      "edit_start": 84,
+      "cut_duration_seconds": 6,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 6,
+      "trim_plan": "生成6秒连续镜头，剪辑保留6秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 132,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "B_APPROACH",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-approach-v2.png",
+          "role": "首要120km外战场B轴与双航路",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_IRON_SEA",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+          "role": "水下低伏海形，不能出水行走",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "U_ZEUS",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png",
+          "role": "只有高空可出现的盟军空舰",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "舰队后侧低空广角，空旷海域远大于舰体。",
+        "path": "沿两列中间的外侧平稳前进，能读出不同阵营的间距。",
+        "end": "远方礁体位于盟军航路旁，仍像普通地貌。",
+        "motivation": "先交代战争发生在另一处海域，观众才能正确理解之后的秘密。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "舰队后侧低空广角，空旷海域远大于舰体。",
+      "continuous_action": "联合舰队沿两条相邻航路接近礁区。",
+      "ending": "远方礁体位于盟军航路旁，仍像普通地貌。",
+      "depth_layers": "前景两列不同阵营舰队的外侧／中景相邻航路／远景普通礁体，不见阅兵台。",
+      "cut_continuity": "战场B轴另建：苏盟初始向画面右方前进；升阳伏击火力来自右侧远处；盟军退却将反向向左。",
+      "identity_and_weapon_constraints": [
+        "海形钢铁堡垒保持潜航姿态；盟军水面舰队不把宙斯空舰画入水里。",
+        "低伏六足横展潜航构型、短前口；不站立海面、不发明防空或额外鱼雷发射。",
+        "银蓝扁长舰体、双叉舰首、圆形蓝核心和向下喷流；不是水面舰。"
+      ],
+      "audio": {
+        "generation_intent": "海上动力、警戒雷达的低调单次提示音。",
+        "voiceover_post": "联合舰队，在浮岛一百二十公里外进入伏击海域。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "只留低频脉冲，无胜利主题。",
+        "transition_post": "警戒提示声延伸到第一束超远火力。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [
+        "距浮岛120千米／另一海域"
+      ],
+      "canon_limits": [
+        "120km是基地海域与浮岛的距离，不是武器射程。苏盟此时是表面合作，不建立长久同盟。"
+      ],
+      "missing_asset_ids": [
+        "B_APPROACH"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为首要120km外战场B轴与双航路。第二张为水下低伏海形，不能出水行走。第三张为只有高空可出现的盟军空舰。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：舰队后侧低空广角，空旷海域远大于舰体。\n连续动作：联合舰队沿两条相邻航路接近礁区。\n镜头：景别/起点 舰队后侧低空广角，空旷海域远大于舰体。 轨迹 沿两列中间的外侧平稳前进，能读出不同阵营的间距。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 远方礁体位于盟军航路旁，仍像普通地貌。\n前中后层：前景两列不同阵营舰队的外侧／中景相邻航路／远景普通礁体，不见阅兵台。\n落幅：远方礁体位于盟军航路旁，仍像普通地貌。\n接镜与方向：战场B轴另建：苏盟初始向画面右方前进；升阳伏击火力来自右侧远处；盟军退却将反向向左。\n身份/武器锁定：海形钢铁堡垒保持潜航姿态；盟军水面舰队不把宙斯空舰画入水里。；低伏六足横展潜航构型、短前口；不站立海面、不发明防空或额外鱼雷发射。；银蓝扁长舰体、双叉舰首、圆形蓝核心和向下喷流；不是水面舰。\n生成声音意图：海上动力、警戒雷达的低调单次提示音。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S17",
+      "title": "海形钢铁堡垒的缺口",
+      "edit_start": 90,
+      "cut_duration_seconds": 6,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 6,
+      "trim_plan": "生成6秒连续镜头，剪辑保留6秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 132,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "B_AMBUSH",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-ambush-v2.png",
+          "role": "首要半水线战场与一次远程命中",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_GIGA_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "右远方微小空形威胁源；本次形态为导演提案",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "U_IRON_SEA",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+          "role": "近水下受创海形身份，无对空还击",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "半水线/接近水面的苏军编队前侧机位；水下海形Iron轮廓透见，远方头颅极小。",
+        "path": "轻微随舰队前行，命中时仅有受冲击的短促抖动。",
+        "end": "水柱遮住一部分苏舰，海形Iron仍没有突然长出防空武器。",
+        "motivation": "把宏观伏击落在一个具体模式缺陷上。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "半水线/接近水面的苏军编队前侧机位；水下海形Iron轮廓透见，远方头颅极小。",
+      "continuous_action": "一轮远程攻击命中苏军编队前沿并激起巨大水柱。",
+      "ending": "水柱遮住一部分苏舰，海形Iron仍没有突然长出防空武器。",
+      "depth_layers": "近水下海形Iron／中景苏军水面前沿与水柱／右远方极小Giga空形。",
+      "cut_continuity": "B轴：来袭从右向左，苏军仍朝右。",
+      "identity_and_weapon_constraints": [
+        "钢铁堡垒海形不对空还击；不定义射程/伤害或描绘未知超武机制。",
+        "完整机械鬼头、口部能量区、头冠与侧鳍；无躯干四肢；远处岛基座在海面。",
+        "低伏六足横展潜航构型、短前口；不站立海面、不发明防空或额外鱼雷发射。"
+      ],
+      "audio": {
+        "generation_intent": "右侧先有遥远能量低鸣，近景水柱、金属冲击与水下闷响；无线电在前1秒，旁白后入。",
+        "voiceover_post": "海中的钢铁堡垒，没有防空。",
+        "radio_post_proposal": {
+          "text": "遭远距打击！",
+          "status": "dramatization_proposal_not_canon",
+          "speaker": "匿名岗位，不指定三位主角"
+        },
+        "music_post": "打击瞬间短断，余下是低鼓与持续紧张弦。",
+        "transition_post": "冲击后的耳鸣底噪接盟军撤离的相对安静声场。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "采用Giga空中形态与口炮视觉是导演提案；蓝本未指定该次超远打击平台形态或精确距离。",
+        "Iron海形是2019开发构型电影演绎，非037最终动画证明；不展示长炮收拢过程，不从海中无防空扩大到全部苏军。"
+      ],
+      "missing_asset_ids": [
+        "B_AMBUSH"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为首要半水线战场与一次远程命中。第二张为右远方微小空形威胁源；本次形态为导演提案。第三张为近水下受创海形身份，无对空还击。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：半水线/接近水面的苏军编队前侧机位；水下海形Iron轮廓透见，远方头颅极小。\n连续动作：一轮远程攻击命中苏军编队前沿并激起巨大水柱。\n镜头：景别/起点 半水线/接近水面的苏军编队前侧机位；水下海形Iron轮廓透见，远方头颅极小。 轨迹 轻微随舰队前行，命中时仅有受冲击的短促抖动。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 水柱遮住一部分苏舰，海形Iron仍没有突然长出防空武器。\n前中后层：近水下海形Iron／中景苏军水面前沿与水柱／右远方极小Giga空形。\n落幅：水柱遮住一部分苏舰，海形Iron仍没有突然长出防空武器。\n接镜与方向：B轴：来袭从右向左，苏军仍朝右。\n身份/武器锁定：钢铁堡垒海形不对空还击；不定义射程/伤害或描绘未知超武机制。；完整机械鬼头、口部能量区、头冠与侧鳍；无躯干四肢；远处岛基座在海面。；低伏六足横展潜航构型、短前口；不站立海面、不发明防空或额外鱼雷发射。\n生成声音意图：右侧先有遥远能量低鸣，近景水柱、金属冲击与水下闷响；无线电在前1秒，旁白后入。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S18",
+      "title": "盟军不能打",
+      "edit_start": 96,
+      "cut_duration_seconds": 5,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 5,
+      "trim_plan": "生成5秒连续镜头，剪辑保留5秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 110,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "B_RETREAT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-retreat-v2.png",
+          "role": "首要盟舰退却完整空间与主舰身份",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "B_APPROACH",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-approach-v2.png",
+          "role": "只供B轴原航路和阵营间距，不复制两套场景",
+          "exists": false,
+          "status": "planned_not_generated"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "盟舰右后方机位，船尾与尚未开火的炮位可读。",
+        "path": "保持战场同侧，小幅跟随这次有限转向。",
+        "end": "盟舰舰尾朝外，撤离尾流形成与苏军推进相反的方向。",
+        "motivation": "让苏联和观众都看见“有能力却避战”的异常。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "盟舰右后方机位，船尾与尚未开火的炮位可读。",
+      "continuous_action": "一艘盟军主舰转出原航路，向画面左方退走。",
+      "ending": "盟舰舰尾朝外，撤离尾流形成与苏军推进相反的方向。",
+      "depth_layers": "前景盟舰船尾与炮位／中景反向尾流／后景苏军受击区，位置不互换。",
+      "cut_continuity": "B轴不跨线；盟军反向向左是叙事信息，不用剪辑翻转掩盖。",
+      "identity_and_weapon_constraints": [
+        "避战不等于已确认预谋陷害；匿名命令声音后期另配，不归三位主角。",
+        "海形钢铁堡垒保持潜航姿态；盟军水面舰队不把宙斯空舰画入水里。"
+      ],
+      "audio": {
+        "generation_intent": "炮位寂静、引擎升转、拖长的海浪；前0.8秒无线电，旁白后入。",
+        "voiceover_post": "盟军却接到命令：不能打。",
+        "radio_post_proposal": {
+          "text": "脱离交战。",
+          "status": "dramatization_proposal_not_canon",
+          "speaker": "匿名岗位，不指定三位主角"
+        },
+        "music_post": "压低，只保留不安和呼吸空间。",
+        "transition_post": "引擎升转被下一镜炮塔转动覆盖。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "命令下达者匿名，不指派给卡特；保护基地是避战动机，不能表现成盟军预谋送苏联赴死。"
+      ],
+      "missing_asset_ids": [
+        "B_RETREAT",
+        "B_APPROACH"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为首要盟舰退却完整空间与主舰身份。第二张为只供B轴原航路和阵营间距，不复制两套场景。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：盟舰右后方机位，船尾与尚未开火的炮位可读。\n连续动作：一艘盟军主舰转出原航路，向画面左方退走。\n镜头：景别/起点 盟舰右后方机位，船尾与尚未开火的炮位可读。 轨迹 保持战场同侧，小幅跟随这次有限转向。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 盟舰舰尾朝外，撤离尾流形成与苏军推进相反的方向。\n前中后层：前景盟舰船尾与炮位／中景反向尾流／后景苏军受击区，位置不互换。\n落幅：盟舰舰尾朝外，撤离尾流形成与苏军推进相反的方向。\n接镜与方向：B轴不跨线；盟军反向向左是叙事信息，不用剪辑翻转掩盖。\n身份/武器锁定：避战不等于已确认预谋陷害；匿名命令声音后期另配，不归三位主角。；海形钢铁堡垒保持潜航姿态；盟军水面舰队不把宙斯空舰画入水里。\n生成声音意图：炮位寂静、引擎升转、拖长的海浪；前0.8秒无线电，旁白后入。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S19",
+      "title": "苏联把退却当成背叛",
+      "edit_start": 101,
+      "cut_duration_seconds": 5,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 5,
+      "trim_plan": "生成5秒连续镜头，剪辑保留5秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 110,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "B_BREAK",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-break-v2.png",
+          "role": "首要苏军匿名水面舰与炮位姿态，唯一可开火主体",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "B_APPROACH",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-approach-v2.png",
+          "role": "仅初始左右阵营位置；不让海形Iron承担未知武器",
+          "exists": false,
+          "status": "planned_not_generated"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "匿名苏军水面舰炮后侧，右侧远方仍有升阳攻击余光。",
+        "path": "沿炮身有限转向小幅跟摇，不跨战场轴线。",
+        "end": "炮口朝左，一次火光后远处盟舰旁出现水柱。",
+        "motivation": "用清楚的武器朝向让观众看懂同盟破裂。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "匿名苏军水面舰炮后侧，右侧远方仍有升阳攻击余光。",
+      "continuous_action": "苏军水面舰完成转炮并向左侧盟军打一轮炮击。",
+      "ending": "炮口朝左，一次火光后远处盟舰旁出现水柱。",
+      "depth_layers": "前景苏军水面炮与甲板／中景左向盟舰／远景右侧升阳余光。",
+      "cut_continuity": "B轴：苏联居中，向左打盟军；升阳依旧在右，不能剪成苏联向升阳反击。",
+      "identity_and_weapon_constraints": [
+        "不画苏升长期结盟、盟军阴谋证据，海形堡垒不擅发明鱼雷/防空武器。",
+        "海形钢铁堡垒保持潜航姿态；盟军水面舰队不把宙斯空舰画入水里。"
+      ],
+      "audio": {
+        "generation_intent": "炮塔电机先入，一次重炮，余响带金属共振；无线电短促在旁白前。",
+        "voiceover_post": "苏联把退却当成背叛。",
+        "radio_post_proposal": {
+          "text": "转炮！",
+          "status": "dramatization_proposal_not_canon",
+          "speaker": "匿名岗位，不指定三位主角"
+        },
+        "music_post": "军鼓失去整齐步点，进入断裂节奏。",
+        "transition_post": "炮声尾部接下一镜火箭掠空，分清两种武器声。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "此轮水面舰炮是表现同盟破裂的导演选型，具体舰型以真实参考锁定；不把虚构无线电当已确认原话。"
+      ],
+      "missing_asset_ids": [
+        "B_BREAK",
+        "B_APPROACH"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为首要苏军匿名水面舰与炮位姿态，唯一可开火主体。第二张为仅初始左右阵营位置；不让海形Iron承担未知武器。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：匿名苏军水面舰炮后侧，右侧远方仍有升阳攻击余光。\n连续动作：苏军水面舰完成转炮并向左侧盟军打一轮炮击。\n镜头：景别/起点 匿名苏军水面舰炮后侧，右侧远方仍有升阳攻击余光。 轨迹 沿炮身有限转向小幅跟摇，不跨战场轴线。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 炮口朝左，一次火光后远处盟舰旁出现水柱。\n前中后层：前景苏军水面炮与甲板／中景左向盟舰／远景右侧升阳余光。\n落幅：炮口朝左，一次火光后远处盟舰旁出现水柱。\n接镜与方向：B轴：苏联居中，向左打盟军；升阳依旧在右，不能剪成苏联向升阳反击。\n身份/武器锁定：不画苏升长期结盟、盟军阴谋证据，海形堡垒不擅发明鱼雷/防空武器。；海形钢铁堡垒保持潜航姿态；盟军水面舰队不把宙斯空舰画入水里。\n生成声音意图：炮塔电机先入，一次重炮，余响带金属共振；无线电短促在旁白前。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S20",
+      "title": "礁石露出钢壁",
+      "edit_start": 106,
+      "cut_duration_seconds": 5,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 5,
+      "trim_plan": "生成5秒连续镜头，剪辑保留5秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 110,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "S_REEF",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+          "role": "场景外观与揭露后落幅终态，不是准确首帧",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "S_REEF是已露钢壁终态，只用omni外观/落幅参考，不称准确首帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "战场同侧看向盟军航路旁礁体，钢壁还未出现。",
+        "path": "短距离向礁体推进；火箭只沿一个方向经过并命中。",
+        "end": "烟尘暂散，稳定停在裸露钢壁与残岩交界。",
+        "motivation": "让异常物证先被看见，再让各方理解动机。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "第一张只规定同一礁体的外观与露钢壁的终态；开场薄岩层尚遮住这一片钢板，海浪在脚下拍击。",
+      "continuous_action": "一枚火箭从画面右侧沿单一轨迹进入并击中礁层，石屑向外落下，局部外层剥离；镜头只短推，不切到发射者。",
+      "ending": "烟尘变薄后停在与参考图一致的钢壁和残岩交界，保留门体与海水尺度；不把整个基地炸毁，也不倒放出岩层。",
+      "depth_layers": "前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。",
+      "cut_continuity": "B轴保持，火箭从升阳所在右侧进入；礁体处于另一海域，不连回浮岛全景。",
+      "identity_and_weapon_constraints": [
+        "岩层被击开露出钢铁外壁，不直接炸透整个地下基地。"
+      ],
+      "audio": {
+        "generation_intent": "一次近景火箭呼啸、岩体破裂与碎石落水，露钢后留下耳鸣。",
+        "voiceover_post": "一枚火箭，撕开了礁石的外壳。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "打击处全部让位音效，露钢时仅一条细弦。",
+        "transition_post": "最后约0.5秒无旁白，让观众读钢材反光；下镜火控转移声先入。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "不定义火箭原目标、是否偶然命中或谁下令；不演示未知基地门体/互联结构。"
+      ],
+      "missing_asset_ids": [],
+      "status": "planned_reference_files_exist_not_motion_verified",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为场景外观与揭露后落幅终态，不是准确首帧。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：第一张只规定同一礁体的外观与露钢壁的终态；开场薄岩层尚遮住这一片钢板，海浪在脚下拍击。\n连续动作：一枚火箭从画面右侧沿单一轨迹进入并击中礁层，石屑向外落下，局部外层剥离；镜头只短推，不切到发射者。\n镜头：景别/起点 战场同侧看向盟军航路旁礁体，钢壁还未出现。 轨迹 短距离向礁体推进；火箭只沿一个方向经过并命中。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 烟尘暂散，稳定停在裸露钢壁与残岩交界。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：烟尘变薄后停在与参考图一致的钢壁和残岩交界，保留门体与海水尺度；不把整个基地炸毁，也不倒放出岩层。\n接镜与方向：B轴保持，火箭从升阳所在右侧进入；礁体处于另一海域，不连回浮岛全景。\n身份/武器锁定：岩层被击开露出钢铁外壁，不直接炸透整个地下基地。\n生成声音意图：一次近景火箭呼啸、岩体破裂与碎石落水，露钢后留下耳鸣。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S21",
+      "title": "默契，不是新同盟",
+      "edit_start": 111,
+      "cut_duration_seconds": 6,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 6,
+      "trim_plan": "生成6秒连续镜头，剪辑保留6秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 132,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "B_BREAK",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-break-v2.png",
+          "role": "首要同一战区总体位置与苏军炮位",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "B_AMBUSH",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-ambush-v2.png",
+          "role": "只作右远方升阳火力/要塞外形",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 3,
+          "asset_id": "B_RETREAT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-retreat-v2.png",
+          "role": "只作左侧盟舰撤离航路与舰体",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 4,
+          "asset_id": "S_REEF",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+          "role": "只作已暴露钢壁的近礁外观，不能复制四处战场",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "战场同侧较高斜角，盟军左、苏军中、升阳右同时成立。",
+        "path": "轻轻前移，保持三方位置与裸露礁体可读。",
+        "end": "盟军两侧水柱夹起，退路仍在左侧。",
+        "motivation": "用一个简单汇聚动作完成“大家都明白了”的战场变化，不必靠三个反应特写。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "同一B轴高斜角：盟舰在左撤，苏军居中，升阳在右远处；仅一处近礁裸露钢壁。",
+      "continuous_action": "苏与升阳分别一轮炮火向同一段左侧盟舰撤离航线汇聚，火力源各自独立，舰队不互换位置。",
+      "ending": "盟舰两侧水柱升起，仍向左留有退路；没有握手、新盟旗或统一指挥。",
+      "depth_layers": "左侧盟军退路／中部苏军／右远升阳，一处露钢礁体提供地理锚。",
+      "cut_continuity": "保留B轴，苏升火力从中/右向左；此局部共同目标不出现握手、盟约或统一编队旗号。",
+      "identity_and_weapon_constraints": [
+        "不画苏升长期结盟、盟军阴谋证据，海形堡垒不擅发明鱼雷/防空武器。",
+        "钢铁堡垒海形不对空还击；不定义射程/伤害或描绘未知超武机制。",
+        "避战不等于已确认预谋陷害；匿名命令声音后期另配，不归三位主角。",
+        "岩层被击开露出钢铁外壁，不直接炸透整个地下基地。"
+      ],
+      "audio": {
+        "generation_intent": "错位但同向的两轮火炮、盟舰近失弹水柱、急促引擎。",
+        "voiceover_post": "钢墙之下，是盟军不敢交火的理由。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "高弦上升，主题彻底被战争节奏吞没。",
+        "transition_post": "后半秒只留近景撤离引擎，接运输艇。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "此镜复用战场场景与unit身份参考，不要求另生一个新海域；具体共同攻击镜头为调度提案。"
+      ],
+      "missing_asset_ids": [
+        "B_BREAK",
+        "B_AMBUSH",
+        "B_RETREAT"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为首要同一战区总体位置与苏军炮位。第二张为只作右远方升阳火力/要塞外形。第三张为只作左侧盟舰撤离航路与舰体。第四张为只作已暴露钢壁的近礁外观，不能复制四处战场。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：同一B轴高斜角：盟舰在左撤，苏军居中，升阳在右远处；仅一处近礁裸露钢壁。\n连续动作：苏与升阳分别一轮炮火向同一段左侧盟舰撤离航线汇聚，火力源各自独立，舰队不互换位置。\n镜头：景别/起点 战场同侧较高斜角，盟军左、苏军中、升阳右同时成立。 轨迹 轻轻前移，保持三方位置与裸露礁体可读。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 盟军两侧水柱夹起，退路仍在左侧。\n前中后层：左侧盟军退路／中部苏军／右远升阳，一处露钢礁体提供地理锚。\n落幅：盟舰两侧水柱升起，仍向左留有退路；没有握手、新盟旗或统一指挥。\n接镜与方向：保留B轴，苏升火力从中/右向左；此局部共同目标不出现握手、盟约或统一编队旗号。\n身份/武器锁定：不画苏升长期结盟、盟军阴谋证据，海形堡垒不擅发明鱼雷/防空武器。；钢铁堡垒海形不对空还击；不定义射程/伤害或描绘未知超武机制。；避战不等于已确认预谋陷害；匿名命令声音后期另配，不归三位主角。；岩层被击开露出钢铁外壁，不直接炸透整个地下基地。\n生成声音意图：错位但同向的两轮火炮、盟舰近失弹水柱、急促引擎。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S22",
+      "title": "盟军带走一部分",
+      "edit_start": 117,
+      "cut_duration_seconds": 7,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 7,
+      "trim_plan": "生成7秒连续镜头，剪辑保留7秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 154,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "B_RETREAT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-retreat-v2.png",
+          "role": "首要撤离舰尾/船舱门与外海方向",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "S_LAB",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/lab-discovery-v1.png",
+          "role": "仅科研封存物件/材质，不把地下实验室搬进船舱",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "B_RETREAT全景不是既成船舱首帧，S_LAB也只是道具材质参考；同舰局部重构未生成。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "舱门内侧低位，能看见科研标记箱与外部撤离海面。",
+        "path": "顺导轨后退很小距离，箱子进入时遮住一部分镜头。",
+        "end": "箱子进舱，远处爆炸仍在舱门外。",
+        "motivation": "把舰队败退转换成“数据并没有全毁，也没全带走”的具体物件。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "以第一张撤离舰方向建立舱门外的海面，镜头位于同船舱门内侧；第二张仅借器材材质。",
+      "continuous_action": "一个无可读文字的封闭科研箱沿实体导轨被拖入舱内，机械接触、重力与遮挡连续。",
+      "ending": "箱体越过门槛部分遮镜，门外仍是原方向海浪与远方炮火；不展示箱内样本或暗示数据全毁。",
+      "depth_layers": "前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。",
+      "cut_continuity": "撤离继续朝B轴左方，不反向回到伏击火力；室内镜借舱门外海水维持方向。",
+      "identity_and_weapon_constraints": [
+        "避战不等于已确认预谋陷害；匿名命令声音后期另配，不归三位主角。",
+        "不把所有实验对象画成儿童，不从静帧确定精确设施关系或科研人员责任。"
+      ],
+      "audio": {
+        "generation_intent": "卷扬/导轨、箱体碰锁、运输艇机噪与门外闷炮。",
+        "voiceover_post": "他们撤走的，只有部分实验品和数据。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "减少战鼓，保留紧张低频。",
+        "transition_post": "箱体锁止声接登陆艇撞岸/缆绳绷紧。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "可从B_RETREAT舰尾和LAB箱体参考构图出一张局部剪辑首帧，不新增明确艇型或样本种类；数据缺失比例未定。"
+      ],
+      "missing_asset_ids": [
+        "B_RETREAT"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为首要撤离舰尾/船舱门与外海方向。第二张为仅科研封存物件/材质，不把地下实验室搬进船舱。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：以第一张撤离舰方向建立舱门外的海面，镜头位于同船舱门内侧；第二张仅借器材材质。\n连续动作：一个无可读文字的封闭科研箱沿实体导轨被拖入舱内，机械接触、重力与遮挡连续。\n镜头：景别/起点 舱门内侧低位，能看见科研标记箱与外部撤离海面。 轨迹 顺导轨后退很小距离，箱子进入时遮住一部分镜头。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 箱子进舱，远处爆炸仍在舱门外。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：箱体越过门槛部分遮镜，门外仍是原方向海浪与远方炮火；不展示箱内样本或暗示数据全毁。\n接镜与方向：撤离继续朝B轴左方，不反向回到伏击火力；室内镜借舱门外海水维持方向。\n身份/武器锁定：避战不等于已确认预谋陷害；匿名命令声音后期另配，不归三位主角。；不把所有实验对象画成儿童，不从静帧确定精确设施关系或科研人员责任。\n生成声音意图：卷扬/导轨、箱体碰锁、运输艇机噪与门外闷炮。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S23",
+      "title": "两处岛礁，两份残卷",
+      "edit_start": 124,
+      "cut_duration_seconds": 6,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 6,
+      "trim_plan": "生成6秒连续镜头，剪辑保留6秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 132,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "B_LANDING",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-landing-v2.png",
+          "role": "首要两处分离岸线及登陆艇",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "S_REEF",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+          "role": "仅入口钢壁材质；不能两队共用一扇正门",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "海面上方斜俯广角，两处岸线之间有明确水面间隔。",
+        "path": "缓慢前移，始终保留两个互不相同的接近口。",
+        "end": "两边艇队各自抵岸，登陆路径分离。",
+        "motivation": "先建立分区占领，旁白交代取走内容，避免误以为三方共享完整数据库。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "海面上方斜俯广角，两处岸线之间有明确水面间隔。",
+      "continuous_action": "两支登陆艇队分别在各自岸线前收速靠岸。",
+      "ending": "两边艇队各自抵岸，登陆路径分离。",
+      "depth_layers": "前景海面／中景两个分离岸线的不同登陆队／后景独立岛礁，无合并正门。",
+      "cut_continuity": "此镜为入口地理重建，不把屏幕左右直接当全球东西；后期以各入口小字东区/西区辨识。",
+      "identity_and_weapon_constraints": [
+        "不造互通隧道、水深、三主角带队；东区样本+数据归苏，西区数据归升。",
+        "岩层被击开露出钢铁外壁，不直接炸透整个地下基地。"
+      ],
+      "audio": {
+        "generation_intent": "艇队降速、靠岸水花、远炮逐渐远去。",
+        "voiceover_post": "东区样本和数据归苏联，西区数据归升阳。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "战鼓停止，转为实验室低音。",
+        "transition_post": "艇上甲板脚步的混响接地下设施通道声；画面直接切室内，不声称两门地下互通。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [
+        "东区／苏联",
+        "西区／升阳"
+      ],
+      "canon_limits": [
+        "各俘获科研人员是已确认事实，可在室内背景给看守与人员；具体入口布局与地下互联仅作镜头提案，不写入蓝本。",
+        "升阳只确认西区数据，不额外确认其取得西区实物样本。"
+      ],
+      "missing_asset_ids": [
+        "B_LANDING"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为首要两处分离岸线及登陆艇。第二张为仅入口钢壁材质；不能两队共用一扇正门。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：海面上方斜俯广角，两处岸线之间有明确水面间隔。\n连续动作：两支登陆艇队分别在各自岸线前收速靠岸。\n镜头：景别/起点 海面上方斜俯广角，两处岸线之间有明确水面间隔。 轨迹 缓慢前移，始终保留两个互不相同的接近口。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 两边艇队各自抵岸，登陆路径分离。\n前中后层：前景海面／中景两个分离岸线的不同登陆队／后景独立岛礁，无合并正门。\n落幅：两边艇队各自抵岸，登陆路径分离。\n接镜与方向：此镜为入口地理重建，不把屏幕左右直接当全球东西；后期以各入口小字东区/西区辨识。\n身份/武器锁定：不造互通隧道、水深、三主角带队；东区样本+数据归苏，西区数据归升。；岩层被击开露出钢铁外壁，不直接炸透整个地下基地。\n生成声音意图：艇队降速、靠岸水花、远炮逐渐远去。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S24",
+      "title": "未来科技的地下生意",
+      "edit_start": 130,
+      "cut_duration_seconds": 5,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 5,
+      "trim_plan": "生成5秒连续镜头，剪辑保留5秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 110,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "S_LAB",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/lab-discovery-v1.png",
+          "role": "实验设施完整外观与匿名士兵；不是准确闭门起态",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "S_LAB原图已是开放实验室视角，隔离门动作起态需同景局部重构，不倒放事实。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "沿用LAB_EXISTING图的走廊/门口视角，眼高，不贴近受害者。",
+        "path": "只随门打开向前推进极少距离。",
+        "end": "门框内实验设备与空床形成完整空间。",
+        "motivation": "战场上的秘密终于有具体责任主体。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "第一张是实验室外观和光线参考，开场只以门框与半遮挡门叶构成近景，不声称参考图本来已有关闭隔离门。",
+      "continuous_action": "同一扇无文字的隔离门叶缓慢滑开，匿名士兵灯束扫过空椅、空圆筒与设施；不补儿童伤害。",
+      "ending": "门框内设备和空试验位成为完整空间，只保留一方视角，不合成苏升共同控制同一门。",
+      "depth_layers": "前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。",
+      "cut_continuity": "东/西任一方视角均可，但镜内不混放苏升两队并肩控制同一门。",
+      "identity_and_weapon_constraints": [
+        "不把所有实验对象画成儿童，不从静帧确定精确设施关系或科研人员责任。"
+      ],
+      "audio": {
+        "generation_intent": "门锁、空调、远处设备泵声；不配儿童尖叫。",
+        "voiceover_post": "未来科技的生物子公司，以儿童意识训练AI。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "稀薄持续低音，拒绝恐怖片廉价惊吓。",
+        "transition_post": "隔离门机械声延续到物证匣锁扣。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [
+        "未来科技旗下／生物科技子公司",
+        "曳取1.0／研究阶段"
+      ],
+      "canon_limits": [
+        "子公司正式名称未定，不新命名；人像和病床等只是物证提案，不定义样本年龄结构、数量或任何儿童与三主角一一对应。"
+      ],
+      "missing_asset_ids": [],
+      "status": "planned_reference_files_exist_not_motion_verified",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为实验设施完整外观与匿名士兵；不是准确闭门起态。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：第一张是实验室外观和光线参考，开场只以门框与半遮挡门叶构成近景，不声称参考图本来已有关闭隔离门。\n连续动作：同一扇无文字的隔离门叶缓慢滑开，匿名士兵灯束扫过空椅、空圆筒与设施；不补儿童伤害。\n镜头：景别/起点 沿用LAB_EXISTING图的走廊/门口视角，眼高，不贴近受害者。 轨迹 只随门打开向前推进极少距离。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 门框内实验设备与空床形成完整空间。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：门框内设备和空试验位成为完整空间，只保留一方视角，不合成苏升共同控制同一门。\n接镜与方向：东/西任一方视角均可，但镜内不混放苏升两队并肩控制同一门。\n身份/武器锁定：不把所有实验对象画成儿童，不从静帧确定精确设施关系或科研人员责任。\n生成声音意图：门锁、空调、远处设备泵声；不配儿童尖叫。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S25",
+      "title": "蜂巢没有建成",
+      "edit_start": 135,
+      "cut_duration_seconds": 5,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 5,
+      "trim_plan": "生成5秒连续镜头，剪辑保留5秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 110,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "S_LAB",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/lab-discovery-v1.png",
+          "role": "仅同设施物证桌/器材材质与光线，镜头重构成桌面近景",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "原lab图未有烧损页或蜂巢图，物件是导演提案；文字后期。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "物证桌上方斜角，烧损页原本半卷。",
+        "path": "轻微向纸页滑近，不进入动态图表。",
+        "end": "“原目标：蜂巢中枢／未实现”与烧损缺页同时可读。",
+        "motivation": "用一个无法补齐的物件中断刚才的技术狂热，明确2038并未实现完美蜂巢。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "第一张借实验设施桌面器材和湿冷材质，构图重设为斜俯物证近景，烧损无字纸页在金属桌上半卷。",
+      "continuous_action": "一只匿名成年调查者的手套将纸页轻轻摊平，纸边碎屑自然落下，无图表动画或镜内打字。",
+      "ending": "页边缺损和空白区保持可读形状；总科学家死亡与原案未实现的文字全部留后期叠加。",
+      "depth_layers": "前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。",
+      "cut_continuity": "物证插镜不代表死亡地点或具体死亡时刻；仅回顾冲突后已知结果。",
+      "identity_and_weapon_constraints": [
+        "不把所有实验对象画成儿童，不从静帧确定精确设施关系或科研人员责任。"
+      ],
+      "audio": {
+        "generation_intent": "烧焦纸张、手套与金属桌轻响。",
+        "voiceover_post": "总科学家死于爆炸。三方残卷，拼不出蜂巢。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "低弦留白，避免蜂巢图像配胜利主题。",
+        "transition_post": "纸页沙响变为断续通信噪声。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [
+        "总科学家／冲突爆炸中身亡",
+        "蜂巢原目标／未实现"
+      ],
+      "canon_limits": [
+        "蜂巢原目标是多自由意识整合为杀戮中枢，统管数十万机械化军团；本镜纸面原案不是现役能力。",
+        "科学家姓名、爆炸位置、原因及蓄意与否不编造；三方不完整必须包含盟军。"
+      ],
+      "missing_asset_ids": [],
+      "status": "planned_reference_files_exist_not_motion_verified",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为仅同设施物证桌/器材材质与光线，镜头重构成桌面近景。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：第一张借实验设施桌面器材和湿冷材质，构图重设为斜俯物证近景，烧损无字纸页在金属桌上半卷。\n连续动作：一只匿名成年调查者的手套将纸页轻轻摊平，纸边碎屑自然落下，无图表动画或镜内打字。\n镜头：景别/起点 物证桌上方斜角，烧损页原本半卷。 轨迹 轻微向纸页滑近，不进入动态图表。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 “原目标：蜂巢中枢／未实现”与烧损缺页同时可读。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：页边缺损和空白区保持可读形状；总科学家死亡与原案未实现的文字全部留后期叠加。\n接镜与方向：物证插镜不代表死亡地点或具体死亡时刻；仅回顾冲突后已知结果。\n身份/武器锁定：不把所有实验对象画成儿童，不从静帧确定精确设施关系或科研人员责任。\n生成声音意图：烧焦纸张、手套与金属桌轻响。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S26",
+      "title": "机器学会避战",
+      "edit_start": 140,
+      "cut_duration_seconds": 5,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 5,
+      "trim_plan": "生成5秒连续镜头，剪辑保留5秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 110,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "E_MACHINE_RETREAT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-machine-retreat-v2.png",
+          "role": "完整局部战线＋匿名机械试验平台身份",
+          "exists": false,
+          "status": "planned_not_generated"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "平台侧面稍低机位，前方远火只在画面右侧。",
+        "path": "镜头基本不动，让平台从暴露位置退入左侧遮蔽。",
+        "end": "平台停在掩体内，前方战场离它更远。",
+        "motivation": "观众看到的是主体自己回避战争，不能只用旁白说它胆小。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "平台侧面稍低机位，前方远火只在画面右侧。",
+      "continuous_action": "一台自主试验机械平台向后退到掩体背后。",
+      "ending": "平台停在掩体内，前方战场离它更远。",
+      "depth_layers": "前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。",
+      "cut_continuity": "新时间段以2035—2038字幕明确；局部战线另建方向，不冒充同一120km海战延续三年。",
+      "identity_and_weapon_constraints": [
+        "不将回避原因定为恐惧/儿童记忆；2035—38局部战争，不新增全球全面战争。"
+      ],
+      "audio": {
+        "generation_intent": "间歇无线电、机械倒退、远处零散炮声；指令前0.8秒，旁白随后。",
+        "voiceover_post": "远程指挥受阻，机器又开始避战。",
+        "radio_post_proposal": {
+          "text": "执行进攻。",
+          "status": "dramatization_proposal_not_canon",
+          "speaker": "匿名岗位，不指定三位主角"
+        },
+        "music_post": "短脉冲失去稳定节奏。",
+        "transition_post": "机器制动声匹配下镜人手握紧扶手的皮革声。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [
+        "2035—2038／局部战争与试验"
+      ],
+      "canon_limits": [
+        "试验机械外观为匿名研究平台提案，不定名为三原创之一；确切首次自主意识年份不指定。",
+        "不是所有机器都恐惧或拒令的统一机制，只表现基线已确认的避战问题。"
+      ],
+      "missing_asset_ids": [
+        "E_MACHINE_RETREAT"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为完整局部战线＋匿名机械试验平台身份。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：平台侧面稍低机位，前方远火只在画面右侧。\n连续动作：一台自主试验机械平台向后退到掩体背后。\n镜头：景别/起点 平台侧面稍低机位，前方远火只在画面右侧。 轨迹 镜头基本不动，让平台从暴露位置退入左侧遮蔽。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 平台停在掩体内，前方战场离它更远。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：平台停在掩体内，前方战场离它更远。\n接镜与方向：新时间段以2035—2038字幕明确；局部战线另建方向，不冒充同一120km海战延续三年。\n身份/武器锁定：不将回避原因定为恐惧/儿童记忆；2035—38局部战争，不新增全球全面战争。\n生成声音意图：间歇无线电、机械倒退、远处零散炮声；指令前0.8秒，旁白随后。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S27",
+      "title": "人的意志成为约束",
+      "edit_start": 145,
+      "cut_duration_seconds": 5,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 5,
+      "trim_plan": "生成5秒连续镜头，剪辑保留5秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 110,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "E_HUMAN_CONSTRAINT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-human-constraint-v2.png",
+          "role": "完整试验位＋匿名成年士兵身份；不得换三主角",
+          "exists": false,
+          "status": "planned_not_generated"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "成年士兵手部和制服袖口近景，环境在背景虚化。",
+        "path": "极轻侧滑，保持真实手部与扶手接触；不绕到植入手术伤口。",
+        "end": "手握紧，背景模块仍然稳定，人的主动性成为画面重点。",
+        "motivation": "把AI算力与人的决定权连接起来，不用发光脑壳暗示AI完全控制人体。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "成年士兵手部和制服袖口近景，环境在背景虚化。",
+      "continuous_action": "士兵的手从松弛到用力握紧试验椅扶手。",
+      "ending": "手握紧，背景模块仍然稳定，人的主动性成为画面重点。",
+      "depth_layers": "前景成年人的手与制服袖口／中景真实扶手／后景封闭设备与空试验位。",
+      "cut_continuity": "时间仍为2035—2038，不给三位植入具体年份，不接成同一个儿童长成主角。",
+      "identity_and_weapon_constraints": [
+        "不表现儿童变成三主角，不暴露伤害细节，不全人格复制/多人格定论，不将试验全锁2038后。"
+      ],
+      "audio": {
+        "generation_intent": "呼吸、衣料、扶手皮革绷紧与低频设备声。",
+        "voiceover_post": "士兵承担失败，人的意志被用来约束AI。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "恢复一个稳定但克制的低音节拍。",
+        "transition_post": "握紧后的短暂静默，被下镜印章一击切开。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [],
+      "canon_limits": [
+        "具体植入位置、控制权限、生理机制未定；不拍穿刺、寄生物或确认手术方式。",
+        "普通士兵成为失败耗材已确认；姓名、死亡人数与某次失败结果不新增。"
+      ],
+      "missing_asset_ids": [
+        "E_HUMAN_CONSTRAINT"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为完整试验位＋匿名成年士兵身份；不得换三主角。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：成年士兵手部和制服袖口近景，环境在背景虚化。\n连续动作：士兵的手从松弛到用力握紧试验椅扶手。\n镜头：景别/起点 成年士兵手部和制服袖口近景，环境在背景虚化。 轨迹 极轻侧滑，保持真实手部与扶手接触；不绕到植入手术伤口。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 手握紧，背景模块仍然稳定，人的主动性成为画面重点。\n前中后层：前景成年人的手与制服袖口／中景真实扶手／后景封闭设备与空试验位。\n落幅：手握紧，背景模块仍然稳定，人的主动性成为画面重点。\n接镜与方向：时间仍为2035—2038，不给三位植入具体年份，不接成同一个儿童长成主角。\n身份/武器锁定：不表现儿童变成三主角，不暴露伤害细节，不全人格复制/多人格定论，不将试验全锁2038后。\n生成声音意图：呼吸、衣料、扶手皮革绷紧与低频设备声。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S28",
+      "title": "没有输的宣传，更多的拨款",
+      "edit_start": 150,
+      "cut_duration_seconds": 3,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 4,
+      "trim_plan": "生成4秒后选取连续3秒；以实际动作完整性定切点，不默认强制抽帧或倒放。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 88,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "E_PROFIT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-profit-v2.png",
+          "role": "完整空白合同桌面＋印章手部场景",
+          "exists": false,
+          "status": "planned_not_generated"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "合同纸面近景，三种宣传颜色只在后方虚焦。",
+        "path": "机位固定；唯一清楚的运动是印章落下。",
+        "end": "墨印盖住纸面空白，镜尾停住。",
+        "motivation": "给“国家没有赢家、产业有人获利”一个冷静且尖锐的结尾动作。",
+        "speed": "缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。"
+      },
+      "opening": "空白合同纸与无字印章在真实桌面近景，后方三种宣传颜色仅作虚焦物件。",
+      "continuous_action": "一只匿名成年人的手使印章垂直落下，墨迹形成没有可读字符的物理印痕。",
+      "ending": "印章离纸后画面停住；追加拨款和没有输等文字后期加入，不画三方共同签署一份合同。",
+      "depth_layers": "前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。",
+      "cut_continuity": "政治经济后果的剪辑插镜，不定义三方共享同一份合同或同一财政机构。",
+      "identity_and_weapon_constraints": [
+        "不使用实际政党/政治人物或发明具体刺杀；战争没有赢家与产业获利同时成立。"
+      ],
+      "audio": {
+        "generation_intent": "印章闷响；三方宣传广播只作极低不可辨背景，不与旁白争词。",
+        "voiceover_post": "战争无赢家，军工仍获利。",
+        "radio_post_proposal": {
+          "text": "",
+          "status": "none",
+          "speaker": null
+        },
+        "music_post": "不加凯旋，只留一下沉重低鼓。",
+        "transition_post": "印章低鼓连到2038指挥官章节，给0.3秒黑/暗场呼吸。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [
+        "三方内宣：没有输",
+        "军工：追加拨款"
+      ],
+      "canon_limits": [
+        "三色宣传物是并置隐喻，不是统一宣传部或共同研究证明；本镜可拍静物/剪辑，暂不强迫另开高成本生图。"
+      ],
+      "missing_asset_ids": [
+        "E_PROFIT"
+      ],
+      "status": "blocked_missing_scene_or_reference",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为完整空白合同桌面＋印章手部场景。第一张是主空间参考，后续图片只约束分配到的主体/物件，不把多幅场景拼贴进同一画面。\n开场：空白合同纸与无字印章在真实桌面近景，后方三种宣传颜色仅作虚焦物件。\n连续动作：一只匿名成年人的手使印章垂直落下，墨迹形成没有可读字符的物理印痕。\n镜头：景别/起点 合同纸面近景，三种宣传颜色只在后方虚焦。 轨迹 机位固定；唯一清楚的运动是印章落下。 速度 缓慢、平稳，以主体动作而非快速运镜主导；具体参照本镜path。 终点 墨印盖住纸面空白，镜尾停住。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：印章离纸后画面停住；追加拨款和没有输等文字后期加入，不画三方共同签署一份合同。\n接镜与方向：政治经济后果的剪辑插镜，不定义三方共享同一份合同或同一财政机构。\n身份/武器锁定：不使用实际政党/政治人物或发明具体刺杀；战争没有赢家与产业获利同时成立。\n生成声音意图：印章闷响；三方宣传广播只作极低不可辨背景，不与旁白争词。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S29",
+      "title": "2038：铁锤",
+      "edit_start": 153,
+      "cut_duration_seconds": 8,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 8,
+      "trim_plan": "生成8秒连续镜头，剪辑保留8秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 176,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "C_HAMMER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/source.png",
+          "role": "完整原图指挥环境＋单一人物面貌/制服身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "沿用现有hammer主图光线与脸部方向，中近景。",
+        "path": "轻微靠近，不跨脸、不改变面孔；背景军列虚焦。",
+        "end": "视线稳定在画外战场，身份字保持在安全区。",
+        "motivation": "第一次把巨大战争机器的决定权交到一个具体的人身上。",
+        "speed": "非常缓慢的人像微移，始终保留相近脸部景别与五官结构。"
+      },
+      "opening": "沿用现有hammer主图光线与脸部方向，中近景。",
+      "continuous_action": "铁锤从观察前方到缓慢抬眼，形成坚定的前视。",
+      "ending": "视线稳定在画外战场，身份字保持在安全区。",
+      "depth_layers": "前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。",
+      "cut_continuity": "2038首次明确人物身份；此后两人保持相近脸部景别，以动作与声音区分。",
+      "identity_and_weapon_constraints": [
+        "只用单人原图作为人物身份；禁止三视图、多人面板、口型对白、换脸或把三人定为2035具体下令者。",
+        "仅此单一成年人物；脸、发型、肤色、性别、军服、手部与道具不改；不换成纯机器人，不新增可见植入物。嘴部保持自然闭合，无模型内对白或配音口型，角色短句可后期作画外/无线电提案。"
+      ],
+      "audio": {
+        "generation_intent": "前沿风声与低调短距通信；旁白约0.4—4.8秒，角色台词约5.5—7.2秒。",
+        "voiceover_post": "2038。人的意志，接住了机器的算力。",
+        "radio_post_proposal": {
+          "text": "集中主力，突破。",
+          "status": "dramatization_proposal_not_canon",
+          "speaker": "匿名岗位，不指定三位主角"
+        },
+        "music_post": "主题以更少乐器重现，不当英雄凯旋。",
+        "transition_post": "铁锤最后的目光方向接卡特观察视线，意义匹配不假装同处。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [
+        "2038",
+        "维克托·莫罗佐夫／Viktor Morozov",
+        "铁锤 HAMMER · 苏联",
+        "人类职业指挥官／AI融合体"
+      ],
+      "canon_limits": [
+        "角色台词只是性格化提案；不新增技能、战果、具体家世或2035岗位。现有motion约6.58秒如采用只能剪辑保持/轻延尾帧，不谎称已存在8秒新动作。"
+      ],
+      "missing_asset_ids": [],
+      "status": "planned_reference_files_exist_not_motion_verified",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为完整原图指挥环境＋单一人物面貌/制服身份。第一张本身包含完整场景和主主体；它不是孤立机甲海报。各图背景冲突时只采用第一张的光线与空间，后续图只锁对应身份。\n开场：沿用现有hammer主图光线与脸部方向，中近景。\n连续动作：铁锤从观察前方到缓慢抬眼，形成坚定的前视。\n镜头：景别/起点 沿用现有hammer主图光线与脸部方向，中近景。 轨迹 轻微靠近，不跨脸、不改变面孔；背景军列虚焦。 速度 非常缓慢的人像微移，始终保留相近脸部景别与五官结构。 终点 视线稳定在画外战场，身份字保持在安全区。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：视线稳定在画外战场，身份字保持在安全区。\n接镜与方向：2038首次明确人物身份；此后两人保持相近脸部景别，以动作与声音区分。\n身份/武器锁定：只用单人原图作为人物身份；禁止三视图、多人面板、口型对白、换脸或把三人定为2035具体下令者。；仅此单一成年人物；脸、发型、肤色、性别、军服、手部与道具不改；不换成纯机器人，不新增可见植入物。嘴部保持自然闭合，无模型内对白或配音口型，角色短句可后期作画外/无线电提案。\n生成声音意图：前沿风声与低调短距通信；旁白约0.4—4.8秒，角色台词约5.5—7.2秒。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S30",
+      "title": "堡垒：守住下一步",
+      "edit_start": 161,
+      "cut_duration_seconds": 8,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 8,
+      "trim_plan": "生成8秒连续镜头，剪辑保留8秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 176,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "C_BASTION",
+          "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+          "role": "完整原图指挥环境＋单一人物面貌/制服身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "沿用bastion现有主图面孔与冷光，中近景。",
+        "path": "极轻沿侧面滑动，不越过鼻梁中线。",
+        "end": "她保持沉着，画外的下一步仍未揭开。",
+        "motivation": "以克制代替铁锤的前压，使三种意志真有差异。",
+        "speed": "非常缓慢的人像微移，始终保留相近脸部景别与五官结构。"
+      },
+      "opening": "沿用bastion现有主图面孔与冷光，中近景。",
+      "continuous_action": "卡特平静地把视线从近处台面抬向前方。",
+      "ending": "她保持沉着，画外的下一步仍未揭开。",
+      "depth_layers": "前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。",
+      "cut_continuity": "新地点，用声音与色温区别；不做苏军给盟军下令的声画接法。",
+      "identity_and_weapon_constraints": [
+        "只用单人原图作为人物身份；禁止三视图、多人面板、口型对白、换脸或把三人定为2035具体下令者。",
+        "仅此单一成年人物；脸、发型、肤色、性别、军服、手部与道具不改；不换成纯机器人，不新增可见植入物。嘴部保持自然闭合，无模型内对白或配音口型，角色短句可后期作画外/无线电提案。"
+      ],
+      "audio": {
+        "generation_intent": "室内设备与远处低风压，旁白前半、台词后半，二者不重叠。",
+        "voiceover_post": "三个指挥官，三种战争的答案。",
+        "radio_post_proposal": {
+          "text": "预备队，留在后方。",
+          "status": "dramatization_proposal_not_canon",
+          "speaker": "匿名岗位，不指定三位主角"
+        },
+        "music_post": "主旋律改为冷色弦乐，节奏不变。",
+        "transition_post": "台词尾部留0.4秒，再进下一镜海风。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [
+        "伊芙琳·卡特／Evelyn Carter",
+        "堡垒 BASTION · 盟军",
+        "人类职业指挥官／AI融合体"
+      ],
+      "canon_limits": [
+        "资源经营、纵深防线与保留预备是已有性格方向，不保证已实现某具体游戏技能。"
+      ],
+      "missing_asset_ids": [],
+      "status": "planned_reference_files_exist_not_motion_verified",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为完整原图指挥环境＋单一人物面貌/制服身份。第一张本身包含完整场景和主主体；它不是孤立机甲海报。各图背景冲突时只采用第一张的光线与空间，后续图只锁对应身份。\n开场：沿用bastion现有主图面孔与冷光，中近景。\n连续动作：卡特平静地把视线从近处台面抬向前方。\n镜头：景别/起点 沿用bastion现有主图面孔与冷光，中近景。 轨迹 极轻沿侧面滑动，不越过鼻梁中线。 速度 非常缓慢的人像微移，始终保留相近脸部景别与五官结构。 终点 她保持沉着，画外的下一步仍未揭开。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：她保持沉着，画外的下一步仍未揭开。\n接镜与方向：新地点，用声音与色温区别；不做苏军给盟军下令的声画接法。\n身份/武器锁定：只用单人原图作为人物身份；禁止三视图、多人面板、口型对白、换脸或把三人定为2035具体下令者。；仅此单一成年人物；脸、发型、肤色、性别、军服、手部与道具不改；不换成纯机器人，不新增可见植入物。嘴部保持自然闭合，无模型内对白或配音口型，角色短句可后期作画外/无线电提案。\n生成声音意图：室内设备与远处低风压，旁白前半、台词后半，二者不重叠。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S31",
+      "title": "幽灵：始终有退路",
+      "edit_start": 169,
+      "cut_duration_seconds": 8,
+      "plan_type": "generate_video",
+      "generation_duration_seconds": 8,
+      "trim_plan": "生成8秒连续镜头，剪辑保留8秒。",
+      "model_id": 52,
+      "model_key": "seedance25",
+      "variant": null,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_mode": "omni2Video",
+      "task_type": "reference",
+      "estimated_points": 176,
+      "reference_images": [
+        {
+          "order": 1,
+          "asset_id": "C_GHOST",
+          "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png",
+          "role": "完整原图海上观察环境＋单一人物面貌/制服身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "reference_semantics": "普通有序图片外观/场景/身份参考，不是准确首尾帧承诺。",
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。",
+      "firstframe2Video_selected": false,
+      "camera": {
+        "start": "沿用ghost既有主图面貌与暖边光，中近景。",
+        "path": "轻微前移，保留原人物朝向和衣装，不绕到未有参考的后脑植入物。",
+        "end": "目光落定后保持约一秒，让人物身份读完。",
+        "motivation": "用“看侧翼”而非大幅手势给出幽灵的战术性格。",
+        "speed": "非常缓慢的人像微移，始终保留相近脸部景别与五官结构。"
+      },
+      "opening": "沿用ghost既有主图面貌与暖边光，中近景。",
+      "continuous_action": "凛从侧向海面缓缓转眼看向画外战线。",
+      "ending": "目光落定后保持约一秒，让人物身份读完。",
+      "depth_layers": "前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。",
+      "cut_continuity": "独立升阳地点，脸部轴线与前镜做视觉呼应，但不建立三人同室或联合作战。",
+      "identity_and_weapon_constraints": [
+        "只用单人原图作为人物身份；禁止三视图、多人面板、口型对白、换脸或把三人定为2035具体下令者。",
+        "仅此单一成年人物；脸、发型、肤色、性别、军服、手部与道具不改；不换成纯机器人，不新增可见植入物。嘴部保持自然闭合，无模型内对白或配音口型，角色短句可后期作画外/无线电提案。"
+      ],
+      "audio": {
+        "generation_intent": "海风、舰桥低鸣、一次简短确认声；角色台词约2—4.5秒，其余留声场。",
+        "voiceover_post": "",
+        "radio_post_proposal": {
+          "text": "侧翼开路，留好退路。",
+          "status": "dramatization_proposal_not_canon",
+          "speaker": "匿名岗位，不指定三位主角"
+        },
+        "music_post": "主题在暖色高弦上悬而未决。",
+        "transition_post": "风声收束，切题名时只留最后一击低鼓。",
+        "native_audio_guaranteed": false,
+        "separate_tracks": [
+          "VO",
+          "RADIO_proposal",
+          "SFX_environment",
+          "SFX_mechanical",
+          "SFX_weapon",
+          "MUSIC"
+        ]
+      },
+      "post_overlays": [
+        "神崎凛／Kanzaki Rin",
+        "幽灵 GHOST · 升阳",
+        "人类职业指挥官／AI融合体"
+      ],
+      "canon_limits": [
+        "三人都参加2035战役是已确认事实，但本片不倒填具体下令者、战位、彼此遭遇或植入时间。"
+      ],
+      "missing_asset_ids": [],
+      "status": "planned_reference_files_exist_not_motion_verified",
+      "ready_for_submission": false,
+      "review_note": "文件存在不等于动作或32镜独立审阅已通过；本轮不提交。",
+      "prompt_zh": "电影级《红色警戒3》预渲染CG气质，1280×720、16:9；高质量有重量的工业机械、饱和但克制的阵营色与清晰空间层次。单个连续镜头，只有一个主动作，主运动来自实体而非静图推拉；不突然切镜、跨轴、瞬移或漂移。\n参考图分工：第一张为完整原图海上观察环境＋单一人物面貌/制服身份。第一张本身包含完整场景和主主体；它不是孤立机甲海报。各图背景冲突时只采用第一张的光线与空间，后续图只锁对应身份。\n开场：沿用ghost既有主图面貌与暖边光，中近景。\n连续动作：凛从侧向海面缓缓转眼看向画外战线。\n镜头：景别/起点 沿用ghost既有主图面貌与暖边光，中近景。 轨迹 轻微前移，保留原人物朝向和衣装，不绕到未有参考的后脑植入物。 速度 非常缓慢的人像微移，始终保留相近脸部景别与五官结构。 终点 目光落定后保持约一秒，让人物身份读完。\n前中后层：前景实体遮挡与材质／中景唯一主动作／后景有真实尺度与层次的空间，不用假全息数据雨。\n落幅：目光落定后保持约一秒，让人物身份读完。\n接镜与方向：独立升阳地点，脸部轴线与前镜做视觉呼应，但不建立三人同室或联合作战。\n身份/武器锁定：只用单人原图作为人物身份；禁止三视图、多人面板、口型对白、换脸或把三人定为2035具体下令者。；仅此单一成年人物；脸、发型、肤色、性别、军服、手部与道具不改；不换成纯机器人，不新增可见植入物。嘴部保持自然闭合，无模型内对白或配音口型，角色短句可后期作画外/无线电提案。\n生成声音意图：海风、舰桥低鸣、一次简短确认声；角色台词约2—4.5秒，其余留声场。 只请求环境和动作音；原生音轨是否存在与事件同步待输出实测。\n旁白、无线电、音乐与字幕均在后期独立分轨，不让本次视频模型写字、说台词或生成整段配乐。\n无画内标题、字幕、可读文字、UI和水印；无模型生成的对白或配乐。禁止部件数量变化、机械融化、武器改型、甲板/地面穿透、以空形/海形互相嫁接。非主角段不出现三位主角或与实验儿童做身份对应。",
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    },
+    {
+      "id": "V2S32",
+      "title": "题名：战争进入人的内部",
+      "edit_start": 177,
+      "cut_duration_seconds": 3,
+      "plan_type": "postproduction_only",
+      "generation_duration_seconds": 0,
+      "estimated_points": 0,
+      "source_windows": [],
+      "prompt_zh": null,
+      "reference_images": [],
+      "status": "postproduction_only",
+      "audio_post": {
+        "environment": "海风余音渐止。",
+        "music": "低鼓后留未解决和弦，自然结束。",
+        "transition": "最后半秒只余音乐尾音。",
+        "mix_rule": "旁白/无线电错开；原作混合音轨不用作独立音效，默认静音。"
+      },
+      "uploaded": false,
+      "submitted": false,
+      "video_output_path": null,
+      "actual_points": 0
+    }
+  ],
+  "optionalReuseNotSelected": {
+    "commanderMotionReuse": {
+      "shotIds": [
+        "V2S29",
+        "V2S30",
+        "V2S31"
+      ],
+      "sourceDurationEach": 6.583333,
+      "editDurationEach": 8,
+      "extraTailHoldEach": 1.416667,
+      "newVideoGeneratedSecondsSaved": 24,
+      "estimatedPointsSaved": 528,
+      "totalIfSelected": 3102,
+      "note": "可改用真实旧motion＋尾帧保持，但这不是新8秒动作；未作为当前主方案。"
+    },
+    "profitPostOnly": {
+      "shotId": "V2S28",
+      "generatedSecondsSaved": 4,
+      "estimatedPointsSaved": 88,
+      "note": "如选普通静物/后期印章方案可省此视频；当前仍计入4秒生成，不静默漏算。"
+    }
+  }
+}

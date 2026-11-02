@@ -1,0 +1,207 @@
+{
+  "status": "visual_screening_complete_not_independent_promotion_approval",
+  "reviewer": "quality_integrator (authoring lane)",
+  "scope": "Additional current unit identity clarity only; excludes the six already selected R_* replacements, commanders, props and scene-start images. Contact-sheet screen for 10 vehicles, separate full-image inspection for 2 infantry.",
+  "extra_replacements_recommended": [],
+  "contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/review/unit-reference-quality-v2.3.1/other-unit-clarity-contact.png",
+  "assets": [
+    {
+      "asset_id": "U_IRON_SEA",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+      "sha256": "278e1b5b277ef83fa0eb1e47dd5d1dc7fc54fb5becccf8ec41732ea5247bb198",
+      "real_dimensions_and_format": {
+        "width": 1672,
+        "height": 941,
+        "format": "PNG"
+      },
+      "used_by_shots": [
+        "V2S13",
+        "V2S16",
+        "V2S17"
+      ],
+      "observation": "水下蓝色低对比及水粒子存在；近景机体、拳臂和炮口仍分辨清楚，无明显低清放大痕迹。",
+      "needs_extra_clarity_replacement": false
+    },
+    {
+      "asset_id": "U_GIGA_AIR",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+      "sha256": "7734c59dd4fff69cd6c7d9bbbd851d87342c04fb331f9341df2f72fde1a4864c",
+      "real_dimensions_and_format": {
+        "width": 1672,
+        "height": 941,
+        "format": "PNG"
+      },
+      "used_by_shots": [
+        "V2S07",
+        "V2S11",
+        "V2S15",
+        "V2S17",
+        "V2S21"
+      ],
+      "observation": "主机占幅大，白红分层甲片、鬼面和下颚能量口可辨。",
+      "needs_extra_clarity_replacement": false
+    },
+    {
+      "asset_id": "U_GIGA_SEA",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+      "sha256": "b349f7bfd2b821191c9d75495e0a041922e00a06a86367e9e53c20cae6824585",
+      "real_dimensions_and_format": {
+        "width": 1672,
+        "height": 941,
+        "format": "PNG"
+      },
+      "used_by_shots": [
+        "V2S07",
+        "V2S10"
+      ],
+      "observation": "中心海形主体占幅充足，四面浮翼和中央塔体可辨；远舰按背景处理。",
+      "needs_extra_clarity_replacement": false
+    },
+    {
+      "asset_id": "U_ZEUS",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png",
+      "sha256": "41be871f672b4a364bdfa2c1899c31f4fb291877e2171d2e9467ecb3a10a1fc6",
+      "real_dimensions_and_format": {
+        "width": 1672,
+        "height": 941,
+        "format": "PNG"
+      },
+      "used_by_shots": [
+        "V2S14",
+        "V2S16"
+      ],
+      "observation": "主舰居中占幅大，甲板分片和侧舷推进器可辨。",
+      "needs_extra_clarity_replacement": false
+    },
+    {
+      "asset_id": "U_COLD",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cold-prism-v1.png",
+      "sha256": "6c76ff2d81688f666e07d91c14061be90f1751d059b3e39d4cb1b4ef2e600078",
+      "real_dimensions_and_format": {
+        "width": 1672,
+        "height": 941,
+        "format": "PNG"
+      },
+      "used_by_shots": [
+        "V2S14"
+      ],
+      "observation": "灰船与灰海对比较弱，但主舰近景舱体、炮塔和外轮廓清楚；不是小图上采样的明显模糊。",
+      "needs_extra_clarity_replacement": false
+    },
+    {
+      "asset_id": "U_CRIMSON",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+      "sha256": "d788aa7cd9e1d068cec96874bdb37ba4d38223f31611c6b2eabb71a9178c7629",
+      "real_dimensions_and_format": {
+        "width": 1672,
+        "height": 941,
+        "format": "PNG"
+      },
+      "used_by_shots": [
+        "V2S10",
+        "V2S12"
+      ],
+      "observation": "近景白红主艇占幅大，侧舷与喷口清楚。",
+      "needs_extra_clarity_replacement": false
+    },
+    {
+      "asset_id": "X_ROTOR_IDENTITY_R2",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg",
+      "sha256": "348b564e711ba5955003196bc2ec0358be801a2126bec313989b3f6c0d1fed1d",
+      "real_dimensions_and_format": {
+        "width": 2048,
+        "height": 1152,
+        "format": "JPEG"
+      },
+      "used_by_shots": [
+        "V2S07",
+        "V2S11",
+        "V2S15"
+      ],
+      "observation": "桨叶有预期运动模糊；机鼻、机身、两侧肢体和中心轮廓可辨，主体占幅较其他身份图小，仍足以约束现行远景身份，不建议新增替换。",
+      "needs_extra_clarity_replacement": false
+    },
+    {
+      "asset_id": "D23_DREADNOUGHT",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-dreadnought.jpg",
+      "sha256": "338a96fea12a2f8391cf407aa37a6a4cfc5cbcd77118ed6ed5862fbe6d81e403",
+      "real_dimensions_and_format": {
+        "width": 2048,
+        "height": 1152,
+        "format": "JPEG"
+      },
+      "used_by_shots": [
+        "V2S16",
+        "V2S17",
+        "V2S19",
+        "V2S21"
+      ],
+      "observation": "主舰占幅大，三枚可见火箭、炮口和塔体可辨。",
+      "needs_extra_clarity_replacement": false
+    },
+    {
+      "asset_id": "D23_FUTURE_TANK",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-future-tank.jpg",
+      "sha256": "372edc1b379034fb5637db318a9cfd91ef9803cf6ea64a486d21f5e22dfa3239",
+      "real_dimensions_and_format": {
+        "width": 2560,
+        "height": 1440,
+        "format": "JPEG"
+      },
+      "used_by_shots": [
+        "V2S26"
+      ],
+      "observation": "棚拍式大主体，双履带和双炮结构清楚。",
+      "needs_extra_clarity_replacement": false
+    },
+    {
+      "asset_id": "D23_ASSAULT_DESTROYER_R2",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-assault-destroyer-r2.jpg",
+      "sha256": "fe5d7ab338e2d8e3c701caf4ac88fd06a94f215522816c3631054734582ee196",
+      "real_dimensions_and_format": {
+        "width": 2048,
+        "height": 1152,
+        "format": "JPEG"
+      },
+      "used_by_shots": [
+        "V2S16",
+        "V2S18",
+        "V2S21"
+      ],
+      "observation": "斜侧大主体；舰桥、主炮和船首细节清楚。",
+      "needs_extra_clarity_replacement": false
+    },
+    {
+      "asset_id": "D23_CONSCRIPT",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-conscript.jpg",
+      "sha256": "696822f77f8bfd1c26c81b8ac0996f94dfafaaaa50e85e6fdc475ea91cb2a5da",
+      "real_dimensions_and_format": {
+        "width": 1536,
+        "height": 2048,
+        "format": "JPEG"
+      },
+      "used_by_shots": [
+        "V2S23",
+        "V2S24"
+      ],
+      "observation": "单独查看整张1536×2048：人物占幅充足，帽徽、枪械和服装纹理清楚。",
+      "needs_extra_clarity_replacement": false
+    },
+    {
+      "asset_id": "D23_IMPERIAL_WARRIOR",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg",
+      "sha256": "0329f0c068e456c2487e9bf03074d8f44c22a9a99a8a029aa3f33a3f3c2c3783",
+      "real_dimensions_and_format": {
+        "width": 1536,
+        "height": 2048,
+        "format": "JPEG"
+      },
+      "used_by_shots": [
+        "V2S09",
+        "V2S23"
+      ],
+      "observation": "单独查看整张1536×2048：头盔分片、胸甲、步枪和佩刀清楚。",
+      "needs_extra_clarity_replacement": false
+    }
+  ]
+}

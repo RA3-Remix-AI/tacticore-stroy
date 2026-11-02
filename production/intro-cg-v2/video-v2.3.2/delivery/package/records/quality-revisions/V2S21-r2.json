@@ -1,0 +1,46 @@
+{
+  "shot_id": "V2S21",
+  "revision": "runtime-motion-repair-2-firstframe",
+  "author": "/root/video_qa",
+  "created_at": "2026-10-30T18:06:49.191925+08:00",
+  "original_prompt_sha256": "afde0f1c628fccba221c672fd1d55e36b5d5cd17db2128e0944123bc6ea5fa8b",
+  "first_video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S21.mp4",
+  "first_video_sha256": "eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642",
+  "previous_correction_video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21/outputs/V2S21.mp4",
+  "previous_correction_video_sha256": "6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c",
+  "previous_correction_review": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21/motion-review.json",
+  "reason": "First quality correction froze all V4 missiles; actual frames show only the distant floating-head attack. This explicitly authorized second correction uses the complete approved scene as a true first frame and a concise positive ordered action description.",
+  "revised_prompt": "红警3电影CG，16:9，单个连续镜头。以这张完整场景图作为准确首帧，保持同侧中低斜角轻轻前移。\n盟舰在左近景朝左撤离；中央无畏舰舰首朝右；鬼头留在右远空，唯一露钢壁礁体留在右近景。\n动作依次完成：无畏舰靠近舰桥、已朝左上高抬的那一枚V4立即点火，沿原左上导轨飞出，向盟舰撤离航路前方的海面落去，只有一股火箭尾焰。这个发射位置随即留下清楚的空导轨。另两枚朝右上的红头V4及其导轨维持首帧位置和角度，完整留在舰上。随后右远鬼头另发一次独立短攻击；两次攻击先后在盟舰两侧形成近失水柱。盟舰持续向左撤离，不开火，左侧退路始终畅通。\n舰艇、水线、岩层和鬼头始终处于同一空间，保持各自形态与航向；无畏舰是同型匿名另一舰，不新增舰名或补弹。\n声音：两次错开的独立发射声与近失弹水柱。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+  "prompt_zh": "红警3电影CG，16:9，单个连续镜头。以这张完整场景图作为准确首帧，保持同侧中低斜角轻轻前移。\n盟舰在左近景朝左撤离；中央无畏舰舰首朝右；鬼头留在右远空，唯一露钢壁礁体留在右近景。\n动作依次完成：无畏舰靠近舰桥、已朝左上高抬的那一枚V4立即点火，沿原左上导轨飞出，向盟舰撤离航路前方的海面落去，只有一股火箭尾焰。这个发射位置随即留下清楚的空导轨。另两枚朝右上的红头V4及其导轨维持首帧位置和角度，完整留在舰上。随后右远鬼头另发一次独立短攻击；两次攻击先后在盟舰两侧形成近失水柱。盟舰持续向左撤离，不开火，左侧退路始终畅通。\n舰艇、水线、岩层和鬼头始终处于同一空间，保持各自形态与航向；无畏舰是同型匿名另一舰，不新增舰名或补弹。\n声音：两次错开的独立发射声与近失弹水柱。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+  "original_prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景、光照和动作起态；第2张：仅锁无畏舰级、三架与V4轮廓，不锁具体同一舰号，不覆盖首图导弹角度或背景；第3张：突袭驱逐舰·完整桅杆留边修订；第4张：仅超级要塞无躯干鬼头空形；第5张：仅岩层与露钢壁材质。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：同侧中低斜角，盟舰舰首朝左撤离；中央是编队另一艘同型匿名无畏舰，舰首仍朝右、三枚V4待发，选定一枚朝左上高抬，另两枚原角度留架；右远鬼头与右近单处露钢礁壁可读。\n动作：这艘同型无畏舰的选定V4离架，与升阳一次独立攻击错开，向左侧撤离航路施压，盟舰两侧出现近失水柱。\n镜头：保持同侧中低斜角轻轻前移，盟舰撤路、苏舰甲板、右远鬼头与唯一礁壁仍可读。\n落幅：盟舰仍向左留有退路，苏升位置不变。\n保持：这是另一艘同型匿名无畏舰，不是V19发射舰，不加舰名、艇号或补弹；另一舰只发选定左上V4，另两枚原右上角度留架；舰首仍右，不旋架、转舰或齐射；盟舰向左撤且不开火，右远小鬼头另一次独立攻击错开，不变共同舰队；只一处已露钢壁礁体，保留岩层与水线，不炸穿基地或堵死左退路\n声音：两次错开的独立发射声与近失弹水柱。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+  "mode": "firstframe2Video",
+  "generate_mode": "firstframe2Video",
+  "task_type": null,
+  "reference_ids": [
+    "D23_CROSSFIRE_START_R2"
+  ],
+  "reference_images": [
+    {
+      "order": 1,
+      "asset_id": "D23_CROSSFIRE_START_R2",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-crossfire-start-r2.png",
+      "role": "唯一完整场景、光照和动作起态",
+      "exists": true,
+      "sha256": "85aee94f204ab322a489bd189009d8dd4f9ad67380d4639c3164fcaf4dcb3ee8",
+      "review_status": "pass",
+      "review_record": "D23_CROSSFIRE_START_R2",
+      "ready_for_submission": false
+    }
+  ],
+  "reference_scope_rationale": "The single complete opening-state image contains all required ships, three V4 missile states, floating head, waterline and exposed reef; no identity-only image is needed as an exact first frame.",
+  "model_id": 52,
+  "duration_seconds": 6,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "audio_generation_intent_unchanged": true,
+  "sound_post_tail_byte_exact": true,
+  "formal_files_modified": false,
+  "automatic_retry": false,
+  "requires_independent_review_before_manual_submit": true,
+  "parent_authorization": "Root explicitly authorized a second quality correction using firstframe2Video and the complete single scene on this task turn."
+}

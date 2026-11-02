@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "reviewer": "/root/verifier",
+  "completed_at": "2026-10-30T17:43:20.125124+08:00",
+  "scope": "Formal generation readiness, runner review, first-batch exact dry-run parameters; no paid submission by verifier",
+  "runner_sha256": "79567fea89b1f0342a2604cdb5b4f1aee273d20dfc32502c54059b021ca3c077",
+  "formal_prompt_sha256": "8676b6bbbce9ac50818f57d05574e998d1b9d6c362cb5e81c78cfb699e113d0b",
+  "formal_checks": {
+    "generated_shots": 28,
+    "generated_seconds": 165,
+    "all_reference_bindings": 77,
+    "all_reference_hashes_match": true,
+    "all_prompts_nonempty": true,
+    "all_sound_intents_in_prompt": true,
+    "model": 52,
+    "mode": "omni2Video",
+    "task_type": "reference",
+    "resolution": "720p",
+    "aspect_ratio": "16:9"
+  },
+  "live_cli_checks": [
+    "Read installed README Video Generation section and video generate --help",
+    "Executed oiioii --json inspect models --domain video: model52 present,720p/16:9 supported,duration4–30s",
+    "V2S03 and V2S09 dryrun valid,exact formal prompts and ordered URIs,each6s132estimated points"
+  ],
+  "mock_checks": [
+    "Repeated submit executes only one generation command",
+    "Ambiguous submission only queries task list; no generation retry",
+    "Changed reference SHA blocks submit"
+  ],
+  "recommended_early_motion_review": [
+    "V2S09 crowd marching,identity separation,complete flag/equipment",
+    "V2S11 Sea-Wing morph and screen axis",
+    "V2S17 gap spatial readability",
+    "V2S21 multi-side engagement spatial continuity",
+    "V2S29-31 protagonist identity stability"
+  ],
+  "limit": "Atomic replacement persists process-crash intent; no fsync power-loss guarantee. Native audio quality not guaranteed by model and requires output audit."
+}

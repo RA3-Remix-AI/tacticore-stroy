@@ -1,0 +1,62 @@
+{
+  "version": "2.3.1",
+  "reviewer": "root_independent_visual_review_of_other_worker",
+  "entries": [
+    {
+      "id": "R_RAZOR",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/razor-cruiser.png",
+      "evidence": "Viewed original 2018 screenshot and actual new PNG: one right-facing cruiser, long narrow prow, stepped center bridge, broad split aft and short side structures retained. Whole bow/aft/mast inside frame. The unit now occupies most width with clearly resolved hull edges/panel boundaries against calm gray water. Cyan inset regions and small red mounting accents correspond to source rather than new faction design.",
+      "use_constraints": [
+        "Identity silhouette/material reference only; generated fine fittings or interpreted mounts do not establish exact gun counts, capabilities or unseen mechanisms.",
+        "Do not inherit neutral water/background into parade master, force different headings, add attacks or change class.",
+        "Classified as constrained reconstruction of accepted 2018 Remix design, not recovered original EA artwork."
+      ],
+      "status": "pass",
+      "reviewer": "root_independent_visual_review_of_other_worker",
+      "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/other-unit-review.json",
+      "sha256": "b5939e1a328408915fa8264258324350f1ab62500224dc779fc01928893d88a4"
+    },
+    {
+      "id": "R_SEAWING",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/sea-wing-submerged.png",
+      "evidence": "Viewed old pixel-small water-mode screenshot and new PNG: right tapered prow, compact armored central body, two short swept side fin panels and aft dark recess retained in one top-oblique subject. Full silhouette exposed, no trailing foam or light cone obscuring geometry. Native output makes panel/fin edges readable and leaves margin on each side.",
+      "use_constraints": [
+        "Water mode ONLY; never use as aerial/transformed shape, do not unfold extra wings.",
+        "Only broad outline and visible fin/body relationship are source-backed; small AI paneling is production reconstruction, not exact original mechanical proof.",
+        "No new torpedo/weapon mechanism or firing action; neutral underwater field must not replace primary scene."
+      ],
+      "status": "pass",
+      "reviewer": "root_independent_visual_review_of_other_worker",
+      "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/other-unit-review.json",
+      "sha256": "4a477c4d9cb8bb907c9bffbddbb751bdc8e92bd98df78d689e2d1616d3b9ac2f"
+    },
+    {
+      "id": "R_TSUNAMI",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/tsunami.png",
+      "evidence": "Viewed source screenshot, accepted P_LAND and new PNG: one low squat tank, exactly one large main cannon, two continuous track assemblies, beveled sloped front hull, red-white selected project paint and cyan front lamps match accepted cinema interpretation. Entire muzzle, tracks and rear remain visible on neutral floor. Armor junctions/track links clearly readable, no extra turret or new weapon appendages.",
+      "use_constraints": [
+        "Reference only single-cannon tracked land identity for V08 background ranks; do not replace King Oni foot as primary action scene.",
+        "Do not infer amphibious transition, new weapons, exact unseen hatches/roadwheel count or engineering specifications from generated detail.",
+        "Source remains frozen Remix 2018 silhouette plus adopted project P_LAND paint, not newly verified official canon."
+      ],
+      "status": "pass",
+      "reviewer": "root_independent_visual_review_of_other_worker",
+      "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/other-unit-review.json",
+      "sha256": "fdaf33ecec32ab062742e6a2c41e303bfdbd9bbbeaec32e7272483be1d613551"
+    },
+    {
+      "id": "R_ARCHER",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/archer-maiden.png",
+      "evidence": "Viewed original mesh037 and current infantry-R2 movie frame against actual new PNG: one adult female archer, twin-horn samurai helmet, red/ivory/black armor over khaki costume/skirt plates, one large recurved bow at rest and one tall back banner. Complete horns, banner, bow ends and both feet inside portrait. Subject fills height; cloth, hand armor, bow string and plate boundaries sharply readable without scene clutter.",
+      "use_constraints": [
+        "Locks this project's mesh037-derived archer costume/bow/banner; is distinct from Imperial Warrior and not EA base-game source art.",
+        "Only marching/resting bow use. Do not draw/fire bow or add arrows, new weapons, named identity or biography.",
+        "Face/material completion follows adopted movie reference; it is not a recovered mesh face texture. Gray studio must not contaminate parade scene."
+      ],
+      "status": "pass",
+      "reviewer": "root_independent_visual_review_of_other_worker",
+      "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/other-unit-review.json",
+      "sha256": "41e9397cac3169626facb23955e91682236fee336018800a96e9d04264691a95"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "text": " For decades, three powers fought a war none could finish. Each ruled its strongest battlefield. Beyond it, every advance became another cost.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.92,
+      "text": " For decades, three powers fought a war none could finish.",
+      "tokens": [
+        50364,
+        1171,
+        7878,
+        11,
+        1045,
+        8674,
+        11391,
+        257,
+        1516,
+        6022,
+        727,
+        2413,
+        13,
+        50552
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.20611260919009938,
+      "compression_ratio": 1.236842105263158,
+      "no_speech_prob": 0.009120793081820011,
+      "words": [
+        {
+          "word": " For",
+          "start": 0.0,
+          "end": 0.36,
+          "probability": 0.9448432922363281
+        },
+        {
+          "word": " decades,",
+          "start": 0.36,
+          "end": 0.96,
+          "probability": 0.9952379465103149
+        },
+        {
+          "word": " three",
+          "start": 1.52,
+          "end": 1.66,
+          "probability": 0.9343864917755127
+        },
+        {
+          "word": " powers",
+          "start": 1.66,
+          "end": 2.12,
+          "probability": 0.9857516884803772
+        },
+        {
+          "word": " fought",
+          "start": 2.12,
+          "end": 2.4,
+          "probability": 0.999016523361206
+        },
+        {
+          "word": " a",
+          "start": 2.4,
+          "end": 2.64,
+          "probability": 0.9982483386993408
+        },
+        {
+          "word": " war",
+          "start": 2.64,
+          "end": 2.86,
+          "probability": 0.9978371262550354
+        },
+        {
+          "word": " none",
+          "start": 2.86,
+          "end": 3.2,
+          "probability": 0.9881477952003479
+        },
+        {
+          "word": " could",
+          "start": 3.2,
+          "end": 3.5,
+          "probability": 0.9980272650718689
+        },
+        {
+          "word": " finish.",
+          "start": 3.5,
+          "end": 3.92,
+          "probability": 0.9960209727287292
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.64,
+      "end": 6.8,
+      "text": " Each ruled its strongest battlefield.",
+      "tokens": [
+        50584,
+        6947,
+        20077,
+        1080,
+        16595,
+        21818,
+        13,
+        50700
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.20611260919009938,
+      "compression_ratio": 1.236842105263158,
+      "no_speech_prob": 0.009120793081820011,
+      "words": [
+        {
+          "word": " Each",
+          "start": 4.64,
+          "end": 4.88,
+          "probability": 0.9946643114089966
+        },
+        {
+          "word": " ruled",
+          "start": 4.88,
+          "end": 5.28,
+          "probability": 0.9949211478233337
+        },
+        {
+          "word": " its",
+          "start": 5.28,
+          "end": 5.64,
+          "probability": 0.955570638179779
+        },
+        {
+          "word": " strongest",
+          "start": 5.64,
+          "end": 6.16,
+          "probability": 0.9956798553466797
+        },
+        {
+          "word": " battlefield.",
+          "start": 6.16,
+          "end": 6.8,
+          "probability": 0.9936248064041138
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 7.62,
+      "end": 10.66,
+      "text": " Beyond it, every advance became another cost.",
+      "tokens": [
+        50732,
+        19707,
+        309,
+        11,
+        633,
+        7295,
+        3062,
+        1071,
+        2063,
+        13,
+        50900
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.20611260919009938,
+      "compression_ratio": 1.236842105263158,
+      "no_speech_prob": 0.009120793081820011,
+      "words": [
+        {
+          "word": " Beyond",
+          "start": 7.62,
+          "end": 7.88,
+          "probability": 0.9963151812553406
+        },
+        {
+          "word": " it,",
+          "start": 7.88,
+          "end": 8.36,
+          "probability": 0.9971936941146851
+        },
+        {
+          "word": " every",
+          "start": 8.76,
+          "end": 9.0,
+          "probability": 0.9966609477996826
+        },
+        {
+          "word": " advance",
+          "start": 9.0,
+          "end": 9.42,
+          "probability": 0.9954484105110168
+        },
+        {
+          "word": " became",
+          "start": 9.42,
+          "end": 9.82,
+          "probability": 0.9857185482978821
+        },
+        {
+          "word": " another",
+          "start": 9.82,
+          "end": 10.22,
+          "probability": 0.9981045722961426
+        },
+        {
+          "word": " cost.",
+          "start": 10.22,
+          "end": 10.66,
+          "probability": 0.9978677034378052
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

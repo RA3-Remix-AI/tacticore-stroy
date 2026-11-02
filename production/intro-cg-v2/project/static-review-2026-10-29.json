@@ -1,0 +1,10 @@
+{
+  "B_ALLIED_DEPART": "Escort departing, Zeus airborne with fork prow/core, physical quay eagle, no battle.",
+  "E_MACHINE_RETREAT": "Test tracks beside cover with escape space left; sparse fighting far right; adult observers behind glass. Reverse movement requires video verification.",
+  "E_HUMAN_CONSTRAINT": "Adult hand on manual grip, blank uniform, empty adjacent chair, distant technician; no faction insignia or wounds.",
+  "P_LAND": "Compared four source references: fist Oni, sword Ronin, white/red Centurion with vertical Gatling, single-gun tracked Tsunami remain distinct. March direction requires video verification.",
+  "O_SOVIET_EMBER_BARGE": "Low broad hull, two tandem 2x3 rocket cassettes, rear control house, smaller matching barges and physical red star; original proposal only.",
+  "E_PROFIT": "FAIL: three faction insignia props are prominent in foreground and Soviet/Allied marks share one factory background; should be separate blurred color props without implying common facility or contract.",
+  "P_MASTER": "FAIL: floating island waterline and airborne oni head are readable, but required low multi-directional sea-form Giga with central tower is missing; foreground fleet consists of ordinary similar gunboats. Must restore sea-form identity reference.",
+  "O_ALLIED_PRISM_FALCON": "PASS static only: single sharp central nose, two embedded ducted fans, no cockpit, paired rear jets, physical eagle, deck hover shadow/downwash and matching distant aircraft."
+}

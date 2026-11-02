@@ -1,0 +1,27 @@
+{
+  "version": "2.2",
+  "status": "local_promoted_video_not_submitted",
+  "storyboard_sha256": "9df36bec682b7177019fd8dd93ba5aafdbf27f4ee02198a73f49a756c59dd7fb",
+  "files": {
+    "storyboard.json": "9df36bec682b7177019fd8dd93ba5aafdbf27f4ee02198a73f49a756c59dd7fb",
+    "seedance-shot-prompts.json": "749fa2bad8b0c6f98ee96bf6a30284c09b3a58abb6688f173c5d093e42e18030",
+    "asset-breakdown.json": "cd5a8667cd533e6358136eab519af4f454c089c71b0b9beaaade7acf22ea4c32",
+    "seedance-shot-prompts.md": "79cea97b520a115f981bae083194e8d28b323889403627ce64453c268ad0e9a1",
+    "asset-breakdown.md": "d55b58e1e7b2d900328262bc3a8d5cb5d3594f8dd7d31983e0ee555ad1df9a45",
+    "director-script.md": "a710798c632bd393b3eeab2b740210581f4173a81fd887149ddc0597c019a40b",
+    "reference-expansion-v2.2.json": "59423ad4d32155881bf99712cfa55ae5eaec851f86efe5e969bd974f552734cd",
+    "production-progress-v2.2.json": "2c33e2aab78aa806e84eab1d53abcbbf1e2385b10a7306162d5583ff4a337d0a",
+    "production-progress.md": "a26368c55a4b1668652058931628adcb2097b1de1aec59ddd1142c279d26743c",
+    "voiceover-v2.2-snapshot.json": "4b9bcc1ef396a83521da5c22cd9fdb7af7562bb8a794da92f2cd40aff9a2ce4a",
+    "voiceover-v2.2-snapshot.txt": "f5eace514aa24b521273415a5456140c1db76fc161dc1c49fb6bf1de2a2b25c6",
+    "supporting-cast-and-continuity-v2.2.md": "14fc2ec28be7fc02228d6495d3fdc46df65903d6accb62863c490e028890cb96"
+  },
+  "verification": {
+    "shots": 32,
+    "edit_seconds": 180,
+    "generation_seconds": 165,
+    "voiceover_unchanged": true,
+    "all_used_new_references_independently_reviewed": true,
+    "video_submitted": false
+  }
+}

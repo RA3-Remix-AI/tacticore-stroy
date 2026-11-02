@@ -1,0 +1,354 @@
+{
+  "shot_id": "V2S31",
+  "title": "幽灵：始终有退路",
+  "input_fingerprint": "31549601a8901e856338539691e395335e60d2711b5b137876a4418dc55730ee",
+  "status": "succeeded",
+  "created_at": "2026-10-30T09:46:00.614466+00:00",
+  "automatic_paid_retries": false,
+  "references": [
+    {
+      "order": 1,
+      "asset_id": "X_GHOST_COMMAND_START",
+      "sha256": "4d9436fc7d8001e59edbbed47b764c7b973e199e10622dd311a8cc48ddf8e5a4",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-ghost-command-start.jpg",
+      "uri": "hogi://image/mvuseonx_e150b2c171f0334d.jpg",
+      "role": "唯一完整场景与动作起态"
+    },
+    {
+      "order": 2,
+      "asset_id": "C_GHOST",
+      "sha256": "4e4fe175c5997613a386d8a5e6f946ded33cccbd922443b7581fef795ffe560f",
+      "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png",
+      "uri": "hogi://image/mvs1r1x2_48f3a5fd888544d6.png",
+      "role": "仅凛原图同一脸、制服与装备"
+    }
+  ],
+  "generation_args": [
+    "video",
+    "generate",
+    "--model-id",
+    "52",
+    "--mode",
+    "omni2Video",
+    "--task-type",
+    "reference",
+    "--duration",
+    "8",
+    "--aspect-ratio",
+    "16:9",
+    "--resolution",
+    "720p",
+    "--prompt",
+    "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅凛原图同一脸、制服与装备。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：沿用ghost既有主图面貌与暖边光，中近景。\n动作：凛从侧向海面缓缓转眼看向画外战线。\n镜头：轻微前移，保留原人物朝向和衣装，不绕到未有参考的后脑植入物。\n落幅：目光落定后保持约一秒，让人物身份读完。\n保持：原图同一人同一制服装备，仅眼神变化\n声音：海风、舰桥低鸣、一次简短确认声；角色台词约2—4.5秒，其余留声场。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+    "--image",
+    "hogi://image/mvuseonx_e150b2c171f0334d.jpg",
+    "hogi://image/mvs1r1x2_48f3a5fd888544d6.png"
+  ],
+  "dry_run": {
+    "at": "2026-10-30T09:46:04.527948+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅凛原图同一脸、制服与装备。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：沿用ghost既有主图面貌与暖边光，中近景。\n动作：凛从侧向海面缓缓转眼看向画外战线。\n镜头：轻微前移，保留原人物朝向和衣装，不绕到未有参考的后脑植入物。\n落幅：目光落定后保持约一秒，让人物身份读完。\n保持：原图同一人同一制服装备，仅眼神变化\n声音：海风、舰桥低鸣、一次简短确认声；角色台词约2—4.5秒，其余留声场。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "imageUrl": [
+              "hogi://image/mvuseonx_e150b2c171f0334d.jpg",
+              "hogi://image/mvs1r1x2_48f3a5fd888544d6.png"
+            ],
+            "generateMode": "omni2Video",
+            "omni_reference_task_type": "reference",
+            "resolution": "720p",
+            "duration": 8,
+            "aspectRatio": "16:9"
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": true,
+                "video": true,
+                "audio": true,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [
+                "16:9",
+                "9:16",
+                "4:3",
+                "3:4",
+                "1:1",
+                "21:9",
+                "adaptive"
+              ],
+              "durations": [
+                "15",
+                "4-30"
+              ],
+              "sizes": [
+                "480p",
+                "720p",
+                "1080p"
+              ]
+            }
+          },
+          "media_type": "video",
+          "mcp_method_name": "generate_video_seedance25",
+          "model_id": 52,
+          "variant": null,
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvuseonx_e150b2c171f0334d.jpg"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvs1r1x2_48f3a5fd888544d6.png"
+            }
+          ],
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 176
+        },
+        "warnings": []
+      }
+    }
+  },
+  "prepared_request_fingerprint": "c34bd3fa8d179e9e30a589c078e0f2b4e6937f5e54f0247d335bdec677c84d30",
+  "updated_at": "2026-10-30T09:54:42.576442+00:00",
+  "submission_started_at": "2026-10-30T09:48:27.742141+00:00",
+  "submission": {
+    "at": "2026-10-30T09:48:29.131539+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_video_31b9998b27cab50a09e8b6fb509776a4",
+        "local_task_id": "task_d0ca8032c8a9107d",
+        "tool": "generate_video_seedance25",
+        "model": {
+          "key": "seedance25",
+          "model_id": 52,
+          "name": "Seedance 2.5"
+        },
+        "generation_mode": "omni2Video",
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "references": {
+          "images": [
+            "hogi://image/mvuseonx_e150b2c171f0334d.jpg",
+            "hogi://image/mvs1r1x2_48f3a5fd888544d6.png"
+          ],
+          "videos": [],
+          "audios": [],
+          "assets": []
+        },
+        "artifacts": [],
+        "request": {
+          "duration_seconds": 8,
+          "aspect_ratio": "16:9",
+          "resolution": "720p"
+        }
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_video_31b9998b27cab50a09e8b6fb509776a4 --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_video_31b9998b27cab50a09e8b6fb509776a4",
+  "local_task_id": "task_d0ca8032c8a9107d",
+  "latest_poll": {
+    "at": "2026-10-30T09:54:41.758708+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_d0ca8032c8a9107d",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii video generate --image hogi://image/mvuseonx_e150b2c171f0334d.jpg --image hogi://image/mvs1r1x2_48f3a5fd888544d6.png --prompt \"红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅凛原图同一脸、制服与装备。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：沿用ghost既有主图面貌与暖边光，中近景。\n动作：凛从侧向海面缓缓转眼看向画外战线。\n镜头：轻微前移，保留原人物朝向和衣装，不绕到未有参考的后脑植入物。\n落幅：目光落定后保持约一秒，让人物身份读完。\n保持：原图同一人同一制服装备，仅眼神变化\n声音：海风、舰桥低鸣、一次简短确认声；角色台词约2—4.5秒，其余留声场。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。\" --model-id 52 --duration 8 --aspect-ratio 16:9 --resolution 720p --mode omni2Video",
+          "toolName": "generate_video_seedance25",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅凛原图同一脸、制服与装备。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：沿用ghost既有主图面貌与暖边光，中近景。\n动作：凛从侧向海面缓缓转眼看向画外战线。\n镜头：轻微前移，保留原人物朝向和衣装，不绕到未有参考的后脑植入物。\n落幅：目光落定后保持约一秒，让人物身份读完。\n保持：原图同一人同一制服装备，仅眼神变化\n声音：海风、舰桥低鸣、一次简短确认声；角色台词约2—4.5秒，其余留声场。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "model": "seedance25",
+            "modelId": 52,
+            "sourceImage": "hogi://image/mvuseonx_e150b2c171f0334d.jpg",
+            "sourceImages": [
+              "hogi://image/mvuseonx_e150b2c171f0334d.jpg",
+              "hogi://image/mvs1r1x2_48f3a5fd888544d6.png"
+            ],
+            "sourceVideos": [],
+            "sourceAudios": [],
+            "generateMode": "omni2Video",
+            "mcpMethodName": "generate_video_seedance25",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "duration": 8,
+            "toolArgs": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅凛原图同一脸、制服与装备。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：沿用ghost既有主图面貌与暖边光，中近景。\n动作：凛从侧向海面缓缓转眼看向画外战线。\n镜头：轻微前移，保留原人物朝向和衣装，不绕到未有参考的后脑植入物。\n落幅：目光落定后保持约一秒，让人物身份读完。\n保持：原图同一人同一制服装备，仅眼神变化\n声音：海风、舰桥低鸣、一次简短确认声；角色台词约2—4.5秒，其余留声场。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "imageUrl": [
+                "hogi://image/mvuseonx_e150b2c171f0334d.jpg",
+                "hogi://image/mvs1r1x2_48f3a5fd888544d6.png"
+              ],
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 8,
+              "aspectRatio": "16:9",
+              "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034"
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "video",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅凛原图同一脸、制服与装备。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：沿用ghost既有主图面貌与暖边光，中近景。\n动作：凛从侧向海面缓缓转眼看向画外战线。\n镜头：轻微前移，保留原人物朝向和衣装，不绕到未有参考的后脑植入物。\n落幅：目光落定后保持约一秒，让人物身份读完。\n保持：原图同一人同一制服装备，仅眼神变化\n声音：海风、舰桥低鸣、一次简短确认声；角色台词约2—4.5秒，其余留声场。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "input": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅凛原图同一脸、制服与装备。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：沿用ghost既有主图面貌与暖边光，中近景。\n动作：凛从侧向海面缓缓转眼看向画外战线。\n镜头：轻微前移，保留原人物朝向和衣装，不绕到未有参考的后脑植入物。\n落幅：目光落定后保持约一秒，让人物身份读完。\n保持：原图同一人同一制服装备，仅眼神变化\n声音：海风、舰桥低鸣、一次简短确认声；角色台词约2—4.5秒，其余留声场。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 8,
+              "aspectRatio": "16:9"
+            },
+            "references": [
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvuseonx_e150b2c171f0334d.jpg"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvs1r1x2_48f3a5fd888544d6.png"
+              }
+            ]
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "video",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://video/80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb.mp4"
+          ],
+          "createdAt": "2026-10-30T09:48:28.456Z",
+          "updatedAt": "2026-10-30T09:52:52.935Z",
+          "backendTaskId": "async_video_31b9998b27cab50a09e8b6fb509776a4",
+          "backendAssetId": "e810b2a8-9381-47ad-9ea9-51e379592dd9",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T09:52:52.933Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://video/80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb.mp4"
+  ],
+  "downloads": {
+    "hogi://video/80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb.mp4": {
+      "response": {
+        "at": "2026-10-30T09:52:55.717585+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S31.mp4",
+            "bytes": 6648266,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S31.mp4",
+      "bytes": 6648266,
+      "sha256": "80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "8.064000"
+        }
+      }
+    }
+  },
+  "costs": {
+    "hogi://video/80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb.mp4": {
+      "at": "2026-10-30T09:54:42.576366+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://video/80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb.mp4",
+              "status": "charged",
+              "chargedAmount": -176,
+              "chargedAt": "2026-10-30T09:48:29.643436+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:56.592964+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 176,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 8,
+                "duration": 8,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 8s，分辨率 720p = 176 盒饭",
+              "consumed_points": 176
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    }
+  }
+}

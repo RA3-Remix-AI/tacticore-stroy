@@ -1,0 +1,74 @@
+{
+  "text": " Each power believed its weaknesses were gone.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.8,
+      "text": " Each power believed its weaknesses were gone.",
+      "tokens": [
+        50364,
+        6947,
+        1347,
+        7847,
+        1080,
+        24381,
+        645,
+        2780,
+        13,
+        50512
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3055605888366699,
+      "compression_ratio": 0.9,
+      "no_speech_prob": 0.03277572989463806,
+      "words": [
+        {
+          "word": " Each",
+          "start": 0.0,
+          "end": 0.42,
+          "probability": 0.8682441115379333
+        },
+        {
+          "word": " power",
+          "start": 0.42,
+          "end": 0.82,
+          "probability": 0.9481267333030701
+        },
+        {
+          "word": " believed",
+          "start": 0.82,
+          "end": 1.32,
+          "probability": 0.9933229088783264
+        },
+        {
+          "word": " its",
+          "start": 1.32,
+          "end": 1.64,
+          "probability": 0.8557650446891785
+        },
+        {
+          "word": " weaknesses",
+          "start": 1.64,
+          "end": 2.14,
+          "probability": 0.9668503999710083
+        },
+        {
+          "word": " were",
+          "start": 2.14,
+          "end": 2.52,
+          "probability": 0.9979821443557739
+        },
+        {
+          "word": " gone.",
+          "start": 2.52,
+          "end": 2.8,
+          "probability": 0.9988390803337097
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "3f562e8133c28f7b810722a4a5c31a7724c4ac1f308d5cda47612e5b966cbfdc"
+}

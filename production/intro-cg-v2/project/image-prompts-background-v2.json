@@ -1,0 +1,41 @@
+{
+  "mode": "built-in ImageGen",
+  "status": "v2.1_user_revision_prompts_ready_not_all_generated",
+  "specs": [
+    {
+      "id": "BG_ORBIT",
+      "prompt": "Wide 16:9 cinematic CG production still for a Red Alert 3 Remix-AI opening film. Grand pre-rendered 3D military cinematics: bold readable engineering silhouettes, strong industrial material detail, saturated but restrained faction colors, atmospheric layers and real scale references, convincing physically rendered light. No UI, readable typography, watermark, panels, storyboard grid, arrows or explanatory graphics. One coherent shot, not a collage. Show a massive SOVIET orbital computing satellite constellation over the curved blue Earth, camera close to ONE deployed satellite in foreground, repeated satellites receding along orbital path into the distance. Foreground computer bus is a bulky red/olive rectangular industrial module with visible sealed electronics shielding, two very large DARK finned RADIATOR wings pointing toward cold space (heat radiates; no frozen computers or snow), separate BLUE photovoltaic solar panels catching hard sunrise. Tiny docking rocket far behind. No magic visible data links or holograms, no weapons firing, no space city. Geometrically plausible modular components, steel brackets, wiring trunks. Foreground satellite from upper three-quarter angle with Earth horizon sweeping behind, atmosphere sunrise amber edge, sharp black space, white solar glare on red paint. Spatial separation between solar collection and black radiators must be clearly readable. This is science-fiction infrastructure, no claims about specific real rocket brands.",
+      "expectedOutputPath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-orbit-v2.png",
+      "referencePaths": []
+    },
+    {
+      "id": "BG_DEEPSEA",
+      "prompt": "16:9 landscape, one coherent pre-rendered military cinematic CG production still in the visual world of Red Alert 3 Remix-AI. Massive tactile industrial engineering, convincing scale and realistic materials, saturated but controlled faction colors, cinematic atmospheric depth. No collage, panels, UI, readable text, subtitles, watermark or explanatory diagrams. Show an ALLIED deep-sea computing cluster, not a battle fleet and not a biological laboratory: a long receding formation of sealed pale-metal cylindrical computing pressure vessels on the dark seabed, blue structural bands, clearly visible physical power conduits and heat-exchanger grilles. A small inspection ROV in foreground sets scale. A substantial blue Allied eagle crest on the nearest pressure hull is a physical painted faction insignia without letters. Cold blue working lamps and suspended silt; controlled local water current at one grille, no exposed electronics in seawater. Main visual assertion: Allied computing power lives in a large deep-sea engineered cluster. No humans, no test subjects, no magical energy spheres, no glowing data connections. Keep this site geographically unrelated to the later secret laboratory.",
+      "expectedOutputPath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-deepsea-v2.png",
+      "referencePaths": []
+    },
+    {
+      "id": "BG_NANOFAB",
+      "prompt": "16:9 landscape, one coherent pre-rendered military cinematic CG production still in the visual world of Red Alert 3 Remix-AI. Massive tactile industrial engineering, convincing scale and realistic materials, saturated but controlled faction colors, cinematic atmospheric depth. No collage, panels, UI, readable text, subtitles, watermark or explanatory diagrams. Inside an EMPIRE OF THE RISING SUN nanofabrication production line, red-and-white precision machinery receding through a cleanroom. Foreground macro composition focuses on ONE robotic micro-gripper holding a single tiny packaged chip just above an EMPTY socket; a silicon wafer edge establishes scale. Repeated enclosed fabrication stations form the background. A red rising-sun faction crest is physically inlaid in a broad white equipment casing, clearly visible but secondary to the manufacturing action, without letters. Anonymous adult cleanroom technicians may appear small and distant. Main visual assertion: Empire nanoscale manufacturing produces smaller chips at industrial scale. No floating circuitry, no nanobot cloud, no miniature city, no named commander, no text.",
+      "expectedOutputPath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-nanofab-v2.png",
+      "referencePaths": []
+    },
+    {
+      "id": "B_SOVIET_DEPART",
+      "prompt": "16:9 landscape, one coherent pre-rendered military cinematic CG production still in the visual world of Red Alert 3 Remix-AI. Massive tactile industrial engineering, convincing scale and realistic materials, saturated but controlled faction colors, cinematic atmospheric depth. No collage, panels, UI, readable text, subtitles, watermark or explanatory diagrams. Show a SOVIET NAVAL BASE preparing to deploy, entirely separate from the Empire floating-island parade. Dawn over a wet heavy-industrial harbor with dark olive and red angular warehouses, cranes, mooring bollards and thick utility hoses. In middle foreground ONE sea-form Iron Fortress, locked to the supplied identity reference: low wide mechanical hull, short frontal opening, six laterally splayed articulated supports in sea configuration, dark red armor, no added antiaircraft guns and no aerial body. It sits at the harbor-mouth departure lane, with a slack mooring line already clear and a subtle forming wake; background supporting ships remain small anonymous silhouettes. Shore logistics and sealed supply crates show completed preparation, no active loading action. A painted Soviet red-star/hammer-and-sickle crest on a harbor structure identifies the faction, without letters. Clear waterline and open sea beyond breakwaters, no combat, no public parade, no reviewing stand, no Empire or Allied ships. Primary visual assertion: the Soviet fleet finishes preparation and starts departing for the front. Do not turn the Iron Fortress into a conventional tracked tank or human robot.",
+      "expectedOutputPath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-soviet-depart-v2.png",
+      "referencePaths": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png"
+      ]
+    },
+    {
+      "id": "B_ALLIED_DEPART",
+      "prompt": "16:9 landscape, one coherent pre-rendered military cinematic CG production still in the visual world of Red Alert 3 Remix-AI. Massive tactile industrial engineering, convincing scale and realistic materials, saturated but controlled faction colors, cinematic atmospheric depth. No collage, panels, UI, readable text, subtitles, watermark or explanatory diagrams. Show an ALLIED NAVAL BASE preparing to deploy in a separate location from the Empire parade and Soviet harbor. Cold morning light, pale concrete quays, white-blue angular naval facilities, orderly sealed supply containers and mooring hardware. Foreground clear-water departure channel contains a small cold-prism escort precursor locked to its supplied identity reference; a broad navy-blue Allied eagle crest on the nearby quay wall establishes faction without letters. In middle distance the large Zeus aerial warship flies slowly along the harbor exit as a remote support layer: lock the twin-fork prow and circular core to its reference, do not redesign it as a waterborne battleship. Low anonymous naval escort silhouettes already aligned toward the open sea, subtle bow wakes imply departure, crane arms parked. Main visual assertion: the Allied fleet has completed preparation and is leaving port, not displaying at an Empire reviewing stand. No combat, no victory ceremony, no mixed-faction fleet, no invented geographical route or place label.",
+      "expectedOutputPath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-allied-depart-v2.png",
+      "referencePaths": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cold-prism-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": "2.2",
+  "planned_new_assets": 29,
+  "downloaded_new_assets": 29,
+  "independently_passed_new_assets": 24,
+  "video_submitted": false,
+  "storyboard_sha256": "9df36bec682b7177019fd8dd93ba5aafdbf27f4ee02198a73f49a756c59dd7fb",
+  "next": "User may generate videos from the uploaded reviewed reference package; motion and temporal continuity still require review.",
+  "status": "static_reference_expansion_complete_video_not_submitted",
+  "actual_charged_points": 518,
+  "cost_verified_asset_count": 29,
+  "cost_basis": "Actual chargedAmount entries only; historical burnt-document 7 points excluded.",
+  "final_inventory_asset_count": 78,
+  "current_reference_asset_count": 59
+}

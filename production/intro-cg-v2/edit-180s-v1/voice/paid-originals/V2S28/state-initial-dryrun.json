@@ -1,0 +1,83 @@
+{
+  "id": "V2S28",
+  "input_fingerprint": "4b43798db352cffb6c3bcca07e2b8ba30a0a358577a93b152cf3778fdca90459",
+  "status": "prepared",
+  "created_at": "2026-10-30T15:42:09.703575+00:00",
+  "target_start": 150.0,
+  "target_end": 153.0,
+  "speaker_id": "IRHApOXLvnW57QJPQH2P",
+  "automatic_paid_retries": false,
+  "generation_args": [
+    "audio",
+    "elevenlabs",
+    "--model-id",
+    "68",
+    "--speaker-id",
+    "IRHApOXLvnW57QJPQH2P",
+    "--speaker-language",
+    "en",
+    "--speaker-accent",
+    "american",
+    "--stability",
+    "0.65",
+    "--prompt",
+    "[serious] War had no winners. Arms makers profited."
+  ],
+  "dry_run": {
+    "at": "2026-10-30T15:42:10.741028+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "[serious] War had no winners. Arms makers profited.",
+            "version": "v4",
+            "speaker": {
+              "id": "IRHApOXLvnW57QJPQH2P",
+              "languages": [
+                "en"
+              ],
+              "accent": "american"
+            },
+            "stability": 0.65
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": false,
+                "video": false,
+                "audio": false,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [],
+              "durations": [],
+              "sizes": []
+            }
+          },
+          "media_type": "audio",
+          "mcp_method_name": "generate_music_elevenlabs",
+          "model_id": 68,
+          "variant": "elevenlabs-tts-v4",
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 0.2
+        },
+        "warnings": []
+      }
+    }
+  }
+}

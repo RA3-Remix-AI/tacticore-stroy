@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "type": "task_status",
+  "data": {
+    "task": {
+      "id": "task_905f578895bbbfdc",
+      "workspaceId": "a6c5c91f-0fb1-45d3-94dd-a330ca4bb995",
+      "command": "oiioii image edit --image hogi://image/mvto0g5e_a640fb6f432c6b7e.png --prompt \"Use case: stylized-concept. Create a single 16:9 cinematic close-up insert in the SAME cold damp industrial underground laboratory as reference. Reference only establishes brushed metal equipment tables, cold blue-white lighting, gray laboratory devices and distant soft red practical light. Oblique overhead close-up of a scorched incomplete research paper on a stainless-steel evidence table. Large blank off-white sheet with burnt irregular missing edges, partial curled-up edge and a few tiny charcoal fragments; center remains visibly BLANK for later editing overlays, NO diagrams, NO legible text, NO hive symbol. One anatomically correct anonymous adult investigator gloved hand approaches the raised curl from lower right, fingers poised just BEFORE gently flattening it, not already flattening. Foreground paper is tack sharp; sealed instrument case and lab tubing softly out of focus in background. Fine charred paper fibers, subtle moisture on table but dry paper. Cinematic physical materials, Red Alert 3 prerendered CG. No people faces, no bodies, no violence, no speculative identities, no holograms or UI, no text, no watermark. Research original objective and scientist death will be conveyed by post-production captions, do NOT print these. Beginning-state frame for one 5-second action.\" --model-id 59 --aspect-ratio 16:9 --resolution 2K",
+      "toolName": "generate_image_gpt_image2",
+      "inputArgs": {
+        "provider": "async_generation_openapi",
+        "prompt": "Use case: stylized-concept. Create a single 16:9 cinematic close-up insert in the SAME cold damp industrial underground laboratory as reference. Reference only establishes brushed metal equipment tables, cold blue-white lighting, gray laboratory devices and distant soft red practical light. Oblique overhead close-up of a scorched incomplete research paper on a stainless-steel evidence table. Large blank off-white sheet with burnt irregular missing edges, partial curled-up edge and a few tiny charcoal fragments; center remains visibly BLANK for later editing overlays, NO diagrams, NO legible text, NO hive symbol. One anatomically correct anonymous adult investigator gloved hand approaches the raised curl from lower right, fingers poised just BEFORE gently flattening it, not already flattening. Foreground paper is tack sharp; sealed instrument case and lab tubing softly out of focus in background. Fine charred paper fibers, subtle moisture on table but dry paper. Cinematic physical materials, Red Alert 3 prerendered CG. No people faces, no bodies, no violence, no speculative identities, no holograms or UI, no text, no watermark. Research original objective and scientist death will be conveyed by post-production captions, do NOT print these. Beginning-state frame for one 5-second action.",
+        "model": "gpt-image2",
+        "modelId": 59,
+        "variant": "2.5-sunburst",
+        "sourceImage": "hogi://image/mvto0g5e_a640fb6f432c6b7e.png",
+        "mcpMethodName": "generate_image_gpt_image2",
+        "workspaceId": "a6c5c91f-0fb1-45d3-94dd-a330ca4bb995",
+        "toolArgs": {
+          "images": [
+            "hogi://image/mvto0g5e_a640fb6f432c6b7e.png"
+          ],
+          "aspectRatio": "16:9",
+          "resolution": "2K"
+        }
+      },
+      "pendingSubmission": {
+        "transport": "openapi",
+        "mediaType": "image",
+        "prompt": "Use case: stylized-concept. Create a single 16:9 cinematic close-up insert in the SAME cold damp industrial underground laboratory as reference. Reference only establishes brushed metal equipment tables, cold blue-white lighting, gray laboratory devices and distant soft red practical light. Oblique overhead close-up of a scorched incomplete research paper on a stainless-steel evidence table. Large blank off-white sheet with burnt irregular missing edges, partial curled-up edge and a few tiny charcoal fragments; center remains visibly BLANK for later editing overlays, NO diagrams, NO legible text, NO hive symbol. One anatomically correct anonymous adult investigator gloved hand approaches the raised curl from lower right, fingers poised just BEFORE gently flattening it, not already flattening. Foreground paper is tack sharp; sealed instrument case and lab tubing softly out of focus in background. Fine charred paper fibers, subtle moisture on table but dry paper. Cinematic physical materials, Red Alert 3 prerendered CG. No people faces, no bodies, no violence, no speculative identities, no holograms or UI, no text, no watermark. Research original objective and scientist death will be conveyed by post-production captions, do NOT print these. Beginning-state frame for one 5-second action.",
+        "model": "2.5-sunburst",
+        "input": {
+          "prompt": "Use case: stylized-concept. Create a single 16:9 cinematic close-up insert in the SAME cold damp industrial underground laboratory as reference. Reference only establishes brushed metal equipment tables, cold blue-white lighting, gray laboratory devices and distant soft red practical light. Oblique overhead close-up of a scorched incomplete research paper on a stainless-steel evidence table. Large blank off-white sheet with burnt irregular missing edges, partial curled-up edge and a few tiny charcoal fragments; center remains visibly BLANK for later editing overlays, NO diagrams, NO legible text, NO hive symbol. One anatomically correct anonymous adult investigator gloved hand approaches the raised curl from lower right, fingers poised just BEFORE gently flattening it, not already flattening. Foreground paper is tack sharp; sealed instrument case and lab tubing softly out of focus in background. Fine charred paper fibers, subtle moisture on table but dry paper. Cinematic physical materials, Red Alert 3 prerendered CG. No people faces, no bodies, no violence, no speculative identities, no holograms or UI, no text, no watermark. Research original objective and scientist death will be conveyed by post-production captions, do NOT print these. Beginning-state frame for one 5-second action.",
+          "aspectRatio": "16:9",
+          "resolution": "2K",
+          "version": "2.5-sunburst"
+        },
+        "references": [
+          {
+            "kind": "media",
+            "mediaType": "image",
+            "uri": "hogi://image/mvto0g5e_a640fb6f432c6b7e.png"
+          }
+        ]
+      },
+      "backendBaseUrl": "https://api.oiioii.ai",
+      "backendTransport": "openapi",
+      "mediaType": "image",
+      "status": "succeeded",
+      "resourceUris": [
+        "hogi://image/6efd1bc05af2048ba256bf45172ed5fed93e884316354c7c34dd7d0c7ed27ced.jpg"
+      ],
+      "createdAt": "2026-10-29T14:57:08.462Z",
+      "updatedAt": "2026-10-29T15:00:29.351Z",
+      "backendTaskId": "async_image_e58b586959383148311a87a7dab4adcb",
+      "backendAssetId": "ced5f62f-dd9a-43f1-9ab9-326e51cb8e55",
+      "progress": 100,
+      "lastSyncedAt": "2026-10-29T15:00:29.350Z"
+    }
+  }
+}

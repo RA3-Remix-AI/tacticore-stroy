@@ -1,0 +1,174 @@
+{
+  "text": " The laboratories belonged to FutureTech's biotechnology subsidiary. Children's consciousness had been used to train AI. Many had died.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.92,
+      "text": " The laboratories belonged to FutureTech's biotechnology subsidiary.",
+      "tokens": [
+        50364,
+        440,
+        41013,
+        28611,
+        281,
+        20805,
+        36050,
+        311,
+        3228,
+        43594,
+        48296,
+        822,
+        13,
+        50560
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.20071283463508852,
+      "compression_ratio": 1.1964285714285714,
+      "no_speech_prob": 0.005479648243635893,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.48,
+          "probability": 0.9565638899803162
+        },
+        {
+          "word": " laboratories",
+          "start": 0.48,
+          "end": 0.92,
+          "probability": 0.9203186631202698
+        },
+        {
+          "word": " belonged",
+          "start": 0.92,
+          "end": 1.36,
+          "probability": 0.9258687496185303
+        },
+        {
+          "word": " to",
+          "start": 1.36,
+          "end": 1.64,
+          "probability": 0.9992502331733704
+        },
+        {
+          "word": " FutureTech's",
+          "start": 1.64,
+          "end": 2.4,
+          "probability": 0.7069310943285624
+        },
+        {
+          "word": " biotechnology",
+          "start": 2.4,
+          "end": 3.26,
+          "probability": 0.8865779340267181
+        },
+        {
+          "word": " subsidiary.",
+          "start": 3.26,
+          "end": 3.92,
+          "probability": 0.9993896484375
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.76,
+      "end": 9.52,
+      "text": " Children's consciousness had been used to train AI. Many had died.",
+      "tokens": [
+        50596,
+        13354,
+        311,
+        10081,
+        632,
+        668,
+        1143,
+        281,
+        3847,
+        7318,
+        13,
+        5126,
+        632,
+        4539,
+        13,
+        50852
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.20071283463508852,
+      "compression_ratio": 1.1964285714285714,
+      "no_speech_prob": 0.005479648243635893,
+      "words": [
+        {
+          "word": " Children's",
+          "start": 4.76,
+          "end": 5.38,
+          "probability": 0.9854610562324524
+        },
+        {
+          "word": " consciousness",
+          "start": 5.38,
+          "end": 5.88,
+          "probability": 0.9935709238052368
+        },
+        {
+          "word": " had",
+          "start": 5.88,
+          "end": 6.12,
+          "probability": 0.9887396693229675
+        },
+        {
+          "word": " been",
+          "start": 6.12,
+          "end": 6.36,
+          "probability": 0.9993568062782288
+        },
+        {
+          "word": " used",
+          "start": 6.36,
+          "end": 6.64,
+          "probability": 0.9988850951194763
+        },
+        {
+          "word": " to",
+          "start": 6.64,
+          "end": 7.02,
+          "probability": 0.9991474151611328
+        },
+        {
+          "word": " train",
+          "start": 7.02,
+          "end": 7.26,
+          "probability": 0.9981081485748291
+        },
+        {
+          "word": " AI.",
+          "start": 7.26,
+          "end": 7.74,
+          "probability": 0.6813293695449829
+        },
+        {
+          "word": " Many",
+          "start": 8.5,
+          "end": 8.84,
+          "probability": 0.9983893632888794
+        },
+        {
+          "word": " had",
+          "start": 8.84,
+          "end": 9.24,
+          "probability": 0.9933686852455139
+        },
+        {
+          "word": " died.",
+          "start": 9.24,
+          "end": 9.52,
+          "probability": 0.9995846152305603
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

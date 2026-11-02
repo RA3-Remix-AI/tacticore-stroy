@@ -1,0 +1,710 @@
+{
+  "status": "alignment_candidate_pending_review",
+  "voice_manifest": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/voice/voiceover-manifest-post.json",
+  "voice_manifest_sha256": "a00f4f10b8f2bcba19faf583e4ce1671dbb43d8f4057cf50c1943be3ed9965a0",
+  "narration_sha256": "03164c6332eecbe20b518b67f69b4a30fce5a14b08953ed61f848e6cf4f4811f",
+  "segments": [
+    {
+      "id": "V2S01-S01",
+      "parent_id": "V2S01",
+      "start": 0.07,
+      "end": 2.74,
+      "en": "The last generation's war never ended.",
+      "zh": "上一代挑起的争端，从未结束。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S02-S01",
+      "parent_id": "V2S02",
+      "start": 5.07,
+      "end": 9.52,
+      "en": "Twenty twenty-three. Reasoning AI reached all three powers.",
+      "zh": "2023，推理AI上线，秘密传遍三方。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S03-S01",
+      "parent_id": "V2S03",
+      "start": 10.07,
+      "end": 12.36,
+      "en": "Soviet computing went orbital:",
+      "zh": "苏联把算力送上轨道，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S03-S02",
+      "parent_id": "V2S03",
+      "start": 12.85,
+      "end": 15.58,
+      "en": "powered by sunlight, cooled by radiation.",
+      "zh": "用太阳供能，用辐射散热。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S04-S01",
+      "parent_id": "V2S04",
+      "start": 16.07,
+      "end": 19.88,
+      "en": "Gamma-proton power drove vast Allied computing clusters",
+      "zh": "盟军以伽马质子供能，把庞大集群",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S04-S02",
+      "parent_id": "V2S04",
+      "start": 20.61,
+      "end": 21.66,
+      "en": "hidden in the deep.",
+      "zh": "藏进深海。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S05-S01",
+      "parent_id": "V2S05",
+      "start": 22.07,
+      "end": 25.84,
+      "en": "Kanzaki Rin's family nanofabrication put the Empire ahead.",
+      "zh": "神崎凛家族的纳米制程，让升阳反超。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 0.75,
+      "speed": 1
+    },
+    {
+      "id": "V2S06-S01",
+      "parent_id": "V2S06",
+      "start": 27.07,
+      "end": 28.772,
+      "en": "Arsenals closed gaps.",
+      "zh": "军备补齐短板，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.041833
+    },
+    {
+      "id": "V2S06-S02",
+      "parent_id": "V2S06",
+      "start": 29.066,
+      "end": 31.747,
+      "en": "Social pressures drove all three back to war.",
+      "zh": "社会压力又把三方推向战争。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.041833
+    },
+    {
+      "id": "V2S07-S01",
+      "parent_id": "V2S07",
+      "start": 32.07,
+      "end": 37.52,
+      "en": "2035. The Empire paraded, assembling for war.",
+      "zh": "2035，升阳阅兵，为出征列阵。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S09-S01",
+      "parent_id": "V2S09",
+      "start": 45.07,
+      "end": 47.82,
+      "en": "These parading troops would soon reach the front.",
+      "zh": "这些受阅的部队，即将奔赴前线。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S12-S01",
+      "parent_id": "V2S12",
+      "start": 64.07,
+      "end": 66.94,
+      "en": "Each power believed its weaknesses were gone.",
+      "zh": "每一方，都以为自己补齐了短板。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S13-S01",
+      "parent_id": "V2S13",
+      "start": 70.07,
+      "end": 71.72,
+      "en": "The Soviet fleet sailed.",
+      "zh": "苏联舰队，整备出港。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S14-S01",
+      "parent_id": "V2S14",
+      "start": 73.07,
+      "end": 74.7,
+      "en": "The Allies sailed too.",
+      "zh": "盟军舰队，也已启程。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S15-S01",
+      "parent_id": "V2S15",
+      "start": 76.07,
+      "end": 77.54,
+      "en": "No one would yield.",
+      "zh": "没人准备退让。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S16-S01",
+      "parent_id": "V2S16",
+      "start": 84.07,
+      "end": 89.06,
+      "en": "The joint fleet entered an ambush, 120 kilometers from the floating island.",
+      "zh": "联合舰队，在浮岛一百二十公里外进入伏击海域。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S17-S01",
+      "parent_id": "V2S17",
+      "start": 90.07,
+      "end": 93.6,
+      "en": "At sea, Iron Fortress had no air defenses.",
+      "zh": "海中的钢铁堡垒，没有防空。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S18-S01",
+      "parent_id": "V2S18",
+      "start": 96.07,
+      "end": 98.42,
+      "en": "But Allied orders forbade engagement.",
+      "zh": "盟军却接到命令：不能打。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S19-S01",
+      "parent_id": "V2S19",
+      "start": 101.07,
+      "end": 103.62,
+      "en": "The Soviets saw retreat as betrayal.",
+      "zh": "苏联把退却当成背叛。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S20-S01",
+      "parent_id": "V2S20",
+      "start": 106.07,
+      "end": 107.98,
+      "en": "A rocket tore open the reef.",
+      "zh": "一枚火箭，撕开了礁石的外壳。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S21-S01",
+      "parent_id": "V2S21",
+      "start": 111.07,
+      "end": 115.38,
+      "en": "Beneath steel walls lay the reason the Allies dared not fight.",
+      "zh": "钢墙之下，是盟军不敢交火的理由。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S22-S01",
+      "parent_id": "V2S22",
+      "start": 117.07,
+      "end": 120.58,
+      "en": "They evacuated only some experimental material and data.",
+      "zh": "他们撤走的，只有部分实验品和数据。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S23-S01",
+      "parent_id": "V2S23",
+      "start": 124.07,
+      "end": 126.88,
+      "en": "Eastern samples and data: Soviet.",
+      "zh": "东区样本和数据归苏联，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S23-S02",
+      "parent_id": "V2S23",
+      "start": 127.57,
+      "end": 129.42,
+      "en": "Western data: Imperial.",
+      "zh": "西区数据归升阳。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S24-S01",
+      "parent_id": "V2S24",
+      "start": 130.07,
+      "end": 134.612,
+      "en": "FutureTech's biotech subsidiary trained AI on children's consciousness.",
+      "zh": "未来科技的生物子公司，以儿童意识训练AI。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.024123
+    },
+    {
+      "id": "V2S25-S01",
+      "parent_id": "V2S25",
+      "start": 135.07,
+      "end": 137.181,
+      "en": "The blast killed the chief scientist.",
+      "zh": "总科学家死于爆炸。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.077785
+    },
+    {
+      "id": "V2S25-S02",
+      "parent_id": "V2S25",
+      "start": 137.538,
+      "end": 139.742,
+      "en": "Three fractured archives. No hive.",
+      "zh": "三方残卷，拼不出蜂巢。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.077785
+    },
+    {
+      "id": "V2S26-S01",
+      "parent_id": "V2S26",
+      "start": 140.07,
+      "end": 144.3,
+      "en": "Remote command faltered. Machines began avoiding battle.",
+      "zh": "远程指挥受阻，机器又开始避战。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S27-S01",
+      "parent_id": "V2S27",
+      "start": 145.07,
+      "end": 149.64,
+      "en": "Soldiers bore the failures. Human will restrained AI.",
+      "zh": "士兵承担失败，人的意志被用来约束AI。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S28-S01",
+      "parent_id": "V2S28",
+      "start": 150.0,
+      "end": 152.828,
+      "en": "None won. Arms makers profited.",
+      "zh": "战争无赢家，军工仍获利。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 0.6,
+      "speed": 1.066045
+    },
+    {
+      "id": "V2S29-S01",
+      "parent_id": "V2S29",
+      "start": 153.07,
+      "end": 158.1,
+      "en": "2038. Human will took hold of machine computing power.",
+      "zh": "2038。人的意志，接住了机器的算力。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "V2S30-S01",
+      "parent_id": "V2S30",
+      "start": 161.07,
+      "end": 164.64,
+      "en": "Three commanders. Three answers to war.",
+      "zh": "三个指挥官，三种战争的答案。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    }
+  ],
+  "blocks": [
+    {
+      "id": "V2S01",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "2721a0487c7ab73aa7dd976c84dd8a2139f7224aa00e5a0a87e323f87fd65538",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        0.07,
+        4.97
+      ]
+    },
+    {
+      "id": "V2S02",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "bde9dae45d3902301f2064008aa2a7e771fcae7f02d583c2b4c5e15abec648d7",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        5.07,
+        9.97
+      ]
+    },
+    {
+      "id": "V2S03",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "81bbc11873231dec7669eaa0d8080f77f6a9ff6de2e30579097d1e84aac3cb18",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        10.07,
+        15.97
+      ]
+    },
+    {
+      "id": "V2S04",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "3e420839adc042fb2ff6b986b07e773afef2d886fb780370e170e9b9838d9061",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        16.07,
+        21.97
+      ]
+    },
+    {
+      "id": "V2S05",
+      "exact_token_coverage": 0.75,
+      "fuzzy_pairs": [
+        {
+          "target": "kanzaki",
+          "spoken": "kanzakurin's",
+          "similarity": 0.737
+        },
+        {
+          "target": "rin's",
+          "spoken": "kanzakurin's",
+          "similarity": 0.588
+        }
+      ],
+      "whisper_transcription_sha256": "7f2eb3717e9fa69d04c649ad6c409407db9a46dc3bad7d1cd1cf4b5478e8e703",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        22.07,
+        26.97
+      ]
+    },
+    {
+      "id": "V2S06",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "4b56a96baa2c16b28578f52aba50c0f1a3b30ea0fcc9089caeb3cbc263a90f08",
+      "status": "alignment_candidate",
+      "speed": 1.041833263157895,
+      "target_window": [
+        27.07,
+        31.97
+      ]
+    },
+    {
+      "id": "V2S07",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "82ada87de3b001d187a86817077cc1330eb28f68c199c7bb2031976143638afb",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        32.07,
+        38.97
+      ]
+    },
+    {
+      "id": "V2S09",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "9f8e09742795ce57ade4f882793894fbdbbc25d8c6f5a677ccec315611ee5828",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        45.07,
+        50.97
+      ]
+    },
+    {
+      "id": "V2S12",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "cc3afefcfb62491d8732d1297ad65c01b14105945ea261c58777783f52ff1d04",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        64.07,
+        69.97
+      ]
+    },
+    {
+      "id": "V2S13",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "f68ed38ffede96e03b762a8de5e211c69620025bd060e4ebf8f44085f2e0317f",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        70.07,
+        72.97
+      ]
+    },
+    {
+      "id": "V2S14",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "4ad9fe5c392ec57da005563f1707366c52c8175ffe1a346515a9959b9b9736ea",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        73.07,
+        75.97
+      ]
+    },
+    {
+      "id": "V2S15",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "803e20f6e2988153ac5f2261e9f08c133aee9604a68075274bee7518eb0342a2",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        76.07,
+        83.97
+      ]
+    },
+    {
+      "id": "V2S16",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "93cd61caf0b3e95a33973468644a56e4b32136aabe3bca24870b5474b249ca29",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        84.07,
+        89.97
+      ]
+    },
+    {
+      "id": "V2S17",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "93e55de3a285f2e28548be0d690fd7fd150ab100f844f7308b4dcb8e9f2145ed",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        90.07,
+        95.97
+      ]
+    },
+    {
+      "id": "V2S18",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "8501bbfbfdcb551c09e04c4e8ae17e2c380b6c030dede935d693502dfde7f3ae",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        96.07,
+        100.97
+      ]
+    },
+    {
+      "id": "V2S19",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "029afe6b98a7999f21a8844ceac0a8a14572c51f384e8d6cd828674dbaa8436d",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        101.07,
+        105.97
+      ]
+    },
+    {
+      "id": "V2S20",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "94d49a452148964250b2a46f69e3d0715f7c56acccf62940f9b31b08e36d5213",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        106.07,
+        110.97
+      ]
+    },
+    {
+      "id": "V2S21",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "d58938d784fbb09ab1d5a273ae0a82982397a9a9d80ac4ea44a6fd06298f15ef",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        111.07,
+        116.97
+      ]
+    },
+    {
+      "id": "V2S22",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "2a40e93694892f9862f78a8789228707ca60680dfa8d88229038ff8353a0952b",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        117.07,
+        123.97
+      ]
+    },
+    {
+      "id": "V2S23",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "dbed01bd277e1180c44d4cb13981fb6b6daa083a0fb3547a47974f83d623f0af",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        124.07,
+        129.97
+      ]
+    },
+    {
+      "id": "V2S24",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "c8758abda52b7d74a8fafcaf3aea67ef0fda098573e203c98c62d2a017af163b",
+      "status": "alignment_candidate",
+      "speed": 1.024122736842104,
+      "target_window": [
+        130.07,
+        134.97
+      ]
+    },
+    {
+      "id": "V2S25",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "98e18f43359c1420582e02eb11cb0cd10e40672ff345b2b24c0eb3b4623a4ba4",
+      "status": "alignment_candidate",
+      "speed": 1.0777850526315778,
+      "target_window": [
+        135.07,
+        139.97
+      ]
+    },
+    {
+      "id": "V2S26",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "4ce7fad376d64d716eead80fac7cde396dffa29eb566f5a0fa9e2b9a659fb55e",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        140.07,
+        144.97
+      ]
+    },
+    {
+      "id": "V2S27",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "de5c35c6be5558b5f3471a3ed01d5470cc5e605a5b4c0fb7ab5b8ba3b20709f4",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        145.07,
+        149.97
+      ]
+    },
+    {
+      "id": "V2S28",
+      "exact_token_coverage": 0.6,
+      "fuzzy_pairs": [
+        {
+          "target": "arms",
+          "spoken": "armsmakers",
+          "similarity": 0.571
+        },
+        {
+          "target": "makers",
+          "spoken": "armsmakers",
+          "similarity": 0.75
+        }
+      ],
+      "whisper_transcription_sha256": "fb066916de4deaea37de5f05bd4b066cab6e856483f0026b00e9a7d35c7fb336",
+      "status": "review_needed",
+      "speed": 1.0660452631578947,
+      "target_window": [
+        150.0,
+        153.0
+      ]
+    },
+    {
+      "id": "V2S29",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "4227bb7763a28d0703a7b0296887a9539f4a6727a6661a70ba09f9659a1aafea",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        153.07,
+        160.97
+      ]
+    },
+    {
+      "id": "V2S30",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "c20073e7bdc31ac7213411234989afede75df915fa86a6aae6f8a6597ca500af",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        161.07,
+        168.97
+      ]
+    }
+  ],
+  "missing_blocks": [],
+  "limitations": "Timing is based on decoded ASR words; this is not a listening or pronunciation approval. Numeric year normalization and approximate proper-name matches are explicitly reported. Subtitle text remains frozen author wording."
+}

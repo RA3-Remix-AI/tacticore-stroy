@@ -1,0 +1,73 @@
+{
+  "text": " 2023 reasoning AI reached all three powers",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.38,
+      "text": " 2023 reasoning AI reached all three powers",
+      "tokens": [
+        50364,
+        44377,
+        21577,
+        7318,
+        6488,
+        439,
+        1045,
+        8674,
+        50584
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.5299429416656494,
+      "compression_ratio": 0.8936170212765957,
+      "no_speech_prob": 0.14949926733970642,
+      "words": [
+        {
+          "word": " 2023",
+          "start": 0.0,
+          "end": 1.26,
+          "probability": 0.7681592106819153
+        },
+        {
+          "word": " reasoning",
+          "start": 1.26,
+          "end": 2.0,
+          "probability": 0.16530181467533112
+        },
+        {
+          "word": " AI",
+          "start": 2.0,
+          "end": 2.66,
+          "probability": 0.5477057099342346
+        },
+        {
+          "word": " reached",
+          "start": 2.66,
+          "end": 3.1,
+          "probability": 0.9538604021072388
+        },
+        {
+          "word": " all",
+          "start": 3.1,
+          "end": 3.64,
+          "probability": 0.9914426207542419
+        },
+        {
+          "word": " three",
+          "start": 3.64,
+          "end": 3.94,
+          "probability": 0.9116173386573792
+        },
+        {
+          "word": " powers",
+          "start": 3.94,
+          "end": 4.38,
+          "probability": 0.9928877949714661
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "bd2d58964ccda08440e0ef53d319dfdb0d84bcafe971dacc0493138572a9efa6"
+}

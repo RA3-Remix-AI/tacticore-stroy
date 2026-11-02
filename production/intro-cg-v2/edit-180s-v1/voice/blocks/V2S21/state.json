@@ -1,0 +1,256 @@
+{
+  "id": "V2S21",
+  "input_fingerprint": "40865ffb8442548c85d885b1b5878c0410dc36adff6ac728e965b98555b56f0f",
+  "status": "succeeded",
+  "created_at": "2026-10-30T15:42:06.559740+00:00",
+  "target_start": 111.0,
+  "target_end": 117.0,
+  "speaker_id": "IRHApOXLvnW57QJPQH2P",
+  "automatic_paid_retries": false,
+  "generation_args": [
+    "audio",
+    "elevenlabs",
+    "--model-id",
+    "68",
+    "--speaker-id",
+    "IRHApOXLvnW57QJPQH2P",
+    "--speaker-language",
+    "en",
+    "--speaker-accent",
+    "american",
+    "--stability",
+    "0.65",
+    "--prompt",
+    "[serious] Beneath steel walls lay the reason the Allies dared not fight."
+  ],
+  "dry_run": {
+    "at": "2026-10-30T15:42:07.342105+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "[serious] Beneath steel walls lay the reason the Allies dared not fight.",
+            "version": "v4",
+            "speaker": {
+              "id": "IRHApOXLvnW57QJPQH2P",
+              "languages": [
+                "en"
+              ],
+              "accent": "american"
+            },
+            "stability": 0.65
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": false,
+                "video": false,
+                "audio": false,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [],
+              "durations": [],
+              "sizes": []
+            }
+          },
+          "media_type": "audio",
+          "mcp_method_name": "generate_music_elevenlabs",
+          "model_id": 68,
+          "variant": "elevenlabs-tts-v4",
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 0.2
+        },
+        "warnings": []
+      }
+    }
+  },
+  "submission_started_at": "2026-10-30T15:44:33.014974+00:00",
+  "script_review_sha256": "d66a0e52d24dc04ca9d2d3d96162cce19f2b041aeb90f31a75d4dff57651b547",
+  "submission": {
+    "at": "2026-10-30T15:44:34.372913+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_audio_ed7138926ccff81615788e03cf7fa125",
+        "local_task_id": "task_bf63a32e8cc1e65e",
+        "tool": "generate_music_elevenlabs",
+        "model": {
+          "key": "elevenlabs",
+          "model_id": 68,
+          "name": "ElevenLabs V4",
+          "variant": "elevenlabs-tts-v4"
+        },
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "artifacts": []
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_audio_ed7138926ccff81615788e03cf7fa125 --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_audio_ed7138926ccff81615788e03cf7fa125",
+  "local_task_id": "task_bf63a32e8cc1e65e",
+  "latest_poll": {
+    "at": "2026-10-30T15:46:31.417495+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_bf63a32e8cc1e65e",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii audio elevenlabs --prompt \"[serious] Beneath steel walls lay the reason the Allies dared not fight.\" --model-id 68",
+          "toolName": "generate_music_elevenlabs",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "[serious] Beneath steel walls lay the reason the Allies dared not fight.",
+            "model": "elevenlabs",
+            "modelId": 68,
+            "variant": "elevenlabs-tts-v4",
+            "mcpMethodName": "generate_music_elevenlabs",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "mode": "text",
+            "referenceAudioCount": 0,
+            "referenceImageCount": 0,
+            "toolArgs": {
+              "custom": false,
+              "instrumental": false
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "audio",
+            "prompt": "[serious] Beneath steel walls lay the reason the Allies dared not fight.",
+            "model": "elevenlabs-tts-v4",
+            "input": {
+              "prompt": "[serious] Beneath steel walls lay the reason the Allies dared not fight.",
+              "version": "v4",
+              "speaker": {
+                "id": "IRHApOXLvnW57QJPQH2P",
+                "languages": [
+                  "en"
+                ],
+                "accent": "american"
+              },
+              "stability": 0.65
+            },
+            "references": []
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "audio",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://audio/81a153aff0f6bdc84088b46244f464a6c5a0ac0c785e90e0f995292e36150e09.mp3"
+          ],
+          "createdAt": "2026-10-30T15:44:33.741Z",
+          "updatedAt": "2026-10-30T15:46:31.275Z",
+          "backendTaskId": "async_audio_ed7138926ccff81615788e03cf7fa125",
+          "backendAssetId": "416d49bf-ed6d-499b-b111-37977fcc1e69",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T15:46:31.273Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://audio/81a153aff0f6bdc84088b46244f464a6c5a0ac0c785e90e0f995292e36150e09.mp3"
+  ],
+  "download": {
+    "response": {
+      "at": "2026-10-30T15:46:32.663682+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "record_open",
+        "data": {
+          "uri": "hogi://audio/81a153aff0f6bdc84088b46244f464a6c5a0ac0c785e90e0f995292e36150e09.mp3",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S21/raw.mp3",
+          "bytes": 75956,
+          "mime_type": "audio/mpeg",
+          "opened": false
+        }
+      }
+    },
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S21/raw.mp3",
+    "sha256": "81a153aff0f6bdc84088b46244f464a6c5a0ac0c785e90e0f995292e36150e09",
+    "uri": "hogi://audio/81a153aff0f6bdc84088b46244f464a6c5a0ac0c785e90e0f995292e36150e09.mp3"
+  },
+  "normalized": {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S21/normalized.wav",
+    "sha256": "ca6672643baf66c6950151854100d91eff747b3ac816f2d54e23be1f14d919ba",
+    "duration": 4.663938,
+    "minimum_required_speed": 1,
+    "fits_window_within_1_08": true,
+    "audio_processing": "48k stereo24bit PCM,highpass65Hz,loudnorm-18LUFS; no time stretch"
+  },
+  "cost": {
+    "at": "2026-10-30T15:46:33.732941+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "points_cost",
+      "data": {
+        "entries": [
+          {
+            "uri": "hogi://audio/81a153aff0f6bdc84088b46244f464a6c5a0ac0c785e90e0f995292e36150e09.mp3",
+            "status": "charged",
+            "chargedAmount": -1,
+            "chargedAt": "2026-10-30T15:45:10.698261+00:00",
+            "generation": {
+              "mcpMethodName": "generate_music_elevenlabs",
+              "model": "v4",
+              "type": "3",
+              "success": true,
+              "createdAt": "2026-10-30T15:45:10.321566+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 1,
+              "pricingId": 68,
+              "pricingName": "ElevenLabs V4",
+              "pricingNameAliases": [],
+              "reason": "AI生音乐服务",
+              "tier": "member",
+              "unitPrice": 0.2,
+              "isVideoGeneration": false,
+              "audioPricingMode": "per_second",
+              "usesAudioDurationPricing": true,
+              "billedDuration": 4.675,
+              "duration": 4.675,
+              "referenceVideoDuration": 0,
+              "model": "v4",
+              "mcpMethodName": "generate_music_elevenlabs"
+            },
+            "pricingExplanation": "ElevenLabs V4：会员单价 0.2 盒饭/秒 × 实际音频时长 4.675s = 1 盒饭",
+            "consumed_points": 1
+          }
+        ],
+        "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+      }
+    }
+  }
+}

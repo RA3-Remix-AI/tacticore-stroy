@@ -77,7 +77,18 @@
         "origin": "professional_soldier",
         "ai_role": "decision_support",
         "implant": "ai_compute_chip",
-        "visual_period_mapping_status": "pending"
+        "visual_period_mapping_status": "pending",
+        "ai_self_awareness": "confirmed",
+        "ai_thinking_dependency": "pending",
+        "ai_host": "human_body",
+        "implant_date_status": "pending",
+        "human_will_role": "constrains_ai",
+        "ai_style_origin": "faction_specific_adaptation_of_incomplete_research",
+        "main_story_year": 2038,
+        "battle_participation_years": [
+          2035
+        ],
+        "implant_completed_by": 2038
       }
     },
     {
@@ -105,9 +116,9 @@
         "motion_prompt": "assets/commanders/bastion/motion-prompt.txt"
       },
       "faction": "盟军",
-      "formal_name": null,
-      "formal_name_english": null,
-      "formal_name_status": "pending",
+      "formal_name": "伊芙琳·卡特",
+      "formal_name_english": "Evelyn Carter",
+      "formal_name_status": "confirmed",
       "visual_gender": "female",
       "turnarounds": {
         "version": "v1",
@@ -152,7 +163,18 @@
         "origin": "professional_soldier",
         "ai_role": "decision_support",
         "implant": "ai_compute_chip",
-        "visual_period_mapping_status": "pending"
+        "visual_period_mapping_status": "pending",
+        "ai_self_awareness": "confirmed",
+        "ai_thinking_dependency": "pending",
+        "ai_host": "human_body",
+        "implant_date_status": "pending",
+        "human_will_role": "constrains_ai",
+        "ai_style_origin": "faction_specific_adaptation_of_incomplete_research",
+        "main_story_year": 2038,
+        "battle_participation_years": [
+          2035
+        ],
+        "implant_completed_by": 2038
       }
     },
     {
@@ -180,9 +202,9 @@
         "motion_prompt": "assets/commanders/ghost/motion-prompt.txt"
       },
       "faction": "升阳",
-      "formal_name": null,
-      "formal_name_english": null,
-      "formal_name_status": "pending",
+      "formal_name": "神崎凛",
+      "formal_name_english": "Kanzaki Rin",
+      "formal_name_status": "confirmed",
       "visual_gender": "female",
       "turnarounds": {
         "version": "v1",
@@ -227,10 +249,22 @@
         "origin": "professional_soldier",
         "ai_role": "decision_support",
         "implant": "ai_compute_chip",
-        "visual_period_mapping_status": "pending"
+        "visual_period_mapping_status": "pending",
+        "ai_self_awareness": "confirmed",
+        "ai_thinking_dependency": "pending",
+        "ai_host": "human_body",
+        "implant_date_status": "pending",
+        "human_will_role": "constrains_ai",
+        "ai_style_origin": "faction_specific_adaptation_of_incomplete_research",
+        "main_story_year": 2038,
+        "battle_participation_years": [
+          2035
+        ],
+        "implant_completed_by": 2038
       }
     }
   ],
   "story_bible": "docs/story-bible.md",
-  "mod_handoff": "docs/mod-story-handoff.md"
+  "mod_handoff": "docs/mod-story-handoff.md",
+  "story_bible_version": "0.9"
 }

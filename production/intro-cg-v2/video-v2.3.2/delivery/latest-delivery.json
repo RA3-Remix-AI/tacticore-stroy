@@ -1,0 +1,14 @@
+{
+  "report": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/delivery/package/technical-report.json",
+  "preview": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/delivery/package/index.html",
+  "downloaded_shots": 28,
+  "pending_shots": 0,
+  "technical_counts": {
+    "pass": 28,
+    "warning": 0,
+    "fail": 0
+  },
+  "zip": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/delivery/intro-cg-v2.3.2-storyboard-videos.zip",
+  "zip_bytes": 239712981,
+  "zip_sha256": "a2d89e04c1e0ad33df1431b2e6d79ed6a27e5a737f436110e45446c95b323aec"
+}

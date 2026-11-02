@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:44:26.215969+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvuschcs_a190f0d3f099a7c3.png",
+      "file_uri": "hogi://image/mvuschcs_a190f0d3f099a7c3.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "d23-crimson-start.png",
+      "size": 2540267,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvuschcs_a190f0d3f099a7c3.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

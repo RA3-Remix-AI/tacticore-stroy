@@ -1,0 +1,87 @@
+{
+  "text": " FutureTech's biotech subsidiary trained AI on children's consciousness.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.58,
+      "text": " FutureTech's biotech subsidiary trained AI on children's consciousness.",
+      "tokens": [
+        50364,
+        20805,
+        36050,
+        311,
+        3228,
+        1370,
+        339,
+        48296,
+        822,
+        8895,
+        7318,
+        322,
+        2227,
+        311,
+        10081,
+        13,
+        50604
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.26805223359002006,
+      "compression_ratio": 0.9466666666666667,
+      "no_speech_prob": 0.057491667568683624,
+      "words": [
+        {
+          "word": " FutureTech's",
+          "start": 0.0,
+          "end": 1.02,
+          "probability": 0.7124731341997782
+        },
+        {
+          "word": " biotech",
+          "start": 1.02,
+          "end": 1.48,
+          "probability": 0.8518297076225281
+        },
+        {
+          "word": " subsidiary",
+          "start": 1.48,
+          "end": 2.22,
+          "probability": 0.9979223310947418
+        },
+        {
+          "word": " trained",
+          "start": 2.22,
+          "end": 2.62,
+          "probability": 0.9563701152801514
+        },
+        {
+          "word": " AI",
+          "start": 2.62,
+          "end": 3.04,
+          "probability": 0.9367353916168213
+        },
+        {
+          "word": " on",
+          "start": 3.04,
+          "end": 3.42,
+          "probability": 0.9975110292434692
+        },
+        {
+          "word": " children's",
+          "start": 3.42,
+          "end": 4.22,
+          "probability": 0.9870175421237946
+        },
+        {
+          "word": " consciousness.",
+          "start": 4.22,
+          "end": 4.58,
+          "probability": 0.9921843409538269
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "5ab604a598a3d5e6c51bef3950f4164a6fe750e1cededcbd0995287a7b5a8fb9"
+}

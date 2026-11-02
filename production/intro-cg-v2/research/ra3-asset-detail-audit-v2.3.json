@@ -1,0 +1,169 @@
+{
+  "version": "2.3",
+  "review_type": "RA3 provenance and visual-detail audit; no generation or primary-file mutations",
+  "scope": "Sampled seven v2.2 identity images plus current continuity script, story-bible0.9 and existing reference manifests",
+  "overall": "needs_revision",
+  "sources": [
+    {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/imperial-warrior-front-back.jpg",
+      "url": "https://www.ali213.net/picfile/News/2008-08/20080817173438562.jpg",
+      "source_page": "https://gl.ali213.net/html/2008/7886.html",
+      "source_class": "community_or_press_mirror_of_RA3_unit_art_not_EA_host",
+      "sha256": "b7427cb3f095e053044274e4cc6b3a451802344c373d007d0ccc45da8581e7da",
+      "bytes": 60752
+    },
+    {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/imperial-warrior-katana.jpg",
+      "url": "https://www.ali213.net/picfile/News/2008-08/20080817173439525.jpg",
+      "source_page": "https://gl.ali213.net/html/2008/7886.html",
+      "source_class": "community_or_press_mirror_of_RA3_unit_art_not_EA_host",
+      "sha256": "c77d078a194a67d26a84fb5003dd418365ed9be98a3279fce8453733a51f16fd",
+      "bytes": 105368
+    },
+    {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/conscript-concept.png",
+      "url": "https://patchwiki.biligame.com/images/redalert3/thumb/3/3a/bkg3vbi4h8ffp915a15aebm1likelnm.png/500px-%E5%8A%A8%E5%91%98%E5%85%B5%E6%A6%82%E5%BF%B5%E5%9B%BE.png",
+      "source_page": "https://wiki.biligame.com/redalert3/%E5%8A%A8%E5%91%98%E5%85%B5",
+      "source_class": "community_or_press_mirror_of_RA3_unit_art_not_EA_host",
+      "sha256": "3507152e7d6e124042a7e9638a86b336aaed6a578744a0023ca0b983bb99f34a",
+      "bytes": 358855
+    },
+    {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/conscript-concept-large.jpg",
+      "url": "https://www.gamekyo.com/Webmasters/Images/6538620080526_114125_19_big.jpg",
+      "source_page": "https://www.gamekyo.com/images19_4_27530.html",
+      "source_class": "2008_press_gallery_of_RA3_art_not_EA_host",
+      "sha256": "d31d67a7901e1530d9b0fa1670e1a1117e53011e040b22bd26f9094eea2ef4e3",
+      "bytes": 78027
+    }
+  ],
+  "source_caveat": "New downloaded art is original-looking RA3 unit art mirrored by 2008 press/community pages, not directly hosted by EA. CnCSaga updated website listed img paths but all attempted infantry links returned404; do not treat as available evidence. Existing game CG remains primary silhouette evidence.",
+  "findings": [
+    {
+      "id": "X_SOVIET_INVESTIGATOR",
+      "priority": "must_fix",
+      "shots": [
+        "V2S23",
+        "V2S24",
+        "V2S25"
+      ],
+      "observed": "Olive helmet/fatigues and modern MOLLE vest; generic realistic infantry despite AK-style rifle. No recognizable RA3 Conscript profile.",
+      "action": "Rebuild identity from conscript-concept-large.jpg; propagate red greatcoat cuff and glove to V25 detail and V24 door silhouette.",
+      "anchors": [
+        "red-star fur cap",
+        "red long greatcoat with yellow shoulder/collar edging",
+        "cross-body leather strap, waist belt, canvas satchel",
+        "black gloves and boots",
+        "oversized ADK-45 silhouette and bayonet, lowered weapon"
+      ],
+      "avoid": [
+        "modern plate carrier/MOLLE",
+        "helmet instead of fur cap",
+        "adding Molotov throw action"
+      ]
+    },
+    {
+      "id": "X_EMPIRE_LANDING_TROOPER",
+      "priority": "must_fix",
+      "shots": [
+        "V2S23"
+      ],
+      "observed": "Full sealed white armor, T faceplate and modern rifle; looks generic space infantry.",
+      "action": "Rebuild using downloaded Imperial Warrior front/back and katana art, with CG20s as cinematic style only.",
+      "anchors": [
+        "exposed adult face",
+        "short brim layered jingasa with articulated neck guard",
+        "white-gray chest plates, central dark vertical chest vent",
+        "tan loose sleeves/trousers and wrapped calves",
+        "split-toe footwear",
+        "green diagonal sling, long white carbine body, sheathed katana at waist"
+      ],
+      "avoid": [
+        "sealed T mask",
+        "white armored full sleeves/legs",
+        "oversized harbor background in identity reference"
+      ]
+    },
+    {
+      "id": "X_ADULT_TEST_SUBJECT",
+      "priority": "must_fix_or_rebind",
+      "shots": [
+        "V2S27"
+      ],
+      "observed": "Generic olive modern soldier with contemporary harness; no clear RA3 relation.",
+      "action": "Use a clearly identified RA3-faction uniform derivative, preferably Conscript red sleeve as already tied to investigated continuity; label the adult test role as project-created and keep face incidental. Regenerate matching relaxed-hand first frame; no new lore name or experiment wounds.",
+      "prop_detail": [
+        "red greatcoat cuff seams/buttons",
+        "five relaxed bare fingers",
+        "existing black control grip and same attachment position"
+      ]
+    },
+    {
+      "id": "X_ANONYMOUS_TECHNICIAN",
+      "priority": "must_fix_or_document_derivation",
+      "shots": [
+        "V2S26",
+        "V2S27"
+      ],
+      "observed": "Generic white laboratory coat, modern haircut and unmarked black instruments. No direct RA3 visual evidence.",
+      "action": "Derive costume/tool cues from a verified RA3 engineer or original CG laboratory technician and preserve anonymous experimental role; do not relabel as an established named scientist. Need additional primary/clear source before detailed redesign."
+    },
+    {
+      "id": "X_ALLIED_ESCORT_ID",
+      "priority": "must_fix",
+      "shots": [
+        "V2S16",
+        "V2S18",
+        "V2S19",
+        "V2S21",
+        "V2S22"
+      ],
+      "observed": "Large generic gun cruiser with multiple cannons, high mast and invented stern cargo bay; eagle/white-blue alone is insufficient RA3 provenance.",
+      "action": "Parent researching precise RA3 vessel reference; replace generic silhouette or explicitly derive transport exterior from verified RA3 transport design. Do not call this original Assault Destroyer without hull/tread/turret match; propagate change to all scene masters."
+    },
+    {
+      "id": "X_SOVIET_GUNSHIP_ID_R2",
+      "priority": "must_fix",
+      "shots": [
+        "V2S16",
+        "V2S17",
+        "V2S19",
+        "V2S21"
+      ],
+      "observed": "Conventional narrow naval ship with single double-barrel turret; not proven RA3 unit. Red star/colors insufficient.",
+      "action": "Parent researching verified RA3 or approved Remix naval source; adjust V19 action if chosen source has different armament. Do not invent a cannon Dreadnought; do not convert sea Iron into unsupported anti-air or generic cannon ship."
+    },
+    {
+      "id": "X_ROTOR_IDENTITY_R2",
+      "priority": "check_against_CG_not_auto_reject",
+      "shots": [
+        "V2S07",
+        "V2S11",
+        "V2S15"
+      ],
+      "observed": "Distinct single-rotor vertical pod with four folding limbs. Existing local original RA3 parade-air32/33/34/37s frames can establish relation.",
+      "action": "Compare appendage count, pod proportions, rotor head and markings to original frame. Keep as original-CG unnamed rotorcraft if match; never claim StrikerVX merely from resemblance."
+    }
+  ],
+  "preserve": [
+    "Three user-approved Remix-AI main commanders/source.png",
+    "Existing verified Remix Iron Fortress/Zeus/Giga Fortress forms",
+    "Story-bible0.9 AI/experiment branch as project fiction, not official RA3 canon",
+    "32-shot/180s plan and original VO unless parent changes exact unsupported visual action"
+  ],
+  "detail_asset_plan": [
+    "Two clean full-body infantry identities on neutral background; each only one figure",
+    "Close readable weapon/helmet/glove details derived from the exact approved identity (separate files, do not collage into first frame)",
+    "Updated two-island landing scene with those actual identities at correct distance",
+    "Matching red cuff/bare-hand grip start and investigator glove paper start",
+    "Verified vessel identity, stern cargo-detail and action start rebuilt together rather than adding contradictory ref images"
+  ],
+  "acceptance": [
+    "Recognizable RA3 silhouette before color",
+    "Named source file and source class per identity/prop",
+    "No modern real-world tactical kit substituted without source",
+    "Separate neutral identity reference from sole scene/action-start reference",
+    "Prompt limits each supporting image to explicit parts and rejects its background",
+    "No false official-canon claim for project-created labs, research hardware or renamed vessels"
+  ]
+}

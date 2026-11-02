@@ -1,0 +1,33 @@
+{
+  "version": "2.3",
+  "status": "local_promoted_independently_verified_video_not_generated",
+  "mapping": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/v2.3-final-mapping.json",
+  "mapping_sha256": "24b1f55626b0d170bc09cfbf7619d99a16491515dc07a73abdda626c76360fde",
+  "storyboard_sha256": "c7e5585f6c213a8fb5d3efbb656445375990bc87ed19a08b3339b1885bbdca2f",
+  "files": {
+    "storyboard.json": "c7e5585f6c213a8fb5d3efbb656445375990bc87ed19a08b3339b1885bbdca2f",
+    "seedance-shot-prompts.json": "d3841d4a426b15e75cd213f965906ea119d2bce2dbcbe03ce44b6724cb9fa6b7",
+    "asset-breakdown.json": "b52eaf2c3002cbb6a6a981b6c84bcede4ce691d3ed7b975907042d25e87850e3",
+    "asset-provenance-v2.3.json": "4df7a14923e2b08fab56da7f9b376c1fce2faa7a4ffede7959585d9ccae34bb5",
+    "production-notes-v2.3.json": "949c9552085d267d05d921d0434ae9fd068053061cdf34c965cd4eaa7e437b78",
+    "asset-detail-plan-v2.3.json": "97de1e85904b14dd6a6d3e2e08a0507d1d2598fcdbeed8d8c5bb2fb232183587",
+    "integration-strategy-v2.3.json": "4aaf93b44c454acc9ed428e3350e33c5339d4b9676d7b51f27032062bb736d2a",
+    "seedance-shot-prompts.md": "d1224c9200bd0f2579df63692684c24c601803458bba9bad59ed04f49e54f21e",
+    "director-script.md": "39dab129d069e5d08ffe95f5aaf012e5a0bb5483747621aac1f397ec059dd2a5",
+    "asset-breakdown.md": "88844474286aae734c1b08c3e85eb4c4dc247bddfa369171a39bf00daad48a7f",
+    "voiceover-v2.3-snapshot.json": "9ec9fc6e3d06c2ee03251ce5b65aa914fbeea900cc03ba2db4002f75a99bf93a",
+    "voiceover-v2.3-snapshot.txt": "f5eace514aa24b521273415a5456140c1db76fc161dc1c49fb6bf1de2a2b25c6",
+    "production-progress-v2.3.json": "aaae9e4485b36af1f88f11d3a13b5cc2f7a75dc235a68300eb3209c424a8069e",
+    "production-progress.md": "27620b43abc36f9cdc68c6951a7d04f3373aad4659835ff886a1f2410a9f5af1"
+  },
+  "invariants": {
+    "shots": 32,
+    "edit_seconds": 180,
+    "generation_seconds": 165,
+    "voiceover_unchanged": true,
+    "only_authorized_radio_change": "V2S19 Огонь!／开火！",
+    "video_submitted": false,
+    "oii_project_touched": false
+  },
+  "independent_verification": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/verification-v2.3.json"
+}

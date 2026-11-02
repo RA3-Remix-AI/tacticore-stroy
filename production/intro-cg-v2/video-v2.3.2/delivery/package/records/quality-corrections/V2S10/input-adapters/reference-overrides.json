@@ -1,0 +1,62 @@
+{
+  "version": "2.3.2",
+  "scope": "Technical aspect-ratio adaptation only; original formal assets and prompts unchanged.",
+  "overrides": {
+    "b5939e1a328408915fa8264258324350f1ab62500224dc779fc01928893d88a4": {
+      "asset_id": "R_RAZOR",
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/razor-cruiser.png",
+      "original_sha256": "b5939e1a328408915fa8264258324350f1ab62500224dc779fc01928893d88a4",
+      "original_dimensions": [
+        1983,
+        793
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/input-adapters/R_RAZOR-canvas.png",
+      "sha256": "b55da66e92c55558511f019cc27e57fb3d66264a5e6efe33aeeb5cd8fce6fe2e",
+      "dimensions": [
+        1983,
+        794
+      ],
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 1,
+        "color": "0x97a7ba"
+      },
+      "operation": "lossless RGB canvas padding only; no scaling or crop",
+      "original_region_rgb_sha256": "88332939063e1fc03f54ccffb299398bfaed84c3623c89ab0c7640db165185ea",
+      "pixel_preservation_verified": true,
+      "used_by_shots": [
+        "V2S10"
+      ]
+    },
+    "4a477c4d9cb8bb907c9bffbddbb751bdc8e92bd98df78d689e2d1616d3b9ac2f": {
+      "asset_id": "R_SEAWING",
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/sea-wing-submerged.png",
+      "original_sha256": "4a477c4d9cb8bb907c9bffbddbb751bdc8e92bd98df78d689e2d1616d3b9ac2f",
+      "original_dimensions": [
+        2168,
+        725
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/input-adapters/R_SEAWING-canvas.png",
+      "sha256": "b78e6f8aa65f3386d31b91dde6c457fec2715226400e2b053902412d6aea5fef",
+      "dimensions": [
+        2168,
+        868
+      ],
+      "padding": {
+        "left": 0,
+        "top": 71,
+        "right": 0,
+        "bottom": 72,
+        "color": "0x22628b"
+      },
+      "operation": "lossless RGB canvas padding only; no scaling or crop",
+      "original_region_rgb_sha256": "395c812c87f98645e3d6275a75e62d4c1a686043efdf1dd069543e7bfedeb83c",
+      "pixel_preservation_verified": true,
+      "used_by_shots": [
+        "V2S10"
+      ]
+    }
+  }
+}

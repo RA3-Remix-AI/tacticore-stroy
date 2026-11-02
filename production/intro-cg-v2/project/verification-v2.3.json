@@ -1,0 +1,72 @@
+{
+  "version": "2.3",
+  "status": "pass",
+  "reviewer": "/root/final_verify independent staged-document verifier",
+  "verified_at": "2026-10-30T12:08:42.868414+08:00",
+  "scope": "Local static-asset and document integration only; no remote operation or video-generation approval.",
+  "staged_files_sha256": {
+    "storyboard.json": "c7e5585f6c213a8fb5d3efbb656445375990bc87ed19a08b3339b1885bbdca2f",
+    "seedance-shot-prompts.json": "d3841d4a426b15e75cd213f965906ea119d2bce2dbcbe03ce44b6724cb9fa6b7",
+    "asset-breakdown.json": "b52eaf2c3002cbb6a6a981b6c84bcede4ce691d3ed7b975907042d25e87850e3",
+    "asset-provenance-v2.3.json": "4df7a14923e2b08fab56da7f9b376c1fce2faa7a4ffede7959585d9ccae34bb5",
+    "production-notes-v2.3.json": "949c9552085d267d05d921d0434ae9fd068053061cdf34c965cd4eaa7e437b78",
+    "asset-detail-plan-v2.3.json": "97de1e85904b14dd6a6d3e2e08a0507d1d2598fcdbeed8d8c5bb2fb232183587",
+    "integration-strategy-v2.3.json": "4aaf93b44c454acc9ed428e3350e33c5339d4b9676d7b51f27032062bb736d2a",
+    "seedance-shot-prompts.md": "d1224c9200bd0f2579df63692684c24c601803458bba9bad59ed04f49e54f21e",
+    "director-script.md": "39dab129d069e5d08ffe95f5aaf012e5a0bb5483747621aac1f397ec059dd2a5",
+    "asset-breakdown.md": "88844474286aae734c1b08c3e85eb4c4dc247bddfa369171a39bf00daad48a7f",
+    "voiceover-v2.3-snapshot.json": "9ec9fc6e3d06c2ee03251ce5b65aa914fbeea900cc03ba2db4002f75a99bf93a",
+    "voiceover-v2.3-snapshot.txt": "f5eace514aa24b521273415a5456140c1db76fc161dc1c49fb6bf1de2a2b25c6",
+    "production-progress-v2.3.json": "aaae9e4485b36af1f88f11d3a13b5cc2f7a75dc235a68300eb3209c424a8069e",
+    "production-progress.md": "27620b43abc36f9cdc68c6951a7d04f3373aad4659835ff886a1f2410a9f5af1"
+  },
+  "mapping_sha256": "24b1f55626b0d170bc09cfbf7619d99a16491515dc07a73abdda626c76360fde",
+  "checks": {
+    "staged_document_hashes": true,
+    "mapping_hash": true,
+    "shots": 32,
+    "edit_seconds": 180,
+    "generated_shots_planned": 28,
+    "generation_seconds_planned": 165,
+    "voiceover_exact_baseline_match": true,
+    "only_authorized_radio_change": "V2S19 Огонь!／开火！",
+    "reference_bindings": 77,
+    "unique_current_reference_assets": 56,
+    "all_reference_paths_and_sha256": true,
+    "ordered_reference_roles": true,
+    "all_new_current_references_have_independent_pass": true,
+    "rejected_revisions_excluded_from_current_refs": true,
+    "source_paths_verified": 111,
+    "provenance_asset_records": 60,
+    "original_remix_story_derivative_classes_separated": true,
+    "storyboard_action_reference_opening_ending_matches_prompts": true,
+    "V19_to_V21_different_anonymous_same_class_vessel_explicit": true,
+    "V10_V12_local_leftward_naval_heading_explicit": true,
+    "V24_door_narrow_gap_matches_viewed_image": true,
+    "V27_relaxed_fingers_draped_on_grip_matches_viewed_image": true,
+    "video_uploaded_submitted_generated": false,
+    "oii_project_touched_this_stage": false
+  },
+  "visual_spot_checks": [
+    "d23-launch-start.png: exactly three rockets, one high two low, unlit",
+    "d23-crossfire-start-r2.png: selected rocket up-left, two static, Allied bow left; text identifies another ship",
+    "d23-lab-entry.png: nearly closed door with narrow right opening",
+    "d23-hand-start.png: bare adult hand relaxed over black grip, red cuff"
+  ],
+  "blocking_issues": [],
+  "nonblocking_notes": [
+    "Eight retained historical source rows use path/role keys rather than path_or_url/visible_part; their local paths were checked directly. Current image references all have SHA-256.",
+    "Static verification cannot certify future video motion or temporal continuity."
+  ],
+  "reverification": {
+    "changed_files": [
+      "seedance-shot-prompts.json",
+      "director-script.md"
+    ],
+    "director_old_Tankbuster_phrase_removed": true,
+    "director_new_phrase": "弓箭少女与帝国武士各自保持服装、武器和队列。",
+    "prompt_json_finalized_at": "2026-10-30T12:05:55.568905+08:00",
+    "semantic_recheck": "Revalidated all generated shots against unchanged storyboard actions/camera/ordered references/canon limits and regenerated prompt function; timing/VO/radio/reference hashes checked against frozen baseline and existing audits.",
+    "other_twelve_staged_documents_unchanged": true
+  }
+}

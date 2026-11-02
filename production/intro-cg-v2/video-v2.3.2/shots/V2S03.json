@@ -1,0 +1,354 @@
+{
+  "shot_id": "V2S03",
+  "title": "苏联：把工厂的头脑送上轨道",
+  "input_fingerprint": "545688a9f0811f46e012f6e41bba8cb736d1c23d3a9374da1de9411b92a6b687",
+  "status": "succeeded",
+  "created_at": "2026-10-30T09:41:47.137501+00:00",
+  "automatic_paid_retries": false,
+  "references": [
+    {
+      "order": 1,
+      "asset_id": "X_ORBIT_FOLDED",
+      "sha256": "27852a08cedb0f2a6ba1d3b4165cb4e9abff8b5eb40e78b15ecd1d201f0d825f",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-orbit-folded.jpg",
+      "uri": "hogi://image/mvus98qf_db5d4af80e7dfd2d.jpg",
+      "role": "唯一完整场景与动作起态"
+    },
+    {
+      "order": 2,
+      "asset_id": "BG_ORBIT",
+      "sha256": "7e48aba4236ad57fd353aa562dc72ad69b2e259c84488868ee16235a03ee9969",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-orbit-v2.png",
+      "uri": "hogi://image/mvtp9vui_023be8d5ab44a066.png",
+      "role": "仅卫星外壳与热控材料"
+    }
+  ],
+  "generation_args": [
+    "video",
+    "generate",
+    "--model-id",
+    "52",
+    "--mode",
+    "omni2Video",
+    "--task-type",
+    "reference",
+    "--duration",
+    "6",
+    "--aspect-ratio",
+    "16:9",
+    "--resolution",
+    "720p",
+    "--prompt",
+    "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅卫星外壳与热控材料。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：近景卫星背光装甲边缘，地球占下方。\n动作：近景一组辐射散热翼缓慢展开至工作位置。\n镜头：缓慢侧移越过支架，不绕卫星一整圈。\n落幅：完整散热翼与远方卫星纵深同时可读。\n保持：蓝色太阳能板已展开且不动，只展开深色散热翼\n声音：真空不外放爆炸；机械声是贴附式主观声，底层保持近真空静默。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+    "--image",
+    "hogi://image/mvus98qf_db5d4af80e7dfd2d.jpg",
+    "hogi://image/mvtp9vui_023be8d5ab44a066.png"
+  ],
+  "dry_run": {
+    "at": "2026-10-30T09:41:56.891155+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅卫星外壳与热控材料。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：近景卫星背光装甲边缘，地球占下方。\n动作：近景一组辐射散热翼缓慢展开至工作位置。\n镜头：缓慢侧移越过支架，不绕卫星一整圈。\n落幅：完整散热翼与远方卫星纵深同时可读。\n保持：蓝色太阳能板已展开且不动，只展开深色散热翼\n声音：真空不外放爆炸；机械声是贴附式主观声，底层保持近真空静默。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "imageUrl": [
+              "hogi://image/mvus98qf_db5d4af80e7dfd2d.jpg",
+              "hogi://image/mvtp9vui_023be8d5ab44a066.png"
+            ],
+            "generateMode": "omni2Video",
+            "omni_reference_task_type": "reference",
+            "resolution": "720p",
+            "duration": 6,
+            "aspectRatio": "16:9"
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": true,
+                "video": true,
+                "audio": true,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [
+                "16:9",
+                "9:16",
+                "4:3",
+                "3:4",
+                "1:1",
+                "21:9",
+                "adaptive"
+              ],
+              "durations": [
+                "15",
+                "4-30"
+              ],
+              "sizes": [
+                "480p",
+                "720p",
+                "1080p"
+              ]
+            }
+          },
+          "media_type": "video",
+          "mcp_method_name": "generate_video_seedance25",
+          "model_id": 52,
+          "variant": null,
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvus98qf_db5d4af80e7dfd2d.jpg"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp9vui_023be8d5ab44a066.png"
+            }
+          ],
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 132
+        },
+        "warnings": []
+      }
+    }
+  },
+  "prepared_request_fingerprint": "f89f58133e8f8b2404b16635a87deb2510122f6cffb442f21481bc1a88871926",
+  "updated_at": "2026-10-30T09:54:20.411103+00:00",
+  "submission_started_at": "2026-10-30T09:43:03.950590+00:00",
+  "submission": {
+    "at": "2026-10-30T09:43:05.438536+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_video_bec247ebee53324debb3d2416eb8959e",
+        "local_task_id": "task_b4da832fb7cf1b21",
+        "tool": "generate_video_seedance25",
+        "model": {
+          "key": "seedance25",
+          "model_id": 52,
+          "name": "Seedance 2.5"
+        },
+        "generation_mode": "omni2Video",
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "references": {
+          "images": [
+            "hogi://image/mvus98qf_db5d4af80e7dfd2d.jpg",
+            "hogi://image/mvtp9vui_023be8d5ab44a066.png"
+          ],
+          "videos": [],
+          "audios": [],
+          "assets": []
+        },
+        "artifacts": [],
+        "request": {
+          "duration_seconds": 6,
+          "aspect_ratio": "16:9",
+          "resolution": "720p"
+        }
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_video_bec247ebee53324debb3d2416eb8959e --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_video_bec247ebee53324debb3d2416eb8959e",
+  "local_task_id": "task_b4da832fb7cf1b21",
+  "latest_poll": {
+    "at": "2026-10-30T09:54:18.940078+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_b4da832fb7cf1b21",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii video generate --image hogi://image/mvus98qf_db5d4af80e7dfd2d.jpg --image hogi://image/mvtp9vui_023be8d5ab44a066.png --prompt \"红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅卫星外壳与热控材料。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：近景卫星背光装甲边缘，地球占下方。\n动作：近景一组辐射散热翼缓慢展开至工作位置。\n镜头：缓慢侧移越过支架，不绕卫星一整圈。\n落幅：完整散热翼与远方卫星纵深同时可读。\n保持：蓝色太阳能板已展开且不动，只展开深色散热翼\n声音：真空不外放爆炸；机械声是贴附式主观声，底层保持近真空静默。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。\" --model-id 52 --duration 6 --aspect-ratio 16:9 --resolution 720p --mode omni2Video",
+          "toolName": "generate_video_seedance25",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅卫星外壳与热控材料。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：近景卫星背光装甲边缘，地球占下方。\n动作：近景一组辐射散热翼缓慢展开至工作位置。\n镜头：缓慢侧移越过支架，不绕卫星一整圈。\n落幅：完整散热翼与远方卫星纵深同时可读。\n保持：蓝色太阳能板已展开且不动，只展开深色散热翼\n声音：真空不外放爆炸；机械声是贴附式主观声，底层保持近真空静默。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "model": "seedance25",
+            "modelId": 52,
+            "sourceImage": "hogi://image/mvus98qf_db5d4af80e7dfd2d.jpg",
+            "sourceImages": [
+              "hogi://image/mvus98qf_db5d4af80e7dfd2d.jpg",
+              "hogi://image/mvtp9vui_023be8d5ab44a066.png"
+            ],
+            "sourceVideos": [],
+            "sourceAudios": [],
+            "generateMode": "omni2Video",
+            "mcpMethodName": "generate_video_seedance25",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "duration": 6,
+            "toolArgs": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅卫星外壳与热控材料。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：近景卫星背光装甲边缘，地球占下方。\n动作：近景一组辐射散热翼缓慢展开至工作位置。\n镜头：缓慢侧移越过支架，不绕卫星一整圈。\n落幅：完整散热翼与远方卫星纵深同时可读。\n保持：蓝色太阳能板已展开且不动，只展开深色散热翼\n声音：真空不外放爆炸；机械声是贴附式主观声，底层保持近真空静默。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "imageUrl": [
+                "hogi://image/mvus98qf_db5d4af80e7dfd2d.jpg",
+                "hogi://image/mvtp9vui_023be8d5ab44a066.png"
+              ],
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 6,
+              "aspectRatio": "16:9",
+              "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034"
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "video",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅卫星外壳与热控材料。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：近景卫星背光装甲边缘，地球占下方。\n动作：近景一组辐射散热翼缓慢展开至工作位置。\n镜头：缓慢侧移越过支架，不绕卫星一整圈。\n落幅：完整散热翼与远方卫星纵深同时可读。\n保持：蓝色太阳能板已展开且不动，只展开深色散热翼\n声音：真空不外放爆炸；机械声是贴附式主观声，底层保持近真空静默。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "input": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅卫星外壳与热控材料。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：近景卫星背光装甲边缘，地球占下方。\n动作：近景一组辐射散热翼缓慢展开至工作位置。\n镜头：缓慢侧移越过支架，不绕卫星一整圈。\n落幅：完整散热翼与远方卫星纵深同时可读。\n保持：蓝色太阳能板已展开且不动，只展开深色散热翼\n声音：真空不外放爆炸；机械声是贴附式主观声，底层保持近真空静默。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 6,
+              "aspectRatio": "16:9"
+            },
+            "references": [
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvus98qf_db5d4af80e7dfd2d.jpg"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvtp9vui_023be8d5ab44a066.png"
+              }
+            ]
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "video",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://video/e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c.mp4"
+          ],
+          "createdAt": "2026-10-30T09:43:04.730Z",
+          "updatedAt": "2026-10-30T09:46:50.215Z",
+          "backendTaskId": "async_video_bec247ebee53324debb3d2416eb8959e",
+          "backendAssetId": "fde78695-dbf2-4203-848b-e503a256be36",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T09:46:50.213Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://video/e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c.mp4"
+  ],
+  "downloads": {
+    "hogi://video/e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c.mp4": {
+      "response": {
+        "at": "2026-10-30T09:46:56.760703+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S03.mp4",
+            "bytes": 6973455,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S03.mp4",
+      "bytes": 6973455,
+      "sha256": "e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "6.080000"
+        }
+      }
+    }
+  },
+  "costs": {
+    "hogi://video/e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c.mp4": {
+      "at": "2026-10-30T09:54:20.411073+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://video/e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T09:43:05.922192+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:46:37.274624+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:43:30.900485+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvusbciy_16747badf117d637.png",
+      "file_uri": "hogi://image/mvusbciy_16747badf117d637.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "d23-parade-master.png",
+      "size": 2883454,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvusbciy_16747badf117d637.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

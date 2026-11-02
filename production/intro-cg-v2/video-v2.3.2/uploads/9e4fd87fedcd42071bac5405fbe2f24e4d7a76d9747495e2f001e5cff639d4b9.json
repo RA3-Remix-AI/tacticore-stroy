@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:45:41.171547+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvuse6bz_b90d1a5801415ee4.png",
+      "file_uri": "hogi://image/mvuse6bz_b90d1a5801415ee4.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "d23-hand-start.png",
+      "size": 2131208,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvuse6bz_b90d1a5801415ee4.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

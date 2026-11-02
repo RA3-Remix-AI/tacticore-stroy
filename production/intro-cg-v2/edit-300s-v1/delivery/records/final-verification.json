@@ -1,0 +1,44 @@
+{
+  "status": "pass",
+  "reviewer": "/root/verifier independent final review",
+  "recorded_by": "/root from the independent verifier returned PASS message; concise evidence archival only",
+  "recorded_at": "2026-10-30T19:16:21.108097+08:00",
+  "output": "intro-cg-300s-v1-en-vo-bilingual.mp4",
+  "sha256": "bcf59bac5f2ae38edeb91ab1c56335670395739f81f0bfde7bdb91832a2a362f",
+  "bytes": 132883645,
+  "actual_decoded_video_frames": 9000,
+  "video_duration_seconds": 300.0,
+  "resolution": [
+    1280,
+    720
+  ],
+  "fps": "30/1",
+  "final_aac_measured": {
+    "integrated_lufs": -16.22,
+    "true_peak_dbtp": -1.64,
+    "stereo": true,
+    "sample_rate": 48000
+  },
+  "checks": {
+    "pure_av_main_bilingual_burned": true,
+    "all_24_narration_windows_no_missing_sentences": true,
+    "all_76_subtitle_units_checked": true,
+    "actual_frames_bilingual_legible_no_overlap": true,
+    "legacy_chinese_cleaned_at_5_5_and_9_2_seconds": true,
+    "only_archive_E001_E002_changed_other48_segments_preserved": true,
+    "audio_decoded_pcm_hash_unchanged_after_cleanup": true,
+    "all_3_wav_stems_exact_300s_14400000_samples_per_channel": true,
+    "original_formal_project_files_preserved": true
+  },
+  "evidence_paths": [
+    "records/export-technical-checks.json",
+    "records/archive-cleanup/",
+    "records/subtitle-alignment.json",
+    "records/voiceover-manifest-post.json",
+    "records/narration-cost-report.json"
+  ],
+  "review_limitations": [
+    "Actual decoded frame samples, word-level ASR and loudness measurements were used; no claim of subjective audio listening approval or exhaustive semantic examination of every frame.",
+    "Proper-name ASR spelling variants and military industry/industries are documented; all narration sentences and closing line were present."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "V2S31",
+  "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S31.mp4",
+  "sha256": "80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb",
+  "text": " The target is locked.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": " The target is locked.",
+      "tokens": [
+        50364,
+        440,
+        3779,
+        307,
+        9376,
+        13,
+        50564
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.9475603699684143,
+      "compression_ratio": 0.7241379310344828,
+      "no_speech_prob": 0.010668634437024593
+    }
+  ],
+  "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+}

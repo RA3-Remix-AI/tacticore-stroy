@@ -1,0 +1,191 @@
+{
+  "text": " Their cooperation was only a surface agreement. 120 kilometers from the island, the fleets entered waters already chosen for an ambush.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.9,
+      "text": " Their cooperation was only a surface agreement.",
+      "tokens": [
+        50364,
+        6710,
+        14968,
+        390,
+        787,
+        257,
+        3753,
+        8106,
+        13,
+        50500
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.16336584091186523,
+      "compression_ratio": 1.2162162162162162,
+      "no_speech_prob": 0.008473239839076996,
+      "words": [
+        {
+          "word": " Their",
+          "start": 0.0,
+          "end": 0.4,
+          "probability": 0.8968682885169983
+        },
+        {
+          "word": " cooperation",
+          "start": 0.4,
+          "end": 1.08,
+          "probability": 0.9722370505332947
+        },
+        {
+          "word": " was",
+          "start": 1.08,
+          "end": 1.4,
+          "probability": 0.9984867572784424
+        },
+        {
+          "word": " only",
+          "start": 1.4,
+          "end": 1.74,
+          "probability": 0.997595489025116
+        },
+        {
+          "word": " a",
+          "start": 1.74,
+          "end": 2.02,
+          "probability": 0.9940574169158936
+        },
+        {
+          "word": " surface",
+          "start": 2.02,
+          "end": 2.34,
+          "probability": 0.989806592464447
+        },
+        {
+          "word": " agreement.",
+          "start": 2.34,
+          "end": 2.9,
+          "probability": 0.9974502921104431
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.88,
+      "end": 9.52,
+      "text": " 120 kilometers from the island, the fleets entered waters already chosen for an ambush.",
+      "tokens": [
+        50536,
+        10411,
+        13904,
+        490,
+        264,
+        6077,
+        11,
+        264,
+        7025,
+        1385,
+        9065,
+        12975,
+        1217,
+        8614,
+        337,
+        364,
+        38143,
+        13,
+        50848
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.16336584091186523,
+      "compression_ratio": 1.2162162162162162,
+      "no_speech_prob": 0.008473239839076996,
+      "words": [
+        {
+          "word": " 120",
+          "start": 3.88,
+          "end": 4.54,
+          "probability": 0.8941970467567444
+        },
+        {
+          "word": " kilometers",
+          "start": 4.54,
+          "end": 5.2,
+          "probability": 0.646107017993927
+        },
+        {
+          "word": " from",
+          "start": 5.2,
+          "end": 5.48,
+          "probability": 0.998721182346344
+        },
+        {
+          "word": " the",
+          "start": 5.48,
+          "end": 5.7,
+          "probability": 0.9988370537757874
+        },
+        {
+          "word": " island,",
+          "start": 5.7,
+          "end": 5.98,
+          "probability": 0.9646687507629395
+        },
+        {
+          "word": " the",
+          "start": 6.44,
+          "end": 6.62,
+          "probability": 0.9949390888214111
+        },
+        {
+          "word": " fleets",
+          "start": 6.62,
+          "end": 6.92,
+          "probability": 0.9850147068500519
+        },
+        {
+          "word": " entered",
+          "start": 6.92,
+          "end": 7.18,
+          "probability": 0.9982705116271973
+        },
+        {
+          "word": " waters",
+          "start": 7.18,
+          "end": 7.54,
+          "probability": 0.9984257221221924
+        },
+        {
+          "word": " already",
+          "start": 7.54,
+          "end": 8.18,
+          "probability": 0.9945555925369263
+        },
+        {
+          "word": " chosen",
+          "start": 8.18,
+          "end": 8.64,
+          "probability": 0.9963198900222778
+        },
+        {
+          "word": " for",
+          "start": 8.64,
+          "end": 8.92,
+          "probability": 0.9992577433586121
+        },
+        {
+          "word": " an",
+          "start": 8.92,
+          "end": 9.24,
+          "probability": 0.998781144618988
+        },
+        {
+          "word": " ambush.",
+          "start": 9.24,
+          "end": 9.52,
+          "probability": 0.9986506104469299
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

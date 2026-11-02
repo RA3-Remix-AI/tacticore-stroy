@@ -1,0 +1,26 @@
+{
+  "scope": "User explicitly authorized generating storyboard videos from formal v2.3.2 in this conversation; parent instructed runner preparation first. --submit is explicit execution by orchestrator.",
+  "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+  "formal_files_sha256": {
+    "storyboard.json": "524c1c2c8ac881891724cf891fa59be28099c812ccd6279ae40308b55bc2b000",
+    "seedance-shot-prompts.json": "8676b6bbbce9ac50818f57d05574e998d1b9d6c362cb5e81c78cfb699e113d0b",
+    "asset-breakdown.json": "2c6d5168fb00eeedc4a5ddcfcd73e8f9cfeafe6f53bebc01a6c779c86817ac3c",
+    "asset-provenance-v2.3.json": "8b3fbcd2df30d0f6b41d3056952e9bd0df396f39295b5fae4c3abe4fb1763dd8",
+    "production-notes-v2.3.json": "8674319a3d3f582cfc7ade9ad7a647e3fe1a6ef7daea6733833449dbdd4503ef",
+    "asset-detail-plan-v2.3.json": "2e65fc8708157704325ac2c65b1dcdb738db9758c8c9b6aa7162eaf8a9187660",
+    "integration-strategy-v2.3.json": "39968f11b5e189cc0ea2c89bad7e9e76573340259a680e6344c81b058b5489e7",
+    "voiceover-v2.3-snapshot.json": "9ec9fc6e3d06c2ee03251ce5b65aa914fbeea900cc03ba2db4002f75a99bf93a",
+    "production-progress-v2.3.json": "f72ca6c6190146027cb5169e84b122fc4f74a10d7c69e5f95289903040106506",
+    "seedance-shot-prompts.md": "0978a3c6f2cb7f7c6ca878c862729ed2035ab70e14398e6d9d860026541d3b51",
+    "director-script.md": "2e75148061de92b015e0e5b492943aac91ff632383c93fc75b32cc9feb3abf12",
+    "asset-breakdown.md": "4576bd7789378fb28617f4265f7f56f53343fcaab7210f616c4da8a3eee8359f",
+    "voiceover-v2.3-snapshot.txt": "f5eace514aa24b521273415a5456140c1db76fc161dc1c49fb6bf1de2a2b25c6",
+    "production-progress.md": "94e164adce7bc24e5ead882f2d008d55d5913126a78174d64a853571a1d47193",
+    "verification-v2.3.2.json": "d579f102130d5f306e1bccc3071deb6fafc7d6dc1b62c94735484ce73bfbade1",
+    "v2.3.2-integration-manifest.json": "f26e5839d404b6ef0aeb60c637938e160cf39ea9cf92c627ab0ec73a7d813985"
+  },
+  "formal_prompt_sha256": "8676b6bbbce9ac50818f57d05574e998d1b9d6c362cb5e81c78cfb699e113d0b",
+  "automatic_paid_retries": false,
+  "max_command_concurrency": 2,
+  "recorded_at": "2026-10-30T09:41:40.855317+00:00"
+}

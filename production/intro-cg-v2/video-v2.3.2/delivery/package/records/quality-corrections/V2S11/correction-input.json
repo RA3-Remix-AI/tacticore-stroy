@@ -1,0 +1,17 @@
+{
+  "shot_id": "V2S11",
+  "formal_prompt_sha256": "c6ebe800853c6b6982021317a37882d8c06def3217eff2c8ad20bccad03f47cd",
+  "runtime_prompt_sha256": "91f3888139d043e0028f2275fe7d308bb9c49ce9c3e06fb2adb3aef820951d63",
+  "revision_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-revisions/V2S11.json",
+  "revision_sha256": "e2d3f89ef44aba21b2eaa522e7aa7ed25ae114875f348b914cb6fb06b7c618f5",
+  "first_video_sha256": "3f22b3189b6f4ad2f4bd682483bdacdc264fbcb322d5a68182d0ed67234f916b",
+  "first_video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S11.mp4",
+  "original_task_id": "async_video_734653d16af931670dd79b42a0e624fc",
+  "original_state_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/shots/V2S11.json",
+  "reference_ids": [
+    "D23_AIR_START",
+    "X_ROTOR_IDENTITY_R2",
+    "U_GIGA_AIR"
+  ],
+  "policy": "Exactly one explicitly prepared quality correction per shot. Original state/video/charge preserved. New output requires subsequent actual motion review; proposed selection is not an approval."
+}

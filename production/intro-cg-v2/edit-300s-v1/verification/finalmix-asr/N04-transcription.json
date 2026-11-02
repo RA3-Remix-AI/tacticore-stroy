@@ -1,0 +1,172 @@
+{
+  "text": " The Allies built vast clusters beneath the ocean, powered by Futurtech's gamma proton technology, cooled by deep water.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.38,
+      "text": " The Allies built vast clusters beneath the ocean, powered by Futurtech's gamma proton technology,",
+      "tokens": [
+        50364,
+        440,
+        44949,
+        3094,
+        8369,
+        23313,
+        17149,
+        264,
+        7810,
+        11,
+        17786,
+        538,
+        16569,
+        374,
+        25970,
+        311,
+        15546,
+        31728,
+        2899,
+        11,
+        50696
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2660998311536065,
+      "compression_ratio": 1.1442307692307692,
+      "no_speech_prob": 0.019008394330739975,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.44,
+          "probability": 0.7885530591011047
+        },
+        {
+          "word": " Allies",
+          "start": 0.44,
+          "end": 0.7,
+          "probability": 0.8397268652915955
+        },
+        {
+          "word": " built",
+          "start": 0.7,
+          "end": 1.04,
+          "probability": 0.9874587059020996
+        },
+        {
+          "word": " vast",
+          "start": 1.04,
+          "end": 1.62,
+          "probability": 0.9943554401397705
+        },
+        {
+          "word": " clusters",
+          "start": 1.62,
+          "end": 2.08,
+          "probability": 0.9969133138656616
+        },
+        {
+          "word": " beneath",
+          "start": 2.08,
+          "end": 2.48,
+          "probability": 0.9988409876823425
+        },
+        {
+          "word": " the",
+          "start": 2.48,
+          "end": 2.7,
+          "probability": 0.9993801116943359
+        },
+        {
+          "word": " ocean,",
+          "start": 2.7,
+          "end": 3.1,
+          "probability": 0.9882026314735413
+        },
+        {
+          "word": " powered",
+          "start": 3.6,
+          "end": 3.9,
+          "probability": 0.9913355708122253
+        },
+        {
+          "word": " by",
+          "start": 3.9,
+          "end": 4.22,
+          "probability": 0.9990918636322021
+        },
+        {
+          "word": " Futurtech's",
+          "start": 4.22,
+          "end": 4.92,
+          "probability": 0.6580968573689461
+        },
+        {
+          "word": " gamma",
+          "start": 4.92,
+          "end": 5.22,
+          "probability": 0.4615848958492279
+        },
+        {
+          "word": " proton",
+          "start": 5.22,
+          "end": 5.64,
+          "probability": 0.7596309185028076
+        },
+        {
+          "word": " technology,",
+          "start": 5.64,
+          "end": 6.38,
+          "probability": 0.9981063604354858
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 6.84,
+      "end": 8.08,
+      "text": " cooled by deep water.",
+      "tokens": [
+        50696,
+        27491,
+        538,
+        2452,
+        1281,
+        13,
+        50776
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2660998311536065,
+      "compression_ratio": 1.1442307692307692,
+      "no_speech_prob": 0.019008394330739975,
+      "words": [
+        {
+          "word": " cooled",
+          "start": 6.84,
+          "end": 7.12,
+          "probability": 0.9900416731834412
+        },
+        {
+          "word": " by",
+          "start": 7.12,
+          "end": 7.48,
+          "probability": 0.9991100430488586
+        },
+        {
+          "word": " deep",
+          "start": 7.48,
+          "end": 7.76,
+          "probability": 0.989488422870636
+        },
+        {
+          "word": " water.",
+          "start": 7.76,
+          "end": 8.08,
+          "probability": 0.9872003793716431
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

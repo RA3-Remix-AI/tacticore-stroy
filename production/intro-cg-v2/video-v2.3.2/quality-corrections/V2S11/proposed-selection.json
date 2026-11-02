@@ -1,0 +1,52 @@
+{
+  "shot_id": "V2S11",
+  "status": "new_correction_downloaded_pending_actual_motion_review",
+  "excluded_first_draft": {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S11.mp4",
+    "sha256": "3f22b3189b6f4ad2f4bd682483bdacdc264fbcb322d5a68182d0ed67234f916b",
+    "task_id": "async_video_734653d16af931670dd79b42a0e624fc",
+    "reason": "实际2fps序列约2.5秒发生远鬼头与近景巨头溶变，后半占主体；与正式prompt远层、固定空间要求冲突。"
+  },
+  "candidate_downloads": {
+    "hogi://video/c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4.mp4": {
+      "response": {
+        "at": "2026-10-30T10:02:31.538751+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S11/outputs/V2S11.mp4",
+            "bytes": 8218612,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S11/outputs/V2S11.mp4",
+      "bytes": 8218612,
+      "sha256": "c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "6.048000"
+        }
+      }
+    }
+  },
+  "candidate_task_id": "async_video_540f7353238df47220c346006696e0bb",
+  "automatic_final_selection": false,
+  "first_draft_retained": true
+}

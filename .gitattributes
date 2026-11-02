@@ -7,3 +7,9 @@
 *.png binary
 *.webp binary
 *.mp4 binary
+production/**/*.wav filter=lfs diff=lfs merge=lfs -text
+production/**/*.mp3 filter=lfs diff=lfs merge=lfs -text
+production/**/*.png filter=lfs diff=lfs merge=lfs -text
+production/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+production/**/*.webp filter=lfs diff=lfs merge=lfs -text
+production/**/*.mp4 filter=lfs diff=lfs merge=lfs -text

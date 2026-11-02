@@ -1,0 +1,161 @@
+{
+  "text": " Three professional soldiers who had fought at the floating island. Three different answers to the same war.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 3.819999999999996,
+      "end": 7.34,
+      "text": " Three professional soldiers who had fought at the floating island.",
+      "tokens": [
+        50364,
+        6244,
+        4843,
+        8892,
+        567,
+        632,
+        11391,
+        412,
+        264,
+        12607,
+        6077,
+        13,
+        50768
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2547690073649089,
+      "compression_ratio": 1.2159090909090908,
+      "no_speech_prob": 0.04776645451784134,
+      "words": [
+        {
+          "word": " Three",
+          "start": 3.819999999999996,
+          "end": 4.379999999999998,
+          "probability": 0.026223432272672653
+        },
+        {
+          "word": " professional",
+          "start": 4.379999999999998,
+          "end": 4.94,
+          "probability": 0.7192600965499878
+        },
+        {
+          "word": " soldiers",
+          "start": 4.94,
+          "end": 5.52,
+          "probability": 0.9781135320663452
+        },
+        {
+          "word": " who",
+          "start": 5.52,
+          "end": 5.74,
+          "probability": 0.9741840362548828
+        },
+        {
+          "word": " had",
+          "start": 5.74,
+          "end": 6.0,
+          "probability": 0.9707485437393188
+        },
+        {
+          "word": " fought",
+          "start": 6.0,
+          "end": 6.18,
+          "probability": 0.9980546236038208
+        },
+        {
+          "word": " at",
+          "start": 6.18,
+          "end": 6.38,
+          "probability": 0.9490307569503784
+        },
+        {
+          "word": " the",
+          "start": 6.38,
+          "end": 6.52,
+          "probability": 0.9856833815574646
+        },
+        {
+          "word": " floating",
+          "start": 6.52,
+          "end": 6.78,
+          "probability": 0.7797330021858215
+        },
+        {
+          "word": " island.",
+          "start": 6.78,
+          "end": 7.34,
+          "probability": 0.974090576171875
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 7.92,
+      "end": 10.32,
+      "text": " Three different answers to the same war.",
+      "tokens": [
+        50768,
+        6244,
+        819,
+        6338,
+        281,
+        264,
+        912,
+        1516,
+        13,
+        50880
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2547690073649089,
+      "compression_ratio": 1.2159090909090908,
+      "no_speech_prob": 0.04776645451784134,
+      "words": [
+        {
+          "word": " Three",
+          "start": 7.92,
+          "end": 8.32,
+          "probability": 0.9749660491943359
+        },
+        {
+          "word": " different",
+          "start": 8.32,
+          "end": 8.72,
+          "probability": 0.9944196343421936
+        },
+        {
+          "word": " answers",
+          "start": 8.72,
+          "end": 9.22,
+          "probability": 0.9975765347480774
+        },
+        {
+          "word": " to",
+          "start": 9.22,
+          "end": 9.44,
+          "probability": 0.9951319694519043
+        },
+        {
+          "word": " the",
+          "start": 9.44,
+          "end": 9.68,
+          "probability": 0.9952139854431152
+        },
+        {
+          "word": " same",
+          "start": 9.68,
+          "end": 9.96,
+          "probability": 0.999113142490387
+        },
+        {
+          "word": " war.",
+          "start": 9.96,
+          "end": 10.32,
+          "probability": 0.990723192691803
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "reviewer": "/root",
+  "voice_manifest_sha256": "a00f4f10b8f2bcba19faf583e4ce1671dbb43d8f4057cf50c1943be3ed9965a0",
+  "alignment_sha256": "4241a034bcf063a786fa741dd2bccc2d22bda9460f76053756ef529bac3a11d8",
+  "reviewed_blocks": 27,
+  "missing_blocks": [],
+  "accepted_asr_spelling_variants": {
+    "V2S05": "Kanzakurin is phonetic merged transcription of Kanzaki Rin",
+    "V2S28": "Armsmakers merged by ASR; both target words represented, no phrase omitted"
+  },
+  "checks": [
+    "All27 recognized Englishcontent compared to script",
+    "OriginalChinese kept verbatim",
+    "0missing subtitleblocks",
+    "Timingrepairs preservewords and exactshotboundaries"
+  ],
+  "limitations": "Automated speech recognition and waveform timing review; no subjective listening claim."
+}

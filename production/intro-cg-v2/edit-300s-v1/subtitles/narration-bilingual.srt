@@ -1,0 +1,379 @@
+1
+00:00:00,700 --> 00:00:04,690
+For decades, three powers fought a war none could finish.
+数十年来，三个强权陷在无法结束的战争里。
+
+2
+00:00:05,340 --> 00:00:07,570
+Each ruled its strongest battlefield.
+它们各自掌控擅长的战场。
+
+3
+00:00:08,320 --> 00:00:11,430
+Beyond it, every advance became another cost.
+走出优势，每次推进都成为新的消耗。
+
+4
+00:00:16,600 --> 00:00:19,290
+In twenty twenty-three, the Allies deployed
+2023年，盟军部署了
+
+5
+00:00:19,290 --> 00:00:21,050
+their first reasoning AI.
+初代推理AI。
+
+6
+00:00:21,800 --> 00:00:24,650
+Espionage soon carried the technology to their rivals.
+间谍活动很快把技术带给了他们的对手。
+
+7
+00:00:26,400 --> 00:00:29,590
+The Soviets moved their computing power into orbit:
+苏联把算力送上轨道：
+
+8
+00:00:30,160 --> 00:00:31,230
+sunlight for energy,
+用日光供能，
+
+9
+00:00:31,900 --> 00:00:33,350
+radiators to carry the heat away.
+用散热翼把热量辐射出去。
+
+10
+00:00:36,500 --> 00:00:39,650
+The Allies built vast clusters beneath the ocean,
+盟军在深海建起庞大的计算集群，
+
+11
+00:00:40,120 --> 00:00:42,950
+powered by FutureTech's gamma-proton technology,
+以未来科技的伽马质子技术供能，
+
+12
+00:00:43,340 --> 00:00:44,610
+cooled by deep water.
+借深海冷水散热。
+
+13
+00:00:48,500 --> 00:00:50,830
+A breakthrough in nanoscale fabrication
+纳米制程的一次突破，
+
+14
+00:00:50,830 --> 00:00:54,430
+by Kanzaki Rin's family let the Empire overtake them,
+让神崎凛家族帮助升阳实现反超；
+
+15
+00:00:54,920 --> 00:00:58,170
+multiplying computation without multiplying the cost.
+算力成倍增长，代价却未同比增加。
+
+16
+00:00:59,600 --> 00:01:03,770
+Production surged. New weapons narrowed old weaknesses.
+生产力激增，新武器补上了旧短板。
+
+17
+00:01:04,540 --> 00:01:06,110
+Under growing pressure at home,
+国内压力不断加重，
+
+18
+00:01:06,600 --> 00:01:08,950
+all three powers chose to widen the war.
+三方都选择扩大战争。
+
+19
+00:01:13,160 --> 00:01:13,850
+Twenty thirty-five.
+2035年。
+
+20
+00:01:15,000 --> 00:01:17,810
+The Empire assembled its forces at the floating island.
+升阳在浮岛集结部队。
+
+21
+00:01:18,340 --> 00:01:20,610
+The parade was a formation for departure.
+阅兵也是出征前的列阵。
+
+22
+00:01:21,260 --> 00:01:23,310
+These troops were bound for the front.
+这些受阅的军队，即将奔赴前线。
+
+23
+00:01:51,800 --> 00:01:55,070
+Every machine was an answer to an old weakness.
+每一部机器都回应着一个旧弱点。
+
+24
+00:01:56,000 --> 00:01:57,230
+Every government believed
+每一个政府都相信，
+
+25
+00:01:57,230 --> 00:01:58,970
+it was ready for another war.
+自己已经准备好再打一场战争。
+
+26
+00:02:02,400 --> 00:02:06,110
+In their own harbors, Soviet crews prepared to sail.
+在自己的军港，苏联舰员准备启航。
+
+27
+00:02:06,960 --> 00:02:08,570
+Their new sea power promised
+新的海上力量让他们相信，
+
+28
+00:02:08,570 --> 00:02:10,250
+to close a dangerous gap.
+危险的短板终于有望补齐。
+
+29
+00:02:12,200 --> 00:02:16,310
+The Allied fleet departed as well. Zeus was ready.
+盟军舰队也已启程，宙斯已经就绪。
+
+30
+00:02:17,040 --> 00:02:20,350
+Across the sea, preparations hardened into a decision:
+海的两端，备战逐渐变成一个决定：
+
+31
+00:02:20,920 --> 00:02:21,870
+no retreat.
+不再退让。
+
+32
+00:02:30,100 --> 00:02:33,030
+Their cooperation was only a surface agreement.
+他们的合作只停留在表面。
+
+33
+00:02:33,940 --> 00:02:36,110
+One hundred and twenty kilometers from the island,
+距浮岛一百二十公里外，
+
+34
+00:02:36,500 --> 00:02:39,650
+the fleets entered waters already chosen for an ambush.
+舰队驶入了早已布下伏击的海域。
+
+35
+00:02:49,300 --> 00:02:51,870
+The Empire struck from long range.
+升阳从远处发动打击。
+
+36
+00:02:52,380 --> 00:02:53,770
+In its sea configuration,
+海中形态的
+
+37
+00:02:54,200 --> 00:02:58,130
+Iron Fortress had no air defense. Soviet losses mounted.
+钢铁堡垒没有防空能力，苏军损失扩大。
+
+38
+00:03:01,100 --> 00:03:03,130
+Then the Allies received an order:
+这时，盟军接到了一道命令：
+
+39
+00:03:03,817 --> 00:03:05,168
+do not engage.
+不能交战。
+
+40
+00:03:05,900 --> 00:03:09,169
+To the Soviets, withdrawal looked like betrayal.
+在苏联看来，退却就是背叛。
+
+41
+00:03:09,790 --> 00:03:10,848
+They opened fire.
+他们开火了。
+
+42
+00:03:11,400 --> 00:03:14,470
+An Imperial rocket stripped the rock from a reef.
+升阳的一枚火箭剥开了礁石。
+
+43
+00:03:15,200 --> 00:03:16,710
+Beneath it stood steel.
+岩层之下，是钢铁外壁。
+
+44
+00:03:17,440 --> 00:03:20,390
+Now Soviet and Imperial crews understood
+苏联与升阳的舰员这才明白，
+
+45
+00:03:20,390 --> 00:03:22,130
+what the Allies had been protecting.
+盟军一直在保护什么。
+
+46
+00:03:25,000 --> 00:03:27,177
+They turned against the withdrawing fleet,
+他们共同攻击正在撤退的舰队，
+
+47
+00:03:27,370 --> 00:03:28,870
+without becoming allies.
+却并未结成同盟。
+
+48
+00:03:30,437 --> 00:03:32,256
+The evacuation saved only part
+盟军撤离时，只带走了
+
+49
+00:03:32,256 --> 00:03:34,175
+of the experimental material and data.
+部分实验品和数据。
+
+50
+00:03:35,100 --> 00:03:38,230
+Soviet troops seized eastern samples and records.
+苏军取得东区的样本和资料。
+
+51
+00:03:38,860 --> 00:03:42,790
+The Empire took western data. Both captured researchers.
+升阳取得西区数据，双方各俘获科研人员。
+
+52
+00:03:43,460 --> 00:03:46,150
+Extraction technology passed to all three powers,
+曳取技术就此流入三方，
+
+53
+00:03:46,580 --> 00:03:48,430
+but no one held a complete record.
+却没有任何一方掌握完整资料。
+
+54
+00:03:48,800 --> 00:03:50,190
+The laboratories belonged
+这些实验室属于
+
+55
+00:03:50,190 --> 00:03:52,710
+to FutureTech's biotechnology subsidiary.
+未来科技旗下的生物科技子公司。
+
+56
+00:03:53,520 --> 00:03:56,610
+Children's consciousness had been used to train AI.
+他们用儿童的意识训练AI。
+
+57
+00:03:57,260 --> 00:03:58,370
+Many had died.
+许多儿童因此死亡。
+
+58
+00:03:58,700 --> 00:04:01,550
+The chief scientist was killed in an explosion.
+总科学家死于一场爆炸。
+
+59
+00:04:02,360 --> 00:04:04,530
+The surviving fragments could not complete
+残存的碎片，无法完成
+
+60
+00:04:04,530 --> 00:04:06,210
+the intended hive command system.
+原定的蜂巢指挥中枢。
+
+61
+00:04:06,700 --> 00:04:09,132
+Jamming drove the search for autonomy.
+通信干扰推动了对自主能力的探索。
+
+62
+00:04:09,806 --> 00:04:12,238
+Autonomous machines began to avoid battle.
+自主机器却开始回避战斗。
+
+63
+00:04:12,819 --> 00:04:15,790
+Ordinary soldiers paid for failed human trials.
+普通士兵承担人体试验失败的代价。
+
+64
+00:04:16,594 --> 00:04:18,989
+Human will became the restraint on AI.
+人的意志最终被用来约束AI。
+
+65
+00:04:19,500 --> 00:04:21,150
+No nation had won.
+没有哪个国家赢得战争。
+
+66
+00:04:21,960 --> 00:04:24,370
+The military industries secured more funding.
+军工集团拿到了更多拨款。
+
+67
+00:04:25,060 --> 00:04:26,610
+The experiments continued.
+实验继续进行。
+
+68
+00:04:28,700 --> 00:04:30,210
+By twenty thirty-eight,
+到了2038年，
+
+69
+00:04:30,580 --> 00:04:33,050
+AI computation answered to human will.
+AI算力受到人的意志约束。
+
+70
+00:04:33,740 --> 00:04:36,630
+The first stable commanders carried both into battle.
+首批稳定可用的指挥官带着两者走向战场。
+
+71
+00:04:39,100 --> 00:04:42,410
+Hammer. Bastion. Ghost.
+铁锤，堡垒，幽灵。
+
+72
+00:04:43,240 --> 00:04:44,690
+Three professional soldiers
+三位职业军人，
+
+73
+00:04:44,690 --> 00:04:46,410
+who had fought at the floating island.
+曾亲自参加浮岛之战。
+
+74
+00:04:47,020 --> 00:04:49,490
+Three different answers to the same war.
+对同一场战争，给出了三种不同的答案。
+
+75
+00:04:52,200 --> 00:04:54,170
+The war had not ended.
+战争没有结束。
+
+76
+00:04:54,740 --> 00:04:57,490
+It had moved inside the people commanding it.
+它已进入指挥这场战争的人体之内。

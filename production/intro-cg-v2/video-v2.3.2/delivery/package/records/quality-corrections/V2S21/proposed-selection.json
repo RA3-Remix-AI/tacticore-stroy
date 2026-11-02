@@ -1,0 +1,52 @@
+{
+  "shot_id": "V2S21",
+  "status": "new_correction_downloaded_pending_actual_motion_review",
+  "excluded_first_draft": {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S21.mp4",
+    "sha256": "eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642",
+    "task_id": "async_video_f461dcc5a858d04ba0aad338e9dbfbff",
+    "reason": "实际3fps密集抽帧序列约1–2秒显示三枚发射架同时起竖；约2.7–3秒可见至少两股独立火箭尾焰离架，与单枚发射/其余两枚固定要求冲突。"
+  },
+  "candidate_downloads": {
+    "hogi://video/6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c.mp4": {
+      "response": {
+        "at": "2026-10-30T10:02:37.190645+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21/outputs/V2S21.mp4",
+            "bytes": 12041238,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21/outputs/V2S21.mp4",
+      "bytes": 12041238,
+      "sha256": "6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "6.080000"
+        }
+      }
+    }
+  },
+  "candidate_task_id": "async_video_1718161426eeccc2fb57fcc6a1250e51",
+  "automatic_final_selection": false,
+  "first_draft_retained": true
+}

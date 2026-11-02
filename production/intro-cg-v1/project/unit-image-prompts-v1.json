@@ -1,0 +1,29 @@
+{
+  "mode": "built-in ImageGen",
+  "status": "visual_draft",
+  "specs": [
+    {
+      "id": "iron-fortress-land-v1",
+      "refs": [
+        "/Users/kelovp/Work/remix-website/public/materials/remix037/models/IronFortress.png",
+        "/Users/kelovp/Work/remix-website/public/materials/showcase/iron-fortress.jpg"
+      ],
+      "prompt": "Use case: stylized-concept. Create a 16:9 cinematic CG asset/first frame for a Red Alert 3 Remix fan cinematic, one complete Soviet Iron Fortress visible in a dramatic low three-quarter view, advancing on a broad coastal industrial causeway. Reference 1 is the authoritative unit mesh geometry; reference 2 is the historical game appearance. Rebuild THIS recognizable machine at cinematic detail, not a new tank. Lock its squat long armored arthropod chassis, SIX heavy curved jointed legs, THREE enormous parallel forward gun barrels with angular open muzzles, red clustered optical sensors on the upper front, whip antennas, small side gun turrets. Dark gunmetal and worn Soviet red upper plating, olive mechanical undersurfaces. No human face, no teeth, no humanoid body, no tracks, no fourth main barrel. Entire machine and feet inside frame with enough surrounding road for animation. Small distant service trucks and a few escort tanks establish colossal scale, not foreground people. Early Red Alert 3 pre-rendered CGI aesthetic upgraded to physically rendered materials: bold readable silhouette, saturated faction colors, heavy slightly exaggerated engineering, grounded realistic motion-ready machinery. Dawn raking warm sun, cool sea haze, layered dock cranes, no battle firing yet. 35mm lens, camera at heavy truck height, coherent contact shadows, high microdetail but clean readable forms. No text, no logos, no watermark, no interface, no split panels."
+    },
+    {
+      "id": "zeus-air-v1",
+      "refs": [
+        "/Users/kelovp/Work/remix-website/public/materials/showcase/zeus.jpg"
+      ],
+      "prompt": "Use case: stylized-concept. Create a 16:9 cinematic first frame of the Allied ZEUS airborne warship from Red Alert 3 Remix. The reference image is authoritative geometry: preserve the elongated flat rectangular naval-like flying chassis, split two-prong nose, large circular cyan energy core set into forward dorsal deck between prongs, repeated rectangular silver deck armor along long central spine, small cobalt-blue side fins, paired circular lateral engine housings and bright white-blue downward thrusters. Resolve the screenshot's ship into ONE very large detailed hero vessel in low front three-quarter view, full ship in frame, gliding several hundred meters ABOVE the Pacific ocean, with a distant coastline and tiny escort aircraft for scale. It is an aircraft, never touching sea, no wake under hull. Do not turn it into a traditional sea battleship, aircraft carrier with runway, Star Wars wedge, zeppelin or winged jet; no huge added wings. Render in classic Red Alert 3 pre-rendered military CGI language, exaggerated purposeful silhouette with convincing industrial detail, silver armor, cobalt-blue plates, restrained cyan energy, elegant but heavy. Low warm morning sunlight catching hull edges, cool clouds and atmospheric depth, blue ocean far below. Composition readable, 35mm cinematic lens, vessel occupies two-thirds width, entire twin nose and stern visible, clean separation from background. No firing or magical shield bubbles at this asset stage. No text, watermark, HUD or layout panels."
+    },
+    {
+      "id": "giga-air-v1",
+      "refs": [
+        "/Users/kelovp/Work/remix-website/public/materials/remix037/models/GigaAir.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/research/remix-unit-refs/remix-historical-giga-air-gameplay.jpg"
+      ],
+      "prompt": "Use case: stylized-concept. Generate a wide 16:9 cinematic CG first frame of the Empire of the Rising Sun GIGA FORTRESS AIR FORM from Red Alert 3 Uprising/Remix, staying very faithful to the reference mesh and actual historical game frame. Exactly one enormous levitating MECHANICAL ONI HEAD, silver-white angular folded naval armor, black layered cheek and jaw mechanisms, crimson accents, glowing narrow cyan eyes, large open armored mouth with a contained cyan-white energy glow, layered pagoda-like antenna mast rising from crown, short sharp side stabilizer blades. HEAD ONLY, no torso, no neck body, no arms, no legs, not King Oni robot, not floating island base, not a samurai person. Full head and crown completely inside frame. It hovers above a vast Pacific fleet at dawn, seen at low three-quarter front angle from near a tiny escort destroyer's deck; the huge head dominates two-thirds of frame with rows of distant ships and a far industrial floating-island skyline for epic scale. Treat reference 1 as geometry, reference 2 as recognizable appearance, upgrade materials and lighting into the warm, grand, saturated Red Alert 3 pre-rendered opening CGI style. White armor catches golden sunrise, deep ocean blue and sea mist, subtle worn metal and seams, believable huge mass. Mouth is charging very subtly, NOT firing beam yet, calm threatening pre-battle composition ready to animate. Avoid extra heads in foreground, faces growing from armor, dragons, medieval ornaments, magical neon circles. No text, HUD, logos or watermark."
+    }
+  ]
+}

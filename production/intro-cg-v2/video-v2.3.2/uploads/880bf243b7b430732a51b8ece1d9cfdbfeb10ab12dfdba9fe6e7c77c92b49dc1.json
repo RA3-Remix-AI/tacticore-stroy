@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:44:56.738062+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvusd7nk_1918d6c7f7b2748a.png",
+      "file_uri": "hogi://image/mvusd7nk_1918d6c7f7b2748a.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "d23-launch-start.png",
+      "size": 2742635,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvusd7nk_1918d6c7f7b2748a.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

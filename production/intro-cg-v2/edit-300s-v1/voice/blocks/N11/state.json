@@ -1,0 +1,256 @@
+{
+  "id": "N11",
+  "input_fingerprint": "096c3221e3700adf64584d0a17c4e706dbe8e4788186757971cea9c9eb3304be",
+  "status": "succeeded",
+  "created_at": "2026-10-30T10:42:08.151202+00:00",
+  "target_start": 150.1,
+  "target_end": 162.5,
+  "speaker_id": "IRHApOXLvnW57QJPQH2P",
+  "automatic_paid_retries": false,
+  "generation_args": [
+    "audio",
+    "elevenlabs",
+    "--model-id",
+    "68",
+    "--speaker-id",
+    "IRHApOXLvnW57QJPQH2P",
+    "--speaker-language",
+    "en",
+    "--speaker-accent",
+    "american",
+    "--stability",
+    "0.65",
+    "--prompt",
+    "[serious] Their cooperation was only a surface agreement. One hundred and twenty kilometers from the island, the fleets entered waters already chosen for an ambush."
+  ],
+  "dry_run": {
+    "at": "2026-10-30T10:42:09.030718+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "[serious] Their cooperation was only a surface agreement. One hundred and twenty kilometers from the island, the fleets entered waters already chosen for an ambush.",
+            "version": "v4",
+            "speaker": {
+              "id": "IRHApOXLvnW57QJPQH2P",
+              "languages": [
+                "en"
+              ],
+              "accent": "american"
+            },
+            "stability": 0.65
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": false,
+                "video": false,
+                "audio": false,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [],
+              "durations": [],
+              "sizes": []
+            }
+          },
+          "media_type": "audio",
+          "mcp_method_name": "generate_music_elevenlabs",
+          "model_id": 68,
+          "variant": "elevenlabs-tts-v4",
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 0.2
+        },
+        "warnings": []
+      }
+    }
+  },
+  "submission_started_at": "2026-10-30T10:43:50.069372+00:00",
+  "script_review_sha256": "1460ba3636ecfab84f193355a7e97da4bb7db005c30c88bb71e0c2277d24ebb2",
+  "submission": {
+    "at": "2026-10-30T10:43:52.150775+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_audio_91620f7f0533269fd5cc8317d64cf1b3",
+        "local_task_id": "task_25d665a86caa7f8f",
+        "tool": "generate_music_elevenlabs",
+        "model": {
+          "key": "elevenlabs",
+          "model_id": 68,
+          "name": "ElevenLabs V4",
+          "variant": "elevenlabs-tts-v4"
+        },
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "artifacts": []
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_audio_91620f7f0533269fd5cc8317d64cf1b3 --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_audio_91620f7f0533269fd5cc8317d64cf1b3",
+  "local_task_id": "task_25d665a86caa7f8f",
+  "latest_poll": {
+    "at": "2026-10-30T10:45:11.996711+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_25d665a86caa7f8f",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii audio elevenlabs --prompt \"[serious] Their cooperation was only a surface agreement. One hundred and twenty kilometers from the island, the fleets entered waters already chosen for an ambush.\" --model-id 68",
+          "toolName": "generate_music_elevenlabs",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "[serious] Their cooperation was only a surface agreement. One hundred and twenty kilometers from the island, the fleets entered waters already chosen for an ambush.",
+            "model": "elevenlabs",
+            "modelId": 68,
+            "variant": "elevenlabs-tts-v4",
+            "mcpMethodName": "generate_music_elevenlabs",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "mode": "text",
+            "referenceAudioCount": 0,
+            "referenceImageCount": 0,
+            "toolArgs": {
+              "custom": false,
+              "instrumental": false
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "audio",
+            "prompt": "[serious] Their cooperation was only a surface agreement. One hundred and twenty kilometers from the island, the fleets entered waters already chosen for an ambush.",
+            "model": "elevenlabs-tts-v4",
+            "input": {
+              "prompt": "[serious] Their cooperation was only a surface agreement. One hundred and twenty kilometers from the island, the fleets entered waters already chosen for an ambush.",
+              "version": "v4",
+              "speaker": {
+                "id": "IRHApOXLvnW57QJPQH2P",
+                "languages": [
+                  "en"
+                ],
+                "accent": "american"
+              },
+              "stability": 0.65
+            },
+            "references": []
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "audio",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://audio/4bdf8bf3a9719cfa3fd84f022de7c6e8b1611a32bc750669d715c71c5233e217.mp3"
+          ],
+          "createdAt": "2026-10-30T10:43:51.484Z",
+          "updatedAt": "2026-10-30T10:45:11.858Z",
+          "backendTaskId": "async_audio_91620f7f0533269fd5cc8317d64cf1b3",
+          "backendAssetId": "a65b27b9-5cf5-4dc1-b049-122c82b0e379",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T10:45:11.853Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://audio/4bdf8bf3a9719cfa3fd84f022de7c6e8b1611a32bc750669d715c71c5233e217.mp3"
+  ],
+  "download": {
+    "response": {
+      "at": "2026-10-30T10:45:12.984799+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "record_open",
+        "data": {
+          "uri": "hogi://audio/4bdf8bf3a9719cfa3fd84f022de7c6e8b1611a32bc750669d715c71c5233e217.mp3",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/voice/blocks/N11/raw.mp3",
+          "bytes": 156622,
+          "mime_type": "audio/mpeg",
+          "opened": false
+        }
+      }
+    },
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/voice/blocks/N11/raw.mp3",
+    "sha256": "4bdf8bf3a9719cfa3fd84f022de7c6e8b1611a32bc750669d715c71c5233e217",
+    "uri": "hogi://audio/4bdf8bf3a9719cfa3fd84f022de7c6e8b1611a32bc750669d715c71c5233e217.mp3"
+  },
+  "normalized": {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/voice/blocks/N11/normalized.wav",
+    "sha256": "b9388dadd17e0e93e9d640799ab09e2c7460111b08c7ba40e226667b9f8d3792",
+    "duration": 9.705563,
+    "minimum_required_speed": 1,
+    "fits_window_within_1_08": true,
+    "audio_processing": "48k stereo24bit PCM,highpass65Hz,loudnorm-18LUFS; no time stretch"
+  },
+  "cost": {
+    "at": "2026-10-30T10:45:14.012551+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "points_cost",
+      "data": {
+        "entries": [
+          {
+            "uri": "hogi://audio/4bdf8bf3a9719cfa3fd84f022de7c6e8b1611a32bc750669d715c71c5233e217.mp3",
+            "status": "charged",
+            "chargedAmount": -1,
+            "chargedAt": "2026-10-30T10:44:05.181813+00:00",
+            "generation": {
+              "mcpMethodName": "generate_music_elevenlabs",
+              "model": "v4",
+              "type": "3",
+              "success": true,
+              "createdAt": "2026-10-30T10:44:04.815508+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 1,
+              "pricingId": 68,
+              "pricingName": "ElevenLabs V4",
+              "pricingNameAliases": [],
+              "reason": "AI生音乐服务",
+              "tier": "member",
+              "unitPrice": 0.2,
+              "isVideoGeneration": false,
+              "audioPricingMode": "per_second",
+              "usesAudioDurationPricing": true,
+              "billedDuration": 9.717,
+              "duration": 9.717,
+              "referenceVideoDuration": 0,
+              "model": "v4",
+              "mcpMethodName": "generate_music_elevenlabs"
+            },
+            "pricingExplanation": "ElevenLabs V4：会员单价 0.2 盒饭/秒 × 实际音频时长 9.717s = 1 盒饭",
+            "consumed_points": 1
+          }
+        ],
+        "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+      }
+    }
+  }
+}

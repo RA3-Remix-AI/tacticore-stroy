@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:45:37.112610+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvuse1om_85ff6c392f8ff248.png",
+      "file_uri": "hogi://image/mvuse1om_85ff6c392f8ff248.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "d23-platform-start.png",
+      "size": 2739568,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvuse1om_85ff6c392f8ff248.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

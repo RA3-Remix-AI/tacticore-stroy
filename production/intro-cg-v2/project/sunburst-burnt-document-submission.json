@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "type": "generation_submitted",
+  "data": {
+    "task_id": "async_image_e58b586959383148311a87a7dab4adcb",
+    "local_task_id": "task_905f578895bbbfdc",
+    "tool": "generate_image_gpt_image2",
+    "model": {
+      "key": "gpt-image2",
+      "model_id": 59,
+      "name": "GPT-Image2.5 Sunburst",
+      "variant": "2.5-sunburst"
+    },
+    "workspace_id": "a6c5c91f-0fb1-45d3-94dd-a330ca4bb995",
+    "status": "queued",
+    "artifacts": [],
+    "request": {
+      "aspect_ratio": "16:9",
+      "resolution": "2K"
+    }
+  },
+  "next": [
+    {
+      "command": "oiioii task status async_image_e58b586959383148311a87a7dab4adcb --json",
+      "description": "Check task status"
+    }
+  ]
+}

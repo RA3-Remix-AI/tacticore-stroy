@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "reviewer": "/root/verifier",
+  "completed_at": "2026-10-30T17:52:51.206217+08:00",
+  "mapping_sha256": "f3eb64b03d707d349594a9f3cd67b0d69691c5cd99a9ce6511b2b371d0fd5b3b",
+  "runner_sha256": "9bbd312563824d74e784540bd5f38303a815b893b0d9112e30557d2fd7593462",
+  "scope": "One explicit V2S10 attempt2 technical input adaptation only; original assets/prompts and other27 submission identities unchanged",
+  "checks": {
+    "razor_original_1983x793_rgb_pixels_preserved_exactly": true,
+    "razor_new_canvas_1983x794_bottom_one_pixel": true,
+    "seawing_original_2168x725_rgb_pixels_preserved_exactly": true,
+    "seawing_new_canvas_2168x868_top71_bottom72": true,
+    "both_adapter_sha256_match_mapping": true,
+    "both_adapter_ratio_inside_0_4_to_2_5": true,
+    "five_references_order_and_roles_preserved": true,
+    "uploaded_hash_uri_cache_matches": true,
+    "dryrun_valid_exact_original_prompt_model52_7s720p16_9_reference_omni": true,
+    "failed_attempt_archived_and_digest_bound": true,
+    "only_confirmed_failed_exact_error_code_can_begin_manual_repair": true,
+    "attempt2_requires_explicit_prepare_new_attempt_then_separate_submit": true,
+    "other27_task_ids_timestamps_args_and_refs_unchanged": true,
+    "formal14_files_hashes_unchanged": true,
+    "no_automatic_paid_retries_added": true
+  },
+  "pixel_verification": "Independent ffmpeg RGB24 decode of source compared byte-for-byte with crop of padded adapter; 4717557 Razor and 4715400 SeaWing RGB bytes matched, plus original_region_rgb_sha256 matched.",
+  "prior_attempt_sha256": "b8ac0a1906814714d8462d1605d07dc939ffc5fd0a0ee9b52fc18267afa80952",
+  "prepared_request_fingerprint": "1640cc0a0de1230da927aa90f01628cac5256c4a0c81de0239570932f7fb994e"
+}

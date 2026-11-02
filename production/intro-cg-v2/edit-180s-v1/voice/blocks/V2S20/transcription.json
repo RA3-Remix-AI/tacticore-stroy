@@ -1,0 +1,67 @@
+{
+  "text": " A rocket tore open the reef.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.84,
+      "text": " A rocket tore open the reef.",
+      "tokens": [
+        50364,
+        316,
+        13012,
+        37341,
+        1269,
+        264,
+        25345,
+        13,
+        50464
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.33431742191314695,
+      "compression_ratio": 0.7777777777777778,
+      "no_speech_prob": 0.049818456172943115,
+      "words": [
+        {
+          "word": " A",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.646244466304779
+        },
+        {
+          "word": " rocket",
+          "start": 0.32,
+          "end": 0.7,
+          "probability": 0.9308784008026123
+        },
+        {
+          "word": " tore",
+          "start": 0.7,
+          "end": 1.08,
+          "probability": 0.9992884397506714
+        },
+        {
+          "word": " open",
+          "start": 1.08,
+          "end": 1.36,
+          "probability": 0.997686505317688
+        },
+        {
+          "word": " the",
+          "start": 1.36,
+          "end": 1.62,
+          "probability": 0.9954338669776917
+        },
+        {
+          "word": " reef.",
+          "start": 1.62,
+          "end": 1.84,
+          "probability": 0.8519733548164368
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "809cf7afe162122407613348f76b1fc47961ca2d6a392bff377b4acc3d5ba362"
+}

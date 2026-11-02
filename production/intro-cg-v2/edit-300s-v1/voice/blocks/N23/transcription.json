@@ -1,0 +1,237 @@
+{
+  "text": " Hammer. Bastion. Ghost. Three professional soldiers who had fought at the floating island. Three different answers to the same war.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.94,
+      "text": " Hammer.",
+      "tokens": [
+        50364,
+        33722,
+        13,
+        50414
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2893043208766628,
+      "compression_ratio": 1.2476190476190476,
+      "no_speech_prob": 0.10255199670791626,
+      "words": [
+        {
+          "word": " Hammer.",
+          "start": 0.0,
+          "end": 0.94,
+          "probability": 0.7433964610099792
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.68,
+      "end": 2.22,
+      "text": " Bastion.",
+      "tokens": [
+        50414,
+        31915,
+        313,
+        13,
+        50464
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2893043208766628,
+      "compression_ratio": 1.2476190476190476,
+      "no_speech_prob": 0.10255199670791626,
+      "words": [
+        {
+          "word": " Bastion.",
+          "start": 1.68,
+          "end": 2.22,
+          "probability": 0.9733627140522003
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 2.82,
+      "end": 3.24,
+      "text": " Ghost.",
+      "tokens": [
+        50464,
+        16323,
+        13,
+        50514
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2893043208766628,
+      "compression_ratio": 1.2476190476190476,
+      "no_speech_prob": 0.10255199670791626,
+      "words": [
+        {
+          "word": " Ghost.",
+          "start": 2.82,
+          "end": 3.24,
+          "probability": 0.9968241453170776
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 4.14,
+      "end": 7.24,
+      "text": " Three professional soldiers who had fought at the floating island.",
+      "tokens": [
+        50514,
+        6244,
+        4843,
+        8892,
+        567,
+        632,
+        11391,
+        412,
+        264,
+        12607,
+        6077,
+        13,
+        50768
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2893043208766628,
+      "compression_ratio": 1.2476190476190476,
+      "no_speech_prob": 0.10255199670791626,
+      "words": [
+        {
+          "word": " Three",
+          "start": 4.14,
+          "end": 4.34,
+          "probability": 0.9166661500930786
+        },
+        {
+          "word": " professional",
+          "start": 4.34,
+          "end": 5.0,
+          "probability": 0.9807122945785522
+        },
+        {
+          "word": " soldiers",
+          "start": 5.0,
+          "end": 5.52,
+          "probability": 0.9838199615478516
+        },
+        {
+          "word": " who",
+          "start": 5.52,
+          "end": 5.74,
+          "probability": 0.9850672483444214
+        },
+        {
+          "word": " had",
+          "start": 5.74,
+          "end": 6.0,
+          "probability": 0.977380096912384
+        },
+        {
+          "word": " fought",
+          "start": 6.0,
+          "end": 6.18,
+          "probability": 0.9984727501869202
+        },
+        {
+          "word": " at",
+          "start": 6.18,
+          "end": 6.38,
+          "probability": 0.9614362120628357
+        },
+        {
+          "word": " the",
+          "start": 6.38,
+          "end": 6.52,
+          "probability": 0.9867287278175354
+        },
+        {
+          "word": " floating",
+          "start": 6.52,
+          "end": 6.76,
+          "probability": 0.7630091309547424
+        },
+        {
+          "word": " island.",
+          "start": 6.76,
+          "end": 7.24,
+          "probability": 0.9798348546028137
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 7.92,
+      "end": 10.32,
+      "text": " Three different answers to the same war.",
+      "tokens": [
+        50768,
+        6244,
+        819,
+        6338,
+        281,
+        264,
+        912,
+        1516,
+        13,
+        50880
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2893043208766628,
+      "compression_ratio": 1.2476190476190476,
+      "no_speech_prob": 0.10255199670791626,
+      "words": [
+        {
+          "word": " Three",
+          "start": 7.92,
+          "end": 8.36,
+          "probability": 0.9833407998085022
+        },
+        {
+          "word": " different",
+          "start": 8.36,
+          "end": 8.72,
+          "probability": 0.9967184662818909
+        },
+        {
+          "word": " answers",
+          "start": 8.72,
+          "end": 9.22,
+          "probability": 0.9984647035598755
+        },
+        {
+          "word": " to",
+          "start": 9.22,
+          "end": 9.44,
+          "probability": 0.9964268803596497
+        },
+        {
+          "word": " the",
+          "start": 9.44,
+          "end": 9.68,
+          "probability": 0.9960252046585083
+        },
+        {
+          "word": " same",
+          "start": 9.68,
+          "end": 9.96,
+          "probability": 0.9991071820259094
+        },
+        {
+          "word": " war.",
+          "start": 9.96,
+          "end": 10.32,
+          "probability": 0.9925771355628967
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:41:55.824746+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvus9byd_54606a4d65b4366c.png",
+      "file_uri": "hogi://image/mvus9byd_54606a4d65b4366c.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "v09-infantry-start.png",
+      "size": 2837751,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvus9byd_54606a4d65b4366c.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

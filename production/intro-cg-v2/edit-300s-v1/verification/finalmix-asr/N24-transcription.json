@@ -1,0 +1,117 @@
+{
+  "text": " The war had not ended. It had moved inside the people commanding it.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.24,
+      "text": " The war had not ended. It had moved inside the people commanding it.",
+      "tokens": [
+        50364,
+        440,
+        1516,
+        632,
+        406,
+        4590,
+        13,
+        467,
+        632,
+        4259,
+        1854,
+        264,
+        561,
+        5622,
+        278,
+        309,
+        13,
+        50640
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.21096696351703845,
+      "compression_ratio": 0.9855072463768116,
+      "no_speech_prob": 0.0668998509645462,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.5,
+          "probability": 0.9083042740821838
+        },
+        {
+          "word": " war",
+          "start": 0.5,
+          "end": 0.82,
+          "probability": 0.9555280804634094
+        },
+        {
+          "word": " had",
+          "start": 0.82,
+          "end": 1.24,
+          "probability": 0.9930148124694824
+        },
+        {
+          "word": " not",
+          "start": 1.24,
+          "end": 1.44,
+          "probability": 0.9975718855857849
+        },
+        {
+          "word": " ended.",
+          "start": 1.44,
+          "end": 1.94,
+          "probability": 0.9976633787155151
+        },
+        {
+          "word": " It",
+          "start": 2.58,
+          "end": 2.74,
+          "probability": 0.9938305020332336
+        },
+        {
+          "word": " had",
+          "start": 2.74,
+          "end": 3.02,
+          "probability": 0.9964296221733093
+        },
+        {
+          "word": " moved",
+          "start": 3.02,
+          "end": 3.28,
+          "probability": 0.9987502098083496
+        },
+        {
+          "word": " inside",
+          "start": 3.28,
+          "end": 3.92,
+          "probability": 0.9962718486785889
+        },
+        {
+          "word": " the",
+          "start": 3.92,
+          "end": 4.24,
+          "probability": 0.9907848834991455
+        },
+        {
+          "word": " people",
+          "start": 4.24,
+          "end": 4.48,
+          "probability": 0.9976887702941895
+        },
+        {
+          "word": " commanding",
+          "start": 4.48,
+          "end": 5.08,
+          "probability": 0.9903848469257355
+        },
+        {
+          "word": " it.",
+          "start": 5.08,
+          "end": 5.24,
+          "probability": 0.9989896416664124
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

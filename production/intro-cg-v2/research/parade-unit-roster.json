@@ -1,0 +1,684 @@
+{
+  "version": "0.1",
+  "createdAt": "2026-10-29",
+  "storyBaselineVersion": "0.9",
+  "status": "research_ready_visual_proposals",
+  "counts": {
+    "升阳": 9,
+    "苏联": 4,
+    "盟军": 3
+  },
+  "totalEntries": 23,
+  "units": [
+    {
+      "id": "imperial-warrior",
+      "name": "帝国武士",
+      "faction": "升阳",
+      "kind": "supporting_unit",
+      "observedSilhouette": "小型人类步兵，头盔、手持武器可辨，画中比例很小。",
+      "version": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/imperial-warrior-2018.jpg",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/imperial-warrior-2018.jpg",
+          "sha256": "665a2cef87aa38b4c31545d2edc82d3e41a833d01edcb97231fc430f9d16d3b6",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/imperial-warrior-2018.jpg",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "步兵远中景方阵与大型机甲尺度参照。",
+      "limitations": "不能从此小图发明近景完整甲片、背部和武器机械结构。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "tank-buster",
+      "name": "坦克杀手",
+      "faction": "升阳",
+      "kind": "supporting_unit",
+      "observedSilhouette": "小型宽帽轮廓持重型武器步兵，细结构因比例不清。",
+      "version": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tank-buster-2018.jpg",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tank-buster-2018.jpg",
+          "sha256": "1dee24b0285a2b4939ec7904d7d6764e6dc9ce7c641324446ea846573b49ed84",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tank-buster-2018.jpg",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "与普通步兵分列，避免全部复制同种机器人。",
+      "limitations": "只用于远中景，不据此锁定2035具体战绩。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "JapanArcherInfantry",
+      "name": "弓箭少女",
+      "faction": "升阳",
+      "kind": "supporting_unit",
+      "observedSilhouette": "大型黑红弓、长背旗、分节装甲和细长头饰；人类体型。",
+      "version": "037原模离线渲染＋身份肖像",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/remix037/models/ArcherMaiden.png",
+          "sha256": "9e8e6db19814f73a5063f7ccea155d941f13f9eabcdc64c525a27db507e6fa04",
+          "nonempty": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-portrait037.png",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/remix037/JapanArcherInfantry.png",
+          "sha256": "9b538cfcb63a3aa2a2557e26a19a608c2e8ef16965ed29d7034b0f51997b607d",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "甲板前景弓与背旗，后接重机甲方阵。",
+      "limitations": "037防空/对地定位不同于当前AI专职防空；不改成无人机甲或擅定真实年龄。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "JapanAntiVehicleVehicleTech1",
+      "name": "海啸坦克",
+      "faction": "升阳",
+      "kind": "supporting_unit",
+      "observedSilhouette": "低矮窄车体、单炮、宽侧履带/浮箱，原图是水上俯视与尾流。",
+      "version": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+          "sha256": "51fb70d634bc8cebb2cdc8d7a8918a06016ebca15eee63202b87b90e6aa7f6f7",
+          "nonempty": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-portrait037.png",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/remix037/JapanAntiVehicleVehicleTech1.png",
+          "sha256": "e5bd1600a46774cb9a95c8faab9b42b5567eaa85d74322a3d771907f309d2488",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "港口近岸两栖队列，连接甲板与海面。",
+      "limitations": "只核图中形态，不发明完整陆海变形动画；截图蓝色可能为玩家色。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "JapanAntiVehicleVehicleTech3",
+      "name": "鬼王",
+      "faction": "升阳",
+      "kind": "supporting_unit",
+      "observedSilhouette": "宽肩厚躯、短角、粗壮拳臂与双足；与持刀机甲轮廓不同。",
+      "version": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+          "sha256": "2933d194225d53178fbd68a03b86d07b3f4638ddd649e0d61fd713959b8e0aa5",
+          "nonempty": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-portrait037.png",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/remix037/JapanAntiVehicleVehicleTech3.png",
+          "sha256": "b27136784a0a3284103fb555e788dc1512d85f3a001c4eb788726e2cbfeca1d5",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "中央重装双足队列，以脚步、甲板尺度建立体量。",
+      "limitations": "不是超级要塞悬浮鬼头，不增配长刀或巨炮。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "JapanSentinelVehicle",
+      "name": "钢铁浪人",
+      "faction": "升阳",
+      "kind": "supporting_unit",
+      "observedSilhouette": "细长双角头冠、武士肩甲、长直刀、双足；比鬼王瘦长。",
+      "version": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+          "sha256": "aaa2beb842b31ffb448caf956a9e881e2e9217ef93968e7c444ad814fd2d9525",
+          "nonempty": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-portrait037.png",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/remix037/JapanSentinelVehicle.png",
+          "sha256": "cd9b65d1d644e45be8c246d49fcec5a1b16248aebea6a7deb34ea8ff26150cb1",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "鬼王两侧的近战机甲队列，刀刃与头冠形成第二种轮廓。",
+      "limitations": "不等同刀魁；不自行增加跳跃技能或改成空中鬼头。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "sea-wing-submarine-legacy",
+      "name": "海翼潜艇（水中态）",
+      "faction": "升阳",
+      "kind": "supporting_unit",
+      "observedSilhouette": "低伏蓝色蝠翼式潜航轮廓，中部艇身、左右宽翼与水迹。",
+      "version": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/sea-wing-submerged-2018.jpg",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/sea-wing-submerged-2018.jpg",
+          "sha256": "b239c95a87dc4b1633076c113566b324c8f30879e3f1ea64fd5b05963cec8a9e",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/sea-wing-submerged-2018.jpg",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "大舰外侧海面低层编队。",
+      "limitations": "仅核水中态；绝不由潜航图反推完整空形和变形过程。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "razor-cruiser-legacy",
+      "name": "剃刀巡洋舰（旧文原称）",
+      "faction": "升阳",
+      "kind": "supporting_unit",
+      "observedSilhouette": "窄长中体、前伸舰艏、侧面外展短舷体与低矮多层舰桥、贴水尾流。",
+      "version": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+          "sha256": "9e658f872bd41bf902799881f38416f11dde272e37a19382c6ba40d43c078405",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "海面中层反舰纵队，衬托超级要塞尺度。",
+      "limitations": "旧图注称剃刀，不未经版本核对就等同后版薙刀；更不能当将军战列舰。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "Centurion",
+      "name": "铳鬼",
+      "faction": "升阳",
+      "kind": "supporting_unit",
+      "observedSilhouette": "白红层叠武士甲、金色弯角、鬼面胸甲、巨型竖持加特林、人形双足。",
+      "version": "2019-12-06 knight-vvv cv4105031整身概念图＋037肖像",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/centurion-2019.jpg",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/centurion-2019.jpg",
+          "sha256": "ca62862ca32503c06ed658d91feba107b9f17cf0dfda35b4f893a961e3916dd4",
+          "nonempty": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/centurion-portrait037.png",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/remix037/Centurion.png",
+          "sha256": "4466b33ba7acf794dfb7bbec53fd299188c951d2e6ebe26e6a3b0a8931d16bee",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/centurion-2019.jpg",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "步兵与鬼王之间的远程支援机甲队列。",
+      "limitations": "概念画不是037完整多角度原模；不把火箭和加特林任意同时堆满。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "SovietAntiVehicleVehicleTech2",
+      "name": "磁爆坦克",
+      "faction": "苏联",
+      "kind": "supporting_unit",
+      "observedSilhouette": "低宽履带底盘、并列巨大圆柱组件、粗弯电缆、中央隆起装甲。",
+      "version": "037原模离线渲染",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/soviet/tesla-tank-mesh037.png",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/remix037/models/TeslaTank.png",
+          "sha256": "87eff3a5bd832df6cbe85e94838df367d00f8c48f386061cfb754353e92d751f",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/soviet/tesla-tank-mesh037.png",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "苏联量产装甲纵队，近景掠过圆筒电缆。",
+      "limitations": "不是钢铁堡垒三联炮；原图橄榄色，改暗红属于CG配色提案。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "SovietAntiVehicleVehicleTech3",
+      "name": "天启坦克",
+      "faction": "苏联",
+      "kind": "supporting_unit",
+      "observedSilhouette": "双根平行大炮与重装前车体可见，后侧结构不清。",
+      "version": "037原肖像，低分辨率100×76",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/soviet/apocalypse-portrait037.png",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/remix037/SovietAntiVehicleVehicleTech3.png",
+          "sha256": "ba5af04019a6204fd773fd3194546055d3a7599c726f9eca87752d7a575e0547",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/soviet/apocalypse-portrait037.png",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "远景重坦队列或前部炮口裁切。",
+      "limitations": "只有肖像，不能称已核精确全身几何；不拿任意原CG重坦冒充037天启。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "mig31-story",
+      "name": "米格-31",
+      "faction": "苏联",
+      "kind": "supporting_unit",
+      "observedSilhouette": "尖长机鼻、后掠翼、双尾、尾部推进喷流，灰机红星。",
+      "version": "2020-12-13 knight-vvv cv8806780原实机图；037对象对应未定",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/soviet/mig31-story-2020.jpg",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/stories/cv8806780-2.jpg",
+          "sha256": "ff0725191599dce6a8e44d6be89dabd197451b5286101dd7d3240f7996d20f28",
+          "nonempty": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/soviet/mig31-formation-2020.jpg",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/stories/cv8806780-3.jpg",
+          "sha256": "c8c4399dfaa8ccc39632ee28486eca80da82966ed88b4b1665c4a2faddba35ae",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/soviet/mig31-story-2020.jpg",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "苏联高空掠过编队，为重甲纵队增加高空层。",
+      "limitations": "是文中米格31，不自动等同原版米格或当前AI数值。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "SovietHeavyWalkerVehicle",
+      "name": "收割机甲",
+      "faction": "苏联",
+      "kind": "supporting_unit",
+      "observedSilhouette": "椭圆前躯鲨齿涂装、顶部矩形多联火箭架、四肢机械步足和侧武器。",
+      "version": "2021-03-24 knight-vvv cv10452896原图＋037身份",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/soviet/reaper-walker-story-2021.jpg",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/stories/cv10452896-3.jpg",
+          "sha256": "b51c372b10ae53053c68c2b729a108780daa5cc7241b993eb30cafaaa9f96687",
+          "nonempty": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/soviet/reaper-walker-portrait037.png",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/remix037/SovietHeavyWalkerVehicle.png",
+          "sha256": "84e4e12112f317281dd18416edb82808c6ae023dfdf103ec4f1725cdb39e44b3",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/soviet/reaper-walker-story-2021.jpg",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "与履带队列交错的大型步行支援集群。",
+      "limitations": "不是钢铁堡垒或镰刀，不并入当前AI预算。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "AlliedLegionnaireInfantry",
+      "name": "冰冻军团",
+      "faction": "盟军",
+      "kind": "supporting_unit",
+      "observedSilhouette": "人类厚重灰白能量甲，宽大肩壳、背部组件、手持长形冰冻武器。",
+      "version": "037原模离线渲染",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/allied/cryo-legionnaire-mesh037.png",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/remix037/models/CryoLegionnaire.png",
+          "sha256": "87e1c604b235a57337ca9a0dabc1e98484c7f912c49fbbb2fdb9f02d4d8ccee3",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/allied/cryo-legionnaire-mesh037.png",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "银蓝精密地面重甲步兵列阵。",
+      "limitations": "不是无人机器人，不将037先进对地改成当前AI短程减速数值。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "Paladin",
+      "name": "帕拉丁",
+      "faction": "盟军",
+      "kind": "supporting_unit",
+      "observedSilhouette": "横展机体、四圆形机舱/推进舱、后双竖翼面、中央吊舱，银灰机械。",
+      "version": "037原模离线渲染",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/allied/paladin-mesh037.png",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/remix037/models/Paladin.png",
+          "sha256": "161b794c231114ac9cc70c4ebe315d3398482cd2dca8cfffdf9baab608adb645",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/allied/paladin-mesh037.png",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "宙斯附近的小型空中护航层。",
+      "limitations": "不替换成阿波罗、普通直升机或缩小宙斯；保留四圆舱轮廓。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "AlliedArtilleryVehicle",
+      "name": "平定者火炮",
+      "faction": "盟军",
+      "kind": "supporting_unit",
+      "observedSilhouette": "双细长平行炮管抬起，侧部展开支撑机构，背负矩形装备。",
+      "version": "2020-12-06 knight-vvv cv8692120部署态整机图",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/allied/pacifier-deployed-story-2020.jpg",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/stories/cv8692120-2.jpg",
+          "sha256": "b33a7975563c4d0f35f35acadbfe872c53e2b2d33e547d714ae17cafabfdaa3e",
+          "nonempty": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/allied/pacifier-portrait037.png",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/remix037/AlliedArtilleryVehicle.png",
+          "sha256": "755751d7a76d37b9cbcc90bfbbcca3af606210aa8ea55078e0d16bb3b0b333b1",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/allied/pacifier-deployed-story-2020.jpg",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "盟军背景阵地/港口静态陈列。",
+      "limitations": "只核部署态，不能让展开支腿的车同时高速行军或随意发明变形。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "giga-fortress",
+      "name": "超级要塞",
+      "faction": "升阳",
+      "kind": "existing_anchor",
+      "observedSilhouette": "海形为中央塔楼与低伏多向舷体；空形是巨型鬼面机械头、口部光束区、头冠桅塔与侧鳍。",
+      "version": "037海形原模＋历史Remix实机空形",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/anchors/giga-sea-mesh037.png",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/remix037/models/GigaFortress.png",
+          "sha256": "2962c76240f9c7f5d5394f507ae92a2e11a192bbc85e1f8e24896fa698b2911d",
+          "nonempty": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/anchors/giga-air-gameplay.jpg",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/showcase/giga-fortress.jpg",
+          "sha256": "7c47d9650e914791ac8e07081a7cbaef983cd3edf2f6f93c1e4a4c30f0ba30d7",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/anchors/giga-sea-mesh037.png",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "海空高层少量主位，配大量普通单位形成尺度。",
+      "limitations": "海空形态分开，不能鬼头嫁接船底；不发明变形动画。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "iron-fortress",
+      "name": "钢铁堡垒",
+      "faction": "苏联",
+      "kind": "existing_anchor",
+      "observedSilhouette": "三联长炮、多足重甲陆形；2019开发水形为低伏侧展六足与短圆口正面。",
+      "version": "历史实机陆形＋2019开发水形",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/anchors/iron-fortress-gameplay.jpg",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/showcase/iron-fortress.jpg",
+          "sha256": "855c8d97a025d045cc5a2b70fa9c5211b44044358ce2b01fd5c42c5cd5bc44a7",
+          "nonempty": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/anchors/iron-fortress-sea-dev2019.png",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/research/iron-fortress-sea/cv3249286-water-front.png",
+          "sha256": "1d93e80c30103f48d2e2f9152e68f18e8e880e806f71f4b4cf8b5a81a71c8236",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/anchors/iron-fortress-gameplay.jpg",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "苏联前史重甲核心与2035海战。",
+      "limitations": "当前AI驻军玩法不挪进前史；海里无防空基线不变，2019水形精确实装版本待定。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "zeus",
+      "name": "宙斯战舰",
+      "faction": "盟军",
+      "kind": "existing_anchor",
+      "observedSilhouette": "银蓝扁长空舰、双叉舰首、蓝色圆核、短侧鳍和向下喷流。",
+      "version": "历史Remix实机＋037单位身份",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/anchors/zeus-gameplay.jpg",
+          "sourcePath": "/Users/kelovp/Work/remix-website/public/materials/showcase/zeus.jpg",
+          "sha256": "d43fb7af9c3de547b62c39271b2b035f7181fcc719523ff56f31c96dc3e28f46",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/anchors/zeus-gameplay.jpg",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "盟军高空巨舰，与帕拉丁拉开尺度。",
+      "limitations": "不是水面舰；当前AI首版未加入的实现状态不改本故事2035已建成事实。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "cast-anchor",
+      "name": "铸锚重装回收车",
+      "faction": "苏联",
+      "kind": "original_visual_draft",
+      "observedSilhouette": "四组宽履带、U形回收门架、绞盘钢缆。",
+      "version": "本工程已生成原创概念图，非原RA3/Remix原模",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/original-drafts/cast-anchor-v1.png",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cast-anchor-v1.png",
+          "sha256": "305ba18f44589e66231c84d3ec0dc80ca7d230684eafcd88efd3e6bceb8e45de",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/original-drafts/cast-anchor-v1.png",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "默认作为2038机械军团层；提前进入2035阅兵需标新增视觉演绎。",
+      "limitations": "既有概念图不证明已实装、2035正式服役或具体技能。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "cold-prism",
+      "name": "寒棱护航艇",
+      "faction": "盟军",
+      "kind": "original_visual_draft",
+      "observedSilhouette": "贴海宽楔船艏、两侧近防塔、低矮银蓝甲板与短桅。",
+      "version": "本工程已生成原创概念图，非原RA3/Remix原模",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/original-drafts/cold-prism-v1.png",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cold-prism-v1.png",
+          "sha256": "6c76ff2d81688f666e07d91c14061be90f1751d059b3e39d4cb1b4ef2e600078",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/original-drafts/cold-prism-v1.png",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "默认作为2038机械军团层；提前进入2035阅兵需标新增视觉演绎。",
+      "limitations": "既有概念图不证明已实装、2035正式服役或具体技能。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "crimson-fin",
+      "name": "赤鳍突击艇",
+      "faction": "升阳",
+      "kind": "original_visual_draft",
+      "observedSilhouette": "单尖纺锤艇体、红脊、侧舷鱼雷舱、下折水翼。",
+      "version": "本工程已生成原创概念图，非原RA3/Remix原模",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/original-drafts/crimson-fin-v1.png",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+          "sha256": "d788aa7cd9e1d068cec96874bdb37ba4d38223f31611c6b2eabb71a9178c7629",
+          "nonempty": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/original-drafts/crimson-fin-v1.png",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "默认作为2038机械军团层；提前进入2035阅兵需标新增视觉演绎。",
+      "limitations": "既有概念图不证明已实装、2035正式服役或具体技能。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    },
+    {
+      "id": "ra3-parade-rotor-flyer",
+      "name": "原RA3阅兵旋翼flyer（暂不命名）",
+      "faction": "升阳",
+      "kind": "unnamed_archive_background",
+      "observedSilhouette": "完整单旋翼、狭长下垂机身与细长侧下支架/腿状结构；37秒帧左上。",
+      "version": "原RA3 CG合集37.0秒实截帧，本轮已实际看图",
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg",
+          "sha256": "35e4c6452053d64ca4e9ed47e9b043f5d7a6058617d8665f7609ee6cd1b1952e",
+          "nonempty": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+          "sourceTime": 32,
+          "sha256": "8a40855f2561365ab6eb59e6da8c95579f5720e9afb1d473df4e2966fc18e0d1",
+          "nonempty": true,
+          "visuallyInspected": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-33s.jpg",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+          "sourceTime": 33,
+          "sha256": "1cc1dec36bd6c3705120d1f20faaf4ac241fbd8cad76da20da72b3084ecdd0c3",
+          "nonempty": true,
+          "visuallyInspected": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-34s.jpg",
+          "sourcePath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+          "sourceTime": 34,
+          "sha256": "26834152c652b12f50cfb41a36e1293533c4dfbf9b473c35c5998a5d7995a9f1",
+          "nonempty": true,
+          "visuallyInspected": true
+        }
+      ],
+      "preferredReference": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg",
+      "visuallyInspected": true,
+      "inspectionNote": "本对话研究中已实际看过本单位至少一张原图／既有概念图；副参考不一律声称逐图验收。",
+      "proposedUse": "P_AIR远景旋翼陪衬，搭配Giga空形主编队。",
+      "limitations": "不凭记忆命名VX或天狗；此帧主体是机甲仰视，不是飞行Giga；旋翼单位只参考左上完整小机体。 32秒图有运动模糊，33/34秒小旋翼机是补充视角，不作精确英雄模型依据。",
+      "canonStatus": "具体2035编组与镜头露脸是视觉提案，不新增canon或单位机制。"
+    }
+  ],
+  "sources": [
+    {
+      "file": "/Users/kelovp/Work/remix-website/src/content/remix037.json",
+      "purpose": "037对象/身份/原肖像索引"
+    },
+    {
+      "file": "/Users/kelovp/Work/remix-website/docs/materials/remix037-sources.md",
+      "purpose": "原模离线渲染与版本边界"
+    },
+    {
+      "url": "https://www.bilibili.com/read/cv1759680",
+      "author": "knight-vvv",
+      "publishedAt": "2018-12-25",
+      "purpose": "升阳旧实机原图；CDN与图序见references/units/empire/original-article-image-sources.json"
+    },
+    {
+      "url": "https://www.bilibili.com/read/cv4105031",
+      "publishedAt": "2019-12-06",
+      "purpose": "铳鬼整身概念原图"
+    },
+    {
+      "file": "/Users/kelovp/Work/remix-website/docs/materials/remix-story-media-sources.json",
+      "purpose": "米格31/收割/平定者原作者图URL与本地拷贝"
+    },
+    {
+      "file": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "sourceIn": 37,
+      "purpose": "原RA3旋翼flyer完整机体远景背景，非具体已命名Remix单位"
+    }
+  ],
+  "deferred": [
+    {
+      "name": "天狗机器人/喷气天狗",
+      "reason": "只有当前AI玩法条目，尚未取得本轮可靠完整原图，不凭记忆造型。"
+    },
+    {
+      "name": "海翼空中态",
+      "reason": "已核潜航原图不能据此推飞机全形。"
+    },
+    {
+      "name": "薙刀巡洋舰",
+      "reason": "2018原图称剃刀巡洋舰，与后期薙刀对应未核，不自动改名。"
+    },
+    {
+      "name": "将军战列舰",
+      "reason": "尚缺本轮已核的完整原图，不把任意海军大舰当将军。"
+    },
+    {
+      "name": "刀魁",
+      "reason": "037肖像不足以核全身，不抢现已足够的近景机甲位。"
+    }
+  ],
+  "compositionProposal": {
+    "paradeDeckFront": [
+      "imperial-warrior",
+      "tank-buster",
+      "JapanArcherInfantry"
+    ],
+    "paradeDeckMiddle": [
+      "JapanAntiVehicleVehicleTech1",
+      "JapanAntiVehicleVehicleTech3",
+      "JapanSentinelVehicle",
+      "Centurion"
+    ],
+    "oceanLow": [
+      "sea-wing-submarine-legacy",
+      "razor-cruiser-legacy"
+    ],
+    "airHigh": [
+      "giga-fortress",
+      "ra3-parade-rotor-flyer"
+    ],
+    "note": "Giga少量压住海空高层，大量常规部队提供规模与功能差异；三原创默认2038层，提前置2035只算视觉演绎，不改canon。"
+  },
+  "globalLimits": [
+    "所有条目至少一张参考被本对话实际看过；仅肖像/小比例图只用于远中景，不冒称全身英雄造型已证实。",
+    "2018/2019旧实机/概念与037离线模型分标；不自动合并机制或将当前AI数值挪进2035。",
+    "旧截图蓝青色可能是玩家色；白红黑统一调色是美术提案，不是037唯一官方配色。",
+    "所有原始参考保留来源与原作者署名；原创图不标原实机；没有生成新图或修改canon。"
+  ]
+}

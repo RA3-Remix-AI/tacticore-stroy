@@ -1,0 +1,331 @@
+{
+  "shot_id": "V2S25",
+  "title": "蜂巢没有建成",
+  "input_fingerprint": "620021b18e5b2199bac2fefa5ee8b7694a7c0e2eafcb9076451bef429c1c6f95",
+  "status": "succeeded",
+  "created_at": "2026-10-30T09:45:24.140892+00:00",
+  "automatic_paid_retries": false,
+  "references": [
+    {
+      "order": 1,
+      "asset_id": "D23_GLOVE_DETAIL",
+      "sha256": "6cbda770363c5ea52eede60b69d7b02bf3533e25eff90ebb89ea0481b15b67ec",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-glove-detail.jpg",
+      "uri": "hogi://image/mvusdyee_a548c4ba4ca46fd9.jpg",
+      "role": "唯一完整场景与动作起态"
+    }
+  ],
+  "generation_args": [
+    "video",
+    "generate",
+    "--model-id",
+    "52",
+    "--mode",
+    "omni2Video",
+    "--task-type",
+    "reference",
+    "--duration",
+    "5",
+    "--aspect-ratio",
+    "16:9",
+    "--resolution",
+    "720p",
+    "--prompt",
+    "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：湿冷实验桌近景，焦纸主体部分平放，右缘卷起被征召兵黑手套指尖轻持，红袖口可见。\n动作：手套指尖把右侧卷边轻轻抚平，纸主体不动，少量焦屑自然落下。\n镜头：固定近景，只做很轻前移，不抬到人物脸。\n落幅：纸页摊平，手指停在边缘。\n保持：只用征召兵红袖黑手套指尖把一张焦纸的右卷边抚平，纸主体不折叠；纸面无字无图表，不出现调查者脸、武器或第二页；左缘卷布保持静物，不生成第二只手；背景旧通用箱始终虚化遮挡，不把它当作数据箱身份或新增动作\n声音：手套与焦纸摩擦、少量碎屑落桌。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+    "--image",
+    "hogi://image/mvusdyee_a548c4ba4ca46fd9.jpg"
+  ],
+  "dry_run": {
+    "at": "2026-10-30T09:45:31.862528+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：湿冷实验桌近景，焦纸主体部分平放，右缘卷起被征召兵黑手套指尖轻持，红袖口可见。\n动作：手套指尖把右侧卷边轻轻抚平，纸主体不动，少量焦屑自然落下。\n镜头：固定近景，只做很轻前移，不抬到人物脸。\n落幅：纸页摊平，手指停在边缘。\n保持：只用征召兵红袖黑手套指尖把一张焦纸的右卷边抚平，纸主体不折叠；纸面无字无图表，不出现调查者脸、武器或第二页；左缘卷布保持静物，不生成第二只手；背景旧通用箱始终虚化遮挡，不把它当作数据箱身份或新增动作\n声音：手套与焦纸摩擦、少量碎屑落桌。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "imageUrl": [
+              "hogi://image/mvusdyee_a548c4ba4ca46fd9.jpg"
+            ],
+            "generateMode": "omni2Video",
+            "omni_reference_task_type": "reference",
+            "resolution": "720p",
+            "duration": 5,
+            "aspectRatio": "16:9"
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": true,
+                "video": true,
+                "audio": true,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [
+                "16:9",
+                "9:16",
+                "4:3",
+                "3:4",
+                "1:1",
+                "21:9",
+                "adaptive"
+              ],
+              "durations": [
+                "15",
+                "4-30"
+              ],
+              "sizes": [
+                "480p",
+                "720p",
+                "1080p"
+              ]
+            }
+          },
+          "media_type": "video",
+          "mcp_method_name": "generate_video_seedance25",
+          "model_id": 52,
+          "variant": null,
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvusdyee_a548c4ba4ca46fd9.jpg"
+            }
+          ],
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 110
+        },
+        "warnings": []
+      }
+    }
+  },
+  "prepared_request_fingerprint": "99ae8431de33ded40168c663aaf9c697b0b2b8aecc2c0589e31b5a6587149048",
+  "updated_at": "2026-10-30T09:54:37.591482+00:00",
+  "submission_started_at": "2026-10-30T09:48:23.006792+00:00",
+  "submission": {
+    "at": "2026-10-30T09:48:24.631365+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_video_2b2d689b3f4fc02773fabc9c7e242d88",
+        "local_task_id": "task_39f259584e6ebddf",
+        "tool": "generate_video_seedance25",
+        "model": {
+          "key": "seedance25",
+          "model_id": 52,
+          "name": "Seedance 2.5"
+        },
+        "generation_mode": "omni2Video",
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "references": {
+          "images": [
+            "hogi://image/mvusdyee_a548c4ba4ca46fd9.jpg"
+          ],
+          "videos": [],
+          "audios": [],
+          "assets": []
+        },
+        "artifacts": [],
+        "request": {
+          "duration_seconds": 5,
+          "aspect_ratio": "16:9",
+          "resolution": "720p"
+        }
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_video_2b2d689b3f4fc02773fabc9c7e242d88 --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_video_2b2d689b3f4fc02773fabc9c7e242d88",
+  "local_task_id": "task_39f259584e6ebddf",
+  "latest_poll": {
+    "at": "2026-10-30T09:54:36.721448+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_39f259584e6ebddf",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii video generate --image hogi://image/mvusdyee_a548c4ba4ca46fd9.jpg --prompt \"红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：湿冷实验桌近景，焦纸主体部分平放，右缘卷起被征召兵黑手套指尖轻持，红袖口可见。\n动作：手套指尖把右侧卷边轻轻抚平，纸主体不动，少量焦屑自然落下。\n镜头：固定近景，只做很轻前移，不抬到人物脸。\n落幅：纸页摊平，手指停在边缘。\n保持：只用征召兵红袖黑手套指尖把一张焦纸的右卷边抚平，纸主体不折叠；纸面无字无图表，不出现调查者脸、武器或第二页；左缘卷布保持静物，不生成第二只手；背景旧通用箱始终虚化遮挡，不把它当作数据箱身份或新增动作\n声音：手套与焦纸摩擦、少量碎屑落桌。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。\" --model-id 52 --duration 5 --aspect-ratio 16:9 --resolution 720p --mode omni2Video",
+          "toolName": "generate_video_seedance25",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：湿冷实验桌近景，焦纸主体部分平放，右缘卷起被征召兵黑手套指尖轻持，红袖口可见。\n动作：手套指尖把右侧卷边轻轻抚平，纸主体不动，少量焦屑自然落下。\n镜头：固定近景，只做很轻前移，不抬到人物脸。\n落幅：纸页摊平，手指停在边缘。\n保持：只用征召兵红袖黑手套指尖把一张焦纸的右卷边抚平，纸主体不折叠；纸面无字无图表，不出现调查者脸、武器或第二页；左缘卷布保持静物，不生成第二只手；背景旧通用箱始终虚化遮挡，不把它当作数据箱身份或新增动作\n声音：手套与焦纸摩擦、少量碎屑落桌。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "model": "seedance25",
+            "modelId": 52,
+            "sourceImage": "hogi://image/mvusdyee_a548c4ba4ca46fd9.jpg",
+            "sourceImages": [
+              "hogi://image/mvusdyee_a548c4ba4ca46fd9.jpg"
+            ],
+            "sourceVideos": [],
+            "sourceAudios": [],
+            "generateMode": "omni2Video",
+            "mcpMethodName": "generate_video_seedance25",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "duration": 5,
+            "toolArgs": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：湿冷实验桌近景，焦纸主体部分平放，右缘卷起被征召兵黑手套指尖轻持，红袖口可见。\n动作：手套指尖把右侧卷边轻轻抚平，纸主体不动，少量焦屑自然落下。\n镜头：固定近景，只做很轻前移，不抬到人物脸。\n落幅：纸页摊平，手指停在边缘。\n保持：只用征召兵红袖黑手套指尖把一张焦纸的右卷边抚平，纸主体不折叠；纸面无字无图表，不出现调查者脸、武器或第二页；左缘卷布保持静物，不生成第二只手；背景旧通用箱始终虚化遮挡，不把它当作数据箱身份或新增动作\n声音：手套与焦纸摩擦、少量碎屑落桌。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "imageUrl": [
+                "hogi://image/mvusdyee_a548c4ba4ca46fd9.jpg"
+              ],
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 5,
+              "aspectRatio": "16:9",
+              "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034"
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "video",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：湿冷实验桌近景，焦纸主体部分平放，右缘卷起被征召兵黑手套指尖轻持，红袖口可见。\n动作：手套指尖把右侧卷边轻轻抚平，纸主体不动，少量焦屑自然落下。\n镜头：固定近景，只做很轻前移，不抬到人物脸。\n落幅：纸页摊平，手指停在边缘。\n保持：只用征召兵红袖黑手套指尖把一张焦纸的右卷边抚平，纸主体不折叠；纸面无字无图表，不出现调查者脸、武器或第二页；左缘卷布保持静物，不生成第二只手；背景旧通用箱始终虚化遮挡，不把它当作数据箱身份或新增动作\n声音：手套与焦纸摩擦、少量碎屑落桌。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "input": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：湿冷实验桌近景，焦纸主体部分平放，右缘卷起被征召兵黑手套指尖轻持，红袖口可见。\n动作：手套指尖把右侧卷边轻轻抚平，纸主体不动，少量焦屑自然落下。\n镜头：固定近景，只做很轻前移，不抬到人物脸。\n落幅：纸页摊平，手指停在边缘。\n保持：只用征召兵红袖黑手套指尖把一张焦纸的右卷边抚平，纸主体不折叠；纸面无字无图表，不出现调查者脸、武器或第二页；左缘卷布保持静物，不生成第二只手；背景旧通用箱始终虚化遮挡，不把它当作数据箱身份或新增动作\n声音：手套与焦纸摩擦、少量碎屑落桌。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 5,
+              "aspectRatio": "16:9"
+            },
+            "references": [
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvusdyee_a548c4ba4ca46fd9.jpg"
+              }
+            ]
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "video",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://video/ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96.mp4"
+          ],
+          "createdAt": "2026-10-30T09:48:24.070Z",
+          "updatedAt": "2026-10-30T09:52:42.396Z",
+          "backendTaskId": "async_video_2b2d689b3f4fc02773fabc9c7e242d88",
+          "backendAssetId": "a8eccb7e-da6d-4aca-aac4-59b73e01499f",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T09:52:42.393Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://video/ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96.mp4"
+  ],
+  "downloads": {
+    "hogi://video/ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96.mp4": {
+      "response": {
+        "at": "2026-10-30T09:52:45.044323+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S25.mp4",
+            "bytes": 5982310,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S25.mp4",
+      "bytes": 5982310,
+      "sha256": "ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "5.056000"
+        }
+      }
+    }
+  },
+  "costs": {
+    "hogi://video/ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96.mp4": {
+      "at": "2026-10-30T09:54:37.591452+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://video/ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96.mp4",
+              "status": "charged",
+              "chargedAmount": -110,
+              "chargedAt": "2026-10-30T09:48:25.120846+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:28.799924+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 110,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 5,
+                "duration": 5,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+              "consumed_points": 110
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    }
+  }
+}

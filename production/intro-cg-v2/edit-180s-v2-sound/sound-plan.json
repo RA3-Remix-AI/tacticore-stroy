@@ -1,0 +1,1181 @@
+{
+  "status": "approved_for_mix",
+  "duration": 180,
+  "cues": [
+    {
+      "id": "V2S03",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S03.mp4",
+      "sha256": "e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c",
+      "start": 10,
+      "end": 16,
+      "duration": 6,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -29,
+      "gain_db": 2.03,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-31.03",
+        "input_tp": "-16.36",
+        "input_lra": "0.50",
+        "input_thresh": "-41.03",
+        "output_i": "-24.44",
+        "output_tp": "-10.09",
+        "output_lra": "0.90",
+        "output_thresh": "-34.44",
+        "normalization_type": "dynamic",
+        "target_offset": "0.44"
+      },
+      "speech_scan": {
+        "id": "V2S03",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S03.mp4",
+        "sha256": "e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c",
+        "text": "",
+        "segments": [],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -29.0
+    },
+    {
+      "id": "V2S04",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S04.mp4",
+      "sha256": "ea958648a4306c989b686e1da46c941724e31fe48f3bba4d591385260abab515",
+      "start": 16,
+      "end": 22,
+      "duration": 6,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -29,
+      "gain_db": -3.47,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-25.53",
+        "input_tp": "-13.15",
+        "input_lra": "1.80",
+        "input_thresh": "-35.82",
+        "output_i": "-22.50",
+        "output_tp": "-9.72",
+        "output_lra": "3.50",
+        "output_thresh": "-32.50",
+        "normalization_type": "dynamic",
+        "target_offset": "-1.50"
+      },
+      "speech_scan": {
+        "id": "V2S04",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S04.mp4",
+        "sha256": "ea958648a4306c989b686e1da46c941724e31fe48f3bba4d591385260abab515",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 6.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50664
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.836836406162807,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.854025661945343
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -29.0
+    },
+    {
+      "id": "V2S05",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S05.mp4",
+      "sha256": "d6f62f2ca983a83086d63bba2eeb53617b7449d0476f6223741aa41ee9004d37",
+      "start": 22,
+      "end": 27,
+      "duration": 5,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -29,
+      "gain_db": 5.66,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-34.66",
+        "input_tp": "-14.31",
+        "input_lra": "1.70",
+        "input_thresh": "-44.66",
+        "output_i": "-22.79",
+        "output_tp": "-2.16",
+        "output_lra": "1.80",
+        "output_thresh": "-32.79",
+        "normalization_type": "dynamic",
+        "target_offset": "-1.21"
+      },
+      "speech_scan": {
+        "id": "V2S05",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S05.mp4",
+        "sha256": "d6f62f2ca983a83086d63bba2eeb53617b7449d0476f6223741aa41ee9004d37",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 5.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50614
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.9640388488769531,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.8672735691070557
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -29.0
+    },
+    {
+      "id": "V2S07",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S07.mp4",
+      "sha256": "206b7ec1b4439da59d169b0ef8cc035626ec40154d700097d7d15038f667edc7",
+      "start": 32,
+      "end": 39,
+      "duration": 7,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -27,
+      "gain_db": -0.91,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-26.09",
+        "input_tp": "-10.69",
+        "input_lra": "3.40",
+        "input_thresh": "-36.09",
+        "output_i": "-25.09",
+        "output_tp": "-10.50",
+        "output_lra": "2.50",
+        "output_thresh": "-35.09",
+        "normalization_type": "dynamic",
+        "target_offset": "1.09"
+      },
+      "speech_scan": {
+        "id": "V2S07",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S07.mp4",
+        "sha256": "206b7ec1b4439da59d169b0ef8cc035626ec40154d700097d7d15038f667edc7",
+        "text": "",
+        "segments": [],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -27.0
+    },
+    {
+      "id": "V2S08",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S08.mp4",
+      "sha256": "be7c6eeb95d0e5747fb917d900755037a3c43f6737ef90251c76809fe8d81251",
+      "start": 39,
+      "end": 45,
+      "duration": 6,
+      "source_in": 0,
+      "kind": "action",
+      "target_unducked_lufs": -21.5,
+      "gain_db": -5.46,
+      "old_gain_db": -14,
+      "measured_filtered_source": {
+        "input_i": "-22.64",
+        "input_tp": "-1.54",
+        "input_lra": "3.10",
+        "input_thresh": "-32.88",
+        "output_i": "-24.79",
+        "output_tp": "-4.38",
+        "output_lra": "4.00",
+        "output_thresh": "-35.40",
+        "normalization_type": "dynamic",
+        "target_offset": "0.79"
+      },
+      "speech_scan": {
+        "id": "V2S08",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S08.mp4",
+        "sha256": "be7c6eeb95d0e5747fb917d900755037a3c43f6737ef90251c76809fe8d81251",
+        "text": "",
+        "segments": [],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -28.1
+    },
+    {
+      "id": "V2S09",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S09.mp4",
+      "sha256": "bdd74ee88c1be05c59a8918cb57d2e7a43adfc4aa4b88aeedcae955e22cac91b",
+      "start": 45,
+      "end": 51,
+      "duration": 6,
+      "source_in": 0,
+      "kind": "action",
+      "target_unducked_lufs": -23,
+      "gain_db": 9.33,
+      "old_gain_db": -14,
+      "measured_filtered_source": {
+        "input_i": "-32.98",
+        "input_tp": "-16.33",
+        "input_lra": "2.00",
+        "input_thresh": "-42.98",
+        "output_i": "-24.43",
+        "output_tp": "-8.45",
+        "output_lra": "2.00",
+        "output_thresh": "-34.43",
+        "normalization_type": "dynamic",
+        "target_offset": "0.43"
+      },
+      "speech_scan": {
+        "id": "V2S09",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S09.mp4",
+        "sha256": "bdd74ee88c1be05c59a8918cb57d2e7a43adfc4aa4b88aeedcae955e22cac91b",
+        "text": "",
+        "segments": [],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -23.65
+    },
+    {
+      "id": "V2S10",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S10/outputs/V2S10.mp4",
+      "sha256": "a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12",
+      "start": 51,
+      "end": 58,
+      "duration": 7,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -27,
+      "gain_db": 1.66,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-28.66",
+        "input_tp": "-14.66",
+        "input_lra": "4.30",
+        "input_thresh": "-38.66",
+        "output_i": "-25.11",
+        "output_tp": "-11.88",
+        "output_lra": "3.50",
+        "output_thresh": "-35.11",
+        "normalization_type": "dynamic",
+        "target_offset": "1.11"
+      },
+      "speech_scan": {
+        "id": "V2S10",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S10/outputs/V2S10.mp4",
+        "sha256": "a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 7.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50714
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.8795980725969587,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.8013488054275513
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -27.0
+    },
+    {
+      "id": "V2S11",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S11/outputs/V2S11.mp4",
+      "sha256": "c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4",
+      "start": 58,
+      "end": 64,
+      "duration": 6,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -27,
+      "gain_db": -0.81,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-26.19",
+        "input_tp": "-12.08",
+        "input_lra": "1.30",
+        "input_thresh": "-36.19",
+        "output_i": "-24.22",
+        "output_tp": "-10.14",
+        "output_lra": "1.00",
+        "output_thresh": "-34.22",
+        "normalization_type": "dynamic",
+        "target_offset": "0.22"
+      },
+      "speech_scan": {
+        "id": "V2S11",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S11/outputs/V2S11.mp4",
+        "sha256": "c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 6.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50664
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.7779458590916225,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.7591516971588135
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -27.0
+    },
+    {
+      "id": "V2S12",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S12.mp4",
+      "sha256": "6b0d2c3ec45076a9206ddbb158643ef75c59d60530f4586469630682ae695360",
+      "start": 64,
+      "end": 70,
+      "duration": 6,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -27,
+      "gain_db": -5.5,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-21.50",
+        "input_tp": "-5.67",
+        "input_lra": "5.30",
+        "input_thresh": "-31.50",
+        "output_i": "-20.56",
+        "output_tp": "-3.99",
+        "output_lra": "5.50",
+        "output_thresh": "-30.56",
+        "normalization_type": "dynamic",
+        "target_offset": "-3.44"
+      },
+      "speech_scan": {
+        "id": "V2S12",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S12.mp4",
+        "sha256": "6b0d2c3ec45076a9206ddbb158643ef75c59d60530f4586469630682ae695360",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 6.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50664
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.7816416876656669,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.8251420855522156
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -27.0
+    },
+    {
+      "id": "V2S13",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S13.mp4",
+      "sha256": "ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055",
+      "start": 70,
+      "end": 73,
+      "duration": 3,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -27,
+      "gain_db": -3.93,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-23.07",
+        "input_tp": "-8.82",
+        "input_lra": "2.00",
+        "input_thresh": "-33.07",
+        "output_i": "-24.70",
+        "output_tp": "-11.01",
+        "output_lra": "1.90",
+        "output_thresh": "-34.70",
+        "normalization_type": "dynamic",
+        "target_offset": "0.70"
+      },
+      "speech_scan": {
+        "id": "V2S13",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S13.mp4",
+        "sha256": "ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 4.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50564
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.8086776052202497,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.833395779132843
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -27.0
+    },
+    {
+      "id": "V2S14",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S14.mp4",
+      "sha256": "6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5",
+      "start": 73,
+      "end": 76,
+      "duration": 3,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -27,
+      "gain_db": -2.83,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-24.17",
+        "input_tp": "-12.60",
+        "input_lra": "0.70",
+        "input_thresh": "-34.17",
+        "output_i": "-24.33",
+        "output_tp": "-12.92",
+        "output_lra": "0.50",
+        "output_thresh": "-34.33",
+        "normalization_type": "dynamic",
+        "target_offset": "0.33"
+      },
+      "speech_scan": {
+        "id": "V2S14",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S14.mp4",
+        "sha256": "6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5",
+        "text": "",
+        "segments": [],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -27.0
+    },
+    {
+      "id": "V2S15",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S15.mp4",
+      "sha256": "1d97cd0b8736960d1333346c7ecc73b587a7ce5cbd590596e1c4c8225209c3dd",
+      "start": 76,
+      "end": 84,
+      "duration": 8,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -27,
+      "gain_db": -3.18,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-23.82",
+        "input_tp": "-9.35",
+        "input_lra": "2.20",
+        "input_thresh": "-33.82",
+        "output_i": "-24.02",
+        "output_tp": "-10.25",
+        "output_lra": "1.90",
+        "output_thresh": "-34.02",
+        "normalization_type": "dynamic",
+        "target_offset": "0.02"
+      },
+      "speech_scan": {
+        "id": "V2S15",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S15.mp4",
+        "sha256": "1d97cd0b8736960d1333346c7ecc73b587a7ce5cbd590596e1c4c8225209c3dd",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 8.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50764
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.8164905820574079,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.7816951274871826
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -27.0
+    },
+    {
+      "id": "V2S16",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S16.mp4",
+      "sha256": "2b490a0a6f50f373713c7ce35319714c4fdee980c3bd7a2534b515bdc6c90da5",
+      "start": 84,
+      "end": 90,
+      "duration": 6,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -27,
+      "gain_db": 1.24,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-28.24",
+        "input_tp": "-13.03",
+        "input_lra": "1.80",
+        "input_thresh": "-38.24",
+        "output_i": "-24.65",
+        "output_tp": "-9.46",
+        "output_lra": "1.40",
+        "output_thresh": "-34.65",
+        "normalization_type": "dynamic",
+        "target_offset": "0.65"
+      },
+      "speech_scan": {
+        "id": "V2S16",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S16.mp4",
+        "sha256": "2b490a0a6f50f373713c7ce35319714c4fdee980c3bd7a2534b515bdc6c90da5",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 6.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50664
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.890723637172154,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.8628576397895813
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -27.0
+    },
+    {
+      "id": "V2S17",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S17.mp4",
+      "sha256": "2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f",
+      "start": 90,
+      "end": 96,
+      "duration": 6,
+      "source_in": 0,
+      "kind": "action",
+      "target_unducked_lufs": -23,
+      "gain_db": 0.86,
+      "old_gain_db": -16,
+      "measured_filtered_source": {
+        "input_i": "-23.86",
+        "input_tp": "-7.90",
+        "input_lra": "3.20",
+        "input_thresh": "-33.95",
+        "output_i": "-24.94",
+        "output_tp": "-9.50",
+        "output_lra": "2.60",
+        "output_thresh": "-35.01",
+        "normalization_type": "dynamic",
+        "target_offset": "0.94"
+      },
+      "speech_scan": {
+        "id": "V2S17",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S17.mp4",
+        "sha256": "2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f",
+        "text": "",
+        "segments": [],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -23.0
+    },
+    {
+      "id": "V2S18",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S18.mp4",
+      "sha256": "04182164fd8f4e9c22514b1ace3b4c902510e22b3a36ff14dc6a42dee551a8da",
+      "start": 96,
+      "end": 101,
+      "duration": 5,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -27,
+      "gain_db": 0.22,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-27.22",
+        "input_tp": "-15.24",
+        "input_lra": "2.50",
+        "input_thresh": "-37.22",
+        "output_i": "-25.10",
+        "output_tp": "-13.60",
+        "output_lra": "2.20",
+        "output_thresh": "-35.10",
+        "normalization_type": "dynamic",
+        "target_offset": "1.10"
+      },
+      "speech_scan": {
+        "id": "V2S18",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S18.mp4",
+        "sha256": "04182164fd8f4e9c22514b1ace3b4c902510e22b3a36ff14dc6a42dee551a8da",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 5.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50614
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.8651033810206822,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.8796297907829285
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -27.0
+    },
+    {
+      "id": "V2S19",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S19.mp4",
+      "sha256": "d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381",
+      "start": 101,
+      "end": 106,
+      "duration": 5,
+      "source_in": 0,
+      "kind": "action",
+      "target_unducked_lufs": -21.5,
+      "gain_db": -1.1,
+      "old_gain_db": -15,
+      "measured_filtered_source": {
+        "input_i": "-21.68",
+        "input_tp": "-5.90",
+        "input_lra": "2.00",
+        "input_thresh": "-31.89",
+        "output_i": "-24.66",
+        "output_tp": "-9.17",
+        "output_lra": "1.90",
+        "output_thresh": "-35.02",
+        "normalization_type": "dynamic",
+        "target_offset": "0.66"
+      },
+      "speech_scan": {
+        "id": "V2S19",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S19.mp4",
+        "sha256": "d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 5.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50614
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.9100290707179478,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.8192088603973389
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -22.78
+    },
+    {
+      "id": "V2S20",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S20.mp4",
+      "sha256": "9a9c0974a7f4b96cffc48087425acb1a97ac1268d8d502e23bc33747eb1ae4aa",
+      "start": 106,
+      "end": 111,
+      "duration": 5,
+      "source_in": 0,
+      "kind": "action",
+      "target_unducked_lufs": -21.5,
+      "gain_db": 0.3,
+      "old_gain_db": -14,
+      "measured_filtered_source": {
+        "input_i": "-21.80",
+        "input_tp": "-7.37",
+        "input_lra": "2.90",
+        "input_thresh": "-31.80",
+        "output_i": "-25.22",
+        "output_tp": "-11.30",
+        "output_lra": "2.50",
+        "output_thresh": "-35.22",
+        "normalization_type": "dynamic",
+        "target_offset": "1.22"
+      },
+      "speech_scan": {
+        "id": "V2S20",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S20.mp4",
+        "sha256": "9a9c0974a7f4b96cffc48087425acb1a97ac1268d8d502e23bc33747eb1ae4aa",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 5.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50614
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.8850340843200684,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.7545343041419983
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -21.5
+    },
+    {
+      "id": "V2S21",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/outputs/V2S21.mp4",
+      "sha256": "e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617",
+      "start": 111,
+      "end": 117,
+      "duration": 6,
+      "source_in": 0,
+      "kind": "action",
+      "target_unducked_lufs": -21.5,
+      "gain_db": -1.35,
+      "old_gain_db": -16,
+      "measured_filtered_source": {
+        "input_i": "-20.62",
+        "input_tp": "-5.65",
+        "input_lra": "3.10",
+        "input_thresh": "-30.76",
+        "output_i": "-22.51",
+        "output_tp": "-7.53",
+        "output_lra": "3.50",
+        "output_thresh": "-32.72",
+        "normalization_type": "dynamic",
+        "target_offset": "-1.49"
+      },
+      "speech_scan": {
+        "id": "V2S21",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/outputs/V2S21.mp4",
+        "sha256": "e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 6.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50664
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.9028221539088658,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.8484182357788086
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -21.97
+    },
+    {
+      "id": "V2S22",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S22.mp4",
+      "sha256": "c9fd537df33c1e18b5cd9b279401fae190a1ea909716da7e47d070fd4233afc3",
+      "start": 117,
+      "end": 124,
+      "duration": 7,
+      "source_in": 0,
+      "kind": "action",
+      "target_unducked_lufs": -27,
+      "gain_db": -0.44,
+      "old_gain_db": -18,
+      "measured_filtered_source": {
+        "input_i": "-26.56",
+        "input_tp": "-11.04",
+        "input_lra": "0.80",
+        "input_thresh": "-36.56",
+        "output_i": "-24.09",
+        "output_tp": "-8.42",
+        "output_lra": "1.10",
+        "output_thresh": "-34.09",
+        "normalization_type": "dynamic",
+        "target_offset": "0.09"
+      },
+      "speech_scan": {
+        "id": "V2S22",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S22.mp4",
+        "sha256": "c9fd537df33c1e18b5cd9b279401fae190a1ea909716da7e47d070fd4233afc3",
+        "text": "",
+        "segments": [],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -27.0
+    },
+    {
+      "id": "V2S23",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S23.mp4",
+      "sha256": "4e1a1d48adbab5b3f3d40dc5335354b6cfcecc4188cc86fc7d2f80f1753184af",
+      "start": 124,
+      "end": 130,
+      "duration": 6,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -27,
+      "gain_db": 5.03,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-32.03",
+        "input_tp": "-12.78",
+        "input_lra": "2.70",
+        "input_thresh": "-42.32",
+        "output_i": "-24.94",
+        "output_tp": "-6.32",
+        "output_lra": "4.90",
+        "output_thresh": "-35.08",
+        "normalization_type": "dynamic",
+        "target_offset": "0.94"
+      },
+      "speech_scan": {
+        "id": "V2S23",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S23.mp4",
+        "sha256": "4e1a1d48adbab5b3f3d40dc5335354b6cfcecc4188cc86fc7d2f80f1753184af",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 6.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50664
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.857987676348005,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.8554096221923828
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -27.0
+    },
+    {
+      "id": "V2S24",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S24.mp4",
+      "sha256": "bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822",
+      "start": 130,
+      "end": 135,
+      "duration": 5,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -29,
+      "gain_db": 2.14,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-31.14",
+        "input_tp": "-13.89",
+        "input_lra": "5.50",
+        "input_thresh": "-41.14",
+        "output_i": "-25.68",
+        "output_tp": "-9.60",
+        "output_lra": "4.90",
+        "output_thresh": "-35.68",
+        "normalization_type": "dynamic",
+        "target_offset": "1.68"
+      },
+      "speech_scan": {
+        "id": "V2S24",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S24.mp4",
+        "sha256": "bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 5.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50614
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.7988574164254325,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.8691245913505554
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -29.0
+    },
+    {
+      "id": "V2S26",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S26.mp4",
+      "sha256": "b0e7b986735c5301481783c312fabae1dbe0e99fc82aa2438e1ab08205499b0b",
+      "start": 140,
+      "end": 145,
+      "duration": 5,
+      "source_in": 0,
+      "kind": "environment",
+      "target_unducked_lufs": -27,
+      "gain_db": 0.13,
+      "old_gain_db": null,
+      "measured_filtered_source": {
+        "input_i": "-27.13",
+        "input_tp": "-12.85",
+        "input_lra": "4.50",
+        "input_thresh": "-37.13",
+        "output_i": "-25.43",
+        "output_tp": "-12.12",
+        "output_lra": "4.10",
+        "output_thresh": "-35.43",
+        "normalization_type": "dynamic",
+        "target_offset": "1.43"
+      },
+      "speech_scan": {
+        "id": "V2S26",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S26.mp4",
+        "sha256": "b0e7b986735c5301481783c312fabae1dbe0e99fc82aa2438e1ab08205499b0b",
+        "text": " Thanks for watching!",
+        "segments": [
+          {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 5.0,
+            "text": " Thanks for watching!",
+            "tokens": [
+              50364,
+              2561,
+              337,
+              1976,
+              0,
+              50614
+            ],
+            "temperature": 0,
+            "avg_logprob": -0.8383687564304897,
+            "compression_ratio": 0.7142857142857143,
+            "no_speech_prob": 0.8542683124542236
+          }
+        ],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -27.0
+    },
+    {
+      "id": "V2S27",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S27.mp4",
+      "sha256": "c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48",
+      "start": 145,
+      "end": 150,
+      "duration": 5,
+      "source_in": 0,
+      "kind": "action",
+      "target_unducked_lufs": -29,
+      "gain_db": 7.78,
+      "old_gain_db": -20,
+      "measured_filtered_source": {
+        "input_i": "-36.78",
+        "input_tp": "-20.33",
+        "input_lra": "2.00",
+        "input_thresh": "-46.78",
+        "output_i": "-23.37",
+        "output_tp": "-6.68",
+        "output_lra": "1.40",
+        "output_thresh": "-33.37",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.63"
+      },
+      "speech_scan": {
+        "id": "V2S27",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S27.mp4",
+        "sha256": "c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48",
+        "text": "",
+        "segments": [],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -29.0
+    },
+    {
+      "id": "V2S28",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S28.mp4",
+      "sha256": "3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790",
+      "start": 150,
+      "end": 153,
+      "duration": 3,
+      "source_in": 0,
+      "kind": "action",
+      "target_unducked_lufs": -23,
+      "gain_db": -3.68,
+      "old_gain_db": -17,
+      "measured_filtered_source": {
+        "input_i": "-26.07",
+        "input_tp": "-3.32",
+        "input_lra": "3.10",
+        "input_thresh": "-36.80",
+        "output_i": "-23.67",
+        "output_tp": "-2.12",
+        "output_lra": "0.10",
+        "output_thresh": "-34.80",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.33"
+      },
+      "speech_scan": {
+        "id": "V2S28",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S28.mp4",
+        "sha256": "3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790",
+        "text": "",
+        "segments": [],
+        "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+      },
+      "fade_in": 0.02,
+      "fade_out": 0.12,
+      "predicted_unducked_lufs": -29.75
+    }
+  ],
+  "policy": "24 native scene cues, no archive mix/commander dialogue/uncertainV25. SFX highpass40Hz lowpass12kHz; rawinterval measured gain to target capped at-7dBTP. VO sidechain ducks effects; identical existingvoiceover andmusic-ducked stems. No subjective listening claim.",
+  "inputs": {
+    "voiceover.wav": {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/render/voiceover.wav",
+      "sha256": "49a6a06972b8044b4edda159eb7a3c7cd04a9b43b96cc49e4a252acc2e883d9e"
+    },
+    "music-ducked.wav": {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/render/music-ducked.wav",
+      "sha256": "035869af494ed4c91732d74bddb369b25db8342af7b3b47ad52f85cc4f0c9493"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "text": " Three commanders. Three answers to war.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.5,
+      "text": " Three commanders. Three answers to war.",
+      "tokens": [
+        50364,
+        6244,
+        42932,
+        13,
+        6244,
+        6338,
+        281,
+        1516,
+        13,
+        50540
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.4686959006569602,
+      "compression_ratio": 0.9285714285714286,
+      "no_speech_prob": 0.10885582119226456,
+      "words": [
+        {
+          "word": " Three",
+          "start": 0.0,
+          "end": 0.54,
+          "probability": 0.6628453135490417
+        },
+        {
+          "word": " commanders.",
+          "start": 0.54,
+          "end": 1.18,
+          "probability": 0.6034401655197144
+        },
+        {
+          "word": " Three",
+          "start": 2.12,
+          "end": 2.4,
+          "probability": 0.9936041235923767
+        },
+        {
+          "word": " answers",
+          "start": 2.4,
+          "end": 2.9,
+          "probability": 0.924476683139801
+        },
+        {
+          "word": " to",
+          "start": 2.9,
+          "end": 3.28,
+          "probability": 0.9987614154815674
+        },
+        {
+          "word": " war.",
+          "start": 3.28,
+          "end": 3.5,
+          "probability": 0.9776343107223511
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "2d9420a376983fb0429c1c220d3740ee38be55f5ad0116d23c3beb312080b344"
+}

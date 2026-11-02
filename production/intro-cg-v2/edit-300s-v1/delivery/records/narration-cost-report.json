@@ -1,0 +1,226 @@
+{
+  "scope": "24 final narration blocks only; initial audition charged separately if applicable",
+  "blocks": [
+    {
+      "id": "N01",
+      "points": 2.0,
+      "duration": 10.907188,
+      "raw_sha": "e5b55de4be3127ce3449ffe566f0a5e7f9d5c105e3533be0c04f69480f90f8f1",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N02",
+      "points": 1.0,
+      "duration": 8.347188,
+      "raw_sha": "4a91fe5154babc4a5e4521c862d8b1bff42456d6e7d8f14da32001a46a143187",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N03",
+      "points": 1.0,
+      "duration": 7.145563,
+      "raw_sha": "7561a8897fa50e21a56e283c4f870dfa814d1f62358d89106bd6c60cdc677c1b",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N04",
+      "points": 1.0,
+      "duration": 8.268833,
+      "raw_sha": "a0b0788aea6e190158735f9622da200023a7e08aa00d34c10e3540b303b4309e",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N05",
+      "points": 1.0,
+      "duration": 9.862292,
+      "raw_sha": "f070e886e7c18ccf735a625155051f33a17de4ed2520fd2a05165918b9407ff1",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N06",
+      "points": 1.0,
+      "duration": 9.470458,
+      "raw_sha": "c032459767feb72e0f87ec3be86ac880c19d78a88e609ff7e16df1e00f441d91",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N07",
+      "points": 2.0,
+      "duration": 11.063938,
+      "raw_sha": "8e3d6e5e489ff391bfa8d136f5b0008bab5cfa7fb45d6f010d334869f35a5f7f",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N08",
+      "points": 1.0,
+      "duration": 7.459021,
+      "raw_sha": "1fb165714eb139e42c7120b0298182b56ebb525f2b0568bbb81cbcfbce32482b",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N09",
+      "points": 1.0,
+      "duration": 7.955354,
+      "raw_sha": "014d3fe42ae43d25feeb7cb2017e7c92d3216012c0f271fb6beedb09c75e264e",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N10",
+      "points": 1.0,
+      "duration": 9.940667,
+      "raw_sha": "d651f50364317179024d81fa64c19b15401f76f98dee2a3705061f7b202aaa2d",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N11",
+      "points": 1.0,
+      "duration": 9.705563,
+      "raw_sha": "4bdf8bf3a9719cfa3fd84f022de7c6e8b1611a32bc750669d715c71c5233e217",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N12",
+      "points": 1.0,
+      "duration": 9.235354,
+      "raw_sha": "e4163da292f5c6d68f0b2fbad3fbc76bfc57dfc5443de95654958325260c5c08",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N13",
+      "points": 1.0,
+      "duration": 4.585563,
+      "raw_sha": "4e7a0946a99f8e49c3437ca3c08314f25d5a37354d26df481656afa19b8d93f6",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N14",
+      "points": 1.0,
+      "duration": 5.316979,
+      "raw_sha": "857a203b224e3848c9d8869ab7c5d1afc8795edaa37a1b7c1d2c6d31e4ab792a",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N15",
+      "points": 2.0,
+      "duration": 10.985563,
+      "raw_sha": "3c76b6e1b150b48c9bb383643763f7f5dfa06e044c20453b4f31489089f73ce1",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N16",
+      "points": 1.0,
+      "duration": 9.940667,
+      "raw_sha": "dcecbd0031d5fa2a52aefcc5478d66ec5f4f97d5d1d727156128d11beb4db0dc",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N17",
+      "points": 2.0,
+      "duration": 13.467188,
+      "raw_sha": "5619b2f7f403dd891daeb0295dc3b9a3e955ab6143cf1048049f9dc35ebca8fe",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N18",
+      "points": 1.0,
+      "duration": 9.705563,
+      "raw_sha": "f9778d6e4f23544d9baa4a4b03a6a676b97cf1caca6ec9ab7d722f0f7deec389",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N19",
+      "points": 1.0,
+      "duration": 7.798625,
+      "raw_sha": "e995fd590b0d325335ab11ce0e54dbd9da147da415554a3fda69ae8d39a47af8",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N20",
+      "points": 2.0,
+      "duration": 13.388833,
+      "raw_sha": "6ef837f9c51f8b66d04cbb7b8754ee394c610e3272a00c0a236b201d304ae944",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N21",
+      "points": 1.0,
+      "duration": 7.459021,
+      "raw_sha": "e977b38e6d3d1d7199a9c4c8f4d5bc20716819f562d83e3a5b0598566b7eb9e4",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N22",
+      "points": 1.0,
+      "duration": 8.112083,
+      "raw_sha": "b7f5b6b99132efab193184d419ee32eff915cb1987787dff91c4ae3762018ff5",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N23",
+      "points": 2.0,
+      "duration": 10.593729,
+      "raw_sha": "822e8cf3c4a7a3c8be882ca72d05bf63c15252c861ecea7862f087824e05190b",
+      "cost_statuses": [
+        "charged"
+      ]
+    },
+    {
+      "id": "N24",
+      "points": 1.0,
+      "duration": 5.473729,
+      "raw_sha": "9c81506321078934a37c1852d1fefe9a1bcf73d00591f287303602b595748b72",
+      "cost_statuses": [
+        "charged"
+      ]
+    }
+  ],
+  "settled_points": 30.0,
+  "total_generated_seconds": 216.188962,
+  "audition_points": 1,
+  "total_additional_narration_points": 31.0,
+  "note": "Actual chargedAmount is authoritative; per-block backend rounding makes quote×total_duration differ. One catalog preflight timeout produced no task/output."
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "articleId": 1759680,
+    "articleUrl": "https://www.bilibili.com/read/cv1759680",
+    "sourceUrl": "https://i0.hdslb.com/bfs/article/622b4c7e5d38dd6dee3ea9deae403decc5c925eb.jpg",
+    "caption": "帝国武士",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/imperial-warrior-2018.jpg",
+    "figureIndex": 3,
+    "author": "knight-vvv",
+    "retrievalNote": "本轮首个article API响应已核对图序与图注；随后公开CDN原图下载。",
+    "bytes": 59938
+  },
+  {
+    "articleId": 1759680,
+    "articleUrl": "https://www.bilibili.com/read/cv1759680",
+    "sourceUrl": "https://i0.hdslb.com/bfs/article/177c0b105a9d70ba054cd4540e6a556bcfa9ae74.jpg",
+    "caption": "坦克杀手",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tank-buster-2018.jpg",
+    "figureIndex": 5,
+    "author": "knight-vvv",
+    "retrievalNote": "本轮首个article API响应已核对图序与图注；随后公开CDN原图下载。",
+    "bytes": 72757
+  },
+  {
+    "articleId": 1759680,
+    "articleUrl": "https://www.bilibili.com/read/cv1759680",
+    "sourceUrl": "https://i0.hdslb.com/bfs/article/4751a3e0bad08b82f99687f327b72d0e11d20789.jpg",
+    "caption": "海啸坦克",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+    "figureIndex": 9,
+    "author": "knight-vvv",
+    "retrievalNote": "本轮首个article API响应已核对图序与图注；随后公开CDN原图下载。",
+    "bytes": 86017
+  },
+  {
+    "articleId": 1759680,
+    "articleUrl": "https://www.bilibili.com/read/cv1759680",
+    "sourceUrl": "https://i0.hdslb.com/bfs/article/dc07d8b5b09f15eadf82dae965ac23489c788c80.jpg",
+    "caption": "鬼王机甲",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+    "figureIndex": 11,
+    "author": "knight-vvv",
+    "retrievalNote": "本轮首个article API响应已核对图序与图注；随后公开CDN原图下载。",
+    "bytes": 170572
+  },
+  {
+    "articleId": 1759680,
+    "articleUrl": "https://www.bilibili.com/read/cv1759680",
+    "sourceUrl": "https://i0.hdslb.com/bfs/article/ed40495369fcce05a10e8b634dabbc181fc16f2a.jpg",
+    "caption": "钢铁浪人",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+    "figureIndex": 13,
+    "author": "knight-vvv",
+    "retrievalNote": "本轮首个article API响应已核对图序与图注；随后公开CDN原图下载。",
+    "bytes": 146481
+  },
+  {
+    "articleId": 1759680,
+    "articleUrl": "https://www.bilibili.com/read/cv1759680",
+    "sourceUrl": "https://i0.hdslb.com/bfs/article/e10703cf53a368c1ee2baec5960fb38b69cb0c23.jpg",
+    "caption": "海翼潜艇",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/sea-wing-submerged-2018.jpg",
+    "figureIndex": 17,
+    "author": "knight-vvv",
+    "retrievalNote": "本轮首个article API响应已核对图序与图注；随后公开CDN原图下载。",
+    "bytes": 75167
+  },
+  {
+    "articleId": 1759680,
+    "articleUrl": "https://www.bilibili.com/read/cv1759680",
+    "sourceUrl": "https://i0.hdslb.com/bfs/article/c3e2c64b5d05c38b40c20f77d1647d39e4e77003.jpg",
+    "caption": "剃刀巡洋舰",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+    "figureIndex": 21,
+    "author": "knight-vvv",
+    "retrievalNote": "本轮首个article API响应已核对图序与图注；随后公开CDN原图下载。",
+    "bytes": 78287
+  },
+  {
+    "articleId": 4105031,
+    "articleUrl": "https://www.bilibili.com/read/cv4105031",
+    "sourceUrl": "https://i0.hdslb.com/bfs/article/watermark/2103b4e8a7ea9d609a409fbcb592588178c09fb5.jpg",
+    "caption": "铳鬼",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/centurion-2019.jpg",
+    "figureIndex": 0,
+    "author": "knight-vvv",
+    "retrievalNote": "本轮首个article API响应已核对图序与图注；随后公开CDN原图下载。",
+    "bytes": 247994
+  }
+]

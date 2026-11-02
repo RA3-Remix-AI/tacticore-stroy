@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:43:57.048201+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvusbwdw_fbe06fd6d3ad46e9.png",
+      "file_uri": "hogi://image/mvusbwdw_fbe06fd6d3ad46e9.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "d23-naval-start.png",
+      "size": 3095048,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvusbwdw_fbe06fd6d3ad46e9.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

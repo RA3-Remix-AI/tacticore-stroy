@@ -1,0 +1,681 @@
+{
+  "version": "180s-v1-original-script",
+  "duration": 180,
+  "fps": 30,
+  "frames": 5400,
+  "resolution": [
+    1280,
+    720
+  ],
+  "storyboard_sha256": "524c1c2c8ac881891724cf891fa59be28099c812ccd6279ae40308b55bc2b000",
+  "selection_sha256": "b24af0889c120fe44b56144326d4dfe25e50d0062ab7280fff6c8b17eae57269",
+  "segments": [
+    {
+      "id": "V2S01",
+      "start": 0,
+      "end": 5,
+      "duration": 5,
+      "frames": 150,
+      "shot_ids": [
+        "V2S01"
+      ],
+      "audio_policy": "mute",
+      "type": "archive",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_sha256": "7b060e5a0a355546c9476513afbaf58bf21250f05b750ceb0ba332077df7f66a",
+      "source_in": 131,
+      "source_has_audio": true,
+      "source_duration": 226.26,
+      "archive_cleanup": {
+        "x": 470,
+        "y": 560,
+        "w": 340,
+        "h": 28
+      }
+    },
+    {
+      "id": "V2S02",
+      "start": 5,
+      "end": 10,
+      "duration": 5,
+      "frames": 150,
+      "shot_ids": [
+        "V2S02"
+      ],
+      "audio_policy": "mute",
+      "type": "archive",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_sha256": "7b060e5a0a355546c9476513afbaf58bf21250f05b750ceb0ba332077df7f66a",
+      "source_in": 74,
+      "source_has_audio": true,
+      "source_duration": 226.26
+    },
+    {
+      "id": "V2S03",
+      "start": 10,
+      "end": 16,
+      "duration": 6,
+      "frames": 180,
+      "shot_ids": [
+        "V2S03"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S03",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S03.mp4",
+      "source_sha256": "e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 6.08,
+      "selection": null
+    },
+    {
+      "id": "V2S04",
+      "start": 16,
+      "end": 22,
+      "duration": 6,
+      "frames": 180,
+      "shot_ids": [
+        "V2S04"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S04",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S04.mp4",
+      "source_sha256": "ea958648a4306c989b686e1da46c941724e31fe48f3bba4d591385260abab515",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 6.08,
+      "selection": null
+    },
+    {
+      "id": "V2S05",
+      "start": 22,
+      "end": 27,
+      "duration": 5,
+      "frames": 150,
+      "shot_ids": [
+        "V2S05"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S05",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S05.mp4",
+      "source_sha256": "d6f62f2ca983a83086d63bba2eeb53617b7449d0476f6223741aa41ee9004d37",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 5.056009,
+      "selection": null
+    },
+    {
+      "id": "V2S06",
+      "start": 27,
+      "end": 32,
+      "duration": 5,
+      "frames": 150,
+      "shot_ids": [
+        "V2S06"
+      ],
+      "audio_policy": "mute",
+      "type": "archive",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_sha256": "7b060e5a0a355546c9476513afbaf58bf21250f05b750ceb0ba332077df7f66a",
+      "source_in": 24,
+      "source_has_audio": true,
+      "source_duration": 226.26
+    },
+    {
+      "id": "V2S07",
+      "start": 32,
+      "end": 39,
+      "duration": 7,
+      "frames": 210,
+      "shot_ids": [
+        "V2S07"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S07",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S07.mp4",
+      "source_sha256": "206b7ec1b4439da59d169b0ef8cc035626ec40154d700097d7d15038f667edc7",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 7.072,
+      "selection": null
+    },
+    {
+      "id": "V2S08",
+      "start": 39,
+      "end": 45,
+      "duration": 6,
+      "frames": 180,
+      "shot_ids": [
+        "V2S08"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S08",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S08.mp4",
+      "source_sha256": "be7c6eeb95d0e5747fb917d900755037a3c43f6737ef90251c76809fe8d81251",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 6.08,
+      "selection": null
+    },
+    {
+      "id": "V2S09",
+      "start": 45,
+      "end": 51,
+      "duration": 6,
+      "frames": 180,
+      "shot_ids": [
+        "V2S09"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S09",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S09.mp4",
+      "source_sha256": "bdd74ee88c1be05c59a8918cb57d2e7a43adfc4aa4b88aeedcae955e22cac91b",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 6.08,
+      "selection": null
+    },
+    {
+      "id": "V2S10",
+      "start": 51,
+      "end": 58,
+      "duration": 7,
+      "frames": 210,
+      "shot_ids": [
+        "V2S10"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S10",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S10/outputs/V2S10.mp4",
+      "source_sha256": "a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 7.071995,
+      "selection": {
+        "status": "approved",
+        "excluded_original": {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S10.mp4",
+          "sha256": "87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289",
+          "task_id": "async_video_b6f6c2c6148fe67a445778bd91fd29bf"
+        },
+        "reason": "Independent reviewer /root/video_qa approved corrected same-side continuous naval shot.",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S10/outputs/V2S10.mp4",
+        "sha256": "a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12",
+        "uri": "hogi://video/a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12.mp4",
+        "task_id": "async_video_08978762be14d23d4b00fb34769714a6",
+        "motion_review": {
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S10/motion-review.json",
+          "sha256": "cf010b6b150b2a6c7b91eecd9b9e36b848c30d369053f26c2eb5c7c2ced40091"
+        }
+      }
+    },
+    {
+      "id": "V2S11",
+      "start": 58,
+      "end": 64,
+      "duration": 6,
+      "frames": 180,
+      "shot_ids": [
+        "V2S11"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S11",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S11/outputs/V2S11.mp4",
+      "source_sha256": "c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 6.048,
+      "selection": {
+        "status": "approved",
+        "excluded_original": {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S11.mp4",
+          "sha256": "3f22b3189b6f4ad2f4bd682483bdacdc264fbcb322d5a68182d0ed67234f916b",
+          "task_id": "async_video_734653d16af931670dd79b42a0e624fc"
+        },
+        "reason": "Independent actual sampled motion review passed corrected far-layer continuity.",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S11/outputs/V2S11.mp4",
+        "sha256": "c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4",
+        "uri": "hogi://video/c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4.mp4",
+        "task_id": "async_video_540f7353238df47220c346006696e0bb",
+        "motion_review": {
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S11/motion-review.json",
+          "sha256": "23c50cb3dbcb31772e5783143c1562664597126650de05106bb50d5d844e9afb"
+        }
+      }
+    },
+    {
+      "id": "V2S12",
+      "start": 64,
+      "end": 70,
+      "duration": 6,
+      "frames": 180,
+      "shot_ids": [
+        "V2S12"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S12",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S12.mp4",
+      "source_sha256": "6b0d2c3ec45076a9206ddbb158643ef75c59d60530f4586469630682ae695360",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 6.08,
+      "selection": null
+    },
+    {
+      "id": "V2S13",
+      "start": 70,
+      "end": 73,
+      "duration": 3,
+      "frames": 90,
+      "shot_ids": [
+        "V2S13"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S13",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S13.mp4",
+      "source_sha256": "ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 4.064,
+      "selection": null
+    },
+    {
+      "id": "V2S14",
+      "start": 73,
+      "end": 76,
+      "duration": 3,
+      "frames": 90,
+      "shot_ids": [
+        "V2S14"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S14",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S14.mp4",
+      "source_sha256": "6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 4.064,
+      "selection": null
+    },
+    {
+      "id": "V2S15",
+      "start": 76,
+      "end": 84,
+      "duration": 8,
+      "frames": 240,
+      "shot_ids": [
+        "V2S15"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S15",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S15.mp4",
+      "source_sha256": "1d97cd0b8736960d1333346c7ecc73b587a7ce5cbd590596e1c4c8225209c3dd",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 8.064,
+      "selection": null
+    },
+    {
+      "id": "V2S16",
+      "start": 84,
+      "end": 90,
+      "duration": 6,
+      "frames": 180,
+      "shot_ids": [
+        "V2S16"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S16",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S16.mp4",
+      "source_sha256": "2b490a0a6f50f373713c7ce35319714c4fdee980c3bd7a2534b515bdc6c90da5",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 6.08,
+      "selection": null
+    },
+    {
+      "id": "V2S17",
+      "start": 90,
+      "end": 96,
+      "duration": 6,
+      "frames": 180,
+      "shot_ids": [
+        "V2S17"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S17",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S17.mp4",
+      "source_sha256": "2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 6.08,
+      "selection": null
+    },
+    {
+      "id": "V2S18",
+      "start": 96,
+      "end": 101,
+      "duration": 5,
+      "frames": 150,
+      "shot_ids": [
+        "V2S18"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S18",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S18.mp4",
+      "source_sha256": "04182164fd8f4e9c22514b1ace3b4c902510e22b3a36ff14dc6a42dee551a8da",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 5.056,
+      "selection": null
+    },
+    {
+      "id": "V2S19",
+      "start": 101,
+      "end": 106,
+      "duration": 5,
+      "frames": 150,
+      "shot_ids": [
+        "V2S19"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S19",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S19.mp4",
+      "source_sha256": "d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 5.056009,
+      "selection": null
+    },
+    {
+      "id": "V2S20",
+      "start": 106,
+      "end": 111,
+      "duration": 5,
+      "frames": 150,
+      "shot_ids": [
+        "V2S20"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S20",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S20.mp4",
+      "source_sha256": "9a9c0974a7f4b96cffc48087425acb1a97ac1268d8d502e23bc33747eb1ae4aa",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 5.056,
+      "selection": null
+    },
+    {
+      "id": "V2S21",
+      "start": 111,
+      "end": 117,
+      "duration": 6,
+      "frames": 180,
+      "shot_ids": [
+        "V2S21"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S21",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/outputs/V2S21.mp4",
+      "source_sha256": "e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 6.048,
+      "selection": {
+        "status": "approved",
+        "excluded_original": {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S21.mp4",
+          "sha256": "eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642",
+          "task_id": "async_video_f461dcc5a858d04ba0aad338e9dbfbff"
+        },
+        "reason": "Independent actual4fps sampled motion review passed one V4 departure, two retained missiles and later distinct ghost-head attack.",
+        "excluded_corrections": [
+          {
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21/outputs/V2S21.mp4",
+            "sha256": "6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c",
+            "task_id": "async_video_1718161426eeccc2fb57fcc6a1250e51",
+            "motion_review": {
+              "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21/motion-review.json",
+              "sha256": "1200aad80a0ff2b2e771e9546c59218cabad336bf2d8b72e121a423010f481e5"
+            },
+            "reason": "First quality correction omitted required V4 missile launch."
+          }
+        ],
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/outputs/V2S21.mp4",
+        "sha256": "e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617",
+        "uri": "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4",
+        "task_id": "async_video_7e160e58d88cfc25e46682179c205beb",
+        "revision_key": "V2S21-r2",
+        "motion_review": {
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/motion-review.json",
+          "sha256": "5f76ce0a0b4e0338f5e6b9e0bd8f0b5032548f01db6c2b7b5464286853b76bc3"
+        }
+      }
+    },
+    {
+      "id": "V2S22",
+      "start": 117,
+      "end": 124,
+      "duration": 7,
+      "frames": 210,
+      "shot_ids": [
+        "V2S22"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S22",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S22.mp4",
+      "source_sha256": "c9fd537df33c1e18b5cd9b279401fae190a1ea909716da7e47d070fd4233afc3",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 7.072,
+      "selection": null
+    },
+    {
+      "id": "V2S23",
+      "start": 124,
+      "end": 130,
+      "duration": 6,
+      "frames": 180,
+      "shot_ids": [
+        "V2S23"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S23",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S23.mp4",
+      "source_sha256": "4e1a1d48adbab5b3f3d40dc5335354b6cfcecc4188cc86fc7d2f80f1753184af",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 6.08,
+      "selection": null
+    },
+    {
+      "id": "V2S24",
+      "start": 130,
+      "end": 135,
+      "duration": 5,
+      "frames": 150,
+      "shot_ids": [
+        "V2S24"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S24",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S24.mp4",
+      "source_sha256": "bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 5.056,
+      "selection": null
+    },
+    {
+      "id": "V2S25",
+      "start": 135,
+      "end": 140,
+      "duration": 5,
+      "frames": 150,
+      "shot_ids": [
+        "V2S25"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S25",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S25.mp4",
+      "source_sha256": "ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 5.056,
+      "selection": null
+    },
+    {
+      "id": "V2S26",
+      "start": 140,
+      "end": 145,
+      "duration": 5,
+      "frames": 150,
+      "shot_ids": [
+        "V2S26"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S26",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S26.mp4",
+      "source_sha256": "b0e7b986735c5301481783c312fabae1dbe0e99fc82aa2438e1ab08205499b0b",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 5.056,
+      "selection": null
+    },
+    {
+      "id": "V2S27",
+      "start": 145,
+      "end": 150,
+      "duration": 5,
+      "frames": 150,
+      "shot_ids": [
+        "V2S27"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S27",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S27.mp4",
+      "source_sha256": "c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 5.056,
+      "selection": null
+    },
+    {
+      "id": "V2S28",
+      "start": 150,
+      "end": 153,
+      "duration": 3,
+      "frames": 90,
+      "shot_ids": [
+        "V2S28"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S28",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S28.mp4",
+      "source_sha256": "3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 4.064,
+      "selection": null
+    },
+    {
+      "id": "V2S29",
+      "start": 153,
+      "end": 161,
+      "duration": 8,
+      "frames": 240,
+      "shot_ids": [
+        "V2S29"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S29",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S29.mp4",
+      "source_sha256": "f6a96350c381e86b4fb5dba127fe7767394baa333e0b59154d14eb1da04e6790",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 8.063991,
+      "selection": null
+    },
+    {
+      "id": "V2S30",
+      "start": 161,
+      "end": 169,
+      "duration": 8,
+      "frames": 240,
+      "shot_ids": [
+        "V2S30"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S30",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S30.mp4",
+      "source_sha256": "fc20e6929a042aa4ff77277d93b0e5bd510cc0ecc69622cb462aaf6797d8a82c",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 8.064,
+      "selection": null
+    },
+    {
+      "id": "V2S31",
+      "start": 169,
+      "end": 177,
+      "duration": 8,
+      "frames": 240,
+      "shot_ids": [
+        "V2S31"
+      ],
+      "audio_policy": "mute",
+      "type": "shot",
+      "shot_id": "V2S31",
+      "source_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S31.mp4",
+      "source_sha256": "80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb",
+      "source_in": 0,
+      "source_has_audio": true,
+      "source_duration": 8.064,
+      "selection": null
+    },
+    {
+      "id": "V2S32",
+      "start": 177,
+      "end": 180,
+      "duration": 3,
+      "frames": 90,
+      "shot_ids": [
+        "V2S32"
+      ],
+      "audio_policy": "mute",
+      "type": "title",
+      "title_en": "REMIX-AI",
+      "title_zh": "浮岛之后"
+    }
+  ],
+  "policy": "Exact original32-shot timings and order. No 300s holds. Original source and project files immutable.",
+  "narration_sha256": "03164c6332eecbe20b518b67f69b4a30fce5a14b08953ed61f848e6cf4f4811f",
+  "subtitle_alignment_sha256": "4241a034bcf063a786fa741dd2bccc2d22bda9460f76053756ef529bac3a11d8"
+}

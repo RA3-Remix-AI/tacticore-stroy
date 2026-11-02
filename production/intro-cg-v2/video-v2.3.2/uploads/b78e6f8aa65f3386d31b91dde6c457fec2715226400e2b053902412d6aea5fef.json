@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:51:51.609961+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvusm47d_c12f0ec84943b985.png",
+      "file_uri": "hogi://image/mvusm47d_c12f0ec84943b985.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "R_SEAWING-canvas.png",
+      "size": 1578653,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvusm47d_c12f0ec84943b985.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

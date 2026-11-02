@@ -1,0 +1,494 @@
+{
+  "version": "180s-v1-translation-draft",
+  "status": "pending_independent_editorial_review",
+  "source": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/voiceover-v2.3-snapshot.json",
+  "source_sha256": "9ec9fc6e3d06c2ee03251ce5b65aa914fbeea900cc03ba2db4002f75a99bf93a",
+  "duration_seconds": 180,
+  "fps": 30,
+  "shot_count": 32,
+  "narration_blocks": 27,
+  "english_word_count": 209,
+  "language": "en-US",
+  "subtitle_languages": [
+    "en",
+    "zh-CN"
+  ],
+  "chinese_policy": "Exact original narration preserved verbatim; subtitle units concatenate to original. No optional radio included.",
+  "timing_policy": "Exact original shot windows; subtitle unit timings must be aligned to actual new recording. No timing claims from word count.",
+  "delivery_direction": "Restrained cinematic military narration, clear technical terminology, deliberate but economical, no trailer shouting.",
+  "pronunciation_notes": {
+    "2023": "twenty twenty-three",
+    "2035": "twenty thirty-five",
+    "2038": "twenty thirty-eight",
+    "120": "one hundred twenty",
+    "AI": "A I",
+    "Kanzaki Rin": "Kahn-zah-kee Rin",
+    "Gamma-proton": "gamma proton",
+    "FutureTech": "Future Tech",
+    "hive": "metaphor for unrealized central system, not an existing named institution"
+  },
+  "segments": [
+    {
+      "id": "V2S01",
+      "shot_id": "V2S01",
+      "start": 0,
+      "end": 5,
+      "en": "The last generation's war never ended.",
+      "zh": "上一代挑起的争端，从未结束。",
+      "word_count": 6,
+      "subtitle_units": [
+        {
+          "id": "V2S01-S01",
+          "en": "The last generation's war never ended.",
+          "zh": "上一代挑起的争端，从未结束。"
+        }
+      ]
+    },
+    {
+      "id": "V2S02",
+      "shot_id": "V2S02",
+      "start": 5,
+      "end": 10,
+      "en": "2023. Reasoning AI arrived. Its secrets reached all three powers.",
+      "zh": "2023，推理AI上线，秘密传遍三方。",
+      "word_count": 10,
+      "subtitle_units": [
+        {
+          "id": "V2S02-S01",
+          "en": "2023. Reasoning AI arrived.",
+          "zh": "2023，推理AI上线，"
+        },
+        {
+          "id": "V2S02-S02",
+          "en": "Its secrets reached all three powers.",
+          "zh": "秘密传遍三方。"
+        }
+      ]
+    },
+    {
+      "id": "V2S03",
+      "shot_id": "V2S03",
+      "start": 10,
+      "end": 16,
+      "en": "Soviet computing went orbital: powered by sunlight, cooled by radiation.",
+      "zh": "苏联把算力送上轨道，用太阳供能，用辐射散热。",
+      "word_count": 10,
+      "subtitle_units": [
+        {
+          "id": "V2S03-S01",
+          "en": "Soviet computing went orbital:",
+          "zh": "苏联把算力送上轨道，"
+        },
+        {
+          "id": "V2S03-S02",
+          "en": "powered by sunlight, cooled by radiation.",
+          "zh": "用太阳供能，用辐射散热。"
+        }
+      ]
+    },
+    {
+      "id": "V2S04",
+      "shot_id": "V2S04",
+      "start": 16,
+      "end": 22,
+      "en": "Gamma-proton power drove vast Allied computing clusters hidden in the deep.",
+      "zh": "盟军以伽马质子供能，把庞大集群藏进深海。",
+      "word_count": 11,
+      "subtitle_units": [
+        {
+          "id": "V2S04-S01",
+          "en": "Gamma-proton power drove vast Allied computing clusters",
+          "zh": "盟军以伽马质子供能，把庞大集群"
+        },
+        {
+          "id": "V2S04-S02",
+          "en": "hidden in the deep.",
+          "zh": "藏进深海。"
+        }
+      ]
+    },
+    {
+      "id": "V2S05",
+      "shot_id": "V2S05",
+      "start": 22,
+      "end": 27,
+      "en": "Kanzaki Rin's family nanofabrication put the Empire ahead.",
+      "zh": "神崎凛家族的纳米制程，让升阳反超。",
+      "word_count": 8,
+      "subtitle_units": [
+        {
+          "id": "V2S05-S01",
+          "en": "Kanzaki Rin's family nanofabrication put the Empire ahead.",
+          "zh": "神崎凛家族的纳米制程，让升阳反超。"
+        }
+      ]
+    },
+    {
+      "id": "V2S06",
+      "shot_id": "V2S06",
+      "start": 27,
+      "end": 32,
+      "en": "Arsenals closed gaps. Social pressures drove all three back to war.",
+      "zh": "军备补齐短板，社会压力又把三方推向战争。",
+      "word_count": 11,
+      "subtitle_units": [
+        {
+          "id": "V2S06-S01",
+          "en": "Arsenals closed gaps.",
+          "zh": "军备补齐短板，"
+        },
+        {
+          "id": "V2S06-S02",
+          "en": "Social pressures drove all three back to war.",
+          "zh": "社会压力又把三方推向战争。"
+        }
+      ]
+    },
+    {
+      "id": "V2S07",
+      "shot_id": "V2S07",
+      "start": 32,
+      "end": 39,
+      "en": "2035. The Empire paraded, assembling for war.",
+      "zh": "2035，升阳阅兵，为出征列阵。",
+      "word_count": 7,
+      "subtitle_units": [
+        {
+          "id": "V2S07-S01",
+          "en": "2035. The Empire paraded, assembling for war.",
+          "zh": "2035，升阳阅兵，为出征列阵。"
+        }
+      ]
+    },
+    {
+      "id": "V2S09",
+      "shot_id": "V2S09",
+      "start": 45,
+      "end": 51,
+      "en": "These parading troops would soon reach the front.",
+      "zh": "这些受阅的部队，即将奔赴前线。",
+      "word_count": 8,
+      "subtitle_units": [
+        {
+          "id": "V2S09-S01",
+          "en": "These parading troops would soon reach the front.",
+          "zh": "这些受阅的部队，即将奔赴前线。"
+        }
+      ]
+    },
+    {
+      "id": "V2S12",
+      "shot_id": "V2S12",
+      "start": 64,
+      "end": 70,
+      "en": "Each power believed its weaknesses were gone.",
+      "zh": "每一方，都以为自己补齐了短板。",
+      "word_count": 7,
+      "subtitle_units": [
+        {
+          "id": "V2S12-S01",
+          "en": "Each power believed its weaknesses were gone.",
+          "zh": "每一方，都以为自己补齐了短板。"
+        }
+      ]
+    },
+    {
+      "id": "V2S13",
+      "shot_id": "V2S13",
+      "start": 70,
+      "end": 73,
+      "en": "The Soviet fleet sailed.",
+      "zh": "苏联舰队，整备出港。",
+      "word_count": 4,
+      "subtitle_units": [
+        {
+          "id": "V2S13-S01",
+          "en": "The Soviet fleet sailed.",
+          "zh": "苏联舰队，整备出港。"
+        }
+      ]
+    },
+    {
+      "id": "V2S14",
+      "shot_id": "V2S14",
+      "start": 73,
+      "end": 76,
+      "en": "The Allies sailed too.",
+      "zh": "盟军舰队，也已启程。",
+      "word_count": 4,
+      "subtitle_units": [
+        {
+          "id": "V2S14-S01",
+          "en": "The Allies sailed too.",
+          "zh": "盟军舰队，也已启程。"
+        }
+      ]
+    },
+    {
+      "id": "V2S15",
+      "shot_id": "V2S15",
+      "start": 76,
+      "end": 84,
+      "en": "No one would yield.",
+      "zh": "没人准备退让。",
+      "word_count": 4,
+      "subtitle_units": [
+        {
+          "id": "V2S15-S01",
+          "en": "No one would yield.",
+          "zh": "没人准备退让。"
+        }
+      ]
+    },
+    {
+      "id": "V2S16",
+      "shot_id": "V2S16",
+      "start": 84,
+      "end": 90,
+      "en": "The joint fleet entered an ambush, 120 kilometers from the floating island.",
+      "zh": "联合舰队，在浮岛一百二十公里外进入伏击海域。",
+      "word_count": 12,
+      "subtitle_units": [
+        {
+          "id": "V2S16-S01",
+          "en": "The joint fleet entered an ambush, 120 kilometers from the floating island.",
+          "zh": "联合舰队，在浮岛一百二十公里外进入伏击海域。"
+        }
+      ]
+    },
+    {
+      "id": "V2S17",
+      "shot_id": "V2S17",
+      "start": 90,
+      "end": 96,
+      "en": "At sea, Iron Fortress had no air defenses.",
+      "zh": "海中的钢铁堡垒，没有防空。",
+      "word_count": 8,
+      "subtitle_units": [
+        {
+          "id": "V2S17-S01",
+          "en": "At sea, Iron Fortress had no air defenses.",
+          "zh": "海中的钢铁堡垒，没有防空。"
+        }
+      ]
+    },
+    {
+      "id": "V2S18",
+      "shot_id": "V2S18",
+      "start": 96,
+      "end": 101,
+      "en": "But Allied orders forbade engagement.",
+      "zh": "盟军却接到命令：不能打。",
+      "word_count": 5,
+      "subtitle_units": [
+        {
+          "id": "V2S18-S01",
+          "en": "But Allied orders forbade engagement.",
+          "zh": "盟军却接到命令：不能打。"
+        }
+      ]
+    },
+    {
+      "id": "V2S19",
+      "shot_id": "V2S19",
+      "start": 101,
+      "end": 106,
+      "en": "The Soviets saw retreat as betrayal.",
+      "zh": "苏联把退却当成背叛。",
+      "word_count": 6,
+      "subtitle_units": [
+        {
+          "id": "V2S19-S01",
+          "en": "The Soviets saw retreat as betrayal.",
+          "zh": "苏联把退却当成背叛。"
+        }
+      ]
+    },
+    {
+      "id": "V2S20",
+      "shot_id": "V2S20",
+      "start": 106,
+      "end": 111,
+      "en": "A rocket tore open the reef.",
+      "zh": "一枚火箭，撕开了礁石的外壳。",
+      "word_count": 6,
+      "subtitle_units": [
+        {
+          "id": "V2S20-S01",
+          "en": "A rocket tore open the reef.",
+          "zh": "一枚火箭，撕开了礁石的外壳。"
+        }
+      ]
+    },
+    {
+      "id": "V2S21",
+      "shot_id": "V2S21",
+      "start": 111,
+      "end": 117,
+      "en": "Beneath steel walls lay the reason the Allies dared not fight.",
+      "zh": "钢墙之下，是盟军不敢交火的理由。",
+      "word_count": 11,
+      "subtitle_units": [
+        {
+          "id": "V2S21-S01",
+          "en": "Beneath steel walls lay the reason the Allies dared not fight.",
+          "zh": "钢墙之下，是盟军不敢交火的理由。"
+        }
+      ]
+    },
+    {
+      "id": "V2S22",
+      "shot_id": "V2S22",
+      "start": 117,
+      "end": 124,
+      "en": "They evacuated only some experimental material and data.",
+      "zh": "他们撤走的，只有部分实验品和数据。",
+      "word_count": 8,
+      "subtitle_units": [
+        {
+          "id": "V2S22-S01",
+          "en": "They evacuated only some experimental material and data.",
+          "zh": "他们撤走的，只有部分实验品和数据。"
+        }
+      ]
+    },
+    {
+      "id": "V2S23",
+      "shot_id": "V2S23",
+      "start": 124,
+      "end": 130,
+      "en": "Eastern samples and data: Soviet. Western data: Imperial.",
+      "zh": "东区样本和数据归苏联，西区数据归升阳。",
+      "word_count": 8,
+      "subtitle_units": [
+        {
+          "id": "V2S23-S01",
+          "en": "Eastern samples and data: Soviet.",
+          "zh": "东区样本和数据归苏联，"
+        },
+        {
+          "id": "V2S23-S02",
+          "en": "Western data: Imperial.",
+          "zh": "西区数据归升阳。"
+        }
+      ]
+    },
+    {
+      "id": "V2S24",
+      "shot_id": "V2S24",
+      "start": 130,
+      "end": 135,
+      "en": "FutureTech's biotech subsidiary trained AI on children's consciousness.",
+      "zh": "未来科技的生物子公司，以儿童意识训练AI。",
+      "word_count": 8,
+      "subtitle_units": [
+        {
+          "id": "V2S24-S01",
+          "en": "FutureTech's biotech subsidiary trained AI on children's consciousness.",
+          "zh": "未来科技的生物子公司，以儿童意识训练AI。"
+        }
+      ]
+    },
+    {
+      "id": "V2S25",
+      "shot_id": "V2S25",
+      "start": 135,
+      "end": 140,
+      "en": "The blast killed the chief scientist. Three fractured archives. No hive.",
+      "zh": "总科学家死于爆炸。三方残卷，拼不出蜂巢。",
+      "word_count": 11,
+      "subtitle_units": [
+        {
+          "id": "V2S25-S01",
+          "en": "The blast killed the chief scientist.",
+          "zh": "总科学家死于爆炸。"
+        },
+        {
+          "id": "V2S25-S02",
+          "en": "Three fractured archives. No hive.",
+          "zh": "三方残卷，拼不出蜂巢。"
+        }
+      ]
+    },
+    {
+      "id": "V2S26",
+      "shot_id": "V2S26",
+      "start": 140,
+      "end": 145,
+      "en": "Remote command faltered. Machines began avoiding battle.",
+      "zh": "远程指挥受阻，机器又开始避战。",
+      "word_count": 7,
+      "subtitle_units": [
+        {
+          "id": "V2S26-S01",
+          "en": "Remote command faltered. Machines began avoiding battle.",
+          "zh": "远程指挥受阻，机器又开始避战。"
+        }
+      ]
+    },
+    {
+      "id": "V2S27",
+      "shot_id": "V2S27",
+      "start": 145,
+      "end": 150,
+      "en": "Soldiers bore the failures. Human will restrained AI.",
+      "zh": "士兵承担失败，人的意志被用来约束AI。",
+      "word_count": 8,
+      "subtitle_units": [
+        {
+          "id": "V2S27-S01",
+          "en": "Soldiers bore the failures. Human will restrained AI.",
+          "zh": "士兵承担失败，人的意志被用来约束AI。"
+        }
+      ]
+    },
+    {
+      "id": "V2S28",
+      "shot_id": "V2S28",
+      "start": 150,
+      "end": 153,
+      "en": "No winners. Arms makers still profited.",
+      "zh": "战争无赢家，军工仍获利。",
+      "word_count": 6,
+      "subtitle_units": [
+        {
+          "id": "V2S28-S01",
+          "en": "No winners. Arms makers still profited.",
+          "zh": "战争无赢家，军工仍获利。"
+        }
+      ]
+    },
+    {
+      "id": "V2S29",
+      "shot_id": "V2S29",
+      "start": 153,
+      "end": 161,
+      "en": "2038. Human will took hold of machine computing power.",
+      "zh": "2038。人的意志，接住了机器的算力。",
+      "word_count": 9,
+      "subtitle_units": [
+        {
+          "id": "V2S29-S01",
+          "en": "2038. Human will took hold of machine computing power.",
+          "zh": "2038。人的意志，接住了机器的算力。"
+        }
+      ]
+    },
+    {
+      "id": "V2S30",
+      "shot_id": "V2S30",
+      "start": 161,
+      "end": 169,
+      "en": "Three commanders. Three answers to war.",
+      "zh": "三个指挥官，三种战争的答案。",
+      "word_count": 6,
+      "subtitle_units": [
+        {
+          "id": "V2S30-S01",
+          "en": "Three commanders. Three answers to war.",
+          "zh": "三个指挥官，三种战争的答案。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "status": "completed_with_two_quality_failures",
+  "reviewer": "/root/verifier",
+  "completed_at": "2026-10-30T17:59:36.680305+08:00",
+  "scope": "V2S18–V2S31 (14 outputs) plus V2S10 technical-repair output; sampled actual decoded video motion review, no original-video edits",
+  "method": "Six equally spaced decoded frames including first/last per output; V19/V21/V23/V10 additionally dense 3fps, V19/V23/V28 full-size detail frames; exact MP4 SHA matches runtime downloads.",
+  "summary": {
+    "outputs_reviewed": 15,
+    "sampled_pass": 13,
+    "quality_fail": [
+      "V2S10",
+      "V2S21"
+    ]
+  },
+  "shots": [
+    {
+      "shot_id": "V2S18",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S18.mp4",
+      "video_sha256": "04182164fd8f4e9c22514b1ace3b4c902510e22b3a36ff14dc6a42dee551a8da",
+      "task_id": "async_video_68f6d8f3e9ddef169afb134dd141cb36",
+      "observations": "Near Allied vessel curves out of the shared route; distant Soviet vessel retains straight heading, neither fires. Cold sea and separated curved/straight wakes remain coherent.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "5.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S18-6frames.jpg",
+      "additional_dense_sheet": null
+    },
+    {
+      "shot_id": "V2S19",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S19.mp4",
+      "video_sha256": "d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381",
+      "task_id": "async_video_d5669ee3552e4acb6d8533026fc0a850",
+      "observations": "One foreground V4 ignites and leaves toward upper left. Dense 3fps sequence plus full-size 4.8s frame confirms TWO red-nosed missiles remain on their original lower mounts; paired empty guide rails belong to the one fired mount. No impact inserted.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "5.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S19-6frames.jpg",
+      "additional_dense_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S19-dense.jpg"
+    },
+    {
+      "shot_id": "V2S20",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S20.mp4",
+      "video_sha256": "9a9c0974a7f4b96cffc48087425acb1a97ac1268d8d502e23bc33747eb1ae4aa",
+      "task_id": "async_video_e2e86301f61698e001f8936e0686657b",
+      "observations": "One right-origin strike produces local rock shedding; smoke clears to a steel wall/door/ladder at sea level, without destroying the whole facility or cutting to launcher.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "5.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S20-6frames.jpg",
+      "additional_dense_sheet": null
+    },
+    {
+      "shot_id": "V2S21",
+      "status": "fail",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S21.mp4",
+      "video_sha256": "eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642",
+      "task_id": "async_video_f461dcc5a858d04ba0aad338e9dbfbff",
+      "observations": "FAIL: dense 3fps sequence shows the three missile racks rotate/raise toward vertical during roughly 1–2s; at roughly 2.7–3s at least two distinct launch exhausts are visible. Violates one selected missile only and other two remain fixed.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "6.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S21-6frames.jpg",
+      "additional_dense_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S21-dense.jpg"
+    },
+    {
+      "shot_id": "V2S22",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S22.mp4",
+      "video_sha256": "c9fd537df33c1e18b5cd9b279401fae190a1ea909716da7e47d070fd4233afc3",
+      "task_id": "async_video_79f76fb7e411c17a6c0b5f7418728f75",
+      "observations": "Single closed blue-inset crate rolls along visible rails, crosses threshold into transport bay. Cable and trolley remain separate; no opening/duplication observed.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "7.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S22-6frames.jpg",
+      "additional_dense_sheet": null
+    },
+    {
+      "shot_id": "V2S23",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S23.mp4",
+      "video_sha256": "4e1a1d48adbab5b3f3d40dc5335354b6cfcecc4188cc86fc7d2f80f1753184af",
+      "task_id": "async_video_2dea5adf433844fd3f65448552de308d",
+      "observations": "Left red-coated group and right pale-armored group approach separate illuminated doors across a visible water channel. Full-size late frame confirms right figures face their own door, not the water. Identities and paths stay separate.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "6.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S23-6frames.jpg",
+      "additional_dense_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S23-dense.jpg"
+    },
+    {
+      "shot_id": "V2S24",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S24.mp4",
+      "video_sha256": "bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822",
+      "task_id": "async_video_f1ce716b7635ae38fc3a99a6486bdef0",
+      "observations": "Door slides open continuously along the existing track; empty chair and sealed room equipment are revealed; red-coated flashlight holder remains at left edge.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "5.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S24-6frames.jpg",
+      "additional_dense_sheet": null
+    },
+    {
+      "shot_id": "V2S25",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S25.mp4",
+      "video_sha256": "ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96",
+      "task_id": "async_video_2b2d689b3f4fc02773fabc9c7e242d88",
+      "observations": "One black-gloved red-sleeved hand manipulates the right edge of one blank burnt sheet; page body stays on table, no extra hands/faces/text. Edge-flattening motion is subtle rather than a large unfold.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "5.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S25-6frames.jpg",
+      "additional_dense_sheet": null
+    },
+    {
+      "shot_id": "V2S26",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S26.mp4",
+      "video_sha256": "b0e7b986735c5301481783c312fabae1dbe0e99fc82aa2438e1ab08205499b0b",
+      "task_id": "async_video_9b0f985a39f856429ca488042138070b",
+      "observations": "Tracked twin-arm tank backs toward the left shelter while retaining forward-right orientation, no firing or transformation; background observer stays behind glass.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "5.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S26-6frames.jpg",
+      "additional_dense_sheet": null
+    },
+    {
+      "shot_id": "V2S27",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S27.mp4",
+      "video_sha256": "c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48",
+      "task_id": "async_video_f900a38c202631e1adc573aa00ef4bbd",
+      "observations": "Bare red-sleeved hand progressively closes fingers around the same handle; handle remains in place and background chair/engineer remain background; no extra fingers apparent in sampled frames.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "5.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S27-6frames.jpg",
+      "additional_dense_sheet": null
+    },
+    {
+      "shot_id": "V2S28",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S28.mp4",
+      "video_sha256": "3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790",
+      "task_id": "async_video_bf628c7f63c6f51f81a659244f9e19af",
+      "observations": "One stamp lowers, contacts and lifts once; circular non-readable decorative ink strokes remain. No legible phrase or shared-faction contract marking apparent in full-size late frame.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "4.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S28-6frames.jpg",
+      "additional_dense_sheet": null
+    },
+    {
+      "shot_id": "V2S29",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S29.mp4",
+      "video_sha256": "f6a96350c381e86b4fb5dba127fe7767394baa333e0b59154d14eb1da04e6790",
+      "task_id": "async_video_27d7cab2d08aa2711f48df92aeb95fef",
+      "observations": "Hammer retains face/armor and raises his gaze as the camera gently pushes closer; no identity replacement or readable overlay.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "8.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S29-6frames.jpg",
+      "additional_dense_sheet": null
+    },
+    {
+      "shot_id": "V2S30",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S30.mp4",
+      "video_sha256": "fc20e6929a042aa4ff77277d93b0e5bd510cc0ecc69622cb462aaf6797d8a82c",
+      "task_id": "async_video_ad9ac7b9e9565a5b44eeb8858a1c23b1",
+      "observations": "Bastion retains face, short hair and uniform while lifting gaze from the foreground toward distance; calm expression, no identity replacement.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "8.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S30-6frames.jpg",
+      "additional_dense_sheet": null
+    },
+    {
+      "shot_id": "V2S31",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S31.mp4",
+      "video_sha256": "80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb",
+      "task_id": "async_video_31b9998b27cab50a09e8b6fb509776a4",
+      "observations": "Ghost retains face, cropped hair and cloak while shifting gaze/head slightly from left profile toward front; original space remains coherent. Visible minor mouth motion is present; audio/dialogue content has not been listened to or approved.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "8.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S31-6frames.jpg",
+      "additional_dense_sheet": null
+    },
+    {
+      "shot_id": "V2S10",
+      "status": "fail",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S10.mp4",
+      "video_sha256": "87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289",
+      "task_id": "async_video_b6f6c2c6148fe67a445778bd91fd29bf",
+      "observations": "FAIL: 3fps sequence confirms roughly 5.0–5.7s full-frame cross-dissolve into an elevated different-side vessel composition; sun changes from right to left and background/vessel perspective change. Violates continuous same-side low-angle tracking.",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "video_duration": "7.041667",
+        "audio_stream_count": 1
+      },
+      "six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S10-6frames.jpg",
+      "additional_dense_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-second-half/V2S10-dense.jpg"
+    }
+  ],
+  "limitations": [
+    "Sampling does not inspect every frame and cannot exclude brief temporal defects.",
+    "Audio content not listened to; audio stream presence is not SFX/dialogue/music semantic approval.",
+    "24fps generated media require explicit conform for intended30fps final edit.",
+    "V19 suspected missile-count issue was disproved by dense/full-resolution inspection; no repair requested for V19."
+  ],
+  "correction_process": {
+    "V2S10": "Author prepared runtime-only revision; /root/video_qa must independently review request and correction output.",
+    "V2S21": "Author prepared runtime-only revision; /root/video_qa must independently review request and correction output."
+  }
+}

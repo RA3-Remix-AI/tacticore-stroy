@@ -1,0 +1,135 @@
+{
+  "scope": "Read-only model and style research, no generation and no story-bible changes",
+  "story_baseline": "0.9",
+  "official_identity_evidence": {
+    "source_page": "https://store.steampowered.com/app/24800/?cc=us",
+    "source_api": "https://store.steampowered.com/api/appdetails?appids=24800&cc=us&l=english",
+    "finding": "Official Uprising store description lists Giga-Fortress among Uprising new units and identifies a giant flying cyborg head. Therefore it is an Uprising addition rather than an original base-RA3 unit."
+  },
+  "local_provenance_documents": [
+    "/Users/kelovp/Work/remix-website/docs/materials/showcase-assets.json",
+    "/Users/kelovp/Work/remix-website/docs/materials/remix037-sources.md",
+    "/Users/kelovp/Work/remix-website/docs/materials/remix-story-media-sources.json",
+    "/Users/kelovp/Work/remix-website/docs/materials/remix-article-inventory.json",
+    "/Users/kelovp/Work/remix-website/src/content/remix037.json"
+  ],
+  "references": [
+    {
+      "file": "remix037-giga-sea-mesh.png",
+      "version": "Remix 0.37",
+      "type": "original_mesh_offline_preview",
+      "local_source": "/Users/kelovp/Work/remix-website/public/materials/remix037/models/GigaFortress.png",
+      "source_page": null,
+      "sha256": "2962c76240f9c7f5d5394f507ae92a2e11a192bbc85e1f8e24896fa698b2911d",
+      "bytes": 117868,
+      "notes": "Actual 0.37 model preview; not a cinematic and not an animation. Four radial hull lobes/pontoons and turrets around central pagoda/crown."
+    },
+    {
+      "file": "remix-historical-giga-air-gameplay.jpg",
+      "version": "Historical Remix, source labelled 2018–2020",
+      "type": "gameplay_frame",
+      "local_source": "/Users/kelovp/Work/remix-website/public/materials/showcase/giga-fortress.jpg",
+      "source_page": null,
+      "sha256": "7c47d9650e914791ac8e07081a7cbaef983cd3edf2f6f93c1e4a4c30f0ba30d7",
+      "bytes": 276006,
+      "notes": "Real game footage frame, not ImageGen. Metadata points to user-supplied 4K video at 22.3s; existing 2560x1040 crop used, original video direct read stalled so not re-extracted."
+    },
+    {
+      "file": "remix-fanarticle-giga-sea.jpg",
+      "version": "Remix fan unit-setting article, 2020-07-31",
+      "type": "fanarticle_game_unit_image",
+      "local_source": "/Users/kelovp/Work/remix-website/public/materials/stories/cv6979695-2.jpg",
+      "source_page": "https://www.bilibili.com/read/cv6979695",
+      "sha256": "ecc6a7e87aa69a0d73284a6e0a9abe6843c0fa2ba7966436c42ca1c0f575785d",
+      "bytes": 315136,
+      "notes": "Sea-expanded platform. Article published by knight-vvv but explicitly titled fan work; visual reference, not automatic new story canon."
+    },
+    {
+      "file": "remix-fanarticle-giga-compact.jpg",
+      "version": "Remix fan unit-setting article, 2020-07-31",
+      "type": "fanarticle_game_unit_image",
+      "local_source": "/Users/kelovp/Work/remix-website/public/materials/stories/cv6979695-3.jpg",
+      "source_page": "https://www.bilibili.com/read/cv6979695",
+      "sha256": "766ea933356297c7459140c707f7cc6f260f7b5fb7feb3997de5da7d4febc51a",
+      "bytes": 148268,
+      "notes": "Compact mechanical head shown near water. Do not infer exact transition choreography or altitude from one still."
+    },
+    {
+      "file": "giga-unit-portrait.png",
+      "version": "Existing Uprising/Remix unit portrait, file provenance retained",
+      "type": "unit_portrait",
+      "local_source": "/Users/kelovp/Work/remix-website/public/materials/units/GigaFortress-portrait.png",
+      "source_page": null,
+      "sha256": "6879f5e10b92f0c5e4ee4308b3d3824233afa52be02a7d8de2ae442f2dc31cc2",
+      "bytes": 11654,
+      "notes": "Auxiliary silhouette reference; original separate publisher not established by this local file alone."
+    },
+    {
+      "file": "uprising-official-giga-air-74s.jpg",
+      "version": "Red Alert 3: Uprising official Steam trailer",
+      "type": "official_gameplay_frame",
+      "local_source": "production/intro-cg-v1/public/archive/ra3-uprising-official-trailer.mp4",
+      "source_page": "https://store.steampowered.com/app/24800/?cc=us",
+      "sha256": "36a926d39d5e0218aae6040c279ad5f01241d6bcfdcb0faf3c062c13bc60402f",
+      "bytes": 27223,
+      "notes": "Direct extraction at 74.0 seconds; flying head attacking downward in a snowy battlefield. Official Uprising appearance, not Remix 0.37 gameplay."
+    },
+    {
+      "file": "uprising-official-allied-air-32s.jpg",
+      "version": "Red Alert 3: Uprising official Steam trailer",
+      "type": "official_gameplay_frame",
+      "local_source": "production/intro-cg-v1/public/archive/ra3-uprising-official-trailer.mp4",
+      "source_page": "https://store.steampowered.com/app/24800/?cc=us",
+      "sha256": "8457269869d74fde2bcfdbdd6f03bfdb3e769225da41cc7dc46b85ce32cd4845",
+      "bytes": 36665,
+      "notes": "Direct extraction at 32.0 seconds; blue Allied aircraft. Optional contextual style/scale reference, not the Giga Fortress."
+    },
+    {
+      "file": "ra3-empire-infantry-style.jpg",
+      "version": "Original Red Alert 3 CG in public recording",
+      "type": "official_cinematic_in_thirdparty_recording",
+      "local_source": "production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_page": "https://www.bilibili.com/video/BV1qk4y1L7Zi/",
+      "sha256": "bdf80443fb5cd0e228fb29b5dc7183e76f67ea096cf824de67438e7bebb00db8",
+      "bytes": 44422,
+      "notes": "Direct extraction 20.0s; massed infantry, warm backlight, ground haze and exaggerated military scale."
+    },
+    {
+      "file": "ra3-king-oni-style.jpg",
+      "version": "Original Red Alert 3 CG in public recording",
+      "type": "official_cinematic_in_thirdparty_recording",
+      "local_source": "production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_page": "https://www.bilibili.com/video/BV1qk4y1L7Zi/",
+      "sha256": "0a3f04f13486f4c402dae335dd862e93555f270132c79cb4e05bedc3fcd4c441",
+      "bytes": 42038,
+      "notes": "Direct extraction 35.0s; full humanoid King Oni-type walker with torso, arms and legs. Distinct from Giga flying head."
+    },
+    {
+      "file": "ra3-sea-air-armada-style.jpg",
+      "version": "Original Red Alert 3 CG in public recording",
+      "type": "official_cinematic_in_thirdparty_recording",
+      "local_source": "production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_page": "https://www.bilibili.com/video/BV1qk4y1L7Zi/",
+      "sha256": "b5f63db7ad10633a6a39816d19c687b3f5f8320f80f9b3f65bbdc597f9b0e9a7",
+      "bytes": 40391,
+      "notes": "Direct extraction 41.0s; fleets/aircraft spread across water to a hazy sunrise horizon."
+    },
+    {
+      "file": "ra3-floating-island-base-not-giga.jpg",
+      "version": "Original Red Alert 3 floating-island CG in public recording",
+      "type": "official_cinematic_counterexample",
+      "local_source": "production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_page": "https://www.bilibili.com/video/BV1qk4y1L7Zi/",
+      "sha256": "781650cfdfacd06947ea68303251744e2cf7a4b8282424b471ddf12b2f87ade5",
+      "bytes": 67007,
+      "notes": "Direct extraction 192.0s. Large rectangular base with roads/decks/buildings, not Giga-Fortress. Do not fly it as the unit."
+    }
+  ],
+  "excluded_from_model_evidence": [
+    {
+      "path": "/Users/kelovp/Work/remix-website/public/materials/showcase/giga-fortress-art.webp",
+      "reason": "Existing ImageGen promotional art, not original model/gameplay proof; not copied into reference evidence set."
+    }
+  ],
+  "version_boundary": "Current Remix-Ai src/content/units.ts says both forms lack anti-air. This current redesign is not automatically imported into the 2035 historical Remix 0.37 event. No numeric combat values are added to canon."
+}

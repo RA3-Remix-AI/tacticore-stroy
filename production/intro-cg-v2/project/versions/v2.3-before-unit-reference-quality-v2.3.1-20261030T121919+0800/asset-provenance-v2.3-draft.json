@@ -1,0 +1,1788 @@
+{
+  "version": "2.3-draft",
+  "status": "not_approved_provenance_incomplete",
+  "assets": [
+    {
+      "id": "X_ORBIT_FOLDED",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-orbit-folded.jpg"
+      ],
+      "source_description": "oiioii_cli_user_authorized_fallback",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-orbit-folded.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S03"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-orbit-folded.jpg",
+          "exists": true,
+          "sha256": "27852a08cedb0f2a6ba1d3b4165cb4e9abff8b5eb40e78b15ecd1d201f0d825f"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "BG_ORBIT",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-orbit-v2.png"
+      ],
+      "source_description": "native_imagegen",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-orbit-v2.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S03"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-orbit-v2.png",
+          "exists": true,
+          "sha256": "7e48aba4236ad57fd353aa562dc72ad69b2e259c84488868ee16235a03ee9969"
+        }
+      ],
+      "immutable_anchors": [
+        "仅卫星外壳与热控材料"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "X_DEEPSEA_FLOW",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-deepsea-flow.jpg"
+      ],
+      "source_description": "oiioii_cli_user_authorized_fallback",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-deepsea-flow.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S04"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-deepsea-flow.jpg",
+          "exists": true,
+          "sha256": "a6db79b5cf83f8df174d07f7aa95c09f11f95f664f3937e83b52d723b67ca4a5"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "BG_DEEPSEA",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-deepsea-v2.png"
+      ],
+      "source_description": "native_imagegen",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-deepsea-v2.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S04"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-deepsea-v2.png",
+          "exists": true,
+          "sha256": "472195b80d5e5accf72819f2c413de869ae0ea95cf822f8676c045b5c63b0380"
+        }
+      ],
+      "immutable_anchors": [
+        "仅密封舱、换热格栅材料"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "X_CHIP_INSERT",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-chip-insert.jpg"
+      ],
+      "source_description": "oiioii_cli_user_authorized_fallback",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-chip-insert.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S05"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-chip-insert.jpg",
+          "exists": true,
+          "sha256": "cd6a40f3ecb011323a70a39eec22221c8ffd820d7943e1b1b9b1b08a3f30719a"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "BG_NANOFAB",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-nanofab-v2.png"
+      ],
+      "source_description": "native_imagegen",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-nanofab-v2.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S05"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-nanofab-v2.png",
+          "exists": true,
+          "sha256": "fcf7cc59bdc8e16105ebba9b05097a36aa7bc5c3b49e4bd6ef0187220b2b9a51"
+        }
+      ],
+      "immutable_anchors": [
+        "仅白红制程机械材料"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "X_PARADE_AXIS_MASTER",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-parade-axis-master.jpg"
+      ],
+      "source_description": "oiioii_cli_user_authorized_fallback",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-parade-axis-master.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S07",
+        "V2S15"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-parade-axis-master.jpg",
+          "exists": true,
+          "sha256": "bb393a9e1edb2b529f8c20fbd03b7f27cc5aa13eff702efe6725094a909ba9bf"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "U_GIGA_SEA",
+      "source_class": "user_approved_remix",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png"
+      ],
+      "source_description": "existing",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S07",
+        "V2S10"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+          "exists": true,
+          "sha256": "b349f7bfd2b821191c9d75495e0a041922e00a06a86367e9e53c20cae6824585"
+        }
+      ],
+      "immutable_anchors": [
+        "仅超级要塞海形中央塔楼及多向舷体"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "U_GIGA_AIR",
+      "source_class": "user_approved_remix",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png"
+      ],
+      "source_description": "existing",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S07",
+        "V2S11",
+        "V2S15",
+        "V2S17",
+        "V2S21"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "exists": true,
+          "sha256": "7734c59dd4fff69cd6c7d9bbbd851d87342c04fb331f9341df2f72fde1a4864c"
+        }
+      ],
+      "immutable_anchors": [
+        "仅超级要塞无躯干鬼头空形"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "X_ROTOR_IDENTITY_R2",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg"
+      ],
+      "source_description": "oiioii_cli_user_authorized_fallback",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S07",
+        "V2S11",
+        "V2S15"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg",
+          "exists": true,
+          "sha256": "348b564e711ba5955003196bc2ec0358be801a2126bec313989b3f6c0d1fed1d"
+        }
+      ],
+      "immutable_anchors": [
+        "仅原CG单中央旋翼小机轮廓"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "X_ONI_FOOT_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-oni-foot-start.jpg"
+      ],
+      "source_description": "oiioii_cli_user_authorized_fallback",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-oni-foot-start.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S08"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-oni-foot-start.jpg",
+          "exists": true,
+          "sha256": "190b80a610840f9fd4f65d930cd62e642a9d7f65303fd532a6ca8fd1bc605ba8"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "R_KING",
+      "source_class": null,
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg"
+      ],
+      "source_description": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S08"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+          "exists": true,
+          "sha256": "2933d194225d53178fbd68a03b86d07b3f4638ddd649e0d61fd713959b8e0aa5"
+        }
+      ],
+      "immutable_anchors": [
+        "仅拳臂鬼王结构"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "P_LAND",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png"
+      ],
+      "source_description": "native_imagegen",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S08"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png",
+          "exists": true,
+          "sha256": "d2e405449bf778fae2b2623c1d767e252b0d422b0c42c80fe6dba1f8f10782a9"
+        }
+      ],
+      "immutable_anchors": [
+        "仅后排重装队列结构"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "R_RONIN",
+      "source_class": null,
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg"
+      ],
+      "source_description": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S08"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+          "exists": true,
+          "sha256": "aaa2beb842b31ffb448caf956a9e881e2e9217ef93968e7c444ad814fd2d9525"
+        }
+      ],
+      "immutable_anchors": [
+        "仅持刀浪人结构"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "R_TSUNAMI",
+      "source_class": null,
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg"
+      ],
+      "source_description": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S08"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+          "exists": true,
+          "sha256": "51fb70d634bc8cebb2cdc8d7a8918a06016ebca15eee63202b87b90e6aa7f6f7"
+        }
+      ],
+      "immutable_anchors": [
+        "仅单炮履带海啸结构"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "P_INFANTRY",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-infantry-v2.png"
+      ],
+      "source_description": "native_imagegen_planned_429_unresolved",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-infantry-v2.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S09"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-infantry-v2.png",
+          "exists": true,
+          "sha256": "a2e9df2ea74c29563dafa20fa4093e2fdf684e914486bd26ac631a848741ec0f"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "R_ARCHER",
+      "source_class": null,
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png"
+      ],
+      "source_description": "037原模离线渲染＋身份肖像",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S09"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+          "exists": true,
+          "sha256": "9e8e6db19814f73a5063f7ccea155d941f13f9eabcdc64c525a27db507e6fa04"
+        }
+      ],
+      "immutable_anchors": [
+        "仅弓箭少女外观"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_IMPERIAL_WARRIOR",
+      "source_class": "ra3_original",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": "RA3_original_unit_design",
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/imperial-warrior-front-back.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/imperial-warrior-katana.jpg"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": true,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": {
+        "id": "D23_IMPERIAL_WARRIOR",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg",
+        "evidence": "Actual view_image comparison against RA3 front/back and katana concept: exposed face, short brim+layered neck guard, white chest twin sun discs and central black vent, green sling, khaki loose clothing, wrapped calves and split-toe footwear all preserved. One figure on gray ground, complete helmet/feet/weapon margins; fabric seams, armor fasteners and layer thickness readable. Sealed sci-fi T-mask/full white limbs removed. Long white carbine and sheathed katana present.",
+        "use_constraints": [
+          "Use as anonymous RA3 Imperial Warrior identity for landing medium/distant view.",
+          "Do not copy neutral studio into island scene.",
+          "Not an exact engineering drawing of MX-Type-2; use original concept separately if a weapon macro shot is added.",
+          "No new attack/katana-draw action; katana remains sheathed.",
+          "Static identity approval, no motion validation."
+        ]
+      },
+      "used_by_shots": [
+        "V2S09",
+        "V2S23"
+      ],
+      "source_gap": false,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/imperial-warrior-front-back.jpg",
+          "exists": true,
+          "sha256": "b7427cb3f095e053044274e4cc6b3a451802344c373d007d0ccc45da8581e7da"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/imperial-warrior-katana.jpg",
+          "exists": true,
+          "sha256": "c77d078a194a67d26a84fb5003dd418365ed9be98a3279fce8453733a51f16fd"
+        }
+      ],
+      "immutable_anchors": [
+        "仅帝国武士露面头盔、胸甲、卡其布衣及裹腿"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "R_TANKBUSTER",
+      "source_class": null,
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tank-buster-2018.jpg"
+      ],
+      "source_description": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tank-buster-2018.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S09"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tank-buster-2018.jpg",
+          "exists": true,
+          "sha256": "1dee24b0285a2b4939ec7904d7d6764e6dc9ce7c641324446ea846573b49ed84"
+        }
+      ],
+      "immutable_anchors": [
+        "仅坦克杀手外观"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "P_NAVAL",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-naval-v2.png"
+      ],
+      "source_description": "native_imagegen_planned_429_unresolved",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-naval-v2.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S10",
+        "V2S12"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-naval-v2.png",
+          "exists": true,
+          "sha256": "de04f0d833a27f481bd4f0391ad8c43d1f6f71166859655fc6c8a3dc24e7f75b"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "U_CRIMSON",
+      "source_class": "user_approved_remix",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png"
+      ],
+      "source_description": "existing",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S10",
+        "V2S12"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+          "exists": true,
+          "sha256": "d788aa7cd9e1d068cec96874bdb37ba4d38223f31611c6b2eabb71a9178c7629"
+        }
+      ],
+      "immutable_anchors": [
+        "仅已确认赤鳍前身外观"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "R_RAZOR",
+      "source_class": null,
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg"
+      ],
+      "source_description": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S10"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+          "exists": true,
+          "sha256": "9e658f872bd41bf902799881f38416f11dde272e37a19382c6ba40d43c078405"
+        }
+      ],
+      "immutable_anchors": [
+        "仅参考巡洋舰轮廓"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "R_SEAWING",
+      "source_class": null,
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/sea-wing-submerged-2018.jpg"
+      ],
+      "source_description": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/sea-wing-submerged-2018.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S10"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/sea-wing-submerged-2018.jpg",
+          "exists": true,
+          "sha256": "b239c95a87dc4b1633076c113566b324c8f30879e3f1ea64fd5b05963cec8a9e"
+        }
+      ],
+      "immutable_anchors": [
+        "仅海翼水中形态"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "X_ROTOR_PARADE_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-parade-start.jpg"
+      ],
+      "source_description": "oiioii_cli_user_authorized_fallback",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-parade-start.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S11"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-parade-start.jpg",
+          "exists": true,
+          "sha256": "17a446c72520497c24fe76276b242ac730647896c27a8999e34ffb2d14392aa2"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "B_SOVIET_DEPART",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-soviet-depart-v2.png"
+      ],
+      "source_description": "native_imagegen",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-soviet-depart-v2.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S13"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-soviet-depart-v2.png",
+          "exists": true,
+          "sha256": "2b005100b1cd373fe1528fa861fb3640b831c111bc4db09565a695fc7edae2cf"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "U_IRON_SEA",
+      "source_class": "user_approved_remix",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png"
+      ],
+      "source_description": "existing",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S13",
+        "V2S16",
+        "V2S17"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+          "exists": true,
+          "sha256": "278e1b5b277ef83fa0eb1e47dd5d1dc7fc54fb5becccf8ec41732ea5247bb198"
+        }
+      ],
+      "immutable_anchors": [
+        "仅钢铁堡垒低伏海形身份"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "B_ALLIED_DEPART",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-allied-depart-v2.png"
+      ],
+      "source_description": "native_imagegen",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-allied-depart-v2.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S14"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-allied-depart-v2.png",
+          "exists": true,
+          "sha256": "f29576849607373b56528677e62c46b71f764614567c2c674b8779fbbf3ad443"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "U_COLD",
+      "source_class": "user_approved_remix",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cold-prism-v1.png"
+      ],
+      "source_description": "existing",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cold-prism-v1.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S14"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cold-prism-v1.png",
+          "exists": true,
+          "sha256": "6c76ff2d81688f666e07d91c14061be90f1751d059b3e39d4cb1b4ef2e600078"
+        }
+      ],
+      "immutable_anchors": [
+        "仅已确认寒棱前身外观"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "U_ZEUS",
+      "source_class": "user_approved_remix",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png"
+      ],
+      "source_description": "existing",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S14",
+        "V2S16"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png",
+          "exists": true,
+          "sha256": "41be871f672b4a364bdfa2c1899c31f4fb291877e2171d2e9467ecb3a10a1fc6"
+        }
+      ],
+      "immutable_anchors": [
+        "仅宙斯空舰双叉舰首与蓝核心"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_FLEET_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-fleet-start.jpg"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-fleet-start.jpg",
+      "path_is_actual": false,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S16"
+      ],
+      "source_gap": true,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-fleet-start.jpg",
+          "exists": false,
+          "sha256": null
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_ASSAULT_DESTROYER",
+      "source_class": "ra3_original",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": "RA3_original_unit_design",
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/assault-destroyer-concept.png"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-assault-destroyer.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": true,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": {
+        "id": "D23_ASSAULT_DESTROYER",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-assault-destroyer.jpg",
+        "evidence": "Actually viewed against RA3 game and concept: short wide angular hull, separated side sponsons, one elevated exposed foregun, stepped low bridge and high aft dish tower maintained. No invented cargo bay, crane or WW2 multi-turret cruiser. Clear panel seams, vents and gun mounting details. Upper slender antenna approaches/crosses top boundary; principal dish and whole hull remain readable.",
+        "use_constraints": [
+          "Ship identity and silhouette; sea background does not replace shot start.",
+          "Topmost slender mast tip is not complete: do not use this image to infer exact antenna length/count or as uncropped whole-object turnaround.",
+          "No cargo-crane/transport-bay action on this unit.",
+          "Static visual identity only."
+        ]
+      },
+      "used_by_shots": [
+        "V2S16",
+        "V2S18",
+        "V2S21"
+      ],
+      "source_gap": false,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/assault-destroyer-concept.png",
+          "exists": true,
+          "sha256": "7d8618d54fd49dc4da8d1061e7ade1710a073fe3ed1acf67953ecab361c9c39a"
+        }
+      ],
+      "immutable_anchors": [
+        "仅突击驱逐舰船体、两侧履带及原炮塔身份"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_DREADNOUGHT",
+      "source_class": "ra3_original",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": "RA3_original_unit_design",
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/dreadnought-concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/dreadnought-game.png"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-dreadnought.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": true,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": {
+        "id": "D23_DREADNOUGHT",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-dreadnought.jpg",
+        "evidence": "Actual view compared with concept orthographic and gameplay: three distinct red-tipped white-band V4-like missiles on hinged racks (two elevated, forward one lowered), green rounded segmented hull, stepped center tower, paired aft stacks and red star/hammer-sickle marks retained. No conventional twin-gun turret. Hydraulic rack mounts, rivets, railings and plating readable; whole hull and main mast visible.",
+        "use_constraints": [
+          "Identity reference, not one shared firing-start frame: two racks are already elevated while forward rack is low.",
+          "For V19 start, establish selected rack state clearly and use a missile launch; never animate these as cannon barrels or shell muzzle flash.",
+          "Exactly three launch racks; do not add VLS bank or fourth missile rack.",
+          "No inference of range, damage or new weapon mechanics from this illustration.",
+          "Static identity approval only."
+        ]
+      },
+      "used_by_shots": [
+        "V2S16",
+        "V2S17",
+        "V2S19",
+        "V2S21"
+      ],
+      "source_gap": false,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/dreadnought-concept.png",
+          "exists": true,
+          "sha256": "7b2988b4b13dd477e6ab44161e180d2dca8c6ce30a2f58cf438cfe3629d01422"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/dreadnought-game.png",
+          "exists": true,
+          "sha256": "9daf8f313dbdbb1fc32964985bda381f1f96b5a6e1f5969fadddd4a8f593be6f"
+        }
+      ],
+      "immutable_anchors": [
+        "仅无畏级舰体及三座导弹发射架身份"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_AMBUSH_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-ambush-start.jpg"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-ambush-start.jpg",
+      "path_is_actual": false,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S17"
+      ],
+      "source_gap": true,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-ambush-start.jpg",
+          "exists": false,
+          "sha256": null
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_TURN_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-turn-start.jpg"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-turn-start.jpg",
+      "path_is_actual": false,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S18"
+      ],
+      "source_gap": true,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-turn-start.jpg",
+          "exists": false,
+          "sha256": null
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_LAUNCH_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-launch-start.jpg"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-launch-start.jpg",
+      "path_is_actual": false,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S19"
+      ],
+      "source_gap": true,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-launch-start.jpg",
+          "exists": false,
+          "sha256": null
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "REEF_INTACT_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/reef-intact-start-v1.png"
+      ],
+      "source_description": "native_imagegen",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/reef-intact-start-v1.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S20"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/reef-intact-start-v1.png",
+          "exists": true,
+          "sha256": "a8af5bb72ce5c841be63ccc2423899dd9d8bb294bb99403021e5c46f7720d456"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "S_REEF",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png"
+      ],
+      "source_description": "existing",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S20",
+        "V2S21"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+          "exists": true,
+          "sha256": "405f6a402476f0194dc82c5554598432cf1a81e59cd84101b13c0859fbc8bb76"
+        }
+      ],
+      "immutable_anchors": [
+        "仅岩层与露钢壁材质"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_CROSSFIRE_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-crossfire-start.jpg"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-crossfire-start.jpg",
+      "path_is_actual": false,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S21"
+      ],
+      "source_gap": true,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-crossfire-start.jpg",
+          "exists": false,
+          "sha256": null
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_EVAC_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-evac-start.jpg"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-evac-start.jpg",
+      "path_is_actual": false,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S22"
+      ],
+      "source_gap": true,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-evac-start.jpg",
+          "exists": false,
+          "sha256": null
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_DATA_CASE",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": "RA3_source_anchored_story_prop_or_scene",
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/future-tank-concept.jpg"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-data-case.jpg",
+      "path_is_actual": false,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S22"
+      ],
+      "source_gap": false,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/future-tank-concept.jpg",
+          "exists": true,
+          "sha256": "0ec8d79632dbb3ff092957cbb572da0a03f9d174de9dc23fb17711ce53bed6c6"
+        }
+      ],
+      "immutable_anchors": [
+        "仅封闭数据箱形状与把手"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_LANDING_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-landing-start.jpg"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-landing-start.jpg",
+      "path_is_actual": false,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S23"
+      ],
+      "source_gap": true,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-landing-start.jpg",
+          "exists": false,
+          "sha256": null
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_CONSCRIPT",
+      "source_class": "ra3_original",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": "RA3_original_unit_design",
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/conscript-concept-large.jpg"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-conscript.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": true,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": {
+        "id": "D23_CONSCRIPT",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-conscript.jpg",
+        "evidence": "Actual view_image compared with 1024px RA3 concept: red-star ushanka, exposed adult face, long red wool coat/yellow edging, leather diagonal strap+waistbelt, canvas side satchel, dark gloves/boots and oversized rifle/bayonet maintained. Neutral background, one figure, all feet/head/weapon visible; cloth weave, leather seams and metal details clear. No MOLLE or generic modern helmet.",
+        "use_constraints": [
+          "Anonymous adult RA3 Conscript design; do not invent officer rank from decorative shoulderboards.",
+          "Identity only; studio background does not determine scene.",
+          "V25 use red cuff and black glove only; V27 bare hand must be separately prepared, not copy glove.",
+          "Static identity approval, no motion validation."
+        ]
+      },
+      "used_by_shots": [
+        "V2S23",
+        "V2S24"
+      ],
+      "source_gap": false,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/conscript-concept-large.jpg",
+          "exists": true,
+          "sha256": "d31d67a7901e1530d9b0fa1670e1a1117e53011e040b22bd26f9094eea2ef4e3"
+        }
+      ],
+      "immutable_anchors": [
+        "仅征召兵毛皮帽、红大衣、皮带和黑手套"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_LAB_ENTRY",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-lab-entry.jpg"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-lab-entry.jpg",
+      "path_is_actual": false,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S24"
+      ],
+      "source_gap": true,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-lab-entry.jpg",
+          "exists": false,
+          "sha256": null
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_GLOVE_DETAIL",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": "RA3_source_anchored_story_prop_or_scene",
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/lab-burnt-document-start-v1.jpg",
+        "D23_CONSCRIPT"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-glove-detail.jpg",
+      "path_is_actual": false,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S25"
+      ],
+      "source_gap": false,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/lab-burnt-document-start-v1.jpg",
+          "exists": true,
+          "sha256": "6efd1bc05af2048ba256bf45172ed5fed93e884316354c7c34dd7d0c7ed27ced"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_PLATFORM_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-platform-start.jpg"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-platform-start.jpg",
+      "path_is_actual": false,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S26"
+      ],
+      "source_gap": true,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-platform-start.jpg",
+          "exists": false,
+          "sha256": null
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_FUTURE_TANK",
+      "source_class": "ra3_original",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": "RA3_original_unit_design",
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/future-tank-concept.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/future-tank-game.jpg"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-future-tank.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": true,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": {
+        "id": "D23_FUTURE_TANK",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-future-tank.jpg",
+        "evidence": "Actually viewed against Uprising game and concept: two separate crawler units, tall central pivot torso, paired arm-mounted cylindrical cannon assemblies, front three circular sensors and curved upper shoulder rails maintained. Blue panels/yellow trim, joints, track links, cable conduit and vents sharp. No wheels, third track, extra gun arms or humanoid legs.",
+        "use_constraints": [
+          "Uprising Future Tank identity; AI experiment assignment remains project-fiction.",
+          "Do not infer new weapon operation from static arm rendering.",
+          "Scene motion only reverse along track axis; no transforming into other unit."
+        ]
+      },
+      "used_by_shots": [
+        "V2S26"
+      ],
+      "source_gap": false,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/future-tank-concept.jpg",
+          "exists": true,
+          "sha256": "0ec8d79632dbb3ff092957cbb572da0a03f9d174de9dc23fb17711ce53bed6c6"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/future-tank-game.jpg",
+          "exists": true,
+          "sha256": "e9a523ebec1e8f68844c3208a062106267795d0013b7be1bc4520eb1601d5f4b"
+        }
+      ],
+      "immutable_anchors": [
+        "仅未来坦克原作底盘与上部结构"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_ENGINEER",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": "RA3_derived_wardrobe_completion",
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/allied-engineer-concept-fragment.png"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-engineer.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": {
+        "id": "D23_ENGINEER",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-engineer.jpg",
+        "evidence": "Actual view compared with Allied Engineer concept fragment: yellow domed hardhat, blue transparent goggles, khaki standcollar zip coverall, dark H harness, paired utility pouches and long black gloves match. Full-body continuation plausible with fabric weave/seams, clear boots and uncropped margins. No generic lab coat, weapon or new insignia.",
+        "use_constraints": [
+          "Anonymous equipment technician visually derived from Allied Engineer costume; no named official scientist or new responsibility/backstory.",
+          "Below-thigh trouser/boot completion is project-derived because original source is a partial concept.",
+          "Image shows overlapping gloved hands: use for identity, not finger-grip anatomy or operating pose.",
+          "Static identity only."
+        ]
+      },
+      "used_by_shots": [
+        "V2S26",
+        "V2S27"
+      ],
+      "source_gap": false,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/allied-engineer-concept-fragment.png",
+          "exists": true,
+          "sha256": "a1e80e7c6dcf8a2a6b5b0e6614c8d79c4e54e06ce2e69c610a08dcc4196a99c9"
+        }
+      ],
+      "immutable_anchors": [
+        "仅盟军工程师服装和工具，人物只在背景"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_HAND_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-hand-start.jpg"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-hand-start.jpg",
+      "path_is_actual": false,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S27"
+      ],
+      "source_gap": true,
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-hand-start.jpg",
+          "exists": false,
+          "sha256": null
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "D23_TEST_SUBJECT",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": "RA3_source_anchored_story_prop_or_scene",
+      "sources": [
+        "D23_CONSCRIPT"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-test-subject.jpg",
+      "path_is_actual": false,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S27"
+      ],
+      "source_gap": false,
+      "source_evidence": [],
+      "immutable_anchors": [
+        "仅征召兵衍生红袖口及成年裸手身份"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "E_PROFIT_V3",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-profit-v3.png"
+      ],
+      "source_description": null,
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-profit-v3.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S28"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-profit-v3.png",
+          "exists": true,
+          "sha256": "44d2a5a3b4731f7df7b0dff0a5a11b1fe0496959842caa203817d91563c27244"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "X_HAMMER_COMMAND_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-hammer-command-start.jpg"
+      ],
+      "source_description": "oiioii_cli_user_authorized_fallback",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-hammer-command-start.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S29"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-hammer-command-start.jpg",
+          "exists": true,
+          "sha256": "612ffd9c2725cdec85a4fc75ffffa3cf7def8ea4300681b9911b81bdea9c95a9"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "C_HAMMER",
+      "source_class": "user_approved_remix",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/source.png"
+      ],
+      "source_description": "existing",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/source.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S29"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/source.png",
+          "exists": true,
+          "sha256": "112c3aed33d79a051878ca28ba47085d27cf90cf85b889dd912c9ae6693bac11"
+        }
+      ],
+      "immutable_anchors": [
+        "仅铁锤原图同一脸、制服与装备"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "X_BASTION_COMMAND_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-bastion-command-start.jpg"
+      ],
+      "source_description": "oiioii_cli_user_authorized_fallback",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-bastion-command-start.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S30"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-bastion-command-start.jpg",
+          "exists": true,
+          "sha256": "45a14edcf89c48cef8c43f8012495936d7dce98c70c28469920742794591d804"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "C_BASTION",
+      "source_class": "user_approved_remix",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png"
+      ],
+      "source_description": "existing",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S30"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+          "exists": true,
+          "sha256": "0a1ff0d0b550fba829a58df456e4abdee0cd3fd61459372c82e4fe675a7052ed"
+        }
+      ],
+      "immutable_anchors": [
+        "仅卡特原图同一脸、制服与装备"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "X_GHOST_COMMAND_START",
+      "source_class": "ra3_structure_based_story_prop",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-ghost-command-start.jpg"
+      ],
+      "source_description": "oiioii_cli_user_authorized_fallback",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-ghost-command-start.jpg",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "剧情行为及场景不是原作史实；匿名职务不新增剧情责任。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S31"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-ghost-command-start.jpg",
+          "exists": true,
+          "sha256": "4d9436fc7d8001e59edbbed47b764c7b973e199e10622dd311a8cc48ddf8e5a4"
+        }
+      ],
+      "immutable_anchors": [
+        "以已核来源的可见主体结构和指定场景关系为准，待逐项身份审核。"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    },
+    {
+      "id": "C_GHOST",
+      "source_class": "user_approved_remix",
+      "classification_status": "candidate_pending_independent_provenance_review",
+      "source_design_class": null,
+      "sources": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png"
+      ],
+      "source_description": "existing",
+      "actual_or_planned_path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png",
+      "path_is_actual": true,
+      "original_ra3_claim": false,
+      "permitted_extrapolation": "仅重建可见外观，不新增武器或性能。",
+      "independent_review": null,
+      "used_by_shots": [
+        "V2S31"
+      ],
+      "source_gap": "需要来源台账逐项复核，不能将037模组参考直接称原版。",
+      "source_evidence": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png",
+          "exists": true,
+          "sha256": "4e4fe175c5997613a386d8a5e6f946ded33cccbd922443b7581fef795ffe560f"
+        }
+      ],
+      "immutable_anchors": [
+        "仅凛原图同一脸、制服与装备"
+      ],
+      "identity_vs_story_role": "原作外观与本故事行为分开记录；匿名人不因此成为原作已命名人物。"
+    }
+  ]
+}

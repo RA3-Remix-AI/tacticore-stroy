@@ -1,0 +1,131 @@
+{
+  "text": " The wars of the old world never ended. In 2023, intelligence entered the arms race.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.78,
+      "text": " The wars of the old world never ended. In 2023, intelligence entered the arms race.",
+      "tokens": [
+        50364,
+        440,
+        13718,
+        295,
+        264,
+        1331,
+        1002,
+        1128,
+        4590,
+        13,
+        682,
+        44377,
+        11,
+        7599,
+        9065,
+        264,
+        5812,
+        4569,
+        13,
+        50712
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.27747628802344915,
+      "compression_ratio": 1.0375,
+      "no_speech_prob": 0.054875124245882034,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.8517088890075684
+        },
+        {
+          "word": " wars",
+          "start": 0.34,
+          "end": 0.64,
+          "probability": 0.8477883338928223
+        },
+        {
+          "word": " of",
+          "start": 0.64,
+          "end": 0.86,
+          "probability": 0.9960378408432007
+        },
+        {
+          "word": " the",
+          "start": 0.86,
+          "end": 1.04,
+          "probability": 0.9943749904632568
+        },
+        {
+          "word": " old",
+          "start": 1.04,
+          "end": 1.28,
+          "probability": 0.5497139692306519
+        },
+        {
+          "word": " world",
+          "start": 1.28,
+          "end": 1.64,
+          "probability": 0.9934834837913513
+        },
+        {
+          "word": " never",
+          "start": 1.64,
+          "end": 2.08,
+          "probability": 0.9962148070335388
+        },
+        {
+          "word": " ended.",
+          "start": 2.08,
+          "end": 2.64,
+          "probability": 0.9946468472480774
+        },
+        {
+          "word": " In",
+          "start": 3.46,
+          "end": 3.56,
+          "probability": 0.9844703674316406
+        },
+        {
+          "word": " 2023,",
+          "start": 3.56,
+          "end": 4.5,
+          "probability": 0.9807395935058594
+        },
+        {
+          "word": " intelligence",
+          "start": 5.34,
+          "end": 5.6,
+          "probability": 0.870793342590332
+        },
+        {
+          "word": " entered",
+          "start": 5.6,
+          "end": 6.0,
+          "probability": 0.9972129464149475
+        },
+        {
+          "word": " the",
+          "start": 6.0,
+          "end": 6.26,
+          "probability": 0.9957870841026306
+        },
+        {
+          "word": " arms",
+          "start": 6.26,
+          "end": 6.44,
+          "probability": 0.9514299035072327
+        },
+        {
+          "word": " race.",
+          "start": 6.44,
+          "end": 6.78,
+          "probability": 0.9984980821609497
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

@@ -1,0 +1,176 @@
+{
+  "text": " The chief scientist was killed in an explosion. The surviving fragments could not complete the intended Hive Command System.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.82,
+      "text": " The chief scientist was killed in an explosion.",
+      "tokens": [
+        50364,
+        440,
+        9588,
+        12662,
+        390,
+        4652,
+        294,
+        364,
+        15673,
+        13,
+        50500
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.22513921172530563,
+      "compression_ratio": 1.169811320754717,
+      "no_speech_prob": 0.008642872795462608,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.38,
+          "probability": 0.8756495714187622
+        },
+        {
+          "word": " chief",
+          "start": 0.38,
+          "end": 0.68,
+          "probability": 0.6564685702323914
+        },
+        {
+          "word": " scientist",
+          "start": 0.68,
+          "end": 1.2,
+          "probability": 0.9868088960647583
+        },
+        {
+          "word": " was",
+          "start": 1.2,
+          "end": 1.56,
+          "probability": 0.9973083734512329
+        },
+        {
+          "word": " killed",
+          "start": 1.56,
+          "end": 1.88,
+          "probability": 0.9984641075134277
+        },
+        {
+          "word": " in",
+          "start": 1.88,
+          "end": 2.06,
+          "probability": 0.9987614154815674
+        },
+        {
+          "word": " an",
+          "start": 2.06,
+          "end": 2.28,
+          "probability": 0.9961672425270081
+        },
+        {
+          "word": " explosion.",
+          "start": 2.28,
+          "end": 2.82,
+          "probability": 0.9984377026557922
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.7,
+      "end": 7.48,
+      "text": " The surviving fragments could not complete the intended Hive Command System.",
+      "tokens": [
+        50532,
+        440,
+        24948,
+        29197,
+        727,
+        406,
+        3566,
+        264,
+        10226,
+        389,
+        488,
+        17901,
+        8910,
+        13,
+        50752
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.22513921172530563,
+      "compression_ratio": 1.169811320754717,
+      "no_speech_prob": 0.008642872795462608,
+      "words": [
+        {
+          "word": " The",
+          "start": 3.7,
+          "end": 3.86,
+          "probability": 0.9954740405082703
+        },
+        {
+          "word": " surviving",
+          "start": 3.86,
+          "end": 4.28,
+          "probability": 0.9984918832778931
+        },
+        {
+          "word": " fragments",
+          "start": 4.28,
+          "end": 4.8,
+          "probability": 0.9985429048538208
+        },
+        {
+          "word": " could",
+          "start": 4.8,
+          "end": 5.14,
+          "probability": 0.9917070269584656
+        },
+        {
+          "word": " not",
+          "start": 5.14,
+          "end": 5.4,
+          "probability": 0.9989783763885498
+        },
+        {
+          "word": " complete",
+          "start": 5.4,
+          "end": 5.8,
+          "probability": 0.9943403005599976
+        },
+        {
+          "word": " the",
+          "start": 5.8,
+          "end": 6.06,
+          "probability": 0.9984253644943237
+        },
+        {
+          "word": " intended",
+          "start": 6.06,
+          "end": 6.48,
+          "probability": 0.989283561706543
+        },
+        {
+          "word": " Hive",
+          "start": 6.48,
+          "end": 6.78,
+          "probability": 0.9014417231082916
+        },
+        {
+          "word": " Command",
+          "start": 6.78,
+          "end": 7.08,
+          "probability": 0.4713206887245178
+        },
+        {
+          "word": " System.",
+          "start": 7.08,
+          "end": 7.48,
+          "probability": 0.6450555324554443
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

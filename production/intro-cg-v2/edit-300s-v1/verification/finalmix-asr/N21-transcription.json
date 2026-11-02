@@ -1,0 +1,151 @@
+{
+  "text": " No nation had won. The military industry secured more funding. The experiments continued.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.6,
+      "text": " No nation had won.",
+      "tokens": [
+        50364,
+        883,
+        4790,
+        632,
+        1582,
+        13,
+        50464
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3451247215270996,
+      "compression_ratio": 1.0853658536585367,
+      "no_speech_prob": 0.052665337920188904,
+      "words": [
+        {
+          "word": " No",
+          "start": 0.0,
+          "end": 0.58,
+          "probability": 0.7953384518623352
+        },
+        {
+          "word": " nation",
+          "start": 0.58,
+          "end": 1.02,
+          "probability": 0.9916154742240906
+        },
+        {
+          "word": " had",
+          "start": 1.02,
+          "end": 1.36,
+          "probability": 0.9953430891036987
+        },
+        {
+          "word": " won.",
+          "start": 1.36,
+          "end": 1.6,
+          "probability": 0.9969780445098877
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.52,
+      "end": 4.82,
+      "text": " The military industry secured more funding.",
+      "tokens": [
+        50464,
+        440,
+        4632,
+        3518,
+        22905,
+        544,
+        6137,
+        13,
+        50614
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3451247215270996,
+      "compression_ratio": 1.0853658536585367,
+      "no_speech_prob": 0.052665337920188904,
+      "words": [
+        {
+          "word": " The",
+          "start": 2.52,
+          "end": 2.66,
+          "probability": 0.9941791296005249
+        },
+        {
+          "word": " military",
+          "start": 2.66,
+          "end": 3.1,
+          "probability": 0.9970067143440247
+        },
+        {
+          "word": " industry",
+          "start": 3.1,
+          "end": 3.56,
+          "probability": 0.6709647178649902
+        },
+        {
+          "word": " secured",
+          "start": 3.56,
+          "end": 4.12,
+          "probability": 0.993412435054779
+        },
+        {
+          "word": " more",
+          "start": 4.12,
+          "end": 4.42,
+          "probability": 0.9993414282798767
+        },
+        {
+          "word": " funding.",
+          "start": 4.42,
+          "end": 4.82,
+          "probability": 0.9988784193992615
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 5.62,
+      "end": 7.08,
+      "text": " The experiments continued.",
+      "tokens": [
+        50614,
+        440,
+        12050,
+        7014,
+        13,
+        50714
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3451247215270996,
+      "compression_ratio": 1.0853658536585367,
+      "no_speech_prob": 0.052665337920188904,
+      "words": [
+        {
+          "word": " The",
+          "start": 5.62,
+          "end": 5.94,
+          "probability": 0.9957493543624878
+        },
+        {
+          "word": " experiments",
+          "start": 5.94,
+          "end": 6.4,
+          "probability": 0.9884065985679626
+        },
+        {
+          "word": " continued.",
+          "start": 6.4,
+          "end": 7.08,
+          "probability": 0.9984101057052612
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

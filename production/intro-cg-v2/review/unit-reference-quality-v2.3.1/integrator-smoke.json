@@ -1,0 +1,14 @@
+{
+  "status": "smoke_pass",
+  "scope": "Integrator behavior only; uses temporary copies, no asset-quality approval",
+  "files_staged": 14,
+  "checks": {
+    "formal_files_unchanged": true,
+    "exact_prompt_execution_text_retained": true,
+    "voiceover_snapshot_bytes_retained": true,
+    "unauthorized_action_change_rejected": true,
+    "promotion_without_independent_pass_rejected": true,
+    "pending_review_assets_staged_but_not_promoted": 6
+  },
+  "baseline": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3-before-unit-reference-quality-v2.3.1-20261030T121919+0800"
+}

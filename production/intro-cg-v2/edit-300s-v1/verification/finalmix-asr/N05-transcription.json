@@ -1,0 +1,190 @@
+{
+  "text": " A breakthrough in nanoscale fabrication by Kanzak Yurin's family let the Empire overtake them, multiplying computation without multiplying the cost.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.44,
+      "text": " A breakthrough in nanoscale fabrication by Kanzak Yurin's family let the Empire overtake them,",
+      "tokens": [
+        50364,
+        316,
+        22397,
+        294,
+        14067,
+        10466,
+        1220,
+        44820,
+        538,
+        591,
+        3910,
+        514,
+        398,
+        374,
+        259,
+        311,
+        1605,
+        718,
+        264,
+        12197,
+        17038,
+        619,
+        552,
+        11,
+        50636
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.21863521848406112,
+      "compression_ratio": 1.2542372881355932,
+      "no_speech_prob": 0.013081318698823452,
+      "words": [
+        {
+          "word": " A",
+          "start": 0.0,
+          "end": 0.5,
+          "probability": 0.9292581081390381
+        },
+        {
+          "word": " breakthrough",
+          "start": 0.5,
+          "end": 0.84,
+          "probability": 0.9729251265525818
+        },
+        {
+          "word": " in",
+          "start": 0.84,
+          "end": 1.08,
+          "probability": 0.9973637461662292
+        },
+        {
+          "word": " nanoscale",
+          "start": 1.08,
+          "end": 1.68,
+          "probability": 0.9403268297513326
+        },
+        {
+          "word": " fabrication",
+          "start": 1.68,
+          "end": 2.3,
+          "probability": 0.9951877593994141
+        },
+        {
+          "word": " by",
+          "start": 2.3,
+          "end": 2.62,
+          "probability": 0.9883437156677246
+        },
+        {
+          "word": " Kanzak",
+          "start": 2.62,
+          "end": 3.04,
+          "probability": 0.7687063614527384
+        },
+        {
+          "word": " Yurin's",
+          "start": 3.04,
+          "end": 3.46,
+          "probability": 0.7911279425024986
+        },
+        {
+          "word": " family",
+          "start": 3.46,
+          "end": 3.74,
+          "probability": 0.9877645373344421
+        },
+        {
+          "word": " let",
+          "start": 3.74,
+          "end": 3.96,
+          "probability": 0.9495664834976196
+        },
+        {
+          "word": " the",
+          "start": 3.96,
+          "end": 4.26,
+          "probability": 0.9793795347213745
+        },
+        {
+          "word": " Empire",
+          "start": 4.26,
+          "end": 4.68,
+          "probability": 0.7233794331550598
+        },
+        {
+          "word": " overtake",
+          "start": 4.68,
+          "end": 5.36,
+          "probability": 0.9955758154392242
+        },
+        {
+          "word": " them,",
+          "start": 5.36,
+          "end": 5.78,
+          "probability": 0.9969306588172913
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 6.46,
+      "end": 9.64,
+      "text": " multiplying computation without multiplying the cost.",
+      "tokens": [
+        50668,
+        30955,
+        24903,
+        1553,
+        30955,
+        264,
+        2063,
+        13,
+        50856
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.21863521848406112,
+      "compression_ratio": 1.2542372881355932,
+      "no_speech_prob": 0.013081318698823452,
+      "words": [
+        {
+          "word": " multiplying",
+          "start": 6.46,
+          "end": 6.82,
+          "probability": 0.9770152568817139
+        },
+        {
+          "word": " computation",
+          "start": 6.82,
+          "end": 7.72,
+          "probability": 0.9912358522415161
+        },
+        {
+          "word": " without",
+          "start": 7.72,
+          "end": 8.42,
+          "probability": 0.9558301568031311
+        },
+        {
+          "word": " multiplying",
+          "start": 8.42,
+          "end": 9.04,
+          "probability": 0.9969568252563477
+        },
+        {
+          "word": " the",
+          "start": 9.04,
+          "end": 9.38,
+          "probability": 0.9605030417442322
+        },
+        {
+          "word": " cost.",
+          "start": 9.38,
+          "end": 9.64,
+          "probability": 0.997432291507721
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

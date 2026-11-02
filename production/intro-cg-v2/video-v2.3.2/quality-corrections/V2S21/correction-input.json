@@ -1,0 +1,19 @@
+{
+  "shot_id": "V2S21",
+  "formal_prompt_sha256": "afde0f1c628fccba221c672fd1d55e36b5d5cd17db2128e0944123bc6ea5fa8b",
+  "runtime_prompt_sha256": "e5f5b94262d2db64a826a0189dd6f21eec6796082e9cdc35257763c734015fe4",
+  "revision_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-revisions/V2S21.json",
+  "revision_sha256": "0a327e2c87015c1a0341861f06bd5f371373470fb993d5935ef693a81ff2d17d",
+  "first_video_sha256": "eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642",
+  "first_video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S21.mp4",
+  "original_task_id": "async_video_f461dcc5a858d04ba0aad338e9dbfbff",
+  "original_state_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/shots/V2S21.json",
+  "reference_ids": [
+    "D23_CROSSFIRE_START_R2",
+    "D23_DREADNOUGHT",
+    "D23_ASSAULT_DESTROYER_R2",
+    "U_GIGA_AIR",
+    "S_REEF"
+  ],
+  "policy": "Exactly one explicitly prepared quality correction per shot. Original state/video/charge preserved. New output requires subsequent actual motion review; proposed selection is not an approval."
+}

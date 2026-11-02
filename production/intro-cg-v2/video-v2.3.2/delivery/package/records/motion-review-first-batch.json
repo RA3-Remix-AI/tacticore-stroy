@@ -1,0 +1,69 @@
+{
+  "status": "sampled_first_batch_motion_pass",
+  "reviewer": "/root/verifier",
+  "completed_at": "2026-10-30T17:48:31.814912+08:00",
+  "method": "Actual generated videos decoded by ffmpeg; viewed six-frame contact sheet plus newly extracted 12-frame fps=2 sequence for each and V09 full-resolution 3-second midframe. Original videos unmodified.",
+  "recommendation": "Proceed with remaining 26 preflight-validated shots. Continue checking outputs individually; this is first-batch gate, not entire-film final acceptance.",
+  "shots": [
+    {
+      "shot_id": "V2S03",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S03.mp4",
+      "video_sha256": "e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "video_duration": 6.041667,
+        "container_duration": 6.08,
+        "fps": "24/1",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_channels": 2
+      },
+      "visual_evidence": {
+        "prior_six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/delivery/package/contact-sheets/V2S03.jpg",
+        "additional_12_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-first-batch/V2S03-12frames.jpg",
+        "additional_12_frame_sheet_sha256": "0aeb737b6c84f050cbac8c93b9ffb8f37496af01315f19a73e02c4f804641b65",
+        "full_resolution_midframe": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-first-batch/V2S03-3s.png"
+      },
+      "observations": [
+        "12-frame sequence shows left foreground dark thermal radiator expanding progressively from narrow folded form to broad panel. Blue gridded solar panels remain deployed and do not execute a folding cycle.",
+        "Spacecraft silhouette and Soviet markings remain coherent while slow lateral camera parallax reveals more radiator area; no full orbital camera circle.",
+        "No visible readable text or watermark in sampled frames."
+      ]
+    },
+    {
+      "shot_id": "V2S09",
+      "status": "sampled_motion_pass",
+      "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S09.mp4",
+      "video_sha256": "bdd74ee88c1be05c59a8918cb57d2e7a43adfc4aa4b88aeedcae955e22cac91b",
+      "technical": {
+        "width": 1280,
+        "height": 720,
+        "video_duration": 6.041667,
+        "container_duration": 6.08,
+        "fps": "24/1",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_channels": 2
+      },
+      "visual_evidence": {
+        "prior_six_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/delivery/package/contact-sheets/V2S09.jpg",
+        "additional_12_frame_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-first-batch/V2S09-12frames.jpg",
+        "additional_12_frame_sheet_sha256": "e90aa8ba957855d70de660a58c6d829e1a913c9fee23dd40d982f6878dbfc59d",
+        "full_resolution_midframe": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/review-first-batch/V2S09-3s.png"
+      },
+      "observations": [
+        "12-frame sequence shows alternating leg/foot phases in foreground warriors and archer, facing/marching screen right; background slides consistently with lateral tracking.",
+        "Archer and warriors remain separate identities with independent bow/banner and lowered carbines/sheath. Principal foreground faces, boots, flag finial, bow ends and gun silhouettes remain inside sampled frames.",
+        "Full 1280x720 midframe confirms flag pole and bow remain distinct from body/arms; no visible weapon swapping, drawn sword, text or watermark."
+      ]
+    }
+  ],
+  "limitations": [
+    "Temporal sampling does not inspect every frame and cannot exclude brief defects between samples.",
+    "Audio stream presence confirmed by ffprobe; audio content has not been listened to or semantically approved.",
+    "Generated video streams are 24fps while final storyboard timeline is 30fps; final edit requires an explicit conform step.",
+    "No paid generation, resubmission, or modification of original MP4 by reviewer."
+  ]
+}

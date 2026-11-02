@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:45:51.606985+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvused8b_4fbda574548b9a70.jpg",
+      "file_uri": "hogi://image/mvused8b_4fbda574548b9a70.jpg",
+      "domain": "image",
+      "file_type": "jpg",
+      "file_name": "d23-engineer.jpg",
+      "size": 523741,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvused8b_4fbda574548b9a70.jpg --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

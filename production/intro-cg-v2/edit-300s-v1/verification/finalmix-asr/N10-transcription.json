@@ -1,0 +1,178 @@
+{
+  "text": " The Allied fleet departed as well. Zeus was ready. Across the sea, preparations hardened into a decision. No retreat.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.94,
+      "text": " The Allied fleet departed as well. Zeus was ready.",
+      "tokens": [
+        50364,
+        440,
+        45620,
+        19396,
+        47018,
+        382,
+        731,
+        13,
+        35003,
+        390,
+        1919,
+        13,
+        50596
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2845066004785998,
+      "compression_ratio": 1.1584158415841583,
+      "no_speech_prob": 0.017338911071419716,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.42,
+          "probability": 0.779084324836731
+        },
+        {
+          "word": " Allied",
+          "start": 0.42,
+          "end": 0.7,
+          "probability": 0.5684371590614319
+        },
+        {
+          "word": " fleet",
+          "start": 0.7,
+          "end": 1.04,
+          "probability": 0.9743192195892334
+        },
+        {
+          "word": " departed",
+          "start": 1.04,
+          "end": 1.48,
+          "probability": 0.9981971383094788
+        },
+        {
+          "word": " as",
+          "start": 1.48,
+          "end": 1.8,
+          "probability": 0.9789096713066101
+        },
+        {
+          "word": " well.",
+          "start": 1.8,
+          "end": 2.3,
+          "probability": 0.9989563226699829
+        },
+        {
+          "word": " Zeus",
+          "start": 2.96,
+          "end": 3.16,
+          "probability": 0.9246780276298523
+        },
+        {
+          "word": " was",
+          "start": 3.16,
+          "end": 3.6,
+          "probability": 0.9981663823127747
+        },
+        {
+          "word": " ready.",
+          "start": 3.6,
+          "end": 3.94,
+          "probability": 0.999602735042572
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.9,
+      "end": 9.66,
+      "text": " Across the sea, preparations hardened into a decision. No retreat.",
+      "tokens": [
+        50596,
+        34527,
+        264,
+        4158,
+        11,
+        34122,
+        42605,
+        666,
+        257,
+        3537,
+        13,
+        883,
+        15505,
+        13,
+        50864
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2845066004785998,
+      "compression_ratio": 1.1584158415841583,
+      "no_speech_prob": 0.017338911071419716,
+      "words": [
+        {
+          "word": " Across",
+          "start": 4.9,
+          "end": 5.16,
+          "probability": 0.9978112578392029
+        },
+        {
+          "word": " the",
+          "start": 5.16,
+          "end": 5.44,
+          "probability": 0.9985230565071106
+        },
+        {
+          "word": " sea,",
+          "start": 5.44,
+          "end": 5.82,
+          "probability": 0.9805780649185181
+        },
+        {
+          "word": " preparations",
+          "start": 6.52,
+          "end": 6.66,
+          "probability": 0.9884011745452881
+        },
+        {
+          "word": " hardened",
+          "start": 6.66,
+          "end": 7.18,
+          "probability": 0.9984506368637085
+        },
+        {
+          "word": " into",
+          "start": 7.18,
+          "end": 7.54,
+          "probability": 0.9966778755187988
+        },
+        {
+          "word": " a",
+          "start": 7.54,
+          "end": 7.84,
+          "probability": 0.9971766471862793
+        },
+        {
+          "word": " decision.",
+          "start": 7.84,
+          "end": 8.12,
+          "probability": 0.9972774386405945
+        },
+        {
+          "word": " No",
+          "start": 8.78,
+          "end": 9.12,
+          "probability": 0.9348591566085815
+        },
+        {
+          "word": " retreat.",
+          "start": 9.12,
+          "end": 9.66,
+          "probability": 0.9936543703079224
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

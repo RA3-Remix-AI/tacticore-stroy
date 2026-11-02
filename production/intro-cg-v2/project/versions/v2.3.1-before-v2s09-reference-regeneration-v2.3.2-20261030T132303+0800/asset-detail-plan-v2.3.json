@@ -1,0 +1,1356 @@
+{
+  "version": "2.3.1",
+  "status": "local_generation_and_current_reference_integration_complete",
+  "purpose": "RA3 source-anchored detailed single-subject references for Seedance2.5",
+  "generation_model_id": 59,
+  "assets": [
+    {
+      "id": "D23_CONSCRIPT",
+      "title": "红警3征召兵·调查组身份",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-conscript.jpg",
+      "ratio": "3:4",
+      "resolution": "2K",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/conscript-concept-large.jpg"
+      ],
+      "dependencies": [],
+      "used_by": [
+        "V2S23",
+        "V2S24"
+      ],
+      "source_class": "RA3_original_unit_design",
+      "replaces": [
+        "X_SOVIET_INVESTIGATOR"
+      ],
+      "prompt": "Create one highly detailed cinematic 3D asset reference of the Red Alert 3 Soviet Conscript from the supplied original concept art. Preserve the recognizable original design exactly: red-star ushanka fur cap with folded ear flaps, human face visible; dark crimson knee-length heavy wool military coat with double-row fasteners, yellow piping and rectangular shoulder boards; dark brown waist belt and diagonal leather strap, tan canvas side satchel, black gloves and tall black boots. One ADK-45 rifle with its very large original blade bayonet, matching the concept silhouette, slung safely muzzle down at his side so torso and both hands remain readable. One anonymous adult male, full body head to soles, front three-quarter neutral standing pose, 10 percent clear margin around cap, boots, bayonet. Plain evenly lit cool gray studio background, feet on plain floor, no environment or extra figures. Film-quality sculpted cloth weight, visible wool weave, leather stitching, restrained chipped painted metal, realistic hands and seams, crisp depth of field over whole subject. Improve material resolution while retaining RA3 stylized proportions. Do not modernize into MOLLE plate carrier, combat helmet, modern camouflage or generic tactical soldier. No poster, no caption, no logo lettering, no collage, no action or firing. This is an identity asset, not a scene.",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-conscript.jpg",
+      "actual_sha256": "696822f77f8bfd1c26c81b8ac0996f94dfafaaaa50e85e6fdc475ea91cb2a5da",
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_CONSCRIPT",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-conscript.jpg",
+        "evidence": "Actual view_image compared with 1024px RA3 concept: red-star ushanka, exposed adult face, long red wool coat/yellow edging, leather diagonal strap+waistbelt, canvas side satchel, dark gloves/boots and oversized rifle/bayonet maintained. Neutral background, one figure, all feet/head/weapon visible; cloth weave, leather seams and metal details clear. No MOLLE or generic modern helmet.",
+        "use_constraints": [
+          "Anonymous adult RA3 Conscript design; do not invent officer rank from decorative shoulderboards.",
+          "Identity only; studio background does not determine scene.",
+          "V25 use red cuff and black glove only; V27 bare hand must be separately prepared, not copy glove.",
+          "Static identity approval, no motion validation."
+        ]
+      }
+    },
+    {
+      "id": "D23_IMPERIAL_WARRIOR",
+      "title": "红警3帝国武士·登陆身份",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg",
+      "ratio": "3:4",
+      "resolution": "2K",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/imperial-warrior-front-back.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/imperial-warrior-katana.jpg"
+      ],
+      "dependencies": [],
+      "used_by": [
+        "V2S09",
+        "V2S23"
+      ],
+      "source_class": "RA3_original_unit_design",
+      "replaces": [
+        "X_EMPIRE_LANDING_TROOPER"
+      ],
+      "prompt": "Generate ONE full-body cinematic 3D Red Alert 3 Imperial Warrior asset, with the original game character design faithfully preserved. Reference 1 front/back concept is only a design source: output ONE person, not two or a turnaround. Reference 2 shows exact helmet/chest material and khaki clothing details. Keep short-brim jingasa-inspired helmet with stacked segmented rear neck guard; visible adult Japanese face, NO sealed face mask or T visor. Pale gray-white angular chest armor with two red sun discs, central black vertical vent, dark inset panels; layered shoulder protection over loose khaki sleeves; wide khaki trousers gathered with pale cloth leg wraps, split-toe tan footwear, green diagonal equipment strap. A long white-and-black MX-Type-2 carbine hangs on the sling at the side, matching reference1 weapon housing and dark curved magazine, and one sheathed katana at hip. Hands relaxed, no attack pose. Neutral front three-quarter stance, head-to-toes fully visible with 10 percent margins, plain evenly lit gray studio backdrop and floor. Detailed armor seams, mounting screws, layered neck plates, thick canvas weave, stitching, light edge wear, exact readable silhouette and anatomically correct hands. Modern cinematic material rendering without redesigning the costume. No futuristic all-body white exosuit, no clone/stormtrooper helmet, no modern AR rifle, no battlefield, no giant flags, no duplicate person, no captions or title text.",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg",
+      "actual_sha256": "0329f0c068e456c2487e9bf03074d8f44c22a9a99a8a029aa3f33a3f3c2c3783",
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_IMPERIAL_WARRIOR",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg",
+        "evidence": "Actual view_image comparison against RA3 front/back and katana concept: exposed face, short brim+layered neck guard, white chest twin sun discs and central black vent, green sling, khaki loose clothing, wrapped calves and split-toe footwear all preserved. One figure on gray ground, complete helmet/feet/weapon margins; fabric seams, armor fasteners and layer thickness readable. Sealed sci-fi T-mask/full white limbs removed. Long white carbine and sheathed katana present.",
+        "use_constraints": [
+          "Use as anonymous RA3 Imperial Warrior identity for landing medium/distant view.",
+          "Do not copy neutral studio into island scene.",
+          "Not an exact engineering drawing of MX-Type-2; use original concept separately if a weapon macro shot is added.",
+          "No new attack/katana-draw action; katana remains sheathed.",
+          "Static identity approval, no motion validation."
+        ]
+      }
+    },
+    {
+      "id": "D23_ASSAULT_DESTROYER",
+      "title": "红警3突袭驱逐舰·完整舰型",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-assault-destroyer.jpg",
+      "ratio": "16:9",
+      "resolution": "2K",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/assault-destroyer-concept.png"
+      ],
+      "dependencies": [],
+      "used_by": [],
+      "source_class": "RA3_original_unit_design",
+      "replaces": [
+        "X_ALLIED_ESCORT_ID"
+      ],
+      "prompt": "Create a single detailed cinematic 3D reference of the Red Alert 3 Allied Assault Destroyer faithfully matching this original game render. Keep the short broad heavily armored amphibious hull, two integrated low side hull shoulders, blocky stepped midship superstructure, exactly ONE long single-barrel swivelling bow gun on its pedestal, tall aft radar tower with ONE open dish and thin antennas, smaller forward round-topped bridge. Silver-gray heavy armor with blue team-color panels, sober physically painted Allied insignia. No new turrets, missiles, crane, carrier deck, hangar or invented cargo hatch. Retain the original unusual compact proportions, not a modern frigate. Whole ship bow and stern and all antenna tips visible, front three-quarter starboard view above calm shallow gray water, plain neutral hazy horizon, no other ship or aircraft. Ship fills about 75 percent of 16:9 frame with clear margins. High clarity across silhouette, hull seams, access plates, rivets, gun pivot, vents, radar supports, damp weathered metal and accurate waterline; cinematic film material rendering without adding greebles that change structural topology. Gun idle, no muzzle flash, no trails. No game logo, labels, UI or text.",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-assault-destroyer.jpg",
+      "actual_sha256": "43b18e85c50c406f71f6316ed47a3869609d1679cb03f4f3675c4a9ff53c7b56",
+      "current_reference": false,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_ASSAULT_DESTROYER",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-assault-destroyer.jpg",
+        "evidence": "Actually viewed against RA3 game and concept: short wide angular hull, separated side sponsons, one elevated exposed foregun, stepped low bridge and high aft dish tower maintained. No invented cargo bay, crane or WW2 multi-turret cruiser. Clear panel seams, vents and gun mounting details. Upper slender antenna approaches/crosses top boundary; principal dish and whole hull remain readable.",
+        "use_constraints": [
+          "Ship identity and silhouette; sea background does not replace shot start.",
+          "Topmost slender mast tip is not complete: do not use this image to infer exact antenna length/count or as uncropped whole-object turnaround.",
+          "No cargo-crane/transport-bay action on this unit.",
+          "Static visual identity only."
+        ]
+      }
+    },
+    {
+      "id": "D23_DREADNOUGHT",
+      "title": "红警3无畏战列舰·三座导弹发射架",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-dreadnought.jpg",
+      "ratio": "16:9",
+      "resolution": "2K",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/dreadnought-concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/dreadnought-game.png"
+      ],
+      "dependencies": [],
+      "used_by": [
+        "V2S16",
+        "V2S17",
+        "V2S19",
+        "V2S21"
+      ],
+      "source_class": "RA3_original_unit_design",
+      "replaces": [
+        "X_SOVIET_GUNSHIP_ID",
+        "X_SOVIET_GUNSHIP_ID_R2"
+      ],
+      "prompt": "Render ONE cinematic 3D Red Alert 3 Soviet Dreadnought matching the supplied original unit sheet and game screenshot. Reference1 gives exact hull structure in multiple views, reference2 confirms completed-game color and deck arrangement. Output ONE complete ship in an elevated front starboard three-quarter view, not a model sheet. Preserve original blunt rounded heavy olive hull, bulbous red armor patches, narrow forward section and broader aft hull, exactly THREE massive exposed V4 rocket cradle launchers in the original triangular arrangement: one forward centerline and two behind port/starboard. Each cradle carries one large olive rocket with a white neck and red nose, not gun barrels. Keep central small mast and aft two angled exhaust stacks, original red-star and hammer-sickle painted markings. Emphasize launcher pivots, hydraulic supports, rails, loading guides, rigid rocket fins, deck seams, safety railings, consistent believable scale. Plain calm cold-gray sea and neutral horizon, complete bow/stern/mast with generous margins, every launcher readable and unoccluded. All rockets loaded and idle, no fire smoke or modern VLS cells, no twin cannon turrets, no giant new bridges. Cinematic realistic material fidelity over original RA3 silhouette. No logo lettering, diagram, multiple views or UI.",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-dreadnought.jpg",
+      "actual_sha256": "338a96fea12a2f8391cf407aa37a6a4cfc5cbcd77118ed6ed5862fbe6d81e403",
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_DREADNOUGHT",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-dreadnought.jpg",
+        "evidence": "Actual view compared with concept orthographic and gameplay: three distinct red-tipped white-band V4-like missiles on hinged racks (two elevated, forward one lowered), green rounded segmented hull, stepped center tower, paired aft stacks and red star/hammer-sickle marks retained. No conventional twin-gun turret. Hydraulic rack mounts, rivets, railings and plating readable; whole hull and main mast visible.",
+        "use_constraints": [
+          "Identity reference, not one shared firing-start frame: two racks are already elevated while forward rack is low.",
+          "For V19 start, establish selected rack state clearly and use a missile launch; never animate these as cannon barrels or shell muzzle flash.",
+          "Exactly three launch racks; do not add VLS bank or fourth missile rack.",
+          "No inference of range, damage or new weapon mechanics from this illustration.",
+          "Static identity approval only."
+        ]
+      }
+    },
+    {
+      "id": "D23_FUTURE_TANK",
+      "title": "红警3未来坦克X-1·自主平台原型",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-future-tank.jpg",
+      "ratio": "16:9",
+      "resolution": "2K",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/future-tank-concept.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/future-tank-game.jpg"
+      ],
+      "dependencies": [],
+      "used_by": [
+        "V2S26"
+      ],
+      "source_class": "RA3_original_unit_design",
+      "replaces": [
+        "E_PLATFORM"
+      ],
+      "prompt": "One highly detailed cinematic asset render of the original Red Alert 3 Uprising Future Tank X-1. Use ref1 original render for structure and ref2 gameplay for blue Allied team-color accents. Exactly two broad separated tread units; an upright compact armored torso on central rotating pedestal; two symmetrical thick cylindrical neutron-disruptor arms with recessed open muzzles and surrounding structural rings; short thick articulated shoulder mounts and hanging cables; two small forward sensor lights and compact top sensor unit. No humanoid legs, no extra arms, no conventional long tank cannon. Complete vehicle at neutral elevated front three-quarter angle on a plain studio floor, entire treads and two arms uncropped, 10 percent clear margins. Articulated tracks, visible bolts, panel joints, vent slots, cables and fittings sharply resolved, cast dark silver armor with blue panels, restrained yellow edge markings. Both weapon arms inert; no glowing beams, no firing. Preserve the original recognizable compact silhouette and mechanical structure, only improve material and surface resolution for film rendering. Single vehicle, gray background, no text labels, logos, collage, multiple views or game HUD.",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-future-tank.jpg",
+      "actual_sha256": "372edc1b379034fb5637db318a9cfd91ef9803cf6ea64a486d21f5e22dfa3239",
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_FUTURE_TANK",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-future-tank.jpg",
+        "evidence": "Actually viewed against Uprising game and concept: two separate crawler units, tall central pivot torso, paired arm-mounted cylindrical cannon assemblies, front three circular sensors and curved upper shoulder rails maintained. Blue panels/yellow trim, joints, track links, cable conduit and vents sharp. No wheels, third track, extra gun arms or humanoid legs.",
+        "use_constraints": [
+          "Uprising Future Tank identity; AI experiment assignment remains project-fiction.",
+          "Do not infer new weapon operation from static arm rendering.",
+          "Scene motion only reverse along track axis; no transforming into other unit."
+        ]
+      }
+    },
+    {
+      "id": "D23_ENGINEER",
+      "title": "红警3盟军工程师·实验设备技术员",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-engineer.jpg",
+      "ratio": "3:4",
+      "resolution": "2K",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/allied-engineer-concept-fragment.png"
+      ],
+      "dependencies": [],
+      "used_by": [
+        "V2S26",
+        "V2S27"
+      ],
+      "source_class": "RA3_derived_wardrobe_completion",
+      "replaces": [
+        "X_ANONYMOUS_TECHNICIAN"
+      ],
+      "prompt": "Create ONE highly detailed cinematic 3D equipment technician identity asset directly based on the original Red Alert 3 Allied Engineer concept fragment. Preserve exact visible design: round yellow segmented hardhat with short brim; blue-green transparent safety goggles with visible anonymous adult male face; khaki high-collar zip-front work coverall, dark H-shaped utility suspenders and belt with two large side tool pouches, long black protective work gloves. Neutral standing three-quarter front view, full body; complete the unseen lower legs with matching khaki work trousers and plain dark work boots, no extra armor or weapons. This lower-body completion is for film continuity, not a new unit. Fine woven fabric, reinforced seams, zipper teeth, scuffed helmet paint, readable glove construction and practical tool loops. Plain evenly lit gray studio background, full head and soles with clear margins, crisp focus, no dramatic lab background or second person. No generic white scientist coat, no modern military plate carrier, no weapon, no name tag, no readable text, no giant logos. Keep original Red Alert 3 workwear silhouette rather than redesigning as space mechanic.",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-engineer.jpg",
+      "actual_sha256": "8120da7db8030004642b85f5a74cf7be8d888896638e8deac4a5f68129589f0e",
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_ENGINEER",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-engineer.jpg",
+        "evidence": "Actual view compared with Allied Engineer concept fragment: yellow domed hardhat, blue transparent goggles, khaki standcollar zip coverall, dark H harness, paired utility pouches and long black gloves match. Full-body continuation plausible with fabric weave/seams, clear boots and uncropped margins. No generic lab coat, weapon or new insignia.",
+        "use_constraints": [
+          "Anonymous equipment technician visually derived from Allied Engineer costume; no named official scientist or new responsibility/backstory.",
+          "Below-thigh trouser/boot completion is project-derived because original source is a partial concept.",
+          "Image shows overlapping gloved hands: use for identity, not finger-grip anatomy or operating pose.",
+          "Static identity only."
+        ]
+      }
+    },
+    {
+      "id": "D23_TEST_SUBJECT",
+      "title": "征召兵制服衍生·成年受试者",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-test-subject.jpg",
+      "ratio": "3:4",
+      "resolution": "2K",
+      "references": [
+        "D23_CONSCRIPT"
+      ],
+      "dependencies": [
+        "D23_CONSCRIPT"
+      ],
+      "used_by": [
+        "V2S27"
+      ],
+      "source_class": "RA3_source_anchored_story_prop_or_scene",
+      "replaces": [
+        "X_ADULT_TEST_SUBJECT"
+      ],
+      "prompt": "Using the supplied approved Red Alert 3 Conscript identity, create ONE anonymous adult male ordinary soldier seated calmly in a practical steel test chair. Preserve face and dark crimson thick wool coat, yellow cuff piping, brown leather belt and diagonal strap, black boots. Remove the fur hat, rifle, bayonet, satchel and BOTH gloves for the non-combat test. Bare normal hands rest loosely on chair arm supports, no injury, no implants, no restraints across skin. Three-quarter full-body view, all chair feet and both hands visible, quiet neutral gray studio background. Keep distinctive original RA3 clothing details and heavy wool seams, not modern green fatigues or a tactical vest. The simple steel chair and removed equipment are story adaptations; do not add extra weapons, cybernetic body parts, symbols or personnel. Detailed realistic skin, five fingers per hand, garment stitching, chipped dark metal and rubber pads. No captions or logo text. Subject and chair only, relaxed pre-action pose, not yet gripping any control.",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-test-subject.jpg",
+      "actual_sha256": "20b0a164237c2efd0252282e282e2b6be9841fe9fa815af626669957aa8ab0e7",
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_TEST_SUBJECT",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-test-subject.jpg",
+        "evidence": "Viewed against approved Conscript and original concept. Adult exposed face, crimson wool/yellow trim, diagonal leather strap, boots and steel chair maintained. Equipment/gloves removed, both bare hands and all chair feet visible. Fingers coherent at identity scale; no injuries or implants.",
+        "use_constraints": [
+          "Story-derived test subject wearing Conscript-based clothing; test role/chair are not original RA3 canon.",
+          "Identity only; gray studio must not determine scene. Hands rest on chair arms, not operating a grip: V27 needs its own bare-hand/control start.",
+          "Do not infer officer rank from shoulderboards. Static review, motion unverified."
+        ],
+        "real_dimensions": [
+          1536,
+          2048
+        ],
+        "format": "JPEG",
+        "reviewed_at": "2026-10-30T02:41:30.147561+00:00",
+        "reviewer": "independent_review_four"
+      }
+    },
+    {
+      "id": "D23_GLOVE_DETAIL",
+      "title": "焦纸桌面·征召兵手套红袖起态",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-glove-detail.jpg",
+      "ratio": "16:9",
+      "resolution": "2K",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/lab-burnt-document-start-v1.jpg",
+        "D23_CONSCRIPT"
+      ],
+      "dependencies": [
+        "D23_CONSCRIPT"
+      ],
+      "used_by": [
+        "V2S25"
+      ],
+      "source_class": "RA3_source_anchored_story_prop_or_scene",
+      "replaces": [
+        "LAB_BURNT_DOCUMENT_START"
+      ],
+      "prompt": "Edit reference1 into a high-detail Red Alert 3 story shot while preserving its exact tabletop camera, burnt folded document, scorch shape, lighting and hand position. Replace only the visible soldier clothing/hand equipment to match reference2 Red Alert 3 Conscript: dark crimson heavy wool cuff with thin yellow trim and black leather five-finger glove. Reference2 is only a sleeve/glove source, never import full person, hat, face, rifle or its gray studio. The main sheet partly rests on the table, but its right edge is visibly curled upward and lightly held by gloved fingertips, leaving a clear later action of smoothing that raised edge flat. No added second page or readable diagrams or text. Sharp leather seams, finger folds, charred paper fibers, soot and tabletop scratches. One complete cinematic 16:9 scene for the later unfolding action; no new objects, no character portraits, no gore or logo lettering.",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-glove-detail.jpg",
+      "actual_sha256": "6cbda770363c5ea52eede60b69d7b02bf3533e25eff90ebb89ea0481b15b67ec",
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_GLOVE_DETAIL",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-glove-detail.jpg",
+        "evidence": "Viewed against original burnt-document scene and Conscript. Tabletop perspective, scorch contour, curled right edge and hand position retained; crimson wool cuff/yellow trim and black leather glove match costume. One blank main sheet ready to smooth, no readable text.",
+        "use_constraints": [
+          "V25 smooth one curled sheet flat; no extra sheets or generated diagrams/text.",
+          "Cuff/glove establishes derived costume only, not named person. Left-edge rolled textile must not animate as second hand.",
+          "Defocused rear generic case is not D23_DATA_CASE identity: keep it blurred/obscured or harmonize if prominent. Static review only."
+        ],
+        "real_dimensions": [
+          2560,
+          1440
+        ],
+        "format": "JPEG",
+        "reviewed_at": "2026-10-30T02:41:30.147968+00:00",
+        "reviewer": "independent_review_four"
+      }
+    },
+    {
+      "id": "D23_DATA_CASE",
+      "title": "FutureTech实验数据箱·原作工业设计衍生",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-data-case.jpg",
+      "ratio": "16:9",
+      "resolution": "2K",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/future-tank-concept.jpg"
+      ],
+      "dependencies": [],
+      "used_by": [
+        "V2S22"
+      ],
+      "source_class": "RA3_source_anchored_story_prop_or_scene",
+      "replaces": [],
+      "prompt": "Design a single closed portable FutureTech experimental data transport case for a Red Alert 3 Uprising-derived fictional laboratory. Reference is the official Future Tank X-1 industrial design: borrow only its beveled dark silver panels, deep blue inset strips, inset circular diagnostic fittings, yellow edge warnings, recessed fasteners, heavy hinge design and a small physical Allied wing insignia. Do NOT put a tank, wheels, gun arms or character in the image. The case is a story prop, not a game unit: a compact sealed rectangular metal case with two folding handles, four mechanical locking latches, a recessed unlit connector socket and two blue side insets, no glowing brain or hologram. Show a single case on a plain gray table, three-quarter angle with whole case and all edges visible. Rich precise hard-surface detail, individual screw heads, rubber gasket seam, scuffed handles, believable metal thickness, legible structure at 2K; restrained wear. No labels, words, captions or collage. This is an identity reference for the same case reused in lab and evacuation shots.",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-data-case.jpg",
+      "actual_sha256": "0463281a7df45de45e65761e90f42045a448231f8464e61d47290d6d715e153b",
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_DATA_CASE",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-data-case.jpg",
+        "evidence": "Viewed against Future Tank concept. Closed beveled silver case, blue insets, yellow markings, circular fittings and fasteners draw from source industrial design. Full edges, gasket, handles and connector visible; no tank parts, hologram or text. Two front latches plus rear hinge-like blocks visible; four locking latches are not established.",
+        "use_constraints": [
+          "Story-derived FutureTech data case, not original RA3 canonical device/unit.",
+          "Freeze silver shell/blue insets/wing badge/front connector across V22/V24/V27.",
+          "Only two front latches visibly established; do not claim or animate four locking latches. No opening or unseen contents.",
+          "Studio background identity-only."
+        ],
+        "real_dimensions": [
+          3840,
+          2160
+        ],
+        "format": "JPEG",
+        "reviewed_at": "2026-10-30T02:41:30.147975+00:00",
+        "reviewer": "independent_review_four"
+      }
+    },
+    {
+      "id": "D23_ASSAULT_DESTROYER_R2",
+      "title": "突袭驱逐舰·完整桅杆留边修订",
+      "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-assault-destroyer-r2.jpg",
+      "ratio": "16:9",
+      "resolution": "2K",
+      "references": [
+        "D23_ASSAULT_DESTROYER"
+      ],
+      "dependencies": [
+        "D23_ASSAULT_DESTROYER"
+      ],
+      "used_by": [
+        "V2S16",
+        "V2S18",
+        "V2S21"
+      ],
+      "source_class": "RA3_original_unit_design",
+      "replaces": [
+        "D23_ASSAULT_DESTROYER"
+      ],
+      "prompt": "Edit this approved Red Alert 3 Assault Destroyer identity image ONLY to pull the camera back enough to show the entire top antenna. Make the ship about 70 percent of frame width and leave at least 8 percent empty sky above the highest mast tip and 8 percent water below the hull. Complete the truncated tip as one thin continuation of the existing antenna. Preserve absolutely all ship structures, single bow gun, tall radar dish, small bridge, short broad silver-blue hull, insignia, camera angle, lighting and waterline. No additional weapons, antenna branches, redesigned structure, new objects or text. Keep crisp high-resolution metal panel and mechanical detail; no cropping of any extremity.",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-assault-destroyer-r2.jpg",
+      "actual_sha256": "fe5d7ab338e2d8e3c701caf4ac88fd06a94f215522816c3631054734582ee196",
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_ASSAULT_DESTROYER_R2",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-assault-destroyer-r2.jpg",
+        "evidence": "Viewed against prior approved output and original RA3 source. Complete tall antenna now in frame, about 7 percent top margin; entire broad hull/waterline visible. Single bow gun, tall aft dish, low bridge, sponsons and silver-blue silhouette maintained. No extra weapons, crane or cargo bay.",
+        "use_constraints": [
+          "Preferred whole-ship identity replacing mast-cropped D23_ASSAULT_DESTROYER.",
+          "No cargo-bay/hoist/transport actions on this combat ship; retain one bow gun.",
+          "Reference daylight/sea must not override overcast battle weather/axis.",
+          "Keep mast uncropped; static identity does not validate turning or motion."
+        ],
+        "real_dimensions": [
+          2048,
+          1152
+        ],
+        "format": "JPEG",
+        "reviewed_at": "2026-10-30T02:41:30.147981+00:00",
+        "reviewer": "independent_review_four"
+      }
+    },
+    {
+      "id": "D23_FLEET_START",
+      "title": "D23_FLEET_START",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-fleet-start.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-fleet-start.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-assault-destroyer-r2.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-dreadnought.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-coalition-axis.jpg"
+      ],
+      "prompt": null,
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_FLEET_START",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S16"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/battle-generation.json",
+      "review_id": "D23_FLEET_START",
+      "actual_sha256": "c42aa18488916d4cae2de8929d8bbc56ba7506e1d9f136e6d1ad6f46cc1457a2",
+      "used_by": [
+        "V2S16"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_FLEET_START",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-fleet-start.png",
+        "sha256": "c42aa18488916d4cae2de8929d8bbc56ba7506e1d9f136e6d1ad6f46cc1457a2",
+        "reviewed_at": "2026-10-30T10:45:23.817958+08:00",
+        "evidence": "Actually viewed final image and all five source images. Left-near Allied ship retains silver-blue short broad hull, single bow gun, low bridge and tall aft dish/mast; center Soviet hull retains olive armored outline, three distinct loaded red-tipped rockets, rear exhaust stacks and tower. Both bows face screen-right with straight wakes trailing left. Right rear Iron remains low at waterline with spread limbs and compact red sensors; distant Zeus remains airborne, separate from water. Cold gray overcast light, layered reef horizon, wet metal and depth agree with battle start; no attack/shell impact has happened. Old generic cruisers are absent.",
+        "use_constraints": [
+          "V16 establishes the new battle B-axis: Allied near-left lane and Soviet center/right lane both advance screen-right; later scenes must derive this new image, not copy old X_COALITION_AXIS ship positions.",
+          "All three Soviet missiles remain loaded and idle in V16; do not start launch effects before V19.",
+          "Iron stays low at waterline, no standing legs above sea or new antiair weapons; distant Zeus stays airborne.",
+          "Distant Zeus is contextual silhouette, not a close-up engineering reference; keep U_ZEUS auxiliary identity for forked bow/core.",
+          "Static scene approval only; bow/wake direction is readable but actual motion and cross-shot continuity remain untested."
+        ]
+      }
+    },
+    {
+      "id": "D23_LANDING_START",
+      "title": "D23_LANDING_START",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-landing-start.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-landing-start.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-landing-two-reefs.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-conscript.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg"
+      ],
+      "prompt": null,
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_LANDING_START",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S23"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/battle-generation.json",
+      "review_id": "D23_LANDING_START",
+      "actual_sha256": "e57477060e4640e8dda6efa24502aa14f8fff765dfe0a6c3a76aee1879f93486",
+      "used_by": [],
+      "current_reference": false,
+      "review_status": "fail",
+      "review_evidence": {
+        "id": "D23_LANDING_START",
+        "status": "fail",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-landing-start.png",
+        "sha256": "e57477060e4640e8dda6efa24502aa14f8fff765dfe0a6c3a76aee1879f93486",
+        "reviewed_at": "2026-10-30T10:52:07.823306+08:00",
+        "evidence": "Actually viewed first version: near Soviet figures face down/right across the water, away from their left steel doorway and intended continuation path. Shore separation, identities and lighting are otherwise usable but action start contradicts V23 approach-to-own-entrance.",
+        "use_constraints": [
+          "Historical rejected version only; never use as current V23 main scene. Replace with independently passed D23_LANDING_START_R2."
+        ],
+        "superseded_by": "D23_LANDING_START_R2"
+      }
+    },
+    {
+      "id": "D23_AMBUSH_START",
+      "title": "D23_AMBUSH_START",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-ambush-start.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-ambush-start.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-fleet-start.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png"
+      ],
+      "prompt": null,
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_AMBUSH_START",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S17"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/battle-generation.json",
+      "review_id": "D23_AMBUSH_START",
+      "actual_sha256": "a22be7d17023a1c406e0e9580ddda3c8292bfac9e6841f339a0754472e6e2c5d",
+      "used_by": [
+        "V2S17"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_AMBUSH_START",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-ambush-start.png",
+        "sha256": "a22be7d17023a1c406e0e9580ddda3c8292bfac9e6841f339a0754472e6e2c5d",
+        "reviewed_at": "2026-10-30T10:47:50.009613+08:00",
+        "evidence": "Actually viewed final and source Iron/Giga identities, approved fleet start and Dreadnought. Near Iron keeps red/olive compact hull, red sensor clusters, short triple front weapons and spread partly immersed limbs; no upright land stance or extra antiair armament. Rear Dreadnought has three loaded rockets and right-facing bow. Complete calm pre-impact water remains ahead; right-distant Giga is the supplied bodyless head, isolated above reef horizon. Cold-gray film lighting, spray and depth match new battle start.",
+        "use_constraints": [
+          "Use as V17 pre-impact state: no water-column/explosion already exists; add only one right-origin attack and one hit ahead of Soviet formation.",
+          "Iron remains low at waterline with partly immersed legs; do not turn into standing walker, add antiair, or reveal transparent water cross-section.",
+          "Distant Giga is a bodyless head and stays in the right far layer; no torso, arms or close approach.",
+          "Soviet Dreadnought continues toward screen-right; no missile launch in this shot. Static image only, motion unverified."
+        ]
+      }
+    },
+    {
+      "id": "D23_TURN_START",
+      "title": "D23_TURN_START",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-turn-start.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-turn-start.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-fleet-start.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-assault-destroyer-r2.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-dreadnought.jpg"
+      ],
+      "prompt": null,
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_TURN_START",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S18"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/battle-generation.json",
+      "review_id": "D23_TURN_START",
+      "actual_sha256": "8af3ba9e90f59c9597ea0856265fe13b6d99d1852c327d1cccc97d7e6be7914c",
+      "used_by": [
+        "V2S18"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_TURN_START",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-turn-start.png",
+        "sha256": "8af3ba9e90f59c9597ea0856265fe13b6d99d1852c327d1cccc97d7e6be7914c",
+        "reviewed_at": "2026-10-30T10:47:50.011436+08:00",
+        "evidence": "Actually viewed final against approved R2 destroyer, Dreadnought and fleet start. Near Allied stern at left/bow at right, one forward gun, tall complete mast/dish and broad stepped hull preserve identity. Distant Soviet bow also faces right with three loaded rockets. Both wakes trail left with no preexisting turn arc. Left open sea allows later retreat; overcast light and distant reefs maintain battle continuity.",
+        "use_constraints": [
+          "V18 starts with both ships traveling screen-right in separate lanes and straight wakes; only near Allied ship begins a smooth leftward turn.",
+          "Far Soviet ship must continue straight screen-right throughout; never reverse it while turning the Allied ship.",
+          "Allied vessel retains exactly one bow gun, complete mast and no invented cargo bay/crane; neither ship fires here.",
+          "Turning is future motion; do not call the static frame evidence that complete turn animation or cross-shot continuity is already verified."
+        ]
+      }
+    },
+    {
+      "id": "D23_LAUNCH_START",
+      "title": "D23_LAUNCH_START",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-launch-start.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-launch-start.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-dreadnought.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-fleet-start.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-assault-destroyer-r2.jpg"
+      ],
+      "prompt": "Use case: stylized-concept. D23_LAUNCH_START ONE 16:9 cinematic Red Alert3 pre-rendered CGI starting image. Ref1 is the canonical Soviet Dreadnought identity: rounded olive segmented hull, stepped central tower, twin rear exhaust funnels and exactly THREE individual red-tipped white-banded V4 rockets on separate hinged racks. Ref2 supplies matching cold gray overcast fleet lighting/ocean. Ref3 supplies exact distant Allied Assault Destroyer shape ONLY, not its sunny sea. Composition from low diagonal REAR deck on the Soviet ship looking across the mounted rockets to open ocean LEFT. ONE chosen forward rack is raised at about45 degrees with its full red-tipped rocket loaded and poised for launch to upper LEFT; the other TWO separate rockets remain fully loaded and stationary lower in their own racks. Count exactly THREE missiles TOTAL clearly separated by visible mount spacing, no extra hidden VLS/cannon turrets. Need recognizable hydraulics/hinges/steel rack guides, distinct whole chosen missile nose and engine end, no occluding rails across it. One small Allied destroyer far LEFT horizon with bow facing LEFT, implying retreat; no cargo bay or crane. All engine nozzles dark, NO flame, smoke or muzzle flash before launch. Wet riveted olive plating and sharp contact shadows in foreground, sea foam and retreating ship mid-far, brooding layered clouds/silver edge light. Weight, deep depth and photoreal material polish like RA3 Empire CGI, but Soviet design retained. No people, text, UI, collage, no conventional gun barrel or shell. This scene begins before ONE missile ignites during video.",
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_LAUNCH_START",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S19"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/battle-generation.json",
+      "review_id": "D23_LAUNCH_START",
+      "actual_sha256": "880bf243b7b430732a51b8ece1d9cfdbfeb10ab12dfdba9fe6e7c77c92b49dc1",
+      "used_by": [
+        "V2S19"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_LAUNCH_START",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-launch-start.png",
+        "sha256": "880bf243b7b430732a51b8ece1d9cfdbfeb10ab12dfdba9fe6e7c77c92b49dc1",
+        "reviewed_at": "2026-10-30T10:51:42.956466+08:00",
+        "evidence": "Actually viewed against original generated Dreadnought identity, approved fleet start and destroyer R2. Three separate V4 rocket cradles with three red-tipped loaded rockets remain readable; near selected rocket is raised steeply and idle with a clear upper-left departure path. No ignition, exhaust, gun turret or muzzle flash exists yet. Distant Allied single-gun/dish silhouette retreats screen-left; cold overcast sea and low deck camera preserve battle weight. Thick plating, hydraulics and rails readable.",
+        "use_constraints": [
+          "V19 only the nearest high raised V4 rocket ignites and leaves its existing cradle toward upper-left; do not rotate launchers or change ship heading during the action.",
+          "Keep exactly three cradles; other two rockets stay loaded in their present angles. No salvo, conventional cannon barrels or shell muzzle flash.",
+          "Far Allied vessel is a background leftward target silhouette, not cargo craft; do not add a second collision or target-hit event inside this launch shot.",
+          "This is a partial-deck start image, not a full-ship turnaround or proof of unseen launcher traverse mechanics. Static review only."
+        ]
+      }
+    },
+    {
+      "id": "D23_CROSSFIRE_START",
+      "title": "D23_CROSSFIRE_START",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-crossfire-start.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-crossfire-start.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-fleet-start.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-assault-destroyer-r2.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-dreadnought.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png"
+      ],
+      "prompt": null,
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_CROSSFIRE_START",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S21"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/battle-generation.json",
+      "review_id": "D23_CROSSFIRE_START",
+      "actual_sha256": "566aac5eb34668b4248b2dbffea0308c3e0e0caa42a8bbaf83c2c33cd3a12080",
+      "used_by": [],
+      "current_reference": false,
+      "review_status": "fail",
+      "review_evidence": {
+        "id": "D23_CROSSFIRE_START",
+        "status": "fail",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-crossfire-start.png",
+        "sha256": "566aac5eb34668b4248b2dbffea0308c3e0e0caa42a8bbaf83c2c33cd3a12080",
+        "reviewed_at": "2026-10-30T10:57:00.578269+08:00",
+        "evidence": "Actually viewed first version: Allied bow/wake retreat left but all three Soviet rockets point right, away from the intended Allied retreat lane; Giga is too large/near for the established right-distant threat. Current V21 launch direction and scale therefore contradict the scene.",
+        "use_constraints": [
+          "Historical rejected version only; replace with D23_CROSSFIRE_START_R2."
+        ]
+      }
+    },
+    {
+      "id": "D23_LANDING_START_R2",
+      "title": "D23_LANDING_START_R2",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-landing-start-r2.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-landing-start-r2.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-landing-start.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-conscript.jpg"
+      ],
+      "prompt": "Precise-object-edit / identity-preserving scene correction. Input1 is the EDIT TARGET. Preserve EXACTLY the two isolated jagged reefs, water channel, steel doors, far-right Imperial Warriors already facing their own entrance, film light, ocean and camera. Change ONLY the THREE near-left Soviet Conscripts' body/head/feet orientation. Each must face upper LEFT toward the LEFT steel door in their own rock, NOT look across the water to the right. Establish a continuous dry ledge from their boots to the left doorway. The uppermost Soviet nearest the left door faces that door, back of fur hat and red coat visible to camera; the middle and foreground soldiers follow in a diagonal queue toward upper LEFT, three-quarter back views. Rifles safely lowered at their own sides, original red wool coat and ushanka / diagonal brown straps from reference2 maintained. They are paused just before walking toward their OWN doorway. Do not mirror whole image, do not move doors, do not add a bridge or merge shores, no new troops/boats/vehicles or shooting. Keep three near Conscripts and three far Imperial Warriors. One coherent 16:9 movie CG still. No text or collage.",
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_LANDING_START_R2",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S23"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/battle-generation.json",
+      "review_id": "D23_LANDING_START_R2",
+      "actual_sha256": "5bad4c9cfb15dba8ec302ea44c7935951539c8968e770b27dd7e280e8eb35fe7",
+      "used_by": [
+        "V2S23"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_LANDING_START_R2",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-landing-start-r2.png",
+        "sha256": "5bad4c9cfb15dba8ec302ea44c7935951539c8968e770b27dd7e280e8eb35fe7",
+        "reviewed_at": "2026-10-30T10:51:42.958510+08:00",
+        "evidence": "Actually viewed repaired image against both approved infantry identities and source two-reef layout. Three Conscript red greatcoats/fur hats/crossed leather kit on left path are back-facing toward the left doorway; three pale-armor/khaki Imperial Warriors on right shore face their own right doorway. Two rock masses have distinct entries and continuous open seawater between them; no bridge, common ramp or boat operation. Wet rock, rolling sea and doorway practical lamps retain cold gray film contrast and depth.",
+        "use_constraints": [
+          "Use repaired R2 only; original landing image had nearest Soviet walking away from door and is historical rejected-for-use.",
+          "Both teams are already ashore and continue along their own paths toward their respective visible doors; never cross water, bridge the gap or share entrance.",
+          "Preserve Conscript red coats/ushanka and Imperial Warrior pale armor over khaki, weapons slung/down and katana sheathed; no aiming or sword-draw action.",
+          "No unloading boats, transport ramps or new unit abilities. Static image approval only; two groups motion requires later verification."
+        ]
+      }
+    },
+    {
+      "id": "D23_CROSSFIRE_START_R2",
+      "title": "D23_CROSSFIRE_START_R2",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-crossfire-start-r2.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-crossfire-start-r2.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-crossfire-start.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-launch-start.png"
+      ],
+      "prompt": null,
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_CROSSFIRE_START_R2",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S21"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/battle-generation.json",
+      "review_id": "D23_CROSSFIRE_START_R2",
+      "actual_sha256": "85aee94f204ab322a489bd189009d8dd4f9ad67380d4639c3164fcaf4dcb3ee8",
+      "used_by": [
+        "V2S21"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_CROSSFIRE_START_R2",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-crossfire-start-r2.png",
+        "sha256": "85aee94f204ab322a489bd189009d8dd4f9ad67380d4639c3164fcaf4dcb3ee8",
+        "reviewed_at": "2026-10-30T10:57:00.579923+08:00",
+        "evidence": "Actually viewed repaired image against first version, approved Dreadnought/destroyer/Giga identities, fleet-start and reef reveal. Allied vessel bow faces left with wake trailing right, Soviet hull still faces right. Exactly three Soviet rockets remain loaded: one selected high rocket points upper-left toward retreat route, the other two stay angled right in their own cradles. Giga is now small at upper-right distant layer. One lower-right reef has a visible steel wall/door behind broken rock, no second facility. No launch/explosion has yet occurred; left retreat water remains open.",
+        "use_constraints": [
+          "V21 only the selected upper-left-pointing rocket launches; other two stay loaded at existing rightward angles, no rack/body rotation or added missiles.",
+          "Allied ship keeps leftward retreat, Soviet hull orientation remains right, Giga remains small at right distance and bodyless.",
+          "One Soviet launch and one separate Empire attack are offset in time; they are not a combined fleet or a new alliance.",
+          "Preserve one exposed wall with original rock/waterline; do not destroy the base or block all left retreat space.",
+          "Static pre-action frame only; no claim of validated attacks, missile trajectories or motion continuity."
+        ]
+      }
+    },
+    {
+      "id": "D23_PARADE_MASTER",
+      "title": "D23_PARADE_MASTER",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-parade-master.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-parade-master.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-parade-axis-master.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg"
+      ],
+      "prompt": "Use case: stylized-concept, cinematic pre-rendered Red Alert 3 opening CG. Create ONE 16:9 detailed scene/action-start asset. Image 1 fixes the SAME waterborne island, same left-to-right parade axis, ship lanes, ship and aircraft scales and geography. Image 2 only fixes the sea-form Giga Fortress four broad hull lobes and central tall pagoda tower. Image 3 only fixes distant airborne Giga Fortress as a floating mechanical oni HEAD with NO BODY. Image 4 only fixes single-top-rotor small aircraft shape. Image 5 only references original Empire debut CG's heavy filmic chiaroscuro, industrial layered depth and smoky atmosphere; do not copy its motion blur.\nRetain this single wide harbor scene: low waterline camera, near ship bow partly framing lower-left, one complete sea-form Giga in middle-right at medium range with clear complete waterline; immense physical floating city behind, legs/base meeting water, deck soldier ranks only tiny scale cues. A small formation of the exact single-rotor drones passes upper-left toward right, one tiny distant floating oni head high right. Clear rightward open water to continue slow straight cruise.\nUpgrade rendering to expensive story CG: large heavy matte naval armor, controlled worn edges, deep plate seams, bolts, hydraulic detail and runoff stains that respect the original silhouettes, salt water spray, real displacement, layered volumetric harbor haze, warm low sun from right, cold reflected sky fill, crushed-blacks avoided, restrained crimson accents on off-white/charcoal armor. Use dramatic low camera, 35mm feature-film lens, natural lens response, dense atmospheric depth; no hyper-saturated toy look, no illustration, no poster, no collage, no labels or added text. Ships are not firing, no battle, island not airborne, no unit transformations. Keep near-to-far size relations believable. Image to be consumed as shot V2S07/15 starting scene; geometry and silhouettes must stay readable.",
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_PARADE_MASTER",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S07",
+        "V2S15"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/parade-generation.json",
+      "review_id": "D23_PARADE_MASTER",
+      "actual_sha256": "afae195cec226955a8a3cbf5514bb856b19ad2072615465c2815d037f6d69858",
+      "used_by": [
+        "V2S07",
+        "V2S15"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_PARADE_MASTER",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-parade-master.png",
+        "evidence": "Actual pixels compared with Giga sea/air and rotor identities: four-lobed sea fortress centered tower separate from distant floating bodyless head; water-supported island, ships in separate water lanes and single-top-rotor aircraft in upper layer. Deep foreground rails / sea / island / hazy sky, metal highlights and spray give cinematic depth.",
+        "use_constraints": [
+          "Master view establishes local parade geography; avoid mapping background figurines into identifiable new units.",
+          "Keep floating island water-supported, floating head bodyless; sea fortress remains sea form.",
+          "Do not infer near objects movement direction from this still; shot motion follows visible bow/wake and explicitly described local lane."
+        ]
+      }
+    },
+    {
+      "id": "D23_INFANTRY_START",
+      "title": "D23_INFANTRY_START",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-infantry-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg"
+      ],
+      "prompt": "Use case: stylized-concept, ONE 16:9 cinematic pre-rendered Red Alert 3 scene, starting image for a marching shot. Reference 1 sets the heavy floating-island deck architecture, rows, scene only. Reference 2 EXACTLY fixes Archer Maiden design: horned helmet, tan segmented torso, black/white layered shoulder-leg armor, crimson shoulder collar, angular compound bow, tall back flag. Reference 3 EXACTLY fixes Imperial Warrior: exposed face under short-brim helmet/neck guard, pale chest twin red sun discs with central black vent, loose khaki sleeves and trousers, wrapped shins, split-toe footwear, green sling, white-black long carbine and sheathed katana. Reference 4 gives the original Empire debut CG's massive industrial depth/chiaroscuro, not motion blur.\nFrame from formation's front-left at adult chest height, 40mm cinema lens. ONE Archer Maiden in near-left third and three clearly visible Imperial Warriors in middle-right row, then separate ranks receding to far right. All march screen-right with the SAME step phase, lowered bows and safely lowered/slung rifles; no aiming, no sword drawing, no firing. Main two foreground figures head-to-boots readable with a little floor margin, clear space in front toward right. Background tall industrial floating-island decks and distant non-readable marching ranks create giant scale without any new protagonist or leader. Do not copy generic sealed white-armored soldiers from image 1: EVERY readable ordinary soldier uses exact image 3 costume. Bows and rifles stay separate, no merged hands or shared weapons.\nUpgrade to feature-film CG: heavy woven tan cloth, layered armor thickness, leather stitching, restrained chipped white/red painted metal, real skin under helmets. Low warm sun from screen right cuts through cold blue harbor haze, wet steel deck reflecting a soft warm strip, controlled smoke and layered silhouettes, faces readable in cool fill; physically plausible shadows, cinematic contrast, selective focus still keeping principal uniforms and hands readable. No game screenshot look, no toy plastic, no anime, no collage, no text/labels/UI/watermarks.",
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_INFANTRY_START",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S09"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/parade-generation.json",
+      "review_id": "D23_INFANTRY_START",
+      "actual_sha256": "adfc7d4a7600359881f37c5c85491272395caba7692c15ab6647fd9e543ac4b2",
+      "used_by": [],
+      "current_reference": false,
+      "review_status": "fail_for_current_axis",
+      "review_evidence": {
+        "id": "D23_INFANTRY_START",
+        "status": "fail_for_current_axis",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start.png",
+        "evidence": "Readable RA3-derived identities and film detail but foreground formation faces left, conflicting with selected rightward parade direction. Superseded by separately generated R2.",
+        "use_constraints": [
+          "Historical discarded variant only; never bind in current shot."
+        ]
+      }
+    },
+    {
+      "id": "D23_NAVAL_START",
+      "title": "D23_NAVAL_START",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-naval-start.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-naval-start.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-naval-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg"
+      ],
+      "prompt": "Use case: stylized-concept. Generate ONE 16:9 feature-film pre-rendered Red Alert 3 Empire naval parade CG starting scene. Ref1 ONLY supplies harbor water layout, relative ship scales, composition. Ref2 EXACT sea-form Giga Fortress identity with FOUR broad distinct radial hull lobes and tall central pagoda tower, low connected waterborne hull; it is the primary large ship. Ref3 fixes ONE small Crimson Fin hydrofoil in left foreground, long pointed white-red hull with open near torpedo side bay and foil struts contacting water. Ref4 ONLY fixes background Razor Cruiser silhouette, do not inherit snow or image effects. Ref5 style only: original Empire debut CG industrial weight and cinematic layered light.\nCamera medium-high front three-quarter, 45mm lens, deliberately a little above water to clearly distinguish FOUR wide Giga hull lobes radiating from central tower, no airborne head here. Whole giant ship readable with margin; foreshortening appropriate. Ship advances slowly screen-left (same as Ref1 Giga orientation); small hydrofoil left foreground on parallel lane, two distant Razor escorts separate against haze; no copying Giga into every escort, no extra foreground hero vessels, no collisions. Warm low sun screen right with cold blue ambient fill, low mountain/island horizon and luminous sea mist receding. Heavy dense off-white/red naval armor, substantial layered plate edges, seams, restrained chips and salt streaks, specular wetline, foaming displacement at each lobe. Keep structural identity more important than decorative greebles.\nIntended high-budget 2008 military science-fiction film CG upgraded in realistic material quality; dramatic restrained color, rich shadow detail, localized bloom only, fine ocean spray and volumetric depth, no cheap plastic, no painterly style. Peaceful parade, no fire, no missiles, no sea-to-air transformation; units remain in water. No text, labels, watermark, collage.",
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_NAVAL_START",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S10"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/parade-generation.json",
+      "review_id": "D23_NAVAL_START",
+      "actual_sha256": "dcfdcf9fbc46d267cb0681ec06fc1b272cc5c0d4c579e851a909ce6ff274572e",
+      "used_by": [
+        "V2S10"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_NAVAL_START",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-naval-start.png",
+        "evidence": "Actual full output compared to sea-form Giga source and existing project sea visuals. Four lobed hull around central tall tower, submerged waterline, separate near hydrofoil Crimson with visible lateral opening. Broad coherent wake lanes and long sunset depth, clean wet hard-surface geometry; no sky head merging into sea form, no attack.",
+        "use_constraints": [
+          "Use for Giga sea-form low-speed passage, never transform or stand on land.",
+          "Near Crimson travels toward screen left as its sharp bow and right-trailing wake indicate; do not impose rightward motion on this view.",
+          "Only auxiliary naval-background relation for other close shots; use dedicated Crimson close scene for V12."
+        ]
+      }
+    },
+    {
+      "id": "D23_INFANTRY_START_R2",
+      "title": "D23_INFANTRY_START_R2",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start-r2.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start-r2.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg"
+      ],
+      "prompt": "Precise direction correction for this ONE 16:9 Red Alert3 cinematic marching scene. Image1 is the edit target. Images2/3 only fix Archer Maiden and Imperial Warrior body/weapon design. Change the staging of ALL marching soldiers so they physically face SCREEN RIGHT and walk toward SCREEN RIGHT: heads look right, noses point right, toes lead right, bodies shown side/front-right three-quarter. Compose foremost Archer in the RIGHT THIRD with substantial clear marching space to her RIGHT, three Imperial Warriors receding behind her diagonally toward LEFT. The camera is on their front-right side now. Do NOT just mirror the whole image: retain the SAME harbor architecture, sun at screen-right, same rising-sun cloth flag graphics, handedness, leather straps and weapon mounting sides as original designs. Rebuild soldiers individually in right-facing poses; maintain same costumes, equipment, counts, quality, wet deck, warm rimlight, cold fill, layered depth.\nExplicit formation direction: [rear/background soldiers on left] --> [foremost archer at right] --> [empty exit space at far right]. Feet in consistent synchronized step. Bow held safely down, carbine slung safely, katana sheathed, no shooting. Full main figures head-to-boots with margin. Keep textures and movie quality. No text, symbols explaining direction, arrows, collage, labels or watermark. This must be a clean movie frame, no diagram.",
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_INFANTRY_START_R2",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S09"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/parade-generation.json",
+      "review_id": "D23_INFANTRY_START_R2",
+      "actual_sha256": "f57264f0c41dd116bf40ae7ad6af551f170171b2bef1a9ef017ff9b9f2b3449a",
+      "used_by": [
+        "V2S09"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_INFANTRY_START_R2",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start-r2.png",
+        "evidence": "Actual full image inspected against Archer Maiden mesh037 and new Imperial Warrior identity. One near bow/back-banner archer plus three readable exposed-face white-chest khaki-clad Imperial Warriors, all heads/feet face screen RIGHT. Bow not firing, long white carbines lowered, sheathed katana, no full sealed scifi armor. Wet heavy deck, sunset industrial island depth/lamps and cloth/armor detail; architecture not a simple mirrored copy.",
+        "use_constraints": [
+          "March one step screen right in existing lane; preserve distinct archer and Warrior identities/equipment, no firing or drawing blade.",
+          "Archer is the project-approved mesh037/Remix design, not represented as EA base-game original.",
+          "Use this R2 instead of left-facing R1; background ranks remain soft, do not add Tankbusters without visual support."
+        ]
+      }
+    },
+    {
+      "id": "D23_AIR_START",
+      "title": "D23_AIR_START",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-air-start.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-air-start.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-parade-start.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg"
+      ],
+      "prompt": "Use case: stylized-concept. ONE 16:9 cinematic Red Alert3 opening-CG air-parade scene, usable as stable action starting frame. Image1 fixes harbor, skyline, unit layers and sea-level island background. Image2 exactly fixes small aircraft body: single CENTRAL TOP rotor with one rotor disk, long narrow vertical pod, yellow two-lobed front, red-white central armor, four thin articulated hanging appendages. Image3 exactly fixes Giga AIR form: gigantic mechanical oni HEAD alone, sharp cheek fins, upper pagoda, blue eyes and blue mouth core; no humanoid torso, no legs. Image4 style only is original Empire debut CG, no motion blur copy.\nRecompose to low upward 50mm feature-film camera: one complete small rotorcraft in left foreground, second at medium distance upper-middle, third farther behind, clearly separate depth ranks. Main craft is side/front-right three-quarter, its yellow forward visor clearly aimed toward SCREEN RIGHT; all small craft proceed screen-left to screen-right with a wide unobstructed flight path. Show one top rotor disk per small craft, its tips fitting in frame with margin, subtle rotational blur only. Preserve four appendages, never change them to two helicopter skids or spider legs on the ground. Far upper-right ONE Giga mechanical head, visibly much farther away and smaller in image than foreground rotorcraft; it belongs to an immense giant scale through atmospheric perspective. Sea horizon lower third, anchored floating-island superstructure in background-right with physical pilings at waterline.\nIncrease cinematic weight and tactile materials: dense worn gray metal linkages and real joint pins, matte offwhite/red plates, restrained yellow canopy, controlled blue emission; warm low sun from right/back sharply rimlights foreground armor, cool blue harbor fill opens dark shadows. Salt mist and layered industrial haze, long-lens spatial compression, sparse light shafts, subtly textured filmic tone mapping. Balanced readable outlines, lower saturation than toy render, no excessive bloom or tiny engraving. Calm formation no firing/no transformations. No extra planes, no twin rotors, no rotor-wing jet conversion. No titles, labels, text, UI, collage or watermarks.",
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_AIR_START",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S11"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/parade-generation.json",
+      "review_id": "D23_AIR_START",
+      "actual_sha256": "d88b122a1fbad64d3d61e9dae867070ccf213b745da6775a9ec17e56e8f34e08",
+      "used_by": [
+        "V2S11"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_AIR_START",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-air-start.png",
+        "evidence": "Actual full scene compared with rotor and Giga air sources: one central top rotor per near aircraft, narrow vertical pod/four articulated appendages, receding same-type formation; separate floating mechanical Giga head without torso, water-supported island under sky. Convincing sunset metal edge, haze and foreground deck depth. Rotor blade tips pass beyond scene edges as a camera framing choice; complete identity remains supplied separately.",
+        "use_constraints": [
+          "Scene framing only, not full rotor engineering diagram; do not invent clipped blade lengths or extra rotor discs.",
+          "Maintain single-top-rotor aircraft with articulated limbs, never turn into jet, twin rotor or StrikerVX by name.",
+          "Keep Giga as separate bodyless head in further depth, same size/depth during shot; do not grow or approach camera.",
+          "Sky/island horizon and near formation follow this shot's local camera framing."
+        ]
+      }
+    },
+    {
+      "id": "D23_CRIMSON_START",
+      "title": "D23_CRIMSON_START",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-crimson-start.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-crimson-start.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-naval-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-32s.jpg"
+      ],
+      "prompt": "Use case: stylized-concept. ONE 16:9 high-budget Red Alert3 cinematic hydrofoil shot, V2S12 action-start. Image1 is the exact approved Remix Crimson Fin identity and camera-side reference: long needle-point white hull, red upper longitudinal accent, black lower belly, small low cockpit, one OPEN NEAR-SIDE torpedo bay showing one large black torpedo with red band, dark hydrofoil struts touching water and small white-red foil tips; preserve design and equipment, do not add large deck turrets. Image2 ONLY fixes warm late-afternoon Empire naval parade sea, sun screen-right, low mountain horizon, distant white-red fleet lanes; don't copy its full fleet shot composition. Image3 ONLY cinematic industrial weight/lighting influence, do not copy blur or flying machines.\nA close front-left three-quarter, almost waterline 40mm cinema lens. ONE complete Crimson Fin occupies lower-middle from sharp nose at screen-left to rear at screen-right, all hull tips visible with modest margin. Match Image1 silhouette, open near-side bay, torpedo secure and static, no firing. It is already foiling lightly with foils contacting real waves, modest bow spray, straight trailing wake from stern to right, plenty of water ahead of its nose to left for straight acceleration. Two very small separated same-type craft far back for scale, not a duplicate foreground row. Large sea-form fleet remains only indistinct distance shapes behind; never obscure main hydrofoil.\nMovie-quality weathered painted metal with edge thickness, bolt seats, restrained naval grime and salt streaks; open torpedo bay mechanics and foil-water contact readable. Warm low sun from upper right/back, cold deep blue ocean/sky fill, atmospheric gold mist receding to distant harbor. Physically textured water, dense heavy craft rather than plastic model, rich darks without losing detail, controlled highlights, subtle film grain, no illustration look. Single clean scene, no collage, text, UI, labels or watermarks, no airborne craft or submarine cutaway.",
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_CRIMSON_START",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S12"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/parade-generation.json",
+      "review_id": "D23_CRIMSON_START",
+      "actual_sha256": "c97596f25298c0d5b9861a5f8165ba444164e8853f063f72ccccea7b6057338e",
+      "used_by": [
+        "V2S12"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_CRIMSON_START",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-crimson-start.png",
+        "evidence": "Viewed full output against U_CRIMSON: same pointed long red-white hull, paired waterfoil struts/contact, black cabin, open near torpedo compartment with single visible retained torpedo. Bow points LEFT and engine/wake RIGHT. Whole boat fills a coherent low water-level close view, muted distant parade silhouettes, warm rim light and material detail match new navy shot.",
+        "use_constraints": [
+          "V12 boat proceeds screen left along its existing hull axis; no bow/stern reversal or torpedo firing.",
+          "Torpedo bay starts open and stays open; do not add new doors/weapons or force it closed.",
+          "This is approved project Crimson/Remix design, not a newly proven EA base-game unit."
+        ]
+      }
+    },
+    {
+      "id": "D23_EVAC_START",
+      "title": "D23_EVAC_START",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-evac-start.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-evac-start.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-evac-cargo-start-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-data-case.jpg"
+      ],
+      "prompt": "Use case: compositing. Create ONE finished cinematic Red Alert 3 pre-rendered CG still, 16:9 landscape, for V2S22 BEFORE cargo moves. Image1 is the edit target and only spatial reference: view from inside a separate anonymous Allied evacuation transport boat cargo compartment looking out over gray rough sea. Preserve open hatch framing, rain-wet steel floor, warm overhead utility lamps against cool smoky overcast light, foreground guide rails and right foreground winch. This is a story-derived transport craft interior, NOT an Assault Destroyer cargo bay. Replace the old generic center cargo crate with exactly the closed silver-and-blue FutureTech data case in image2, keeping image2 beveled panels, blue insets, small metal Allied wing emblem, front recessed connector, two visible front latch assemblies and folding handles. Scale case realistically on a low wheeled cargo dolly, positioned fully OUTSIDE the hatch threshold on exterior loading deck, with clearly visible empty interior rail travel path in foreground. One taut tow cable runs from dolly under the closed case to right foreground winch; never pierce case or float. Far sea has only soft smoke silhouettes, no close generic invented ship identities. No people, no text or UI. Improve film CG material response: scuffed thick metal, salt water beads, readable roller/rail contact, restrained volumetric haze, light falloff and strong near-middle-far depth. No lens flare overload, no collage, no stylized painting. Do not move crate inside yet; this is action start.",
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_EVAC_START",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S22"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/lab-generation.json",
+      "review_id": "D23_EVAC_START",
+      "actual_sha256": "3787978efb3999115e127a0f5fa67403902c57b9327ff91a36e2530b7f43607c",
+      "used_by": [
+        "V2S22"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_EVAC_START",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-evac-start.png",
+        "evidence": "Viewed full output against D23_DATA_CASE: same silver beveled sealed case, blue insets, wing relief, two front latches and center connector; case sits on outside deck beyond hatch sill, winch cable tension and rails lead inward. Wet steel/lamp reflections and cool smoky sea create coherent cinematic depth; no people or invented destroyer cargo function.",
+        "use_constraints": [
+          "Independent story transport interior, never claim Assault Destroyer cargo bay.",
+          "Only closed case translation along guide rails, front two latches remain closed; do not open case.",
+          "Background boxes are blurred set dressing, not new identity refs; no background war action should become foreground event."
+        ]
+      }
+    },
+    {
+      "id": "D23_LAB_ENTRY",
+      "title": "D23_LAB_ENTRY",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-lab-entry.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-lab-entry.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/lab-door-start-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-conscript.jpg"
+      ],
+      "prompt": "Use case: identity-preserve cinematic scene edit. ONE 16:9 Red Alert 3 pre-rendered cinematic CG still for V2S24 isolation-door opening START. Image1 is spatial and lighting reference only: dark underground industrial corridor, one massive sliding metal door on visible upper rail, red warning lamp left, cold blue vacant laboratory beyond. Recreate same camera and wall materials but close the door almost fully: door leaf blocks at least 95 percent of opening; a hairline right-side gap permits a faint glimpse of a completely empty steel test chair and sealed apparatus, no person inside. Put exactly ONE adult Soviet Conscript from image2 at far LEFT of door, partly foreground silhouette: original red-star ushanka fur cap, dark crimson wool long coat with thin yellow trim, diagonal leather strap, black gloves/boots, canvas side satchel. Reference2 is clothing/identity only; no gray studio. His rifle hangs inactive safely muzzle down on sling; one hand holds a small practical flashlight aiming a narrow beam at door seam; he stands clear of sliding path, facing door. Do NOT use generic black tactical helmet/armor. Strong cinematic depth, moody red rim light across wool/hat, cool slit light, physically convincing thick chipped steel, wet floor and low haze. Practical industrial sci-fi grounded in RA3, no horror gore, no child, no figure in chair, no face close-up, no labels/text/UI/watermark, no collage. Door has not opened yet; retain left-side clearance where this single door leaf will slide left. The soldier stays outside the door's travel path.",
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_LAB_ENTRY",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S24"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/lab-generation.json",
+      "review_id": "D23_LAB_ENTRY",
+      "actual_sha256": "70d056fc63378d47e49ce09b6e4aa962530072368fcc66928fd8a5f915d852cb",
+      "used_by": [
+        "V2S24"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_LAB_ENTRY",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-lab-entry.png",
+        "evidence": "Viewed pixels with Conscript source: red wool coat, fur ushanka, crossed leather kit/black glove silhouette at left, weapon lowered. Broad isolation door covers most room; narrow right opening reveals empty chair/equipment, flashlight beam and rails legible. Wet rivets, red utility light and cool interior create film depth without exposing people in lab.",
+        "use_constraints": [
+          "Opening is door already cracked only a narrow amount, not fully closed; continue opening along its current horizontal track.",
+          "Soldier holds light at door side; no weapon firing or extra people entering.",
+          "Interior chair/cylinders remain unnamed fictional equipment; no inferable facility floorplan beyond current shot."
+        ]
+      }
+    },
+    {
+      "id": "D23_PLATFORM_START",
+      "title": "D23_PLATFORM_START",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-platform-start.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-platform-start.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-platform-retreat-start.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-future-tank.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-engineer.jpg"
+      ],
+      "prompt": "Use case: compositing. Produce ONE cinematic pre-rendered Red Alert 3 Uprising CG still in 16:9, V2S26 machine-before-retreat START. Image1 provides environment/camera ONLY: wet snowy test apron, fortified wall and open hangar at left, distant smoky fighting at far right, upper glazed observation room. REPLACE image1 generic low military vehicle completely with exactly the Future Tank X-1 from image2: TWO separate crawler units, central upright rotating torso with three circular front sensors, TWO arm-mounted cylindrical cannon assemblies, curved shoulder rails, silver-blue panels with yellow trim. No wheels, no ordinary turret tank, no humanoid legs, no additional arms or guns. Whole future tank including tracks and guns fits fully inside frame. Rotate the WHOLE machine to face SCREEN RIGHT, both tracks run left-right, sensors and cannon muzzles visibly point right, camera sees left-side three-quarter front. Locate tank in center-right OUTSIDE cover. Keep an unbroken visibly EMPTY driveable lane from the tank rear at center-left directly into the open left-side hangar: no bollards, crates, wall or door in that reverse path. Tank is STATIONARY, not already reversing, tracks grounded. One tiny anonymous adult Allied Engineer from image3 stands behind the UPPER observation glass only: yellow hardhat, blue goggles, khaki coverall/dark harness; no white laboratory coat, no other people. Image2/3 identity only, never import gray studio. Massive thick concrete, low camera, near puddles/track marks, cool storm light versus warm observation lamps, distant red sparks kept small. Film-quality heavy materials, weight, atmospheric depth and restrained haze. No text, hologram, UI, poster, collage or action muzzle flash.",
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_PLATFORM_START",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S26"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/lab-generation.json",
+      "review_id": "D23_PLATFORM_START",
+      "actual_sha256": "693a689bd5d61fb7fc6aa06bd571cb9b4e508f830a7611c5d235fbb76337ef19",
+      "used_by": [
+        "V2S26"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_PLATFORM_START",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-platform-start.png",
+        "evidence": "Actual pixels compared to Future Tank and Engineer identities: two independent tracks, two cylindrical gun arms, three front sensor discs, blue/yellow armor and tall pivot torso preserved. Vehicle faces diagonally right, empty route leads rear-left to open bay; both tracks contact ground. Yellow-helmet/khaki technician is separated behind raised glass observation window. Cold dusk/wet metal with depth and practical lamps; vehicle not firing.",
+        "use_constraints": [
+          "Keep hull and gun arms oriented right; reverse diagonally left into existing bay without rotating turret/body or adding mechanics.",
+          "Engineer remains anonymous observer behind glass, no maintenance action.",
+          "Snow/remote fire is scene background; test behavior is project fiction, not original Future Tank game property."
+        ]
+      }
+    },
+    {
+      "id": "D23_HAND_START",
+      "title": "D23_HAND_START",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-hand-start.png",
+      "actual_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-hand-start.png",
+      "references": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-hand-relaxed-start.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-test-subject.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-engineer.jpg"
+      ],
+      "prompt": "Use case: identity-preserve/compositing. Create ONE finished 16:9 cinematic Red Alert 3 pre-rendered CG still for V2S27, before the hand grips. Image1 provides composition and apparatus: macro close-up of an adult soldier's relaxed bare RIGHT hand above a short upright black control grip attached beside a padded chair arm, with a second EMPTY test chair and industrial lab in background. Edit image1 to change visible sleeve to dark crimson thick wool with narrow yellow cuff trim matching the adult seated Conscript-derived subject in image2. Preserve believable exposed human wrist skin and bare hand, NO glove or wrist strap. Critical pose: show exactly five anatomical digits including thumb, all relaxed and gently separated; fingertips hover near the grip, with VISIBLE small air gap from handle surface, not wrapped around or squeezing it yet. Keep the control grip fixed upright and black, hand ready to later close naturally around it; no fingers intersect the grip and no implanted connector or skin injury. Camera close enough to read skin creases, nails, wool weave, grip texture and physical clearance; subject's face stays offscreen. Background lab: replace white-coated person with exactly one distant, strongly defocused adult Allied Engineer from image3: yellow domed hardhat, blue goggles, khaki coverall, dark harness, hands at rest. Keep him small behind equipment; second chair EMPTY and visible in mid-depth. Gray studio backgrounds of images2/3 are not part of scene. Cinematic low warm rim on knuckles against cold steel blue laboratory lamps, restrained amber practicals, weighted metal brackets, subtle dust haze and realistic depth of field. No text, UI, brain glow, hologram, extra person or collage. Hand not already gripping; this is relaxed start.",
+      "reference_role": "唯一完整场景、光照和动作起态",
+      "role": "D23_HAND_START",
+      "category": "scene_start",
+      "used_by_shots": [
+        "V2S27"
+      ],
+      "provider": "built-in image_gen",
+      "generation_record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/lab-generation.json",
+      "review_id": "D23_HAND_START",
+      "actual_sha256": "9e4fd87fedcd42071bac5405fbe2f24e4d7a76d9747495e2f001e5cff639d4b9",
+      "used_by": [
+        "V2S27"
+      ],
+      "current_reference": true,
+      "review_status": "pass",
+      "review_evidence": {
+        "id": "D23_HAND_START",
+        "status": "pass",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-hand-start.png",
+        "evidence": "Actual image compared to seated red-coat adult and Engineer source: crimson wool cuff/yellow trim, leather strap, normal adult bare hand with thumb/four fingers visible, relaxed curved fingers over fixed black control grip. Other chair empty and engineer yellow helmet/khaki clothing blurred beyond. Skin/wool/rubber mechanically distinct, practical light and depth coherent; no wound/glove/implant.",
+        "use_constraints": [
+          "Actual start has relaxed fingers already draped above/loosely contacting grip, not a hand floating far beside it; close fingers to grip once without relocating hand or rotating control.",
+          "No face closeup/new identity for background engineer; chair/control are story adaptations.",
+          "Keep five fingers, bare hand, no added glove, no injury/implants."
+        ]
+      }
+    }
+  ],
+  "video_generated": false,
+  "remote_synchronized": false,
+  "unit_reference_quality_revision": {
+    "version": "2.3.1",
+    "baseline": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3-before-unit-reference-quality-v2.3.1-20261030T121919+0800",
+    "mapping": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/v2.3.1-final-mapping.json",
+    "asset_ids": [
+      "R_KING",
+      "R_RONIN",
+      "R_TSUNAMI",
+      "R_ARCHER",
+      "R_RAZOR",
+      "R_SEAWING"
+    ],
+    "scope": "Unit-reference image clarity only; story and execution text unchanged",
+    "assets": [
+      {
+        "asset_id": "R_KING",
+        "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+        "previous_sha256": "2933d194225d53178fbd68a03b86d07b3f4638ddd649e0d61fd713959b8e0aa5",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/king-oni.png",
+        "sha256": "ab7864948887a214f30fdeadf3a0e9d608c2d294356563f64934c1da81465b13",
+        "real_dimensions_and_format": {
+          "width": 1086,
+          "height": 1448,
+          "format": "PNG"
+        },
+        "used_by_shots": [
+          "V2S08"
+        ],
+        "review": {
+          "id": "R_KING",
+          "status": "pass",
+          "reviewer": "/root/research_unit_sources (independent reviewer; did not create either image or its prompts)",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/king-oni.png",
+          "sha256": "ab7864948887a214f30fdeadf3a0e9d608c2d294356563f64934c1da81465b13",
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/mech-review.json",
+          "reviewed_at": "2026-10-30T12:30:21.058902+08:00",
+          "actual_view_completed": true,
+          "real_dimensions_and_format": {
+            "width": 1086,
+            "height": 1448,
+            "format": "PNG"
+          },
+          "source_images_actually_viewed": [
+            "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+            "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png",
+            "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-oni-foot-start.jpg"
+          ],
+          "evidence": [
+            "实际查看king-oni.png、冻结king-oni-2018.jpg、已采纳p-land-v2.png及x-oni-foot-start.jpg后判定。1086×1448的新图中装甲分层、拳指分节、膝踝关节和足甲边缘清楚，主体占高约93%，没有雾或过暗丢失结构。",
+            "双粗大拳臂、两腿宽矩形足、方块躯干、短头盔青蓝面部、两侧红色翼状肩甲仍与冻结源和既有电影解释连续；未变成持剑、持枪、加盾或多臂单位。双拳和足部厚重结构延续p-land及x-oni-foot-start，不以截图开放指节和电影握拳差别误判为新武器。",
+            "白灰、青绿、黑色主甲及红肩涂装直接承接已采纳p-land；低前3/4视角是既有电影解释的隔离展示，区别于实机俯视属于已说明的视点改变。",
+            "头顶细杆、左右肩尖、双拳和双足均完整在框内，但没有达到prompt所称8%空白：最高杆顶约1.5%、肩尖侧边约2%、最低足底约5.5%。这使构图较紧，仍足以作完整身份参考，不能再裁切。",
+            "未发现阻止其作本项目电影参考的主体轮廓或武器数量漂移。铆钉、面板缝、细杆精确构造、内部机械等仅为重建细节；原2018源不提供同等精确的真值证据。"
+          ],
+          "use_constraints": [
+            "仅作为项目已采纳Remix鬼王电影解释的高清身份/材质参考；不是高清原始游戏文件、EA官方图或模型事实。",
+            "保留两只拳臂、两腿宽足和红色横向肩甲；不从细节图新增枪炮、刀剑、盾牌、可伸缩武器或背部装备。",
+            "顶部与左右肩尖余量较紧；保持整图，不再裁切或用横向填满构图。需要更宽留边时可扩充中性背景，不重画主体。",
+            "精确内部、背面、足底和遮挡部位不可由此认定；涉及新视角/机构动作时仍使用冻结原图及已有镜头约束。"
+          ],
+          "record_sha256": "470f58a7dd7d5aaa68a4daba9df3a7be757c3ebc720c79fbbe154b3c0319e3bb"
+        },
+        "scope": "Reference clarity only; identity/order/roles/action unchanged"
+      },
+      {
+        "asset_id": "R_RONIN",
+        "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+        "previous_sha256": "aaa2beb842b31ffb448caf956a9e881e2e9217ef93968e7c444ad814fd2d9525",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/steel-ronin.png",
+        "sha256": "11d37d0c497ad89bf27673938fcaf7298e09786da7ba6e70d079041d7aaf40f6",
+        "real_dimensions_and_format": {
+          "width": 1086,
+          "height": 1448,
+          "format": "PNG"
+        },
+        "used_by_shots": [
+          "V2S08"
+        ],
+        "review": {
+          "id": "R_RONIN",
+          "status": "pass",
+          "reviewer": "/root/research_unit_sources (independent reviewer; did not create either image or its prompts)",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/steel-ronin.png",
+          "sha256": "11d37d0c497ad89bf27673938fcaf7298e09786da7ba6e70d079041d7aaf40f6",
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/mech-review.json",
+          "reviewed_at": "2026-10-30T12:30:21.059967+08:00",
+          "actual_view_completed": true,
+          "real_dimensions_and_format": {
+            "width": 1086,
+            "height": 1448,
+            "format": "PNG"
+          },
+          "source_images_actually_viewed": [
+            "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+            "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png"
+          ],
+          "evidence": [
+            "实际查看steel-ronin.png、冻结steel-ronin-2018.jpg及已采纳p-land-v2.png左侧持刀浪人后判定。1086×1448新图头盔、肩甲边缘、肘膝踝和整段刀刃均可读，主体占高约93%，可作为清晰隔离参考。",
+            "两条显著长红黑背鳍/背旗、较窄腰身、两条细长关节腿、短头盔侧突饰及唯一一把朝下长刀保留；没有混入鬼王巨拳、第三背鳍、第二把剑、步枪或人类步兵造型。持刀手与刀柄连接可读，刀刃独立于双腿，没有明显穿身融合。",
+            "白灰甲、青绿关节区、红肩和红黑背鳍延续p-land中的既有浪人电影解释；电影重建比小截图更厚实的胸甲与肩甲仍处于其已采纳视觉语言，未改变细腰持刀浪人的主身份。",
+            "两根长背鳍尖、左右肢体、双足和完整刀尖均在框内。构图留边偏紧，背鳍最高处约1.5%、最低刀尖约5%，并未实现prompt的8%上边距；无主体截断，仍可用但不得继续裁切。",
+            "低前3/4与实机俯视不同，已按同版既有电影解释接受。刀刃曲率、铆钉/面板、指节和背鳍内部连接均属于新重建的解释，不能反向写入原作精确规格。未发现必须拒绝的主轮廓或武器数量漂移。"
+          ],
+          "use_constraints": [
+            "仅作冻结Remix钢铁浪人的项目电影造型参考，明确标记AI受约束重建；不是EA官方原图或037/2018精确模型证据。",
+            "固定两根长背鳍/旗、单把下垂长刀、细腰双腿机甲；不得增加第二剑、枪炮、第三背鳍或换成鬼王拳机。",
+            "保持完整画幅，尤其背鳍与刀尖；需多留边时扩展中性背景，不再裁切主体。",
+            "刀长、曲率、甲片分块、内部/背面机构只作此图视觉解释，不能宣称为原作真值；新机构或背面镜头仍需冻结来源约束。"
+          ],
+          "record_sha256": "470f58a7dd7d5aaa68a4daba9df3a7be757c3ebc720c79fbbe154b3c0319e3bb"
+        },
+        "scope": "Reference clarity only; identity/order/roles/action unchanged"
+      },
+      {
+        "asset_id": "R_TSUNAMI",
+        "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+        "previous_sha256": "51fb70d634bc8cebb2cdc8d7a8918a06016ebca15eee63202b87b90e6aa7f6f7",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/tsunami.png",
+        "sha256": "fdaf33ecec32ab062742e6a2c41e303bfdbd9bbbeaec32e7272483be1d613551",
+        "real_dimensions_and_format": {
+          "width": 1536,
+          "height": 1024,
+          "format": "PNG"
+        },
+        "used_by_shots": [
+          "V2S08"
+        ],
+        "review": {
+          "id": "R_TSUNAMI",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/tsunami.png",
+          "evidence": "Viewed source screenshot, accepted P_LAND and new PNG: one low squat tank, exactly one large main cannon, two continuous track assemblies, beveled sloped front hull, red-white selected project paint and cyan front lamps match accepted cinema interpretation. Entire muzzle, tracks and rear remain visible on neutral floor. Armor junctions/track links clearly readable, no extra turret or new weapon appendages.",
+          "use_constraints": [
+            "Reference only single-cannon tracked land identity for V08 background ranks; do not replace King Oni foot as primary action scene.",
+            "Do not infer amphibious transition, new weapons, exact unseen hatches/roadwheel count or engineering specifications from generated detail.",
+            "Source remains frozen Remix 2018 silhouette plus adopted project P_LAND paint, not newly verified official canon."
+          ],
+          "status": "pass",
+          "reviewer": "root_independent_visual_review_of_other_worker",
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/other-unit-review.json",
+          "sha256": "fdaf33ecec32ab062742e6a2c41e303bfdbd9bbbeaec32e7272483be1d613551",
+          "record_sha256": "04a3577dc9f45aa6f134c9b4bcf71598abe9861e1d92cafb579fbb8610dc0436"
+        },
+        "scope": "Reference clarity only; identity/order/roles/action unchanged"
+      },
+      {
+        "asset_id": "R_ARCHER",
+        "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+        "previous_sha256": "9e8e6db19814f73a5063f7ccea155d941f13f9eabcdc64c525a27db507e6fa04",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/archer-maiden.png",
+        "sha256": "41e9397cac3169626facb23955e91682236fee336018800a96e9d04264691a95",
+        "real_dimensions_and_format": {
+          "width": 1086,
+          "height": 1448,
+          "format": "PNG"
+        },
+        "used_by_shots": [
+          "V2S09"
+        ],
+        "review": {
+          "id": "R_ARCHER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/archer-maiden.png",
+          "evidence": "Viewed original mesh037 and current infantry-R2 movie frame against actual new PNG: one adult female archer, twin-horn samurai helmet, red/ivory/black armor over khaki costume/skirt plates, one large recurved bow at rest and one tall back banner. Complete horns, banner, bow ends and both feet inside portrait. Subject fills height; cloth, hand armor, bow string and plate boundaries sharply readable without scene clutter.",
+          "use_constraints": [
+            "Locks this project's mesh037-derived archer costume/bow/banner; is distinct from Imperial Warrior and not EA base-game source art.",
+            "Only marching/resting bow use. Do not draw/fire bow or add arrows, new weapons, named identity or biography.",
+            "Face/material completion follows adopted movie reference; it is not a recovered mesh face texture. Gray studio must not contaminate parade scene."
+          ],
+          "status": "pass",
+          "reviewer": "root_independent_visual_review_of_other_worker",
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/other-unit-review.json",
+          "sha256": "41e9397cac3169626facb23955e91682236fee336018800a96e9d04264691a95",
+          "record_sha256": "04a3577dc9f45aa6f134c9b4bcf71598abe9861e1d92cafb579fbb8610dc0436"
+        },
+        "scope": "Reference clarity only; identity/order/roles/action unchanged"
+      },
+      {
+        "asset_id": "R_RAZOR",
+        "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+        "previous_sha256": "9e658f872bd41bf902799881f38416f11dde272e37a19382c6ba40d43c078405",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/razor-cruiser.png",
+        "sha256": "b5939e1a328408915fa8264258324350f1ab62500224dc779fc01928893d88a4",
+        "real_dimensions_and_format": {
+          "width": 1983,
+          "height": 793,
+          "format": "PNG"
+        },
+        "used_by_shots": [
+          "V2S10"
+        ],
+        "review": {
+          "id": "R_RAZOR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/razor-cruiser.png",
+          "evidence": "Viewed original 2018 screenshot and actual new PNG: one right-facing cruiser, long narrow prow, stepped center bridge, broad split aft and short side structures retained. Whole bow/aft/mast inside frame. The unit now occupies most width with clearly resolved hull edges/panel boundaries against calm gray water. Cyan inset regions and small red mounting accents correspond to source rather than new faction design.",
+          "use_constraints": [
+            "Identity silhouette/material reference only; generated fine fittings or interpreted mounts do not establish exact gun counts, capabilities or unseen mechanisms.",
+            "Do not inherit neutral water/background into parade master, force different headings, add attacks or change class.",
+            "Classified as constrained reconstruction of accepted 2018 Remix design, not recovered original EA artwork."
+          ],
+          "status": "pass",
+          "reviewer": "root_independent_visual_review_of_other_worker",
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/other-unit-review.json",
+          "sha256": "b5939e1a328408915fa8264258324350f1ab62500224dc779fc01928893d88a4",
+          "record_sha256": "04a3577dc9f45aa6f134c9b4bcf71598abe9861e1d92cafb579fbb8610dc0436"
+        },
+        "scope": "Reference clarity only; identity/order/roles/action unchanged"
+      },
+      {
+        "asset_id": "R_SEAWING",
+        "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/sea-wing-submerged-2018.jpg",
+        "previous_sha256": "b239c95a87dc4b1633076c113566b324c8f30879e3f1ea64fd5b05963cec8a9e",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/sea-wing-submerged.png",
+        "sha256": "4a477c4d9cb8bb907c9bffbddbb751bdc8e92bd98df78d689e2d1616d3b9ac2f",
+        "real_dimensions_and_format": {
+          "width": 2168,
+          "height": 725,
+          "format": "PNG"
+        },
+        "used_by_shots": [
+          "V2S10"
+        ],
+        "review": {
+          "id": "R_SEAWING",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/sea-wing-submerged.png",
+          "evidence": "Viewed old pixel-small water-mode screenshot and new PNG: right tapered prow, compact armored central body, two short swept side fin panels and aft dark recess retained in one top-oblique subject. Full silhouette exposed, no trailing foam or light cone obscuring geometry. Native output makes panel/fin edges readable and leaves margin on each side.",
+          "use_constraints": [
+            "Water mode ONLY; never use as aerial/transformed shape, do not unfold extra wings.",
+            "Only broad outline and visible fin/body relationship are source-backed; small AI paneling is production reconstruction, not exact original mechanical proof.",
+            "No new torpedo/weapon mechanism or firing action; neutral underwater field must not replace primary scene."
+          ],
+          "status": "pass",
+          "reviewer": "root_independent_visual_review_of_other_worker",
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/other-unit-review.json",
+          "sha256": "4a477c4d9cb8bb907c9bffbddbb751bdc8e92bd98df78d689e2d1616d3b9ac2f",
+          "record_sha256": "04a3577dc9f45aa6f134c9b4bcf71598abe9861e1d92cafb579fbb8610dc0436"
+        },
+        "scope": "Reference clarity only; identity/order/roles/action unchanged"
+      }
+    ],
+    "video_uploaded": false,
+    "video_submitted": false,
+    "oii_project_touched": false,
+    "paid_cli_calls": 0,
+    "source_search": {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/source-search.json",
+      "sha256": "263b3d83f9d35eeec0559dda44005ecef8ea8405ebb490ebd8cae5ad6051fcdf",
+      "conclusion": "No verified higher-resolution same-design original was found; five original CDN files exactly match frozen source bytes. New assets are constrained AI cinema reconstructions."
+    }
+  }
+}

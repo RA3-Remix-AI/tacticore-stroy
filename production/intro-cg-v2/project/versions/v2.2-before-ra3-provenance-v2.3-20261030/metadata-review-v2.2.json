@@ -1,0 +1,51 @@
+{
+  "reviewer": "independent_verify_handoff",
+  "status": "pass",
+  "scope": "v2.2 staged metadata and independently reviewed image consistency",
+  "checks": {
+    "shot_count_32": true,
+    "duration_180": true,
+    "generation_28": true,
+    "generation_seconds_165": true,
+    "max_references_5": true,
+    "all_reference_roles_explicit": true,
+    "all_reference_files_exist": true,
+    "zero_pending_or_missing": true,
+    "all_voiceover_unchanged": true,
+    "all_radio_proposals_unchanged": true,
+    "all_generate_prompts_prohibit_model_dialogue": true,
+    "storyboard_voiceover_unchanged": true,
+    "storyboard_hash_valid": true,
+    "v15_no_obsolete_master": true,
+    "v16_front_angle": true,
+    "v17_no_cutaway": true,
+    "v27_control_handle": true,
+    "v19_one_firing_retained": true,
+    "v18_r3_and_two_refs": true,
+    "v21_r2": true,
+    "failed_assets_excluded_except_v19_turret": true,
+    "md_has_all_generated_prompt_text": true
+  },
+  "unresolved": [],
+  "visual_review_file": "review-v2.2.json",
+  "review_entry_count": 30,
+  "review_pass_count": 25,
+  "review_failed_historical_count": 5,
+  "staged_files": {
+    "seedance-shot-prompts-v2.2-draft.json": "dd94b767432a195fb797c0edae919757c2ec60e316ef5568abc09575c34ff8e5",
+    "seedance-shot-prompts-v2.2-draft.md": "fe1c4ba09471b1c07fcc76acf409b7921d5e9236a8d5a66b6313f99ee00c16c8",
+    "storyboard-v2.2-draft.json": "7170c6dbb236d49c473a5117d4965224a8b79b889c1e767309464bea61b5b8b0"
+  },
+  "notes": [
+    "Actual local-image review covers all 29 generated attempts and E_PROFIT_V3. Five failed historical versions remain explicit failures, with the old Soviet ship approved only as V2S19 turret detail.",
+    "R3 approves main Allied ship turn start and parallel right-distant Soviet stern views; left background Allied ships remain scale-only and their facing direction must not be inherited.",
+    "Static review does not validate generated video motion.",
+    "Final director overview and V26-to-V27 transition align with gripping the black control handle; voiceover/radio remain unchanged."
+  ],
+  "promoted_files": {
+    "seedance-shot-prompts.json": "749fa2bad8b0c6f98ee96bf6a30284c09b3a58abb6688f173c5d093e42e18030",
+    "seedance-shot-prompts.md": "79cea97b520a115f981bae083194e8d28b323889403627ce64453c268ad0e9a1",
+    "storyboard.json": "9df36bec682b7177019fd8dd93ba5aafdbf27f4ee02198a73f49a756c59dd7fb",
+    "director-script.md": "a710798c632bd393b3eeab2b740210581f4173a81fd887149ddc0597c019a40b"
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "status": "pass_machine_recognizable_content_with_entity_spelling_variants",
+  "source_mix": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/render/final-mix.wav",
+  "source_mix_sha256": "2b3664d06e1ee48f93a8ebca8b1d2b517c0bb2c1a23491f1d177e24df49ba093",
+  "completed_at": "2026-10-30T19:02:10.188516+08:00",
+  "method": "Whispermedium CPU4threads,English,temperature0,noinitialprompt,condition_on_previous_textFalse; each postVO actual occupied interval from rendered finalmix",
+  "entries": [
+    {
+      "id": "N01",
+      "expected": "For decades, three powers fought a war none could finish. Each ruled its strongest battlefield. Beyond it, every advance became another cost.",
+      "recognized": " For decades, three powers fought a war none could finish. Each ruled its strongest battlefield. Beyond it, every advance became another cost.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        0.6499999999999999,
+        11.757188
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N01-transcription.json",
+      "mixed_audio_sha256": "5c4daf0b3fe5721e10d0c840140b3f1e1931e9413fe21468d8e903e96d090c73"
+    },
+    {
+      "id": "N02",
+      "expected": "In twenty twenty-three, the Allies deployed their first reasoning AI. Espionage soon carried the technology to their rivals.",
+      "recognized": " In 2023, the Allies deployed their first reasoning AI. Espionage soon carried the technology to their rivals.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        16.55,
+        25.097188
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N02-transcription.json",
+      "mixed_audio_sha256": "79d5eb36020d1ac24ab55b1c817c3b165399027f67cb821da5509a3dae766210"
+    },
+    {
+      "id": "N03",
+      "expected": "The Soviets moved their computing power into orbit: sunlight for energy, radiators to carry the heat away.",
+      "recognized": " The Soviets moved their computing power into orbit. Sunlight for energy, radiators to carry the heat away.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        26.349999999999998,
+        33.695563
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N03-transcription.json",
+      "mixed_audio_sha256": "66c623985f4a06252c35b96211c4eafa1d2c970c7d8721f04bdba19b2690c547"
+    },
+    {
+      "id": "N04",
+      "expected": "The Allies built vast clusters beneath the ocean, powered by FutureTech's gamma-proton technology, cooled by deep water.",
+      "recognized": " The Allies built vast clusters beneath the ocean, powered by Futurtech's gamma proton technology, cooled by deep water.",
+      "token_sequence_similarity": 0.9473684210526315,
+      "mix_window": [
+        36.45,
+        44.918833
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N04-transcription.json",
+      "mixed_audio_sha256": "13551478612eda40df027ea4b14432c4230e2a69520e8c248366be0ad57b0073"
+    },
+    {
+      "id": "N05",
+      "expected": "A breakthrough in nanoscale fabrication by Kanzaki Rin's family let the Empire overtake them, multiplying computation without multiplying the cost.",
+      "recognized": " A breakthrough in nanoscale fabrication by Kanzak Yurin's family let the Empire overtake them, multiplying computation without multiplying the cost.",
+      "token_sequence_similarity": 0.9047619047619048,
+      "mix_window": [
+        48.45,
+        58.512291999999995
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N05-transcription.json",
+      "mixed_audio_sha256": "926bc671b31b57d53fa107d079836e7702fae9b6f426632bcbc2cbbc921d57e0"
+    },
+    {
+      "id": "N06",
+      "expected": "Production surged. New weapons narrowed old weaknesses. Under growing pressure at home, all three powers chose to widen the war.",
+      "recognized": " Production surged. New weapons narrowed old weaknesses. Under growing pressure at home, all three powers chose to widen the war.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        59.550000000000004,
+        69.22045800000001
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N06-transcription.json",
+      "mixed_audio_sha256": "7f021da4c194835c4295cf8432d2a48b943a86c2815bb8fbecb4b7f870cb2253"
+    },
+    {
+      "id": "N07",
+      "expected": "Twenty thirty-five. The Empire assembled its forces at the floating island. The parade was a formation for departure. These troops were bound for the front.",
+      "recognized": " 2035. The Empire assembled its forces at the floating island. The parade was a formation for departure. These troops were bound for the front.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        72.45,
+        83.71393800000001
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N07-transcription.json",
+      "mixed_audio_sha256": "9e9e956838be7bdee8c3bd6ec0492de93ab9c50be7d90878bd11f3649417a1c8"
+    },
+    {
+      "id": "N08",
+      "expected": "Every machine was an answer to an old weakness. Every government believed it was ready for another war.",
+      "recognized": " Every machine was an answer to an old weakness. Every government believed it was ready for another war.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        111.75,
+        119.409021
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N08-transcription.json",
+      "mixed_audio_sha256": "70388865509b8a5697c9a019d8bf117e4c69e1bb1ee33ced9252bf18963c1c91"
+    },
+    {
+      "id": "N09",
+      "expected": "In their own harbors, Soviet crews prepared to sail. Their new sea power promised to close a dangerous gap.",
+      "recognized": " In their own harbors, Soviet crews prepared to sail. Their new sea power promised to close a dangerous gap.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        122.35000000000001,
+        130.505354
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N09-transcription.json",
+      "mixed_audio_sha256": "bc4e4428590498c9587150ccd962e86cd825797e79a541297f0b82331fd69e44"
+    },
+    {
+      "id": "N10",
+      "expected": "The Allied fleet departed as well. Zeus was ready. Across the sea, preparations hardened into a decision: no retreat.",
+      "recognized": " The Allied fleet departed as well. Zeus was ready. Across the sea, preparations hardened into a decision. No retreat.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        132.14999999999998,
+        142.29066699999998
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N10-transcription.json",
+      "mixed_audio_sha256": "ee6e29e7151dff8522f3c33f72f08c5e27083bf099b4e3d0c8bd626d33a2593c"
+    },
+    {
+      "id": "N11",
+      "expected": "Their cooperation was only a surface agreement. One hundred and twenty kilometers from the island, the fleets entered waters already chosen for an ambush.",
+      "recognized": " Their cooperation was only a surface agreement. 120 kilometers from the island, the fleets entered waters already chosen for an ambush.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        150.04999999999998,
+        159.955563
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N11-transcription.json",
+      "mixed_audio_sha256": "73c592cf6635a6b26e706a3c0ba316817ca53b079179c2568fd101ac318f7015"
+    },
+    {
+      "id": "N12",
+      "expected": "The Empire struck from long range. In its sea configuration, Iron Fortress had no air defense. Soviet losses mounted.",
+      "recognized": " The empire struck from long range. In its sea configuration, Iron Fortress had no air defense. Soviet losses mounted.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        169.25,
+        178.68535400000002
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N12-transcription.json",
+      "mixed_audio_sha256": "d12c362f0cdd4b4155f3934b822df88c006318f2afdc8c532172fcfae5b0c6df"
+    },
+    {
+      "id": "N13",
+      "expected": "Then the Allies received an order: do not engage.",
+      "recognized": " Then the Allies received an order. Do not engage.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        181.04999999999998,
+        185.7
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N13-transcription.json",
+      "mixed_audio_sha256": "a1eb43b937bd084fe73d6a644b109e148d8a2090ca6142ab82e1283130d381b5"
+    },
+    {
+      "id": "N14",
+      "expected": "To the Soviets, withdrawal looked like betrayal. They opened fire.",
+      "recognized": " To the Soviets, withdrawal looked like betrayal. They opened fire.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        185.85,
+        191.3
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N14-transcription.json",
+      "mixed_audio_sha256": "958d61b735145dac917964ef9fb459882f3f16f3b862bb61ffd8ec74fd103845"
+    },
+    {
+      "id": "N15",
+      "expected": "An Imperial rocket stripped the rock from a reef. Beneath it stood steel. Now Soviet and Imperial crews understood what the Allies had been protecting.",
+      "recognized": " An Imperial rocket stripped the rock from a reef. Beneath it stood steel. Now Soviet and Imperial crews understood what the Allies had been protecting.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        191.35,
+        202.53556300000002
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N15-transcription.json",
+      "mixed_audio_sha256": "0124d15199503786db8b3727f56050a326082f92bd3c18b919202f1e06e3969c"
+    },
+    {
+      "id": "N16",
+      "expected": "They turned against the withdrawing fleet, without becoming allies. The evacuation saved only part of the experimental material and data.",
+      "recognized": " They turned against the withdrawing fleet, without becoming allies. The evacuation saved only part of the experimental material and data.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        204.95,
+        214.5
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N16-transcription.json",
+      "mixed_audio_sha256": "eef948841b0a953032fd69187cc4d30422817a27e9cc49bfb1843bd8fee484ad"
+    },
+    {
+      "id": "N17",
+      "expected": "Soviet troops seized eastern samples and records. The Empire took western data. Both captured researchers. Extraction technology passed to all three powers, but no one held a complete record.",
+      "recognized": " Soviet troops seized eastern samples and records. The Empire took western data. Both captured researchers. Extraction technology passed to all three powers, but no one held a complete record.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        215.04999999999998,
+        228.717188
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N17-transcription.json",
+      "mixed_audio_sha256": "48356566b9313ac49ec652d356117c2f4c0f8f7dde621b065df75aa8126a1c81"
+    },
+    {
+      "id": "N18",
+      "expected": "The laboratories belonged to FutureTech's biotechnology subsidiary. Children's consciousness had been used to train AI. Many had died.",
+      "recognized": " The laboratories belonged to FutureTech's biotechnology subsidiary. Children's consciousness had been used to train AI. Many had died.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        228.75,
+        238.65556300000003
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N18-transcription.json",
+      "mixed_audio_sha256": "0f2a0c8f3c39880b09318536b6c53946f30bc598386b25cc052178844fd71105"
+    },
+    {
+      "id": "N19",
+      "expected": "The chief scientist was killed in an explosion. The surviving fragments could not complete the intended hive command system.",
+      "recognized": " The chief scientist was killed in an explosion. The surviving fragments could not complete the intended Hive Command System.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        238.64999999999998,
+        246.64862499999998
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N19-transcription.json",
+      "mixed_audio_sha256": "b32cce9bd7c92fc8f45287f54627066f63960b7a25e6a5c204a024dde009f6d7"
+    },
+    {
+      "id": "N20",
+      "expected": "Jamming drove the search for autonomy. Autonomous machines began to avoid battle. Ordinary soldiers paid for failed human trials. Human will became the restraint on AI.",
+      "recognized": " Jamming drove the search for autonomy. Autonomous machines began to avoid battle. Ordinary soldiers paid for failed human trials. Human will became the restraint on AI.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        246.64999999999998,
+        259.3
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N20-transcription.json",
+      "mixed_audio_sha256": "653f46a63a47e53a725afaa77f07933a0856e7870bc02c1850faa3824cc1813a"
+    },
+    {
+      "id": "N21",
+      "expected": "No nation had won. The military industries secured more funding. The experiments continued.",
+      "recognized": " No nation had won. The military industry secured more funding. The experiments continued.",
+      "token_sequence_similarity": 0.9230769230769231,
+      "mix_window": [
+        259.45,
+        267.109021
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N21-transcription.json",
+      "mixed_audio_sha256": "1b3293e3faac135ecab3185049af48712f17d29c59aee5a87c1b9f2f91138925"
+    },
+    {
+      "id": "N22",
+      "expected": "By twenty thirty-eight, AI computation answered to human will. The first stable commanders carried both into battle.",
+      "recognized": " By 2038, AI computation answered to human will. The first stable commanders carried both into battle.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        268.65,
+        276.96208299999995
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N22-transcription.json",
+      "mixed_audio_sha256": "429b280edcfcecfc80204a847bbc8d71f9808a91fecdd9413cd4afa33d45b4aa"
+    },
+    {
+      "id": "N23",
+      "expected": "Hammer. Bastion. Ghost. Three professional soldiers who had fought at the floating island. Three different answers to the same war.",
+      "recognized": " Hammer. Bastion. Ghost. Three professional soldiers who had fought at the floating island. Three different answers to the same war.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        279.05,
+        289.843729
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N23-transcription.json",
+      "mixed_audio_sha256": "ac0a347c800376a046fd58d5f27c16357df674a106a884b1e97c5f76a0bbfaf2"
+    },
+    {
+      "id": "N24",
+      "expected": "The war had not ended. It had moved inside the people commanding it.",
+      "recognized": " The war had not ended. It had moved inside the people commanding it.",
+      "token_sequence_similarity": 1.0,
+      "mix_window": [
+        292.15,
+        297.82372899999996
+      ],
+      "transcription_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/verification/finalmix-asr/N24-transcription.json",
+      "mixed_audio_sha256": "963558a9126a175459d5aad1883e4c1851bfdf3b211c7fd22c7c1c9ba68ac7ea"
+    }
+  ],
+  "complete": true,
+  "limitations": "ASR validates machine-recognizable speech in the actual mixed waveform; no claim of ear listening, voice quality or natural prosody.",
+  "reviewer": "/root/verifier",
+  "reviewed_at": "2026-10-30T19:07:57.453048+08:00",
+  "semantic_review": {
+    "all24_blocks_complete": true,
+    "no_sentence_omission_detected": true,
+    "N23_all_three_codenames_present": true,
+    "N24_closing_sentence_complete": true,
+    "variants": [
+      {
+        "id": "N04",
+        "recognized": "Futurtech / gamma proton",
+        "expected": "FutureTech / gamma-proton",
+        "assessment": "Entity spelling and hyphen normalization; all sentence content retained."
+      },
+      {
+        "id": "N05",
+        "recognized": "Kanzak Yurin",
+        "expected": "Kanzaki Rin",
+        "assessment": "Unprompted ASR name segmentation/spelling differs; same block isolated-VO ASR with entity vocabulary recovered scripted name. No omission detected; exact audible pronunciation is not perceptually certified."
+      },
+      {
+        "id": "N21",
+        "recognized": "military industry",
+        "expected": "military industries",
+        "assessment": "Semantic singular/plural variant already present in original TTS; no plot meaning changes."
+      }
+    ],
+    "ear_listening_claim": false
+  }
+}

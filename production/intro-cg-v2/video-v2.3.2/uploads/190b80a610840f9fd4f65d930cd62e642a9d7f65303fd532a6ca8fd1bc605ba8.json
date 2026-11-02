@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:43:35.825425+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvusbgw4_c9af11f7bd2a2ec3.jpg",
+      "file_uri": "hogi://image/mvusbgw4_c9af11f7bd2a2ec3.jpg",
+      "domain": "image",
+      "file_type": "jpg",
+      "file_name": "x-oni-foot-start.jpg",
+      "size": 1519459,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvusbgw4_c9af11f7bd2a2ec3.jpg --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

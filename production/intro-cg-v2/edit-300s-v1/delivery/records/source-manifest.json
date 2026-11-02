@@ -1,0 +1,308 @@
+{
+  "version": "300s-v1-music-source-research",
+  "author": "/root/verifier research lane",
+  "created_at": "2026-10-30T18:41:13.990110+08:00",
+  "status": "sources_downloaded_cue_recommendation_pending_independent_music_review",
+  "source_count": 9,
+  "tracks": [
+    {
+      "id": "ra3-hell-march-3",
+      "title": "Hell March 3",
+      "composer": "Frank Klepacki",
+      "requested_album": "Command & Conquer: Red Alert 3 Premier Edition Music Disc",
+      "track_number_in_premier_disc": 2,
+      "source_page": "https://www.frankklepacki.com/ost/vg/cnc-ra3",
+      "audio_url": "https://static1.squarespace.com/static/5cb8811d5239585cb782f0e0/5ce48fb97576a2000176f9a7/5ce586d06e9a7f6096181793/1560543458799/Hell+March+3.mp3",
+      "source_kind": "composer_official_public_MP3",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/sources/ra3-hell-march-3.mp3",
+      "sha256": "b7371d41a874f5744a1f73e25a6a0911c515f477b418fa0dbccc75ae5677098e",
+      "bytes": 4350540,
+      "duration_seconds": 217.4758,
+      "codec": "mp3",
+      "sample_rate": "44100",
+      "channels": 2,
+      "source_tags": {
+        "genre": "Blues"
+      },
+      "composition_album_verification": "Premier Edition 44-track listing identifies this composition and track number; official composer page supplies same composition where available.",
+      "verification_urls": [
+        "https://downloads.khinsider.com/game-soundtracks/album/command-conquer-red-alert-3-premier-edition-soundtrack",
+        "https://cncnz.com/features/the-music-of-command-conquer/",
+        "https://www.frankklepacki.com/ost/vg/cnc-ra3"
+      ],
+      "version_note": "Composer-hosted original composition performance; not asserted byte-identical to the Premier CD short edit.",
+      "recommended_role": "parade rise; avoid spoken intro under VO"
+    },
+    {
+      "id": "ra3-grinder-2",
+      "title": "Grinder 2",
+      "composer": "Frank Klepacki",
+      "requested_album": "Command & Conquer: Red Alert 3 Premier Edition Music Disc",
+      "track_number_in_premier_disc": 3,
+      "source_page": "https://www.frankklepacki.com/ost/vg/cnc-ra3",
+      "audio_url": "https://static1.squarespace.com/static/5cb8811d5239585cb782f0e0/5ce48fb97576a2000176f9a7/5ce586d09b747a1ae9e1ae26/1560543461935/Grinder+2.mp3",
+      "source_kind": "composer_official_public_MP3",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/sources/ra3-grinder-2.mp3",
+      "sha256": "68fa22b86c3605426e99e44e65a70ea455fc0e7791c2f6ae4bf91864812f1090",
+      "bytes": 4171549,
+      "duration_seconds": 173.771875,
+      "codec": "mp3",
+      "sample_rate": "44100",
+      "channels": 2,
+      "source_tags": {
+        "genre": "Other"
+      },
+      "composition_album_verification": "Premier Edition 44-track listing identifies this composition and track number; official composer page supplies same composition where available.",
+      "verification_urls": [
+        "https://downloads.khinsider.com/game-soundtracks/album/command-conquer-red-alert-3-premier-edition-soundtrack",
+        "https://cncnz.com/features/the-music-of-command-conquer/",
+        "https://www.frankklepacki.com/ost/vg/cnc-ra3"
+      ],
+      "version_note": "Composer-hosted original composition performance; not asserted byte-identical to the Premier CD short edit.",
+      "recommended_role": "industrial/military alternative"
+    },
+    {
+      "id": "ra3-the-red-menace-aka-nuclear-death",
+      "title": "The Red Menace (aka Nuclear Death)",
+      "composer": "Frank Klepacki",
+      "requested_album": "Command & Conquer: Red Alert 3 Premier Edition Music Disc",
+      "track_number_in_premier_disc": 32,
+      "source_page": "https://www.frankklepacki.com/ost/vg/cnc-ra3",
+      "audio_url": "https://static1.squarespace.com/static/5cb8811d5239585cb782f0e0/5ce48fb97576a2000176f9a7/5ce586daee6eb078721eb1dc/1560543464951/The+Red+Menace+%28aka+Nuclear+Death%29.mp3",
+      "source_kind": "composer_official_public_MP3",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/sources/ra3-the-red-menace-aka-nuclear-death.mp3",
+      "sha256": "33c979791bbb49a201cb1ac8466d98e66bb9a0b15e13a0ae75bf1719df587b64",
+      "bytes": 3884411,
+      "duration_seconds": 161.807792,
+      "codec": "mp3",
+      "sample_rate": "44100",
+      "channels": 2,
+      "source_tags": {
+        "genre": "Blues"
+      },
+      "composition_album_verification": "Premier Edition 44-track listing identifies this composition and track number; official composer page supplies same composition where available.",
+      "verification_urls": [
+        "https://downloads.khinsider.com/game-soundtracks/album/command-conquer-red-alert-3-premier-edition-soundtrack",
+        "https://cncnz.com/features/the-music-of-command-conquer/",
+        "https://www.frankklepacki.com/ost/vg/cnc-ra3"
+      ],
+      "version_note": "Composer-hosted original composition performance; not asserted byte-identical to the Premier CD short edit.",
+      "recommended_role": "battle riff alternative, not selected by default"
+    },
+    {
+      "id": "uprising-abolishment",
+      "title": "Abolishment",
+      "composer": "Frank Klepacki",
+      "requested_album": "Command & Conquer: Red Alert 3 Uprising Original Soundtrack",
+      "track_number_in_premier_disc": null,
+      "source_page": "https://www.frankklepacki.com/ost/vg/cnc-ra3-ur",
+      "audio_url": "https://static1.squarespace.com/static/5cb8811d5239585cb782f0e0/5ce48c414cee030001e9651d/5ce58788f4e1fc5f922ec597/1560543063083/Abolishment.mp3",
+      "source_kind": "composer_official_public_MP3",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/sources/uprising-abolishment.mp3",
+      "sha256": "ca6419a3cbbfd1d30222e8b0a546989a2e0c10d0fda46169119c8219fafc258a",
+      "bytes": 1887193,
+      "duration_seconds": 94.30845,
+      "codec": "mp3",
+      "sample_rate": "44100",
+      "channels": 2,
+      "source_tags": {
+        "genre": "Other"
+      },
+      "composition_album_verification": "Composer explicitly lists these exact tracks on official Uprising soundtrack page.",
+      "verification_urls": [
+        "https://www.frankklepacki.com/ost/vg/cnc-ra3-ur"
+      ],
+      "version_note": "Public original-score source; no fan arrangement/remix used.",
+      "recommended_role": "battle threat and fracture"
+    },
+    {
+      "id": "uprising-eminent",
+      "title": "Eminent",
+      "composer": "Frank Klepacki",
+      "requested_album": "Command & Conquer: Red Alert 3 Uprising Original Soundtrack",
+      "track_number_in_premier_disc": null,
+      "source_page": "https://www.frankklepacki.com/ost/vg/cnc-ra3-ur",
+      "audio_url": "https://static1.squarespace.com/static/5cb8811d5239585cb782f0e0/5ce48c414cee030001e9651d/5ce587884785d3864c48747e/1560543066177/Eminent.mp3",
+      "source_kind": "composer_official_public_MP3",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/sources/uprising-eminent.mp3",
+      "sha256": "08516384dd0ad8b42bc2671715b1ce10b82c013f823bb02f37a1828a2de4bf64",
+      "bytes": 1489087,
+      "duration_seconds": 74.40315,
+      "codec": "mp3",
+      "sample_rate": "44100",
+      "channels": 2,
+      "source_tags": {
+        "genre": "Other"
+      },
+      "composition_album_verification": "Composer explicitly lists these exact tracks on official Uprising soundtrack page.",
+      "verification_urls": [
+        "https://www.frankklepacki.com/ost/vg/cnc-ra3-ur"
+      ],
+      "version_note": "Public original-score source; no fan arrangement/remix used.",
+      "recommended_role": "short decisive rise alternative"
+    },
+    {
+      "id": "uprising-perseverance",
+      "title": "Perseverance",
+      "composer": "Frank Klepacki",
+      "requested_album": "Command & Conquer: Red Alert 3 Uprising Original Soundtrack",
+      "track_number_in_premier_disc": null,
+      "source_page": "https://www.frankklepacki.com/ost/vg/cnc-ra3-ur",
+      "audio_url": "https://static1.squarespace.com/static/5cb8811d5239585cb782f0e0/5ce48c414cee030001e9651d/5ce5878ceef1a1516234f9f4/1560543069025/Perseverance.mp3",
+      "source_kind": "composer_official_public_MP3",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/sources/uprising-perseverance.mp3",
+      "sha256": "f3320a7f7268db1527b281232b2618a90f587a8f95675229dfb205602c506419",
+      "bytes": 2311421,
+      "duration_seconds": 115.51985,
+      "codec": "mp3",
+      "sample_rate": "44100",
+      "channels": 2,
+      "source_tags": {
+        "genre": "Other"
+      },
+      "composition_album_verification": "Composer explicitly lists these exact tracks on official Uprising soundtrack page.",
+      "verification_urls": [
+        "https://www.frankklepacki.com/ost/vg/cnc-ra3-ur"
+      ],
+      "version_note": "Public original-score source; no fan arrangement/remix used.",
+      "recommended_role": "combat energy alternative"
+    },
+    {
+      "id": "premier-41-the-download",
+      "title": "The Download",
+      "composer": "Tim Wynn",
+      "requested_album": "Command & Conquer: Red Alert 3 Premier Edition Music Disc",
+      "track_number_in_premier_disc": 41,
+      "source_page": "https://downloads.khinsider.com/game-soundtracks/album/command-conquer-red-alert-3-premier-edition-soundtrack/41.%2520The%2520Download.mp3",
+      "audio_url": "https://nu.vgmtreasurechest.com/soundtracks/command-conquer-red-alert-3-premier-edition-soundtrack/bfvnegtz/41.%20The%20Download.mp3",
+      "source_kind": "public_soundtrack_archive_original_score_MP3",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/sources/premier-41-the-download.mp3",
+      "sha256": "d49eb784f8480ae807071fb56039f19da8278b0ff72c1af7862b3f97f2213e63",
+      "bytes": 2176865,
+      "duration_seconds": 63.203265,
+      "codec": "mp3",
+      "sample_rate": "44100",
+      "channels": 2,
+      "source_tags": {
+        "album": "Command & Conquer Red Alert 3 Soundtrack",
+        "album_artist": "Various",
+        "artist": "James Hannigan and Timothy Michael Wynn",
+        "date": "2008",
+        "genre": "Soundtrack",
+        "REPLAYGAIN_TRACK_GAIN": "-9.24 dB",
+        "title": "Downloading",
+        "TRACKTOTAL": "44",
+        "track": "41",
+        "encoder": "Lavf56.40.101"
+      },
+      "composition_album_verification": "Premier Edition 44-track listing identifies this composition and track number; official composer page supplies same composition where available.",
+      "verification_urls": [
+        "https://downloads.khinsider.com/game-soundtracks/album/command-conquer-red-alert-3-premier-edition-soundtrack",
+        "https://cncnz.com/features/the-music-of-command-conquer/"
+      ],
+      "version_note": "Public original-score source; no fan arrangement/remix used.",
+      "recommended_role": "cold technology / restrained suspense"
+    },
+    {
+      "id": "premier-22-lying-in-wait",
+      "title": "Lying in Wait",
+      "composer": "Tim Wynn",
+      "requested_album": "Command & Conquer: Red Alert 3 Premier Edition Music Disc",
+      "track_number_in_premier_disc": 22,
+      "source_page": "https://downloads.khinsider.com/game-soundtracks/album/command-conquer-red-alert-3-premier-edition-soundtrack/22.%2520Lying%2520in%2520Wait.mp3",
+      "audio_url": "https://nu.vgmtreasurechest.com/soundtracks/command-conquer-red-alert-3-premier-edition-soundtrack/ksjsmgvi/22.%20Lying%20in%20Wait.mp3",
+      "source_kind": "public_soundtrack_archive_original_score_MP3",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/sources/premier-22-lying-in-wait.mp3",
+      "sha256": "3b1bdd5449a18cd0536f237d819c825f2817216e102875261d5aae3f22c991ad",
+      "bytes": 2207060,
+      "duration_seconds": 66.808163,
+      "codec": "mp3",
+      "sample_rate": "44100",
+      "channels": 2,
+      "source_tags": {
+        "album": "Command & Conquer Red Alert 3 Soundtrack",
+        "album_artist": "Various",
+        "artist": "James Hannigan and Timothy Michael Wynn",
+        "date": "2008",
+        "genre": "Soundtrack",
+        "REPLAYGAIN_TRACK_GAIN": "-8.89 dB",
+        "title": "Easter Island - Lying in Wait",
+        "TRACKTOTAL": "44",
+        "track": "22",
+        "encoder": "Lavf56.40.101"
+      },
+      "composition_album_verification": "Premier Edition 44-track listing identifies this composition and track number; official composer page supplies same composition where available.",
+      "verification_urls": [
+        "https://downloads.khinsider.com/game-soundtracks/album/command-conquer-red-alert-3-premier-edition-soundtrack",
+        "https://cncnz.com/features/the-music-of-command-conquer/"
+      ],
+      "version_note": "Public original-score source; no fan arrangement/remix used.",
+      "recommended_role": "underground discovery and experiments"
+    },
+    {
+      "id": "premier-09-the-calm-before",
+      "title": "The Calm Before...",
+      "composer": "Tim Wynn",
+      "requested_album": "Command & Conquer: Red Alert 3 Premier Edition Music Disc",
+      "track_number_in_premier_disc": 9,
+      "source_page": "https://downloads.khinsider.com/game-soundtracks/album/command-conquer-red-alert-3-premier-edition-soundtrack/09.%2520The%2520Calm%2520Before....mp3",
+      "audio_url": "https://nu.vgmtreasurechest.com/soundtracks/command-conquer-red-alert-3-premier-edition-soundtrack/rhjzxmul/09.%20The%20Calm%20Before....mp3",
+      "source_kind": "public_soundtrack_archive_original_score_MP3",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/music/sources/premier-09-the-calm-before.mp3",
+      "sha256": "4eb56249b320721b5b4ee4537ec686d6929f8da0124d3aa97dde5069d821fde2",
+      "bytes": 2211148,
+      "duration_seconds": 66.651429,
+      "codec": "mp3",
+      "sample_rate": "44100",
+      "channels": 2,
+      "source_tags": {
+        "album": "Command & Conquer Red Alert 3 Soundtrack",
+        "album_artist": "Various",
+        "artist": "James Hannigan and Timothy Michael Wynn",
+        "date": "2008",
+        "genre": "Soundtrack",
+        "REPLAYGAIN_TRACK_GAIN": "-6.44 dB",
+        "title": "Exploring in Mainland Europe",
+        "TRACKTOTAL": "44",
+        "track": "9",
+        "encoder": "Lavf56.40.101"
+      },
+      "composition_album_verification": "Premier Edition 44-track listing identifies this composition and track number; official composer page supplies same composition where available.",
+      "verification_urls": [
+        "https://downloads.khinsider.com/game-soundtracks/album/command-conquer-red-alert-3-premier-edition-soundtrack",
+        "https://cncnz.com/features/the-music-of-command-conquer/"
+      ],
+      "version_note": "Public original-score source; no fan arrangement/remix used.",
+      "recommended_role": "restrained historical opening or human-command unresolved ending"
+    }
+  ],
+  "local_search": {
+    "roots": [
+      "/Users/kelovp/Music",
+      "/Users/kelovp/Downloads",
+      "/Users/kelovp/Documents",
+      "/Users/kelovp/Work"
+    ],
+    "method": "audio/archive filename search via rg plus Spotlight name searches Red Alert/Uprising/MusicDisc; unrelated private content not opened",
+    "existing_matching_soundtrack_audio_found": false
+  },
+  "source_policy": {
+    "download_scope": "Public audio links on composer pages and public original-score archive download pages; no DRM/account/paywall/credential bypass.",
+    "lyric_transcription": false,
+    "primary_provenance_urls": [
+      "https://www.frankklepacki.com/ost/vg/cnc-ra3",
+      "https://www.frankklepacki.com/ost/vg/cnc-ra3-ur"
+    ],
+    "album_membership_secondary_urls": [
+      "https://downloads.khinsider.com/game-soundtracks/album/command-conquer-red-alert-3-premier-edition-soundtrack",
+      "https://cncnz.com/features/the-music-of-command-conquer/"
+    ]
+  },
+  "version_notes": [
+    "User-requested Uprising Original Soundtrack is represented by composer-verified Uprising original game compositions; no assertion about a separate commercial CD release is needed.",
+    "Premier disc and later digital score have alternate cue titles and edits. Composer-hosted long Red Menace remains a spare source, not a hidden substitution for the Premier short cue."
+  ],
+  "review_limits": [
+    "Narrative cue suitability and absence of intelligible vocals in chosen windows need independent listening review; no voice isolation or audio remaster has been performed."
+  ]
+}

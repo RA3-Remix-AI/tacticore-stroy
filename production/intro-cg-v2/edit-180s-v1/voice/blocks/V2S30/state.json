@@ -1,0 +1,256 @@
+{
+  "id": "V2S30",
+  "input_fingerprint": "4b83910cde3d1100db4b9f59fa02f201bdaa3b874085d5bea27e223035cb6b6f",
+  "status": "succeeded",
+  "created_at": "2026-10-30T15:42:10.741862+00:00",
+  "target_start": 161.0,
+  "target_end": 169.0,
+  "speaker_id": "IRHApOXLvnW57QJPQH2P",
+  "automatic_paid_retries": false,
+  "generation_args": [
+    "audio",
+    "elevenlabs",
+    "--model-id",
+    "68",
+    "--speaker-id",
+    "IRHApOXLvnW57QJPQH2P",
+    "--speaker-language",
+    "en",
+    "--speaker-accent",
+    "american",
+    "--stability",
+    "0.65",
+    "--prompt",
+    "[serious] Three commanders. Three answers to war."
+  ],
+  "dry_run": {
+    "at": "2026-10-30T15:42:11.537980+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "[serious] Three commanders. Three answers to war.",
+            "version": "v4",
+            "speaker": {
+              "id": "IRHApOXLvnW57QJPQH2P",
+              "languages": [
+                "en"
+              ],
+              "accent": "american"
+            },
+            "stability": 0.65
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": false,
+                "video": false,
+                "audio": false,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [],
+              "durations": [],
+              "sizes": []
+            }
+          },
+          "media_type": "audio",
+          "mcp_method_name": "generate_music_elevenlabs",
+          "model_id": 68,
+          "variant": "elevenlabs-tts-v4",
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 0.2
+        },
+        "warnings": []
+      }
+    }
+  },
+  "submission_started_at": "2026-10-30T15:44:38.854269+00:00",
+  "script_review_sha256": "d66a0e52d24dc04ca9d2d3d96162cce19f2b041aeb90f31a75d4dff57651b547",
+  "submission": {
+    "at": "2026-10-30T15:44:40.117952+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_audio_5f7d2f5e70384e76294e7cd60fbdc4d9",
+        "local_task_id": "task_de6c5487f4529f5c",
+        "tool": "generate_music_elevenlabs",
+        "model": {
+          "key": "elevenlabs",
+          "model_id": 68,
+          "name": "ElevenLabs V4",
+          "variant": "elevenlabs-tts-v4"
+        },
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "artifacts": []
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_audio_5f7d2f5e70384e76294e7cd60fbdc4d9 --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_audio_5f7d2f5e70384e76294e7cd60fbdc4d9",
+  "local_task_id": "task_de6c5487f4529f5c",
+  "latest_poll": {
+    "at": "2026-10-30T15:46:44.747371+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_de6c5487f4529f5c",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii audio elevenlabs --prompt \"[serious] Three commanders. Three answers to war.\" --model-id 68",
+          "toolName": "generate_music_elevenlabs",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "[serious] Three commanders. Three answers to war.",
+            "model": "elevenlabs",
+            "modelId": 68,
+            "variant": "elevenlabs-tts-v4",
+            "mcpMethodName": "generate_music_elevenlabs",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "mode": "text",
+            "referenceAudioCount": 0,
+            "referenceImageCount": 0,
+            "toolArgs": {
+              "custom": false,
+              "instrumental": false
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "audio",
+            "prompt": "[serious] Three commanders. Three answers to war.",
+            "model": "elevenlabs-tts-v4",
+            "input": {
+              "prompt": "[serious] Three commanders. Three answers to war.",
+              "version": "v4",
+              "speaker": {
+                "id": "IRHApOXLvnW57QJPQH2P",
+                "languages": [
+                  "en"
+                ],
+                "accent": "american"
+              },
+              "stability": 0.65
+            },
+            "references": []
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "audio",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://audio/cb7a8f23f966dbb980fe77a36d94ff5357c833d501e941fd66377ec8fb1f0e07.mp3"
+          ],
+          "createdAt": "2026-10-30T15:44:39.506Z",
+          "updatedAt": "2026-10-30T15:46:44.623Z",
+          "backendTaskId": "async_audio_5f7d2f5e70384e76294e7cd60fbdc4d9",
+          "backendAssetId": "05668f8e-3c6f-4c81-a510-7b4932c06730",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T15:46:44.619Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://audio/cb7a8f23f966dbb980fe77a36d94ff5357c833d501e941fd66377ec8fb1f0e07.mp3"
+  ],
+  "download": {
+    "response": {
+      "at": "2026-10-30T15:46:45.813063+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "record_open",
+        "data": {
+          "uri": "hogi://audio/cb7a8f23f966dbb980fe77a36d94ff5357c833d501e941fd66377ec8fb1f0e07.mp3",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S30/raw.mp3",
+          "bytes": 64671,
+          "mime_type": "audio/mpeg",
+          "opened": false
+        }
+      }
+    },
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S30/raw.mp3",
+    "sha256": "cb7a8f23f966dbb980fe77a36d94ff5357c833d501e941fd66377ec8fb1f0e07",
+    "uri": "hogi://audio/cb7a8f23f966dbb980fe77a36d94ff5357c833d501e941fd66377ec8fb1f0e07.mp3"
+  },
+  "normalized": {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S30/normalized.wav",
+    "sha256": "ad4e7abeeb0836d606a2b657782c1a163946d9a01c282c78ffcd93e417e6c736",
+    "duration": 3.958625,
+    "minimum_required_speed": 1,
+    "fits_window_within_1_08": true,
+    "audio_processing": "48k stereo24bit PCM,highpass65Hz,loudnorm-18LUFS; no time stretch"
+  },
+  "cost": {
+    "at": "2026-10-30T15:46:46.878805+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "points_cost",
+      "data": {
+        "entries": [
+          {
+            "uri": "hogi://audio/cb7a8f23f966dbb980fe77a36d94ff5357c833d501e941fd66377ec8fb1f0e07.mp3",
+            "status": "charged",
+            "chargedAmount": -1,
+            "chargedAt": "2026-10-30T15:44:56.890708+00:00",
+            "generation": {
+              "mcpMethodName": "generate_music_elevenlabs",
+              "model": "v4",
+              "type": "3",
+              "success": true,
+              "createdAt": "2026-10-30T15:44:56.369883+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 1,
+              "pricingId": 68,
+              "pricingName": "ElevenLabs V4",
+              "pricingNameAliases": [],
+              "reason": "AI生音乐服务",
+              "tier": "member",
+              "unitPrice": 0.2,
+              "isVideoGeneration": false,
+              "audioPricingMode": "per_second",
+              "usesAudioDurationPricing": true,
+              "billedDuration": 3.97,
+              "duration": 3.97,
+              "referenceVideoDuration": 0,
+              "model": "v4",
+              "mcpMethodName": "generate_music_elevenlabs"
+            },
+            "pricingExplanation": "ElevenLabs V4：会员单价 0.2 盒饭/秒 × 实际音频时长 3.97s = 1 盒饭",
+            "consumed_points": 1
+          }
+        ],
+        "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+      }
+    }
+  }
+}

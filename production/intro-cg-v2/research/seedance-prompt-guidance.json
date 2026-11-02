@@ -1,0 +1,201 @@
+{
+  "version": "1.0",
+  "query_date": "2026-10-29",
+  "purpose": "Research-only guidance for later180s CG writing and review; no script/image/video generation",
+  "sources": [
+    {
+      "id": "seed_release",
+      "title": "Seedance 2.0 正式发布",
+      "url": "https://seed.bytedance.com/zh/blog/official-launch-of-seedance-2-0",
+      "publisher": "ByteDance Seed",
+      "retrieval": "web search plus successful public HTTP full-page read",
+      "claims": [
+        "Four input modalities and native audio-video model capabilities",
+        "2.0 launch describes up to 9 images,3 videos,3 audios and up to15-second multi-shot output",
+        "Model capabilities are not quality guarantees for each request"
+      ]
+    },
+    {
+      "id": "ark_guide",
+      "title": "Doubao Seedance 2.0 系列提示词指南",
+      "url": "https://docs.volcengine.com/docs/ark/seedance-2-0-prompt-guide?lang=zh&redirect=1",
+      "publisher": "Volcengine Ark official docs",
+      "retrieval": "web search plus successful public HTTP full-page read",
+      "claims": [
+        "Explicit identity labels and reference-role assignment",
+        "Reference ordering and avoiding overloading media",
+        "Face close-up plus body image preferred over human multi-view sheets",
+        "Precise subsecond/second timeline adherence is unstable",
+        "Subtitles and identity duplication cannot be guaranteed absent"
+      ]
+    },
+    {
+      "id": "ark_api",
+      "title": "创建视频生成任务 API",
+      "url": "https://docs.volcengine.com/docs/ark/create-video-generation-task-api?lang=zh&redirect=1",
+      "publisher": "Volcengine Ark official docs",
+      "retrieval": "successful public HTTP full-page read",
+      "claims": [
+        "Seedance2.0 duration4–15seconds",
+        "First-frame,first-last-frame and omnireference modes are mutually exclusive",
+        "Official API generate_audio exists, distinct from third-party CLI exposure",
+        "Chinese prompt length recommendation≤500characters; not a universal hard model limit"
+      ]
+    },
+    {
+      "id": "local_cli",
+      "title": "Installed @oiioii/cli README and help",
+      "path": "/Users/kelovp/.local/share/oiioii-cli/npm/lib/node_modules/@oiioii/cli/README.md",
+      "version": "0.1.12",
+      "commands_read": [
+        "oiioii --version",
+        "oiioii video generate --help",
+        "oiioii --json inspect models --domain video",
+        "video generate --model-id17 --mode omni2Video --duration5 --resolution720p --dry-run"
+      ],
+      "claims": [
+        "Mixed image/video/audio via structured references",
+        "Role/scene/item bind and ordinary image references are distinct",
+        "Canvas docs indexed @图片N rewriting is not proof of video generate rewriting",
+        "No exposed video generate output-audio flag found"
+      ]
+    }
+  ],
+  "local_contract": {
+    "checked_at": "2026-10-29T06:25:31.561647+00:00",
+    "model_id": 17,
+    "model_key": "seedance20",
+    "variant": "pro",
+    "resolution_for_project": "720p",
+    "aspect_ratio": "16:9",
+    "duration_contract": [
+      "10",
+      "4-15"
+    ],
+    "reference_image_count_max_local_catalog": 20,
+    "media_contract": {
+      "text": true,
+      "image": true,
+      "video": true,
+      "audio": true,
+      "file": false
+    },
+    "official_seedance2_image_limit": 9,
+    "recommended_working_reference_count": "2–4 task-relevant references, not a mandatory official number",
+    "estimated_unit_points_at_check": 14,
+    "points_are_estimates": true
+  },
+  "dry_run_evidence": {
+    "kind": "non-submitting syntax dry-run",
+    "model_id": 17,
+    "mode": "omni2Video",
+    "duration_seconds": 5,
+    "resolution": "720p",
+    "reference_images": 2,
+    "valid": true,
+    "warnings": [],
+    "input_prompt": "语法核验：参考@图片1中的主体，参考@Image2中的环境。只检查请求，不生成。",
+    "resolved_prompt_unchanged": true,
+    "interpretation": "Syntax valid only. Neither indexed alias was rewritten in video generate preview. Do not claim CLI alias support or generation quality from this dry-run.",
+    "uploaded": false,
+    "submitted": false,
+    "credits_spent": 0
+  },
+  "guidance_principles": [
+    {
+      "id": "ref_identity",
+      "classification": "official guidance applied to project",
+      "source": "ark_guide",
+      "rule": "Bind each reference to one purpose and each subject to a stable unique label; do not mix models, eras or forms in one label."
+    },
+    {
+      "id": "short_action",
+      "classification": "project production strategy, not official hard limit",
+      "source": "project inference",
+      "rule": "Edit shots3–9seconds, one readable primary action; actual model17 generation4–15seconds. A3second edit requires at least4seconds generated."
+    },
+    {
+      "id": "trajectory",
+      "classification": "project director-language template",
+      "source": "project inference",
+      "rule": "Specify starting viewpoint/pose, continuous subject trajectory plus contact evidence, and intended ending composition. Distinguish camera movement from subject movement; do not imply frame-exact control."
+    },
+    {
+      "id": "audio",
+      "classification": "official model capability + local CLI limitation",
+      "source": [
+        "seed_release",
+        "ark_api",
+        "local_cli"
+      ],
+      "rule": "Describe environment sounds separately from dialogue/music intent; --audio is input media. Native output tracks and absence of words must be checked, not promised."
+    },
+    {
+      "id": "style",
+      "classification": "direct visual observation",
+      "source": "ra3-style-refs",
+      "rule": "Foreground monumental machinery, ranked midground formations, hazy distant fleets; readable heavy silhouette, warm backlighting/cold metal, physical ocean/feet contact. Use cinematic space rather than UI slides."
+    }
+  ],
+  "style_frames": [
+    {
+      "file": "ra3-style-refs/ra3-empire-infantry-style.jpg",
+      "source_page": "https://www.bilibili.com/video/BV1qk4y1L7Zi/",
+      "source_file": "../../intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_seconds": 20,
+      "actual_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "bdf80443fb5cd0e228fb29b5dc7183e76f67ea096cf824de67438e7bebb00db8",
+      "visually_reviewed": true,
+      "classification": "Original RA3 cinematic in third-party public recording; style reference, not imported campaign canon"
+    },
+    {
+      "file": "ra3-style-refs/ra3-king-oni-style.jpg",
+      "source_page": "https://www.bilibili.com/video/BV1qk4y1L7Zi/",
+      "source_file": "../../intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_seconds": 35,
+      "actual_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "0a3f04f13486f4c402dae335dd862e93555f270132c79cb4e05bedc3fcd4c441",
+      "visually_reviewed": true,
+      "classification": "Original RA3 cinematic in third-party public recording; style reference, not imported campaign canon"
+    },
+    {
+      "file": "ra3-style-refs/ra3-sea-air-armada-style.jpg",
+      "source_page": "https://www.bilibili.com/video/BV1qk4y1L7Zi/",
+      "source_file": "../../intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_seconds": 41,
+      "actual_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "b5f63db7ad10633a6a39816d19c687b3f5f8320f80f9b3f65bbdc597f9b0e9a7",
+      "visually_reviewed": true,
+      "classification": "Original RA3 cinematic in third-party public recording; style reference, not imported campaign canon"
+    },
+    {
+      "file": "ra3-style-refs/ra3-floating-island-base-not-giga.jpg",
+      "source_page": "https://www.bilibili.com/video/BV1qk4y1L7Zi/",
+      "source_file": "../../intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_seconds": 192,
+      "actual_dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "781650cfdfacd06947ea68303251744e2cf7a4b8282424b471ddf12b2f87ade5",
+      "visually_reviewed": true,
+      "classification": "Original RA3 cinematic in third-party public recording; style reference, not imported campaign canon"
+    }
+  ],
+  "limitations": [
+    "Official web.run open later returned429; normal public HTTP succeeded without bypassing verification.",
+    "No successful paid video sample was generated in this research task.",
+    "Do not import Seedance2.5 task-type,30second or50-reference capabilities into model17 Seedance2.0.",
+    "No separate readable official Jimeng standalone manual was located; official Seed blog links Jimeng and Ark guide supplies operational examples.",
+    "No global zero-cost claim: research task used no video generation; prior ImageGen costs are outside this document."
+  ]
+}

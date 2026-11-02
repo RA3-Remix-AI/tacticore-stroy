@@ -1,0 +1,354 @@
+{
+  "shot_id": "V2S19",
+  "title": "苏联把退却当成背叛",
+  "input_fingerprint": "3d84ee66e2e4a8ad69268fb3dd534d2e4b824f8ef2d511cc622040848e52f3ad",
+  "status": "succeeded",
+  "created_at": "2026-10-30T09:44:48.703652+00:00",
+  "automatic_paid_retries": false,
+  "references": [
+    {
+      "order": 1,
+      "asset_id": "D23_LAUNCH_START",
+      "sha256": "880bf243b7b430732a51b8ece1d9cfdbfeb10ab12dfdba9fe6e7c77c92b49dc1",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-launch-start.png",
+      "uri": "hogi://image/mvusd7nk_1918d6c7f7b2748a.png",
+      "role": "唯一完整场景与动作起态"
+    },
+    {
+      "order": 2,
+      "asset_id": "D23_DREADNOUGHT",
+      "sha256": "338a96fea12a2f8391cf407aa37a6a4cfc5cbcd77118ed6ed5862fbe6d81e403",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-dreadnought.jpg",
+      "uri": "hogi://image/mvusd11c_09b9de3c39583316.jpg",
+      "role": "仅锁无畏舰级、三架与V4轮廓，不锁具体同一舰号，不覆盖首图导弹角度或背景"
+    }
+  ],
+  "generation_args": [
+    "video",
+    "generate",
+    "--model-id",
+    "52",
+    "--mode",
+    "omni2Video",
+    "--task-type",
+    "reference",
+    "--duration",
+    "5",
+    "--aspect-ratio",
+    "16:9",
+    "--resolution",
+    "720p",
+    "--prompt",
+    "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅锁无畏舰级、三架与V4轮廓，不锁具体同一舰号，不覆盖首图导弹角度或背景。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：无畏舰甲板低斜后侧，恰好三座V4架与三枚导弹可辨；最近一枚高抬待发，另外两枚较低留架，远左盟舰已向左撤离。\n动作：这一枚V4火箭点火，沿发射架导向离架升出画面。\n镜头：固定斜后机位，轻跟随单枚火箭离架，不切镜。\n落幅：选定一枚V4已离架，另外两枚仍在原位；本镜发射舰不在后镜继续出场。\n保持：恰好三座原作V4架，最近高抬一枚沿既有架向左上点火离架；另外两枚在原角度留架，不齐射、不旋架、不改变船向；不生成双炮管、转炮或炮口火光，也不在本镜补目标命中事件\n声音：一次点火轰鸣、火箭尾焰与甲板低频震动。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+    "--image",
+    "hogi://image/mvusd7nk_1918d6c7f7b2748a.png",
+    "hogi://image/mvusd11c_09b9de3c39583316.jpg"
+  ],
+  "dry_run": {
+    "at": "2026-10-30T09:44:57.781602+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅锁无畏舰级、三架与V4轮廓，不锁具体同一舰号，不覆盖首图导弹角度或背景。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：无畏舰甲板低斜后侧，恰好三座V4架与三枚导弹可辨；最近一枚高抬待发，另外两枚较低留架，远左盟舰已向左撤离。\n动作：这一枚V4火箭点火，沿发射架导向离架升出画面。\n镜头：固定斜后机位，轻跟随单枚火箭离架，不切镜。\n落幅：选定一枚V4已离架，另外两枚仍在原位；本镜发射舰不在后镜继续出场。\n保持：恰好三座原作V4架，最近高抬一枚沿既有架向左上点火离架；另外两枚在原角度留架，不齐射、不旋架、不改变船向；不生成双炮管、转炮或炮口火光，也不在本镜补目标命中事件\n声音：一次点火轰鸣、火箭尾焰与甲板低频震动。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "imageUrl": [
+              "hogi://image/mvusd7nk_1918d6c7f7b2748a.png",
+              "hogi://image/mvusd11c_09b9de3c39583316.jpg"
+            ],
+            "generateMode": "omni2Video",
+            "omni_reference_task_type": "reference",
+            "resolution": "720p",
+            "duration": 5,
+            "aspectRatio": "16:9"
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": true,
+                "video": true,
+                "audio": true,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [
+                "16:9",
+                "9:16",
+                "4:3",
+                "3:4",
+                "1:1",
+                "21:9",
+                "adaptive"
+              ],
+              "durations": [
+                "15",
+                "4-30"
+              ],
+              "sizes": [
+                "480p",
+                "720p",
+                "1080p"
+              ]
+            }
+          },
+          "media_type": "video",
+          "mcp_method_name": "generate_video_seedance25",
+          "model_id": 52,
+          "variant": null,
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvusd7nk_1918d6c7f7b2748a.png"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvusd11c_09b9de3c39583316.jpg"
+            }
+          ],
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 110
+        },
+        "warnings": []
+      }
+    }
+  },
+  "prepared_request_fingerprint": "a374230dd7dd45982c54860b0063c27a32c502074313439669def0cd36659241",
+  "updated_at": "2026-10-30T09:54:32.644032+00:00",
+  "submission_started_at": "2026-10-30T09:48:18.794862+00:00",
+  "submission": {
+    "at": "2026-10-30T09:48:20.162116+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_video_d5669ee3552e4acb6d8533026fc0a850",
+        "local_task_id": "task_ef8dba0f45716c20",
+        "tool": "generate_video_seedance25",
+        "model": {
+          "key": "seedance25",
+          "model_id": 52,
+          "name": "Seedance 2.5"
+        },
+        "generation_mode": "omni2Video",
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "references": {
+          "images": [
+            "hogi://image/mvusd7nk_1918d6c7f7b2748a.png",
+            "hogi://image/mvusd11c_09b9de3c39583316.jpg"
+          ],
+          "videos": [],
+          "audios": [],
+          "assets": []
+        },
+        "artifacts": [],
+        "request": {
+          "duration_seconds": 5,
+          "aspect_ratio": "16:9",
+          "resolution": "720p"
+        }
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_video_d5669ee3552e4acb6d8533026fc0a850 --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_video_d5669ee3552e4acb6d8533026fc0a850",
+  "local_task_id": "task_ef8dba0f45716c20",
+  "latest_poll": {
+    "at": "2026-10-30T09:54:31.763425+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_ef8dba0f45716c20",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii video generate --image hogi://image/mvusd7nk_1918d6c7f7b2748a.png --image hogi://image/mvusd11c_09b9de3c39583316.jpg --prompt \"红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅锁无畏舰级、三架与V4轮廓，不锁具体同一舰号，不覆盖首图导弹角度或背景。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：无畏舰甲板低斜后侧，恰好三座V4架与三枚导弹可辨；最近一枚高抬待发，另外两枚较低留架，远左盟舰已向左撤离。\n动作：这一枚V4火箭点火，沿发射架导向离架升出画面。\n镜头：固定斜后机位，轻跟随单枚火箭离架，不切镜。\n落幅：选定一枚V4已离架，另外两枚仍在原位；本镜发射舰不在后镜继续出场。\n保持：恰好三座原作V4架，最近高抬一枚沿既有架向左上点火离架；另外两枚在原角度留架，不齐射、不旋架、不改变船向；不生成双炮管、转炮或炮口火光，也不在本镜补目标命中事件\n声音：一次点火轰鸣、火箭尾焰与甲板低频震动。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。\" --model-id 52 --duration 5 --aspect-ratio 16:9 --resolution 720p --mode omni2Video",
+          "toolName": "generate_video_seedance25",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅锁无畏舰级、三架与V4轮廓，不锁具体同一舰号，不覆盖首图导弹角度或背景。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：无畏舰甲板低斜后侧，恰好三座V4架与三枚导弹可辨；最近一枚高抬待发，另外两枚较低留架，远左盟舰已向左撤离。\n动作：这一枚V4火箭点火，沿发射架导向离架升出画面。\n镜头：固定斜后机位，轻跟随单枚火箭离架，不切镜。\n落幅：选定一枚V4已离架，另外两枚仍在原位；本镜发射舰不在后镜继续出场。\n保持：恰好三座原作V4架，最近高抬一枚沿既有架向左上点火离架；另外两枚在原角度留架，不齐射、不旋架、不改变船向；不生成双炮管、转炮或炮口火光，也不在本镜补目标命中事件\n声音：一次点火轰鸣、火箭尾焰与甲板低频震动。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "model": "seedance25",
+            "modelId": 52,
+            "sourceImage": "hogi://image/mvusd7nk_1918d6c7f7b2748a.png",
+            "sourceImages": [
+              "hogi://image/mvusd7nk_1918d6c7f7b2748a.png",
+              "hogi://image/mvusd11c_09b9de3c39583316.jpg"
+            ],
+            "sourceVideos": [],
+            "sourceAudios": [],
+            "generateMode": "omni2Video",
+            "mcpMethodName": "generate_video_seedance25",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "duration": 5,
+            "toolArgs": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅锁无畏舰级、三架与V4轮廓，不锁具体同一舰号，不覆盖首图导弹角度或背景。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：无畏舰甲板低斜后侧，恰好三座V4架与三枚导弹可辨；最近一枚高抬待发，另外两枚较低留架，远左盟舰已向左撤离。\n动作：这一枚V4火箭点火，沿发射架导向离架升出画面。\n镜头：固定斜后机位，轻跟随单枚火箭离架，不切镜。\n落幅：选定一枚V4已离架，另外两枚仍在原位；本镜发射舰不在后镜继续出场。\n保持：恰好三座原作V4架，最近高抬一枚沿既有架向左上点火离架；另外两枚在原角度留架，不齐射、不旋架、不改变船向；不生成双炮管、转炮或炮口火光，也不在本镜补目标命中事件\n声音：一次点火轰鸣、火箭尾焰与甲板低频震动。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "imageUrl": [
+                "hogi://image/mvusd7nk_1918d6c7f7b2748a.png",
+                "hogi://image/mvusd11c_09b9de3c39583316.jpg"
+              ],
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 5,
+              "aspectRatio": "16:9",
+              "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034"
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "video",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅锁无畏舰级、三架与V4轮廓，不锁具体同一舰号，不覆盖首图导弹角度或背景。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：无畏舰甲板低斜后侧，恰好三座V4架与三枚导弹可辨；最近一枚高抬待发，另外两枚较低留架，远左盟舰已向左撤离。\n动作：这一枚V4火箭点火，沿发射架导向离架升出画面。\n镜头：固定斜后机位，轻跟随单枚火箭离架，不切镜。\n落幅：选定一枚V4已离架，另外两枚仍在原位；本镜发射舰不在后镜继续出场。\n保持：恰好三座原作V4架，最近高抬一枚沿既有架向左上点火离架；另外两枚在原角度留架，不齐射、不旋架、不改变船向；不生成双炮管、转炮或炮口火光，也不在本镜补目标命中事件\n声音：一次点火轰鸣、火箭尾焰与甲板低频震动。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "input": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅锁无畏舰级、三架与V4轮廓，不锁具体同一舰号，不覆盖首图导弹角度或背景。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：无畏舰甲板低斜后侧，恰好三座V4架与三枚导弹可辨；最近一枚高抬待发，另外两枚较低留架，远左盟舰已向左撤离。\n动作：这一枚V4火箭点火，沿发射架导向离架升出画面。\n镜头：固定斜后机位，轻跟随单枚火箭离架，不切镜。\n落幅：选定一枚V4已离架，另外两枚仍在原位；本镜发射舰不在后镜继续出场。\n保持：恰好三座原作V4架，最近高抬一枚沿既有架向左上点火离架；另外两枚在原角度留架，不齐射、不旋架、不改变船向；不生成双炮管、转炮或炮口火光，也不在本镜补目标命中事件\n声音：一次点火轰鸣、火箭尾焰与甲板低频震动。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 5,
+              "aspectRatio": "16:9"
+            },
+            "references": [
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvusd7nk_1918d6c7f7b2748a.png"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvusd11c_09b9de3c39583316.jpg"
+              }
+            ]
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "video",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://video/d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381.mp4"
+          ],
+          "createdAt": "2026-10-30T09:48:19.567Z",
+          "updatedAt": "2026-10-30T09:52:24.943Z",
+          "backendTaskId": "async_video_d5669ee3552e4acb6d8533026fc0a850",
+          "backendAssetId": "90c60502-9f69-4731-a78f-48ebad4b17e2",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T09:52:24.938Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://video/d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381.mp4"
+  ],
+  "downloads": {
+    "hogi://video/d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381.mp4": {
+      "response": {
+        "at": "2026-10-30T09:52:27.949443+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S19.mp4",
+            "bytes": 5990179,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S19.mp4",
+      "bytes": 5990179,
+      "sha256": "d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "5.056009"
+        }
+      }
+    }
+  },
+  "costs": {
+    "hogi://video/d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381.mp4": {
+      "at": "2026-10-30T09:54:32.643999+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://video/d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381.mp4",
+              "status": "charged",
+              "chargedAmount": -110,
+              "chargedAt": "2026-10-30T09:48:20.687768+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:52:07.916052+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 110,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 5,
+                "duration": 5,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+              "consumed_points": 110
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    }
+  }
+}

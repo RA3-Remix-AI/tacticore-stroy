@@ -1,0 +1,105 @@
+{
+  "text": " Then the Allies received an order. Do not engage.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.02,
+      "text": " Then the Allies received an order.",
+      "tokens": [
+        50364,
+        1396,
+        264,
+        44949,
+        4613,
+        364,
+        1668,
+        13,
+        50492
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.4777246117591858,
+      "compression_ratio": 0.8596491228070176,
+      "no_speech_prob": 0.014448759146034718,
+      "words": [
+        {
+          "word": " Then",
+          "start": 0.0,
+          "end": 0.5,
+          "probability": 0.8612459897994995
+        },
+        {
+          "word": " the",
+          "start": 0.5,
+          "end": 0.78,
+          "probability": 0.9601777195930481
+        },
+        {
+          "word": " Allies",
+          "start": 0.78,
+          "end": 1.02,
+          "probability": 0.5526636242866516
+        },
+        {
+          "word": " received",
+          "start": 1.02,
+          "end": 1.52,
+          "probability": 0.9740784764289856
+        },
+        {
+          "word": " an",
+          "start": 1.52,
+          "end": 1.78,
+          "probability": 0.9970209002494812
+        },
+        {
+          "word": " order.",
+          "start": 1.78,
+          "end": 2.02,
+          "probability": 0.9926493763923645
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.78,
+      "end": 4.06,
+      "text": " Do not engage.",
+      "tokens": [
+        50492,
+        1144,
+        406,
+        4683,
+        13,
+        50592
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.4777246117591858,
+      "compression_ratio": 0.8596491228070176,
+      "no_speech_prob": 0.014448759146034718,
+      "words": [
+        {
+          "word": " Do",
+          "start": 2.78,
+          "end": 3.1,
+          "probability": 0.7171916961669922
+        },
+        {
+          "word": " not",
+          "start": 3.1,
+          "end": 3.5,
+          "probability": 0.9541068077087402
+        },
+        {
+          "word": " engage.",
+          "start": 3.5,
+          "end": 4.06,
+          "probability": 0.9974180459976196
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

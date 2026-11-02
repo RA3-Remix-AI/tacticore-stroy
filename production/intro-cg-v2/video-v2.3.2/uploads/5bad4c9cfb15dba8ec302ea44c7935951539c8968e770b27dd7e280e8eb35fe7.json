@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:45:15.988524+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvusdme6_33d698643c766245.png",
+      "file_uri": "hogi://image/mvusdme6_33d698643c766245.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "d23-landing-start-r2.png",
+      "size": 3322618,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvusdme6_33d698643c766245.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "shot_id": "V2S14",
+  "title": "同期：盟军舰队整备离港",
+  "input_fingerprint": "0a27e820b1f60321f13f3136d3f121086f37ba1c83fbe76d8408704cfe823787",
+  "status": "succeeded",
+  "created_at": "2026-10-30T09:44:27.131498+00:00",
+  "automatic_paid_retries": false,
+  "references": [
+    {
+      "order": 1,
+      "asset_id": "B_ALLIED_DEPART",
+      "sha256": "f29576849607373b56528677e62c46b71f764614567c2c674b8779fbbf3ad443",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-allied-depart-v2.png",
+      "uri": "hogi://image/mvtp9i1c_57e965e1a6c676c1.png",
+      "role": "唯一完整场景与动作起态"
+    },
+    {
+      "order": 2,
+      "asset_id": "U_COLD",
+      "sha256": "6c76ff2d81688f666e07d91c14061be90f1751d059b3e39d4cb1b4ef2e600078",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cold-prism-v1.png",
+      "uri": "hogi://image/mvtp8lc8_6df8889eed82bc12.png",
+      "role": "仅已确认寒棱前身外观"
+    },
+    {
+      "order": 3,
+      "asset_id": "U_ZEUS",
+      "sha256": "41be871f672b4a364bdfa2c1899c31f4fb291877e2171d2e9467ecb3a10a1fc6",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png",
+      "uri": "hogi://image/mvtp8u1i_4ac2f59496b9b545.png",
+      "role": "仅宙斯空舰双叉舰首与蓝核心"
+    }
+  ],
+  "generation_args": [
+    "video",
+    "generate",
+    "--model-id",
+    "52",
+    "--mode",
+    "omni2Video",
+    "--task-type",
+    "reference",
+    "--duration",
+    "4",
+    "--aspect-ratio",
+    "16:9",
+    "--resolution",
+    "720p",
+    "--prompt",
+    "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅已确认寒棱前身外观；第3张：仅宙斯空舰双叉舰首与蓝核心。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：盟军码头外侧中低机位，前景白蓝护航艇与系泊设施，后方可见固定鹰徽。\n动作：前景盟军护航艇沿出港航道低速前进，远处宙斯保持缓慢同向运动。\n镜头：缓慢平行跟随前景护航艇，远景宙斯不成为第二个复杂动作。\n落幅：护航艇驶过防波堤方向，远处舰列已朝外海对齐。\n保持：宙斯始终在空中，护航艇始终接水\n声音：近处护航艇推进水声、港区风声与远处宙斯低鸣。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+    "--image",
+    "hogi://image/mvtp9i1c_57e965e1a6c676c1.png",
+    "hogi://image/mvtp8lc8_6df8889eed82bc12.png",
+    "hogi://image/mvtp8u1i_4ac2f59496b9b545.png"
+  ],
+  "dry_run": {
+    "at": "2026-10-30T09:44:28.147277+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅已确认寒棱前身外观；第3张：仅宙斯空舰双叉舰首与蓝核心。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：盟军码头外侧中低机位，前景白蓝护航艇与系泊设施，后方可见固定鹰徽。\n动作：前景盟军护航艇沿出港航道低速前进，远处宙斯保持缓慢同向运动。\n镜头：缓慢平行跟随前景护航艇，远景宙斯不成为第二个复杂动作。\n落幅：护航艇驶过防波堤方向，远处舰列已朝外海对齐。\n保持：宙斯始终在空中，护航艇始终接水\n声音：近处护航艇推进水声、港区风声与远处宙斯低鸣。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "imageUrl": [
+              "hogi://image/mvtp9i1c_57e965e1a6c676c1.png",
+              "hogi://image/mvtp8lc8_6df8889eed82bc12.png",
+              "hogi://image/mvtp8u1i_4ac2f59496b9b545.png"
+            ],
+            "generateMode": "omni2Video",
+            "omni_reference_task_type": "reference",
+            "resolution": "720p",
+            "duration": 4,
+            "aspectRatio": "16:9"
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": true,
+                "video": true,
+                "audio": true,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [
+                "16:9",
+                "9:16",
+                "4:3",
+                "3:4",
+                "1:1",
+                "21:9",
+                "adaptive"
+              ],
+              "durations": [
+                "15",
+                "4-30"
+              ],
+              "sizes": [
+                "480p",
+                "720p",
+                "1080p"
+              ]
+            }
+          },
+          "media_type": "video",
+          "mcp_method_name": "generate_video_seedance25",
+          "model_id": 52,
+          "variant": null,
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp9i1c_57e965e1a6c676c1.png"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp8lc8_6df8889eed82bc12.png"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp8u1i_4ac2f59496b9b545.png"
+            }
+          ],
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 88
+        },
+        "warnings": []
+      }
+    }
+  },
+  "prepared_request_fingerprint": "30462076c3dedcc1ed48e964145b0531e7bda80c5799e7f08bf4e72335affb59",
+  "updated_at": "2026-10-30T09:56:56.234193+00:00",
+  "submission_started_at": "2026-10-30T09:48:15.311031+00:00",
+  "submission": {
+    "at": "2026-10-30T09:48:17.239278+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_video_6e367774ac763bfd6ae3d29b38cc2ca9",
+        "local_task_id": "task_715a0586d58ee7f2",
+        "tool": "generate_video_seedance25",
+        "model": {
+          "key": "seedance25",
+          "model_id": 52,
+          "name": "Seedance 2.5"
+        },
+        "generation_mode": "omni2Video",
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "references": {
+          "images": [
+            "hogi://image/mvtp9i1c_57e965e1a6c676c1.png",
+            "hogi://image/mvtp8lc8_6df8889eed82bc12.png",
+            "hogi://image/mvtp8u1i_4ac2f59496b9b545.png"
+          ],
+          "videos": [],
+          "audios": [],
+          "assets": []
+        },
+        "artifacts": [],
+        "request": {
+          "duration_seconds": 4,
+          "aspect_ratio": "16:9",
+          "resolution": "720p"
+        }
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_video_6e367774ac763bfd6ae3d29b38cc2ca9 --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_video_6e367774ac763bfd6ae3d29b38cc2ca9",
+  "local_task_id": "task_715a0586d58ee7f2",
+  "latest_poll": {
+    "at": "2026-10-30T09:56:52.906037+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_715a0586d58ee7f2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii video generate --image hogi://image/mvtp9i1c_57e965e1a6c676c1.png --image hogi://image/mvtp8lc8_6df8889eed82bc12.png --image hogi://image/mvtp8u1i_4ac2f59496b9b545.png --prompt \"红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅已确认寒棱前身外观；第3张：仅宙斯空舰双叉舰首与蓝核心。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：盟军码头外侧中低机位，前景白蓝护航艇与系泊设施，后方可见固定鹰徽。\n动作：前景盟军护航艇沿出港航道低速前进，远处宙斯保持缓慢同向运动。\n镜头：缓慢平行跟随前景护航艇，远景宙斯不成为第二个复杂动作。\n落幅：护航艇驶过防波堤方向，远处舰列已朝外海对齐。\n保持：宙斯始终在空中，护航艇始终接水\n声音：近处护航艇推进水声、港区风声与远处宙斯低鸣。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。\" --model-id 52 --duration 4 --aspect-ratio 16:9 --resolution 720p --mode omni2Video",
+          "toolName": "generate_video_seedance25",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅已确认寒棱前身外观；第3张：仅宙斯空舰双叉舰首与蓝核心。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：盟军码头外侧中低机位，前景白蓝护航艇与系泊设施，后方可见固定鹰徽。\n动作：前景盟军护航艇沿出港航道低速前进，远处宙斯保持缓慢同向运动。\n镜头：缓慢平行跟随前景护航艇，远景宙斯不成为第二个复杂动作。\n落幅：护航艇驶过防波堤方向，远处舰列已朝外海对齐。\n保持：宙斯始终在空中，护航艇始终接水\n声音：近处护航艇推进水声、港区风声与远处宙斯低鸣。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "model": "seedance25",
+            "modelId": 52,
+            "sourceImage": "hogi://image/mvtp9i1c_57e965e1a6c676c1.png",
+            "sourceImages": [
+              "hogi://image/mvtp9i1c_57e965e1a6c676c1.png",
+              "hogi://image/mvtp8lc8_6df8889eed82bc12.png",
+              "hogi://image/mvtp8u1i_4ac2f59496b9b545.png"
+            ],
+            "sourceVideos": [],
+            "sourceAudios": [],
+            "generateMode": "omni2Video",
+            "mcpMethodName": "generate_video_seedance25",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "duration": 4,
+            "toolArgs": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅已确认寒棱前身外观；第3张：仅宙斯空舰双叉舰首与蓝核心。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：盟军码头外侧中低机位，前景白蓝护航艇与系泊设施，后方可见固定鹰徽。\n动作：前景盟军护航艇沿出港航道低速前进，远处宙斯保持缓慢同向运动。\n镜头：缓慢平行跟随前景护航艇，远景宙斯不成为第二个复杂动作。\n落幅：护航艇驶过防波堤方向，远处舰列已朝外海对齐。\n保持：宙斯始终在空中，护航艇始终接水\n声音：近处护航艇推进水声、港区风声与远处宙斯低鸣。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "imageUrl": [
+                "hogi://image/mvtp9i1c_57e965e1a6c676c1.png",
+                "hogi://image/mvtp8lc8_6df8889eed82bc12.png",
+                "hogi://image/mvtp8u1i_4ac2f59496b9b545.png"
+              ],
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 4,
+              "aspectRatio": "16:9",
+              "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034"
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "video",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅已确认寒棱前身外观；第3张：仅宙斯空舰双叉舰首与蓝核心。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：盟军码头外侧中低机位，前景白蓝护航艇与系泊设施，后方可见固定鹰徽。\n动作：前景盟军护航艇沿出港航道低速前进，远处宙斯保持缓慢同向运动。\n镜头：缓慢平行跟随前景护航艇，远景宙斯不成为第二个复杂动作。\n落幅：护航艇驶过防波堤方向，远处舰列已朝外海对齐。\n保持：宙斯始终在空中，护航艇始终接水\n声音：近处护航艇推进水声、港区风声与远处宙斯低鸣。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "input": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅已确认寒棱前身外观；第3张：仅宙斯空舰双叉舰首与蓝核心。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：盟军码头外侧中低机位，前景白蓝护航艇与系泊设施，后方可见固定鹰徽。\n动作：前景盟军护航艇沿出港航道低速前进，远处宙斯保持缓慢同向运动。\n镜头：缓慢平行跟随前景护航艇，远景宙斯不成为第二个复杂动作。\n落幅：护航艇驶过防波堤方向，远处舰列已朝外海对齐。\n保持：宙斯始终在空中，护航艇始终接水\n声音：近处护航艇推进水声、港区风声与远处宙斯低鸣。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 4,
+              "aspectRatio": "16:9"
+            },
+            "references": [
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvtp9i1c_57e965e1a6c676c1.png"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvtp8lc8_6df8889eed82bc12.png"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvtp8u1i_4ac2f59496b9b545.png"
+              }
+            ]
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "video",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://video/6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5.mp4"
+          ],
+          "createdAt": "2026-10-30T09:48:16.528Z",
+          "updatedAt": "2026-10-30T09:56:52.800Z",
+          "backendTaskId": "async_video_6e367774ac763bfd6ae3d29b38cc2ca9",
+          "backendAssetId": "34007afe-68b2-42d3-a528-e443936f6a5c",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T09:56:52.796Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://video/6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5.mp4"
+  ],
+  "downloads": {
+    "hogi://video/6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5.mp4": {
+      "response": {
+        "at": "2026-10-30T09:56:55.195887+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S14.mp4",
+            "bytes": 5467691,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S14.mp4",
+      "bytes": 5467691,
+      "sha256": "6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "4.064000"
+        }
+      }
+    }
+  },
+  "costs": {
+    "hogi://video/6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5.mp4": {
+      "at": "2026-10-30T09:56:56.234131+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://video/6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5.mp4",
+              "status": "charged",
+              "chargedAmount": -88,
+              "chargedAt": "2026-10-30T09:48:17.92168+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:56:24.524434+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 88,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 4,
+                "duration": 4,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 4s，分辨率 720p = 88 盒饭",
+              "consumed_points": 88
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    }
+  }
+}

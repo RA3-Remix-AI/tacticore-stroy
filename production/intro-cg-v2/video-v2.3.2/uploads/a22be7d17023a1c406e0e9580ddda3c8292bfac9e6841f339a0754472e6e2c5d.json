@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:44:40.869508+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvuscuw0_adeda4d5a8d0e684.png",
+      "file_uri": "hogi://image/mvuscuw0_adeda4d5a8d0e684.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "d23-ambush-start.png",
+      "size": 2807072,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvuscuw0_adeda4d5a8d0e684.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

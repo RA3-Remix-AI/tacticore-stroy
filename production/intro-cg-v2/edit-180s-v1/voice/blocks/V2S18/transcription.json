@@ -1,0 +1,61 @@
+{
+  "text": " But Allied orders forbade engagement.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.28,
+      "text": " But Allied orders forbade engagement.",
+      "tokens": [
+        50364,
+        583,
+        45620,
+        9470,
+        16603,
+        762,
+        8742,
+        13,
+        50488
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3955601930618286,
+      "compression_ratio": 0.8222222222222222,
+      "no_speech_prob": 0.040576815605163574,
+      "words": [
+        {
+          "word": " But",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.49661630392074585
+        },
+        {
+          "word": " Allied",
+          "start": 0.34,
+          "end": 0.7,
+          "probability": 0.6063789129257202
+        },
+        {
+          "word": " orders",
+          "start": 0.7,
+          "end": 1.18,
+          "probability": 0.8976791501045227
+        },
+        {
+          "word": " forbade",
+          "start": 1.18,
+          "end": 1.9,
+          "probability": 0.9933644831180573
+        },
+        {
+          "word": " engagement.",
+          "start": 1.9,
+          "end": 2.28,
+          "probability": 0.9947029948234558
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "b3cadd56bdd0f4ef0fc1f423a3a566675d2cdd578c3e8f306509a02da222984c"
+}

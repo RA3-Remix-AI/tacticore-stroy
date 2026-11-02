@@ -1,0 +1,1142 @@
+{
+  "status": "alignment_candidate_pending_review",
+  "voice_manifest": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/voice/voiceover-manifest-post.json",
+  "voice_manifest_sha256": "ff6715b9a5ee56281646fc663e44d69144b619d810244f67dc599ff413f167ad",
+  "narration_sha256": "b6ff4546e444139ef1af3328af50c5109a4dc7eae7eb190ea261e2cae468b8ba",
+  "segments": [
+    {
+      "id": "N01-S01",
+      "parent_id": "N01",
+      "start": 0.7,
+      "end": 4.69,
+      "en": "For decades, three powers fought a war none could finish.",
+      "zh": "数十年来，三个强权陷在无法结束的战争里。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N01-S02",
+      "parent_id": "N01",
+      "start": 5.34,
+      "end": 7.57,
+      "en": "Each ruled its strongest battlefield.",
+      "zh": "它们各自掌控擅长的战场。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N01-S03",
+      "parent_id": "N01",
+      "start": 8.32,
+      "end": 11.43,
+      "en": "Beyond it, every advance became another cost.",
+      "zh": "走出优势，每次推进都成为新的消耗。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N02-S01",
+      "parent_id": "N02",
+      "start": 16.6,
+      "end": 19.29,
+      "en": "In twenty twenty-three, the Allies deployed",
+      "zh": "2023年，盟军部署了",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N02-S02",
+      "parent_id": "N02",
+      "start": 19.29,
+      "end": 21.05,
+      "en": "their first reasoning AI.",
+      "zh": "初代推理AI。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N02-S03",
+      "parent_id": "N02",
+      "start": 21.8,
+      "end": 24.65,
+      "en": "Espionage soon carried the technology to their rivals.",
+      "zh": "间谍活动很快把技术带给了他们的对手。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N03-S01",
+      "parent_id": "N03",
+      "start": 26.4,
+      "end": 29.59,
+      "en": "The Soviets moved their computing power into orbit:",
+      "zh": "苏联把算力送上轨道：",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N03-S02",
+      "parent_id": "N03",
+      "start": 30.16,
+      "end": 31.23,
+      "en": "sunlight for energy,",
+      "zh": "用日光供能，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N03-S03",
+      "parent_id": "N03",
+      "start": 31.9,
+      "end": 33.35,
+      "en": "radiators to carry the heat away.",
+      "zh": "用散热翼把热量辐射出去。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N04-S01",
+      "parent_id": "N04",
+      "start": 36.5,
+      "end": 39.65,
+      "en": "The Allies built vast clusters beneath the ocean,",
+      "zh": "盟军在深海建起庞大的计算集群，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N04-S02",
+      "parent_id": "N04",
+      "start": 40.12,
+      "end": 42.95,
+      "en": "powered by FutureTech's gamma-proton technology,",
+      "zh": "以未来科技的伽马质子技术供能，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N04-S03",
+      "parent_id": "N04",
+      "start": 43.34,
+      "end": 44.61,
+      "en": "cooled by deep water.",
+      "zh": "借深海冷水散热。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N05-S01",
+      "parent_id": "N05",
+      "start": 48.5,
+      "end": 50.83,
+      "en": "A breakthrough in nanoscale fabrication",
+      "zh": "纳米制程的一次突破，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N05-S02",
+      "parent_id": "N05",
+      "start": 50.83,
+      "end": 54.43,
+      "en": "by Kanzaki Rin's family let the Empire overtake them,",
+      "zh": "让神崎凛家族帮助升阳实现反超；",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N05-S03",
+      "parent_id": "N05",
+      "start": 54.92,
+      "end": 58.17,
+      "en": "multiplying computation without multiplying the cost.",
+      "zh": "算力成倍增长，代价却未同比增加。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N06-S01",
+      "parent_id": "N06",
+      "start": 59.6,
+      "end": 63.77,
+      "en": "Production surged. New weapons narrowed old weaknesses.",
+      "zh": "生产力激增，新武器补上了旧短板。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N06-S02",
+      "parent_id": "N06",
+      "start": 64.54,
+      "end": 66.11,
+      "en": "Under growing pressure at home,",
+      "zh": "国内压力不断加重，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N06-S03",
+      "parent_id": "N06",
+      "start": 66.6,
+      "end": 68.95,
+      "en": "all three powers chose to widen the war.",
+      "zh": "三方都选择扩大战争。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N07-S01",
+      "parent_id": "N07",
+      "start": 73.16,
+      "end": 73.85,
+      "en": "Twenty thirty-five.",
+      "zh": "2035年。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N07-S02",
+      "parent_id": "N07",
+      "start": 75.0,
+      "end": 77.81,
+      "en": "The Empire assembled its forces at the floating island.",
+      "zh": "升阳在浮岛集结部队。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N07-S03",
+      "parent_id": "N07",
+      "start": 78.34,
+      "end": 80.61,
+      "en": "The parade was a formation for departure.",
+      "zh": "阅兵也是出征前的列阵。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N07-S04",
+      "parent_id": "N07",
+      "start": 81.26,
+      "end": 83.31,
+      "en": "These troops were bound for the front.",
+      "zh": "这些受阅的军队，即将奔赴前线。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N08-S01",
+      "parent_id": "N08",
+      "start": 111.8,
+      "end": 115.07,
+      "en": "Every machine was an answer to an old weakness.",
+      "zh": "每一部机器都回应着一个旧弱点。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N08-S02",
+      "parent_id": "N08",
+      "start": 116.0,
+      "end": 117.23,
+      "en": "Every government believed",
+      "zh": "每一个政府都相信，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N08-S03",
+      "parent_id": "N08",
+      "start": 117.23,
+      "end": 118.97,
+      "en": "it was ready for another war.",
+      "zh": "自己已经准备好再打一场战争。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N09-S01",
+      "parent_id": "N09",
+      "start": 122.4,
+      "end": 126.11,
+      "en": "In their own harbors, Soviet crews prepared to sail.",
+      "zh": "在自己的军港，苏联舰员准备启航。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N09-S02",
+      "parent_id": "N09",
+      "start": 126.96,
+      "end": 128.57,
+      "en": "Their new sea power promised",
+      "zh": "新的海上力量让他们相信，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N09-S03",
+      "parent_id": "N09",
+      "start": 128.57,
+      "end": 130.25,
+      "en": "to close a dangerous gap.",
+      "zh": "危险的短板终于有望补齐。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N10-S01",
+      "parent_id": "N10",
+      "start": 132.2,
+      "end": 136.31,
+      "en": "The Allied fleet departed as well. Zeus was ready.",
+      "zh": "盟军舰队也已启程，宙斯已经就绪。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N10-S02",
+      "parent_id": "N10",
+      "start": 137.04,
+      "end": 140.35,
+      "en": "Across the sea, preparations hardened into a decision:",
+      "zh": "海的两端，备战逐渐变成一个决定：",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N10-S03",
+      "parent_id": "N10",
+      "start": 140.92,
+      "end": 141.87,
+      "en": "no retreat.",
+      "zh": "不再退让。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N11-S01",
+      "parent_id": "N11",
+      "start": 150.1,
+      "end": 153.03,
+      "en": "Their cooperation was only a surface agreement.",
+      "zh": "他们的合作只停留在表面。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N11-S02",
+      "parent_id": "N11",
+      "start": 153.94,
+      "end": 156.11,
+      "en": "One hundred and twenty kilometers from the island,",
+      "zh": "距浮岛一百二十公里外，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N11-S03",
+      "parent_id": "N11",
+      "start": 156.5,
+      "end": 159.65,
+      "en": "the fleets entered waters already chosen for an ambush.",
+      "zh": "舰队驶入了早已布下伏击的海域。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N12-S01",
+      "parent_id": "N12",
+      "start": 169.3,
+      "end": 171.87,
+      "en": "The Empire struck from long range.",
+      "zh": "升阳从远处发动打击。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N12-S02",
+      "parent_id": "N12",
+      "start": 172.38,
+      "end": 173.77,
+      "en": "In its sea configuration,",
+      "zh": "海中形态的",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N12-S03",
+      "parent_id": "N12",
+      "start": 174.2,
+      "end": 178.13,
+      "en": "Iron Fortress had no air defense. Soviet losses mounted.",
+      "zh": "钢铁堡垒没有防空能力，苏军损失扩大。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N13-S01",
+      "parent_id": "N13",
+      "start": 181.1,
+      "end": 183.13,
+      "en": "Then the Allies received an order:",
+      "zh": "这时，盟军接到了一道命令：",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.030464
+    },
+    {
+      "id": "N13-S02",
+      "parent_id": "N13",
+      "start": 183.817,
+      "end": 185.168,
+      "en": "do not engage.",
+      "zh": "不能交战。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.030464
+    },
+    {
+      "id": "N14-S01",
+      "parent_id": "N14",
+      "start": 185.9,
+      "end": 189.169,
+      "en": "To the Soviets, withdrawal looked like betrayal.",
+      "zh": "在苏联看来，退却就是背叛。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.012758
+    },
+    {
+      "id": "N14-S02",
+      "parent_id": "N14",
+      "start": 189.79,
+      "end": 190.848,
+      "en": "They opened fire.",
+      "zh": "他们开火了。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.012758
+    },
+    {
+      "id": "N15-S01",
+      "parent_id": "N15",
+      "start": 191.4,
+      "end": 194.47,
+      "en": "An Imperial rocket stripped the rock from a reef.",
+      "zh": "升阳的一枚火箭剥开了礁石。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N15-S02",
+      "parent_id": "N15",
+      "start": 195.2,
+      "end": 196.71,
+      "en": "Beneath it stood steel.",
+      "zh": "岩层之下，是钢铁外壁。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N15-S03",
+      "parent_id": "N15",
+      "start": 197.44,
+      "end": 200.39,
+      "en": "Now Soviet and Imperial crews understood",
+      "zh": "苏联与升阳的舰员这才明白，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N15-S04",
+      "parent_id": "N15",
+      "start": 200.39,
+      "end": 202.13,
+      "en": "what the Allies had been protecting.",
+      "zh": "盟军一直在保护什么。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N16-S01",
+      "parent_id": "N16",
+      "start": 205.0,
+      "end": 207.177,
+      "en": "They turned against the withdrawing fleet,",
+      "zh": "他们共同攻击正在撤退的舰队，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.063173
+    },
+    {
+      "id": "N16-S02",
+      "parent_id": "N16",
+      "start": 207.37,
+      "end": 208.87,
+      "en": "without becoming allies.",
+      "zh": "却并未结成同盟。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.063173
+    },
+    {
+      "id": "N16-S03",
+      "parent_id": "N16",
+      "start": 210.437,
+      "end": 212.256,
+      "en": "The evacuation saved only part",
+      "zh": "盟军撤离时，只带走了",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.063173
+    },
+    {
+      "id": "N16-S04",
+      "parent_id": "N16",
+      "start": 212.256,
+      "end": 214.175,
+      "en": "of the experimental material and data.",
+      "zh": "部分实验品和数据。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.063173
+    },
+    {
+      "id": "N17-S01",
+      "parent_id": "N17",
+      "start": 215.1,
+      "end": 218.23,
+      "en": "Soviet troops seized eastern samples and records.",
+      "zh": "苏军取得东区的样本和资料。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N17-S02",
+      "parent_id": "N17",
+      "start": 218.86,
+      "end": 222.79,
+      "en": "The Empire took western data. Both captured researchers.",
+      "zh": "升阳取得西区数据，双方各俘获科研人员。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N17-S03",
+      "parent_id": "N17",
+      "start": 223.46,
+      "end": 226.15,
+      "en": "Extraction technology passed to all three powers,",
+      "zh": "曳取技术就此流入三方，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N17-S04",
+      "parent_id": "N17",
+      "start": 226.58,
+      "end": 228.43,
+      "en": "but no one held a complete record.",
+      "zh": "却没有任何一方掌握完整资料。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N18-S01",
+      "parent_id": "N18",
+      "start": 228.8,
+      "end": 230.19,
+      "en": "The laboratories belonged",
+      "zh": "这些实验室属于",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N18-S02",
+      "parent_id": "N18",
+      "start": 230.19,
+      "end": 232.71,
+      "en": "to FutureTech's biotechnology subsidiary.",
+      "zh": "未来科技旗下的生物科技子公司。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N18-S03",
+      "parent_id": "N18",
+      "start": 233.52,
+      "end": 236.61,
+      "en": "Children's consciousness had been used to train AI.",
+      "zh": "他们用儿童的意识训练AI。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N18-S04",
+      "parent_id": "N18",
+      "start": 237.26,
+      "end": 238.37,
+      "en": "Many had died.",
+      "zh": "许多儿童因此死亡。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N19-S01",
+      "parent_id": "N19",
+      "start": 238.7,
+      "end": 241.55,
+      "en": "The chief scientist was killed in an explosion.",
+      "zh": "总科学家死于一场爆炸。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N19-S02",
+      "parent_id": "N19",
+      "start": 242.36,
+      "end": 244.53,
+      "en": "The surviving fragments could not complete",
+      "zh": "残存的碎片，无法完成",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N19-S03",
+      "parent_id": "N19",
+      "start": 244.53,
+      "end": 246.21,
+      "en": "the intended hive command system.",
+      "zh": "原定的蜂巢指挥中枢。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N20-S01",
+      "parent_id": "N20",
+      "start": 246.7,
+      "end": 249.132,
+      "en": "Jamming drove the search for autonomy.",
+      "zh": "通信干扰推动了对自主能力的探索。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.075408
+    },
+    {
+      "id": "N20-S02",
+      "parent_id": "N20",
+      "start": 249.806,
+      "end": 252.238,
+      "en": "Autonomous machines began to avoid battle.",
+      "zh": "自主机器却开始回避战斗。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.075408
+    },
+    {
+      "id": "N20-S03",
+      "parent_id": "N20",
+      "start": 252.819,
+      "end": 255.79,
+      "en": "Ordinary soldiers paid for failed human trials.",
+      "zh": "普通士兵承担人体试验失败的代价。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.075408
+    },
+    {
+      "id": "N20-S04",
+      "parent_id": "N20",
+      "start": 256.594,
+      "end": 258.989,
+      "en": "Human will became the restraint on AI.",
+      "zh": "人的意志最终被用来约束AI。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1.075408
+    },
+    {
+      "id": "N21-S01",
+      "parent_id": "N21",
+      "start": 259.5,
+      "end": 261.15,
+      "en": "No nation had won.",
+      "zh": "没有哪个国家赢得战争。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 0.923,
+      "speed": 1
+    },
+    {
+      "id": "N21-S02",
+      "parent_id": "N21",
+      "start": 261.96,
+      "end": 264.37,
+      "en": "The military industries secured more funding.",
+      "zh": "军工集团拿到了更多拨款。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 0.923,
+      "speed": 1
+    },
+    {
+      "id": "N21-S03",
+      "parent_id": "N21",
+      "start": 265.06,
+      "end": 266.61,
+      "en": "The experiments continued.",
+      "zh": "实验继续进行。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 0.923,
+      "speed": 1
+    },
+    {
+      "id": "N22-S01",
+      "parent_id": "N22",
+      "start": 268.7,
+      "end": 270.21,
+      "en": "By twenty thirty-eight,",
+      "zh": "到了2038年，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N22-S02",
+      "parent_id": "N22",
+      "start": 270.58,
+      "end": 273.05,
+      "en": "AI computation answered to human will.",
+      "zh": "AI算力受到人的意志约束。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N22-S03",
+      "parent_id": "N22",
+      "start": 273.74,
+      "end": 276.63,
+      "en": "The first stable commanders carried both into battle.",
+      "zh": "首批稳定可用的指挥官带着两者走向战场。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N23-S01",
+      "parent_id": "N23",
+      "start": 279.1,
+      "end": 282.41,
+      "en": "Hammer. Bastion. Ghost.",
+      "zh": "铁锤，堡垒，幽灵。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N23-S02",
+      "parent_id": "N23",
+      "start": 283.24,
+      "end": 284.69,
+      "en": "Three professional soldiers",
+      "zh": "三位职业军人，",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N23-S03",
+      "parent_id": "N23",
+      "start": 284.69,
+      "end": 286.41,
+      "en": "who had fought at the floating island.",
+      "zh": "曾亲自参加浮岛之战。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N23-S04",
+      "parent_id": "N23",
+      "start": 287.02,
+      "end": 289.49,
+      "en": "Three different answers to the same war.",
+      "zh": "对同一场战争，给出了三种不同的答案。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N24-S01",
+      "parent_id": "N24",
+      "start": 292.2,
+      "end": 294.17,
+      "en": "The war had not ended.",
+      "zh": "战争没有结束。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    },
+    {
+      "id": "N24-S02",
+      "parent_id": "N24",
+      "start": 294.74,
+      "end": 297.49,
+      "en": "It had moved inside the people commanding it.",
+      "zh": "它已进入指挥这场战争的人体之内。",
+      "timing_source": "Whisper word timestamps matched to frozen script with canonicalized numbers/hyphens and reported fuzzy tokens",
+      "block_exact_token_coverage": 1.0,
+      "speed": 1
+    }
+  ],
+  "blocks": [
+    {
+      "id": "N01",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "1ff65018ece1daa7c78a92dbac0352fe5f7b26f872e8700d9634b5403cb5f5c1",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        0.7,
+        15.1
+      ]
+    },
+    {
+      "id": "N02",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "095d0ec767c608d7bdb810a3ba6bbcc17f37013f3941918b24766df7fcee39bd",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        16.6,
+        25.7
+      ]
+    },
+    {
+      "id": "N03",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "27b5879bdc5239f95658056b7a6977302d3746ae92190a0013e20eba31776e9a",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        26.4,
+        35.7
+      ]
+    },
+    {
+      "id": "N04",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "be776e276078ed050fb9720ddcf5f317d6c494d017b304dd31ffd7c7ebb91879",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        36.5,
+        47.5
+      ]
+    },
+    {
+      "id": "N05",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "290cd5a25a676332644c4f907f2cddf9635d279ba6c0bf4b82d7e6d601ba123b",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        48.5,
+        58.7
+      ]
+    },
+    {
+      "id": "N06",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "34f4867cc42cf357546400bdc354fe182dda1f5506e6a7ed0590fd4090f679d6",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        59.6,
+        70.9
+      ]
+    },
+    {
+      "id": "N07",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "c472067daa43fed01079d505bd7540da040f18e006a61ccdfb1f0b70cd221890",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        72.5,
+        86.7
+      ]
+    },
+    {
+      "id": "N08",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "b15c42be2f8fb7ab367f1e530f1351d6ffdd3258b2f11d48717c8e5565daed93",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        111.8,
+        121.0
+      ]
+    },
+    {
+      "id": "N09",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "b20fa89a3e770aafd9936bf8440956406fbc2ec68a17e0bcfe225e1f90cce4e4",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        122.4,
+        131.0
+      ]
+    },
+    {
+      "id": "N10",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "2bf3318521ade7fc7975a8c69e5fde27c62a81aefb50cc50b48a1b352f3edafa",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        132.2,
+        142.5
+      ]
+    },
+    {
+      "id": "N11",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "361133321a1b9ded311758d2128233eeb42f55bb19d3d9defcc6fe8710f5b258",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        150.1,
+        162.5
+      ]
+    },
+    {
+      "id": "N12",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "c12c2c6e190f1e9497c243890b6bc6962a7c0a7c4206483e920cf7315b9a11e9",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        169.3,
+        180.1
+      ]
+    },
+    {
+      "id": "N13",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "69843f9667b32df5c50e6f131630e0eae5c48e3bd28ae0baabcf3b7f30b47133",
+      "status": "alignment_candidate",
+      "speed": 1.0304635955056194,
+      "target_window": [
+        181.1,
+        185.7
+      ]
+    },
+    {
+      "id": "N14",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "4b3044d62f7c69cf532c5d35f606fa7b0538c21bc76451f8cd3448bf156ca5df",
+      "status": "alignment_candidate",
+      "speed": 1.0127579047619037,
+      "target_window": [
+        185.9,
+        191.3
+      ]
+    },
+    {
+      "id": "N15",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "f1398d86f33812d2531505fcb6918673247e1e34739e25b4d18f83f5a3936909",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        191.4,
+        204.6
+      ]
+    },
+    {
+      "id": "N16",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "2b6df226ebbf9e18b35663c42f11f1bf0706c8f4aa5a8746821d8fb7a719779a",
+      "status": "alignment_candidate",
+      "speed": 1.0631729411764705,
+      "target_window": [
+        205.0,
+        214.5
+      ]
+    },
+    {
+      "id": "N17",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "7f49134ca0bb78c146ff6735d7c17bb2f7624ed411ed99f79f8e74f5b60821f5",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        215.1,
+        229.0
+      ]
+    },
+    {
+      "id": "N18",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "945352e826da6429dc4c4e41d639cfbffed25f895611618767c8ad930630c3f1",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        228.8,
+        239.0
+      ]
+    },
+    {
+      "id": "N19",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "a6a6be8febdc5d743b2ecc3d9c3f6378b83ec05a9a7d1512a163c6f2c51f19f8",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        238.7,
+        246.7
+      ]
+    },
+    {
+      "id": "N20",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "7d418d4daed7883d90b4e9181add3dc92e3b4ca00c8ff17398d6bba250eaa9f6",
+      "status": "alignment_candidate",
+      "speed": 1.0754082730923675,
+      "target_window": [
+        246.7,
+        259.3
+      ]
+    },
+    {
+      "id": "N21",
+      "exact_token_coverage": 0.923,
+      "fuzzy_pairs": [
+        {
+          "target": "industries",
+          "spoken": "industry",
+          "similarity": 0.778
+        }
+      ],
+      "whisper_transcription_sha256": "394d7bb346b27a61e72ee270e29a3f4c6b2b60d8afd9f032391889114e922f1e",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        259.5,
+        267.5
+      ]
+    },
+    {
+      "id": "N22",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "7105fbf5ba6e9f1b1bf4e303b01076b2b0f268ce8a0a0eb20a71495177d2cd47",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        268.7,
+        278.8
+      ]
+    },
+    {
+      "id": "N23",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "d73b7bf30a6fb73658e6e4c6b1c5f0d5c093c6290a9235684f907f70de49da8f",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        279.1,
+        290.6
+      ]
+    },
+    {
+      "id": "N24",
+      "exact_token_coverage": 1.0,
+      "fuzzy_pairs": [],
+      "whisper_transcription_sha256": "052c04fd2bd03317da91ca0539616fb730ee227b3350a7785c64e970b2d1a4ff",
+      "status": "alignment_candidate",
+      "speed": 1,
+      "target_window": [
+        292.2,
+        299.2
+      ]
+    }
+  ],
+  "missing_blocks": [],
+  "limitations": "Timing is based on decoded ASR words; this is not a listening or pronunciation approval. Numeric year normalization and approximate proper-name matches are explicitly reported. Subtitle text remains frozen author wording."
+}

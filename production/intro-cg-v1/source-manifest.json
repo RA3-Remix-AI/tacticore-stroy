@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-10-29",
+  "story_baseline": "0.9",
+  "path_base": "production/intro-cg-v1",
+  "copyright_note": "Third-party footage remains the property of its rights holders. Public availability is provenance, not a statement of licensed publication rights.",
+  "adaptation_note": "Official footage is used as illustrative montage for an original divergence timeline; do not import official campaign endings, deaths, named politicians or victories as project canon.",
+  "sources": [
+    {
+      "id": "ra3-cg-compilation-720p",
+      "file": "public/archive/ra3-cg-compilation-720p.mp4",
+      "title": "【红色警戒3】震撼CG合集",
+      "source_page": "https://www.bilibili.com/video/BV1qk4y1L7Zi/",
+      "bvid": "BV1qk4y1L7Zi",
+      "uploader_or_publisher": "暗影杀手47",
+      "provenance_note": "Original game cinematics in a third-party recording; not an EA master.",
+      "recommended_use": "primary",
+      "sha256": "7b060e5a0a355546c9476513afbaf58bf21250f05b750ceb0ba332077df7f66a",
+      "bytes": 33729797,
+      "duration_seconds": 226.260833,
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "30/1"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "audio_policy": "Original mixed AAC audio exists; no isolated stems or clean dialogue/SFX separation verified. Default mute under original Chinese narration and new score."
+    },
+    {
+      "id": "ra3-empire-floating-island-parade-720p",
+      "file": "public/archive/ra3-empire-floating-island-parade-720p.mp4",
+      "title": "Empire parade extract",
+      "source_page": "https://www.bilibili.com/video/BV1qk4y1L7Zi/",
+      "bvid": "BV1qk4y1L7Zi",
+      "uploader_or_publisher": "暗影杀手47",
+      "provenance_note": "Stream-copy extract from compilation, source interval 0–51.5 seconds.",
+      "recommended_use": "primary",
+      "sha256": "7bbc7f7114a0e59f8c646b60162dc81d999f582f95309a25b14fcd83eaf389b2",
+      "bytes": 9502106,
+      "duration_seconds": 51.654,
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "30/1"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "audio_policy": "Original mixed AAC audio exists; no isolated stems or clean dialogue/SFX separation verified. Default mute under original Chinese narration and new score."
+    },
+    {
+      "id": "ra3-uprising-official-trailer",
+      "file": "public/archive/ra3-uprising-official-trailer.mp4",
+      "title": "Command and Conquer Red Alert 3: Uprising Trailer",
+      "source_page": "https://store.steampowered.com/app/24800/?cc=us",
+      "bvid": null,
+      "uploader_or_publisher": "Electronic Arts / Steam store",
+      "provenance_note": "Official promotional trailer; contains gameplay, live-action and titles; not all CG.",
+      "recommended_use": "secondary_low_resolution",
+      "sha256": "c90d42c717bda148c863b79f92805bc646b1230a28c22ca81d5662c259686338",
+      "bytes": 25603807,
+      "duration_seconds": 130.932104,
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "width": 700,
+          "height": 392,
+          "r_frame_rate": "30000/1001"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "audio_policy": "Original mixed AAC audio exists; no isolated stems or clean dialogue/SFX separation verified. Default mute under original Chinese narration and new score."
+    },
+    {
+      "id": "ra3-allied-briefing-public",
+      "file": "public/archive/ra3-allied-briefing-public.mp4",
+      "title": "【红警3官方】盟军经典CG盟军小姐姐笑起来的好甜呀...",
+      "source_page": "https://www.bilibili.com/video/BV13W411t7vW/",
+      "bvid": "BV13W411t7vW",
+      "uploader_or_publisher": "星耀晨夕",
+      "provenance_note": "Third-party recording of official game cinematic; public API quality16 only; source-title is not a quality guarantee.",
+      "recommended_use": "archive_only_not_recommended",
+      "sha256": "be6fc5df813e4b9d5d2c398c1ce655c218b142cf93719acb32ee0e8b0be0fb35",
+      "bytes": 5302514,
+      "duration_seconds": 101.661,
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "width": 638,
+          "height": 360,
+          "r_frame_rate": "25/1"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "audio_policy": "Original mixed AAC audio exists; no isolated stems or clean dialogue/SFX separation verified. Default mute under original Chinese narration and new score."
+    },
+    {
+      "id": "ra3-steam-official-trailer-2",
+      "file": "public/archive/ra3-steam-official-trailer-2.mp4",
+      "title": "Command and Conquer: Red Alert 3 HD Trailer 2",
+      "source_page": "https://store.steampowered.com/app/17480/?cc=us",
+      "source_api": "https://store.steampowered.com/api/appdetails?appids=17480&cc=us&l=english",
+      "source_stream": "https://video.akamai.steamstatic.com/store_trailers/17480/1599/01f15873abf3f3dae181d27a603f4caaff261296/1750484604/hls_264_master.m3u8?t=1447351659",
+      "uploader_or_publisher": "Electronic Arts / Steam store",
+      "bvid": null,
+      "provenance_note": "Official HLS remuxed without scaling or re-encoding. Despite HD title, actual stream is 452x254.",
+      "recommended_use": "archive_only_low_resolution",
+      "sha256": "9df603fc046f96b951e03538fbf7916673526ba3674dff33ed233268dfdc4528",
+      "bytes": 21716098,
+      "duration_seconds": 151.489563,
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "width": 452,
+          "height": 254,
+          "r_frame_rate": "30000/1001"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "audio_policy": "Mixed AAC source audio; default mute under new narration."
+    }
+  ],
+  "clips": [
+    {
+      "id": "empire-mecha-plane",
+      "source_id": "ra3-cg-compilation-720p",
+      "in_seconds": 0.7,
+      "out_seconds": 9.5,
+      "faction_or_scene": "升阳",
+      "visual_content": "机械巨兵与近景飞机掠过，适合军备蒙太奇",
+      "footage_type": "game_cinematic",
+      "visual_confirmation": "Contact sheet and selected interval frames inspected; these are conservative edit windows, not claims of original shot boundaries.",
+      "audio_use": "Mute original mix by default",
+      "notes": "",
+      "composition_frames_at_30fps": [
+        21,
+        285
+      ]
+    },
+    {
+      "id": "empire-infantry",
+      "source_id": "ra3-cg-compilation-720p",
+      "in_seconds": 14,
+      "out_seconds": 22,
+      "faction_or_scene": "升阳",
+      "visual_content": "大规模步兵方阵与行军镜头",
+      "footage_type": "game_cinematic",
+      "visual_confirmation": "Contact sheet and selected interval frames inspected; these are conservative edit windows, not claims of original shot boundaries.",
+      "audio_use": "Mute original mix by default",
+      "notes": "",
+      "composition_frames_at_30fps": [
+        420,
+        660
+      ]
+    },
+    {
+      "id": "empire-armor",
+      "source_id": "ra3-cg-compilation-720p",
+      "in_seconds": 24,
+      "out_seconds": 29,
+      "faction_or_scene": "升阳",
+      "visual_content": "履带装甲车列与阅兵阵列",
+      "footage_type": "game_cinematic",
+      "visual_confirmation": "Contact sheet and selected interval frames inspected; these are conservative edit windows, not claims of original shot boundaries.",
+      "audio_use": "Mute original mix by default",
+      "notes": "",
+      "composition_frames_at_30fps": [
+        720,
+        870
+      ]
+    },
+    {
+      "id": "empire-sea-air-force",
+      "source_id": "ra3-cg-compilation-720p",
+      "in_seconds": 36,
+      "out_seconds": 44,
+      "faction_or_scene": "升阳",
+      "visual_content": "水面大军、飞机与机甲在海面集结",
+      "footage_type": "game_cinematic",
+      "visual_confirmation": "Contact sheet and selected interval frames inspected; these are conservative edit windows, not claims of original shot boundaries.",
+      "audio_use": "Mute original mix by default",
+      "notes": "",
+      "composition_frames_at_30fps": [
+        1080,
+        1320
+      ]
+    },
+    {
+      "id": "empire-flag",
+      "source_id": "ra3-cg-compilation-720p",
+      "in_seconds": 45.5,
+      "out_seconds": 49.5,
+      "faction_or_scene": "升阳",
+      "visual_content": "旭日旗和战机近景",
+      "footage_type": "game_cinematic",
+      "visual_confirmation": "Contact sheet and selected interval frames inspected; these are conservative edit windows, not claims of original shot boundaries.",
+      "audio_use": "Mute original mix by default",
+      "notes": "",
+      "composition_frames_at_30fps": [
+        1365,
+        1485
+      ]
+    },
+    {
+      "id": "empire-invasion-air-sea",
+      "source_id": "ra3-cg-compilation-720p",
+      "in_seconds": 74,
+      "out_seconds": 83,
+      "faction_or_scene": "升阳",
+      "visual_content": "升阳海空军编队向镜头推进；不应冒充盟军飞机",
+      "footage_type": "game_cinematic",
+      "visual_confirmation": "Contact sheet and selected interval frames inspected; these are conservative edit windows, not claims of original shot boundaries.",
+      "audio_use": "Mute original mix by default",
+      "notes": "",
+      "composition_frames_at_30fps": [
+        2220,
+        2490
+      ]
+    },
+    {
+      "id": "soviet-heavy-armor",
+      "source_id": "ra3-cg-compilation-720p",
+      "in_seconds": 131,
+      "out_seconds": 138,
+      "faction_or_scene": "苏联",
+      "visual_content": "红旗、苏式重坦在街头推进；片内有原作场景背景",
+      "footage_type": "game_cinematic",
+      "visual_confirmation": "Contact sheet and selected interval frames inspected; these are conservative edit windows, not claims of original shot boundaries.",
+      "audio_use": "Mute original mix by default",
+      "notes": "不把此重坦命名为钢铁堡垒，不据原作画面确认某座城市在本故事被占领。",
+      "composition_frames_at_30fps": [
+        3930,
+        4140
+      ]
+    },
+    {
+      "id": "soviet-invasion-column",
+      "source_id": "ra3-cg-compilation-720p",
+      "in_seconds": 138,
+      "out_seconds": 142,
+      "faction_or_scene": "苏联",
+      "visual_content": "城市街头装甲纵队和火光",
+      "footage_type": "game_cinematic",
+      "visual_confirmation": "Contact sheet and selected interval frames inspected; these are conservative edit windows, not claims of original shot boundaries.",
+      "audio_use": "Mute original mix by default",
+      "notes": "仅作长期战争示意，避用原作战役特定胜负。",
+      "composition_frames_at_30fps": [
+        4140,
+        4260
+      ]
+    },
+    {
+      "id": "empire-large-walker",
+      "source_id": "ra3-cg-compilation-720p",
+      "in_seconds": 156,
+      "out_seconds": 162,
+      "faction_or_scene": "升阳",
+      "visual_content": "巨型步行机甲近景",
+      "footage_type": "game_cinematic",
+      "visual_confirmation": "Contact sheet and selected interval frames inspected; these are conservative edit windows, not claims of original shot boundaries.",
+      "audio_use": "Mute original mix by default",
+      "notes": "不是已核实的超级要塞镜头，不能冒充2035具体单位动作。",
+      "composition_frames_at_30fps": [
+        4680,
+        4860
+      ]
+    },
+    {
+      "id": "floating-island-establishing",
+      "source_id": "ra3-cg-compilation-720p",
+      "in_seconds": 184,
+      "out_seconds": 198,
+      "faction_or_scene": "升阳/基地",
+      "visual_content": "大型浮岛设施由近到远的航拍",
+      "footage_type": "game_cinematic",
+      "visual_confirmation": "Contact sheet and selected interval frames inspected; these are conservative edit windows, not claims of original shot boundaries.",
+      "audio_use": "Mute original mix by default",
+      "notes": "旧官方CG示意；不等于原创距浮岛120km的盟军地下实验基地。",
+      "composition_frames_at_30fps": [
+        5520,
+        5940
+      ]
+    },
+    {
+      "id": "empire-machine-flag",
+      "source_id": "ra3-cg-compilation-720p",
+      "in_seconds": 202,
+      "out_seconds": 207,
+      "faction_or_scene": "升阳",
+      "visual_content": "升阳机甲与旗帜",
+      "footage_type": "game_cinematic",
+      "visual_confirmation": "Contact sheet and selected interval frames inspected; these are conservative edit windows, not claims of original shot boundaries.",
+      "audio_use": "Mute original mix by default",
+      "notes": "不用于主角被植入或人体实验的事实镜头。",
+      "composition_frames_at_30fps": [
+        6060,
+        6210
+      ]
+    },
+    {
+      "id": "allied-air-gameplay",
+      "source_id": "ra3-uprising-official-trailer",
+      "in_seconds": 28,
+      "out_seconds": 32,
+      "faction_or_scene": "盟军",
+      "visual_content": "蓝色盟军飞机低空编队俯飞",
+      "footage_type": "gameplay",
+      "visual_confirmation": "Contact sheet and selected interval frames inspected; these are conservative edit windows, not claims of original shot boundaries.",
+      "audio_use": "Mute original mix by default",
+      "notes": "700×392，仅作短蒙太奇/小窗，不声称是CG；避开片后真人。",
+      "composition_frames_at_30fps": [
+        840,
+        960
+      ]
+    },
+    {
+      "id": "naval-gameplay",
+      "source_id": "ra3-uprising-official-trailer",
+      "in_seconds": 69,
+      "out_seconds": 72,
+      "faction_or_scene": "海战",
+      "visual_content": "舰艇与水面交火的俯视游戏画面",
+      "footage_type": "gameplay",
+      "visual_confirmation": "Contact sheet and selected interval frames inspected; these are conservative edit windows, not claims of original shot boundaries.",
+      "audio_use": "Mute original mix by default",
+      "notes": "700×392，不能据此识别为钢铁堡垒/宙斯/2035确切舰队。",
+      "composition_frames_at_30fps": [
+        2070,
+        2160
+      ]
+    },
+    {
+      "id": "allied-frozen-battlefield-gameplay",
+      "source_id": "ra3-uprising-official-trailer",
+      "in_seconds": 64,
+      "out_seconds": 67,
+      "faction_or_scene": "盟军/战场",
+      "visual_content": "蓝色设施与爆炸、冷冻色调战场",
+      "footage_type": "gameplay",
+      "visual_confirmation": "Contact sheet and selected interval frames inspected; these are conservative edit windows, not claims of original shot boundaries.",
+      "audio_use": "Mute original mix by default",
+      "notes": "700×392，用于科技与战争背景示意。",
+      "composition_frames_at_30fps": [
+        1920,
+        2010
+      ]
+    }
+  ],
+  "research_rejections": [
+    {
+      "source": "https://store.steampowered.com/api/appdetails?appids=17480&cc=us&l=english",
+      "finding": "Both movies labelled HD expose only 452x254 H264 HLS in the current official master; no native HD claim."
+    },
+    {
+      "source": "https://www.bilibili.com/video/BV13W411t7vW/",
+      "finding": "Downloaded public stream is 638x360; most of the extra recording is live-action dialogue, with no newly useful Allied aircraft. Archive only."
+    }
+  ]
+}

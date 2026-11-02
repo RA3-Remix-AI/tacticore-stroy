@@ -1,0 +1,671 @@
+{
+  "method": "Whisper medium English, deterministic CPU; noisy SFX may hallucinate text",
+  "entries": [
+    {
+      "id": "V2S03",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S03.mp4",
+      "sha256": "e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c",
+      "text": "",
+      "segments": [],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S04",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S04.mp4",
+      "sha256": "ea958648a4306c989b686e1da46c941724e31fe48f3bba4d591385260abab515",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 6.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50664
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.836836406162807,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.854025661945343
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S05",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S05.mp4",
+      "sha256": "d6f62f2ca983a83086d63bba2eeb53617b7449d0476f6223741aa41ee9004d37",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 5.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50614
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.9640388488769531,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.8672735691070557
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S07",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S07.mp4",
+      "sha256": "206b7ec1b4439da59d169b0ef8cc035626ec40154d700097d7d15038f667edc7",
+      "text": "",
+      "segments": [],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S08",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S08.mp4",
+      "sha256": "be7c6eeb95d0e5747fb917d900755037a3c43f6737ef90251c76809fe8d81251",
+      "text": "",
+      "segments": [],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S09",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S09.mp4",
+      "sha256": "bdd74ee88c1be05c59a8918cb57d2e7a43adfc4aa4b88aeedcae955e22cac91b",
+      "text": "",
+      "segments": [],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S10",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S10/outputs/V2S10.mp4",
+      "sha256": "a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 7.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50714
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.8795980725969587,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.8013488054275513
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S11",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S11/outputs/V2S11.mp4",
+      "sha256": "c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 6.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50664
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.7779458590916225,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.7591516971588135
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S12",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S12.mp4",
+      "sha256": "6b0d2c3ec45076a9206ddbb158643ef75c59d60530f4586469630682ae695360",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 6.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50664
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.7816416876656669,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.8251420855522156
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S13",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S13.mp4",
+      "sha256": "ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 4.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50564
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.8086776052202497,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.833395779132843
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S14",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S14.mp4",
+      "sha256": "6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5",
+      "text": "",
+      "segments": [],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S15",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S15.mp4",
+      "sha256": "1d97cd0b8736960d1333346c7ecc73b587a7ce5cbd590596e1c4c8225209c3dd",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 8.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50764
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.8164905820574079,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.7816951274871826
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S16",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S16.mp4",
+      "sha256": "2b490a0a6f50f373713c7ce35319714c4fdee980c3bd7a2534b515bdc6c90da5",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 6.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50664
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.890723637172154,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.8628576397895813
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S17",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S17.mp4",
+      "sha256": "2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f",
+      "text": "",
+      "segments": [],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S18",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S18.mp4",
+      "sha256": "04182164fd8f4e9c22514b1ace3b4c902510e22b3a36ff14dc6a42dee551a8da",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 5.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50614
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.8651033810206822,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.8796297907829285
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S19",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S19.mp4",
+      "sha256": "d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 5.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50614
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.9100290707179478,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.8192088603973389
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S20",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S20.mp4",
+      "sha256": "9a9c0974a7f4b96cffc48087425acb1a97ac1268d8d502e23bc33747eb1ae4aa",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 5.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50614
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.8850340843200684,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.7545343041419983
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S21",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/outputs/V2S21.mp4",
+      "sha256": "e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 6.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50664
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.9028221539088658,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.8484182357788086
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S22",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S22.mp4",
+      "sha256": "c9fd537df33c1e18b5cd9b279401fae190a1ea909716da7e47d070fd4233afc3",
+      "text": "",
+      "segments": [],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S23",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S23.mp4",
+      "sha256": "4e1a1d48adbab5b3f3d40dc5335354b6cfcecc4188cc86fc7d2f80f1753184af",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 6.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50664
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.857987676348005,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.8554096221923828
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S24",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S24.mp4",
+      "sha256": "bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 5.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50614
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.7988574164254325,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.8691245913505554
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S25",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S25.mp4",
+      "sha256": "ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 5.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50614
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.8340059689113072,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.6869214177131653
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S26",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S26.mp4",
+      "sha256": "b0e7b986735c5301481783c312fabae1dbe0e99fc82aa2438e1ab08205499b0b",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 5.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50614
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.8383687564304897,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.8542683124542236
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S27",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S27.mp4",
+      "sha256": "c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48",
+      "text": "",
+      "segments": [],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S28",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S28.mp4",
+      "sha256": "3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790",
+      "text": "",
+      "segments": [],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S29",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S29.mp4",
+      "sha256": "f6a96350c381e86b4fb5dba127fe7767394baa333e0b59154d14eb1da04e6790",
+      "text": " We have no way out. The storm is coming. We have no way out. Go ahead!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 2.0,
+          "text": " We have no way out.",
+          "tokens": [
+            50364,
+            492,
+            362,
+            572,
+            636,
+            484,
+            13,
+            50464
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.6581116380362675,
+          "compression_ratio": 1.1475409836065573,
+          "no_speech_prob": 0.054909847676754
+        },
+        {
+          "id": 1,
+          "seek": 0,
+          "start": 2.0,
+          "end": 4.0,
+          "text": " The storm is coming.",
+          "tokens": [
+            50464,
+            440,
+            7679,
+            307,
+            1348,
+            13,
+            50564
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.6581116380362675,
+          "compression_ratio": 1.1475409836065573,
+          "no_speech_prob": 0.054909847676754
+        },
+        {
+          "id": 2,
+          "seek": 0,
+          "start": 4.0,
+          "end": 6.0,
+          "text": " We have no way out.",
+          "tokens": [
+            50564,
+            492,
+            362,
+            572,
+            636,
+            484,
+            13,
+            50664
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.6581116380362675,
+          "compression_ratio": 1.1475409836065573,
+          "no_speech_prob": 0.054909847676754
+        },
+        {
+          "id": 3,
+          "seek": 0,
+          "start": 6.0,
+          "end": 8.0,
+          "text": " Go ahead!",
+          "tokens": [
+            50664,
+            1037,
+            2286,
+            0,
+            50764
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.6581116380362675,
+          "compression_ratio": 1.1475409836065573,
+          "no_speech_prob": 0.054909847676754
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S30",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S30.mp4",
+      "sha256": "fc20e6929a042aa4ff77277d93b0e5bd510cc0ecc69622cb462aaf6797d8a82c",
+      "text": " Thanks for watching!",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 8.0,
+          "text": " Thanks for watching!",
+          "tokens": [
+            50364,
+            2561,
+            337,
+            1976,
+            0,
+            50764
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.7874766077314105,
+          "compression_ratio": 0.7142857142857143,
+          "no_speech_prob": 0.7644314765930176
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    },
+    {
+      "id": "V2S31",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S31.mp4",
+      "sha256": "80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb",
+      "text": " The target is locked.",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 4.0,
+          "text": " The target is locked.",
+          "tokens": [
+            50364,
+            440,
+            3779,
+            307,
+            9376,
+            13,
+            50564
+          ],
+          "temperature": 0,
+          "avg_logprob": -0.9475603699684143,
+          "compression_ratio": 0.7241379310344828,
+          "no_speech_prob": 0.010668634437024593
+        }
+      ],
+      "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+    }
+  ]
+}

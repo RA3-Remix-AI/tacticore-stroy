@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "shot_id": "V2S21",
+  "revision_key": "V2S21-r2",
+  "video_sha256": "e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617",
+  "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/outputs/V2S21.mp4",
+  "reviewer": "/root/verifier",
+  "completed_at": "2026-10-30T18:19:28.297753+08:00",
+  "method": "Actual generated output decoded/viewed as24 temporal samples at4fps plus full1280x720 frames at2s and4s.",
+  "findings": [
+    "Exactly one selected V4 visibly ignites and leaves its upper-left guide during the opening1.3s. The two upper-right missiles remain on the ship at their original angles throughout readable later frames.",
+    "Distant ghost-head stays separate and performs one later attack burst after the V4 departure; two simultaneous blue beams in that one burst create near-miss water columns near the Allied route.",
+    "Allied ship retains open retreat route toward frame-left and does not fire. Soviet ship heading remains right, reef wall and waterline remain one continuous space; no cut/dissolve or fleet fusion observed."
+  ],
+  "evidence": [
+    {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/motion-review-dense.jpg",
+      "sha256": "74548c6a120882763f54092bafe2ff6501ea9f2d90f1d6f0432dc8615bcccf1e"
+    },
+    {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/motion-review-2s.png",
+      "sha256": "f65275183c5d1aa1104050d67fe23a665b80b4bca9d6599b6d0ae91784316cd9"
+    },
+    {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/motion-review-4s.png",
+      "sha256": "494bebb34d112c38708d12e05e5e03a3543848cd5537694f1c0d793b1d602694"
+    }
+  ],
+  "limitations": [
+    "Temporal sampling cannot exclude brief defects between samples.",
+    "Audio content not listened to or semantically approved.",
+    "Blue twin beams count as one temporally continuous ghost-head attack burst, not two separate attacks.",
+    "Exact attribution of each water plume to each attacker is not independently visible; one V4 launch and subsequent ghost-head burst are distinctly visible."
+  ]
+}

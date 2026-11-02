@@ -1,0 +1,184 @@
+{
+  "text": " They turned against the withdrawing fleet, without becoming allies. The evacuation saved only part of the experimental material and data.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.04,
+      "text": " They turned against the withdrawing fleet, without becoming allies.",
+      "tokens": [
+        50364,
+        814,
+        3574,
+        1970,
+        264,
+        14999,
+        278,
+        19396,
+        11,
+        1553,
+        5617,
+        14719,
+        13,
+        50572
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.30570684630295325,
+      "compression_ratio": 1.2568807339449541,
+      "no_speech_prob": 0.005563569255173206,
+      "words": [
+        {
+          "word": " They",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.8506633043289185
+        },
+        {
+          "word": " turned",
+          "start": 0.3,
+          "end": 0.6,
+          "probability": 0.9944819211959839
+        },
+        {
+          "word": " against",
+          "start": 0.6,
+          "end": 1.1,
+          "probability": 0.9854453206062317
+        },
+        {
+          "word": " the",
+          "start": 1.1,
+          "end": 1.28,
+          "probability": 0.9937354922294617
+        },
+        {
+          "word": " withdrawing",
+          "start": 1.28,
+          "end": 1.9,
+          "probability": 0.9774728417396545
+        },
+        {
+          "word": " fleet,",
+          "start": 1.9,
+          "end": 2.24,
+          "probability": 0.9939853549003601
+        },
+        {
+          "word": " without",
+          "start": 2.52,
+          "end": 3.0,
+          "probability": 0.9810303449630737
+        },
+        {
+          "word": " becoming",
+          "start": 3.0,
+          "end": 3.5,
+          "probability": 0.9949082732200623
+        },
+        {
+          "word": " allies.",
+          "start": 3.5,
+          "end": 4.04,
+          "probability": 0.9728317856788635
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 5.78,
+      "end": 9.68,
+      "text": " The evacuation saved only part of the experimental material and data.",
+      "tokens": [
+        50648,
+        440,
+        42740,
+        6624,
+        787,
+        644,
+        295,
+        264,
+        17069,
+        2527,
+        293,
+        1412,
+        13,
+        50856
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.30570684630295325,
+      "compression_ratio": 1.2568807339449541,
+      "no_speech_prob": 0.005563569255173206,
+      "words": [
+        {
+          "word": " The",
+          "start": 5.78,
+          "end": 5.94,
+          "probability": 0.8236898183822632
+        },
+        {
+          "word": " evacuation",
+          "start": 5.94,
+          "end": 6.6,
+          "probability": 0.9808969497680664
+        },
+        {
+          "word": " saved",
+          "start": 6.6,
+          "end": 6.96,
+          "probability": 0.9895873069763184
+        },
+        {
+          "word": " only",
+          "start": 6.96,
+          "end": 7.36,
+          "probability": 0.9989650249481201
+        },
+        {
+          "word": " part",
+          "start": 7.36,
+          "end": 7.64,
+          "probability": 0.9887899160385132
+        },
+        {
+          "word": " of",
+          "start": 7.64,
+          "end": 7.88,
+          "probability": 0.9984754920005798
+        },
+        {
+          "word": " the",
+          "start": 7.88,
+          "end": 8.16,
+          "probability": 0.995206892490387
+        },
+        {
+          "word": " experimental",
+          "start": 8.16,
+          "end": 8.58,
+          "probability": 0.9940663576126099
+        },
+        {
+          "word": " material",
+          "start": 8.58,
+          "end": 9.18,
+          "probability": 0.9926472902297974
+        },
+        {
+          "word": " and",
+          "start": 9.18,
+          "end": 9.48,
+          "probability": 0.9959930181503296
+        },
+        {
+          "word": " data.",
+          "start": 9.48,
+          "end": 9.68,
+          "probability": 0.9993534684181213
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

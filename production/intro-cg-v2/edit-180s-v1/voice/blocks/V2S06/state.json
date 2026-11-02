@@ -1,0 +1,256 @@
+{
+  "id": "V2S06",
+  "input_fingerprint": "cd09d8233664ce1ae6a35f3cf325dd1e3b403391a996154cbd21b11f0f547fe4",
+  "status": "succeeded",
+  "created_at": "2026-10-30T15:42:00.651553+00:00",
+  "target_start": 27.0,
+  "target_end": 32.0,
+  "speaker_id": "IRHApOXLvnW57QJPQH2P",
+  "automatic_paid_retries": false,
+  "generation_args": [
+    "audio",
+    "elevenlabs",
+    "--model-id",
+    "68",
+    "--speaker-id",
+    "IRHApOXLvnW57QJPQH2P",
+    "--speaker-language",
+    "en",
+    "--speaker-accent",
+    "american",
+    "--stability",
+    "0.65",
+    "--prompt",
+    "[serious] Arsenals closed gaps. Social pressures drove all three back to war."
+  ],
+  "dry_run": {
+    "at": "2026-10-30T15:42:01.505375+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "[serious] Arsenals closed gaps. Social pressures drove all three back to war.",
+            "version": "v4",
+            "speaker": {
+              "id": "IRHApOXLvnW57QJPQH2P",
+              "languages": [
+                "en"
+              ],
+              "accent": "american"
+            },
+            "stability": 0.65
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": false,
+                "video": false,
+                "audio": false,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [],
+              "durations": [],
+              "sizes": []
+            }
+          },
+          "media_type": "audio",
+          "mcp_method_name": "generate_music_elevenlabs",
+          "model_id": 68,
+          "variant": "elevenlabs-tts-v4",
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 0.2
+        },
+        "warnings": []
+      }
+    }
+  },
+  "submission_started_at": "2026-10-30T15:44:25.901215+00:00",
+  "script_review_sha256": "d66a0e52d24dc04ca9d2d3d96162cce19f2b041aeb90f31a75d4dff57651b547",
+  "submission": {
+    "at": "2026-10-30T15:44:27.349123+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_audio_0a87cffebd145a496c96c2333c636ae5",
+        "local_task_id": "task_fa03a9b976ad0d5c",
+        "tool": "generate_music_elevenlabs",
+        "model": {
+          "key": "elevenlabs",
+          "model_id": 68,
+          "name": "ElevenLabs V4",
+          "variant": "elevenlabs-tts-v4"
+        },
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "artifacts": []
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_audio_0a87cffebd145a496c96c2333c636ae5 --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_audio_0a87cffebd145a496c96c2333c636ae5",
+  "local_task_id": "task_fa03a9b976ad0d5c",
+  "latest_poll": {
+    "at": "2026-10-30T15:46:12.951894+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_fa03a9b976ad0d5c",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii audio elevenlabs --prompt \"[serious] Arsenals closed gaps. Social pressures drove all three back to war.\" --model-id 68",
+          "toolName": "generate_music_elevenlabs",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "[serious] Arsenals closed gaps. Social pressures drove all three back to war.",
+            "model": "elevenlabs",
+            "modelId": 68,
+            "variant": "elevenlabs-tts-v4",
+            "mcpMethodName": "generate_music_elevenlabs",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "mode": "text",
+            "referenceAudioCount": 0,
+            "referenceImageCount": 0,
+            "toolArgs": {
+              "custom": false,
+              "instrumental": false
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "audio",
+            "prompt": "[serious] Arsenals closed gaps. Social pressures drove all three back to war.",
+            "model": "elevenlabs-tts-v4",
+            "input": {
+              "prompt": "[serious] Arsenals closed gaps. Social pressures drove all three back to war.",
+              "version": "v4",
+              "speaker": {
+                "id": "IRHApOXLvnW57QJPQH2P",
+                "languages": [
+                  "en"
+                ],
+                "accent": "american"
+              },
+              "stability": 0.65
+            },
+            "references": []
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "audio",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://audio/300952c7b25b68c6a072f240b0049e984f67c16a658f076e3c8d2e440a7eb7d1.mp3"
+          ],
+          "createdAt": "2026-10-30T15:44:26.619Z",
+          "updatedAt": "2026-10-30T15:46:12.847Z",
+          "backendTaskId": "async_audio_0a87cffebd145a496c96c2333c636ae5",
+          "backendAssetId": "a8148ae3-1cc9-4ee6-830d-81399d66bcec",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T15:46:12.845Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://audio/300952c7b25b68c6a072f240b0049e984f67c16a658f076e3c8d2e440a7eb7d1.mp3"
+  ],
+  "download": {
+    "response": {
+      "at": "2026-10-30T15:46:14.071198+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "record_open",
+        "data": {
+          "uri": "hogi://audio/300952c7b25b68c6a072f240b0049e984f67c16a658f076e3c8d2e440a7eb7d1.mp3",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S06/raw.mp3",
+          "bytes": 91421,
+          "mime_type": "audio/mpeg",
+          "opened": false
+        }
+      }
+    },
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S06/raw.mp3",
+    "sha256": "300952c7b25b68c6a072f240b0049e984f67c16a658f076e3c8d2e440a7eb7d1",
+    "uri": "hogi://audio/300952c7b25b68c6a072f240b0049e984f67c16a658f076e3c8d2e440a7eb7d1.mp3"
+  },
+  "normalized": {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S06/normalized.wav",
+    "sha256": "c9be302b949a44cc6cdd324e6dee77c50883c013a6e77e072a1e4eab8a3560a6",
+    "duration": 5.630458,
+    "minimum_required_speed": 1.1609191752577321,
+    "fits_window_within_1_08": false,
+    "audio_processing": "48k stereo24bit PCM,highpass65Hz,loudnorm-18LUFS; no time stretch"
+  },
+  "cost": {
+    "at": "2026-10-30T15:46:15.144070+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "points_cost",
+      "data": {
+        "entries": [
+          {
+            "uri": "hogi://audio/300952c7b25b68c6a072f240b0049e984f67c16a658f076e3c8d2e440a7eb7d1.mp3",
+            "status": "charged",
+            "chargedAmount": -1,
+            "chargedAt": "2026-10-30T15:44:37.49641+00:00",
+            "generation": {
+              "mcpMethodName": "generate_music_elevenlabs",
+              "model": "v4",
+              "type": "3",
+              "success": true,
+              "createdAt": "2026-10-30T15:44:36.96824+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 1,
+              "pricingId": 68,
+              "pricingName": "ElevenLabs V4",
+              "pricingNameAliases": [],
+              "reason": "AI生音乐服务",
+              "tier": "member",
+              "unitPrice": 0.2,
+              "isVideoGeneration": false,
+              "audioPricingMode": "per_second",
+              "usesAudioDurationPricing": true,
+              "billedDuration": 5.642,
+              "duration": 5.642,
+              "referenceVideoDuration": 0,
+              "model": "v4",
+              "mcpMethodName": "generate_music_elevenlabs"
+            },
+            "pricingExplanation": "ElevenLabs V4：会员单价 0.2 盒饭/秒 × 实际音频时长 5.642s = 1 盒饭",
+            "consumed_points": 1
+          }
+        ],
+        "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+      }
+    }
+  }
+}

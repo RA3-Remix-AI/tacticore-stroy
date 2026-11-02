@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:43:50.876790+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvusbrho_8f017f2e6777cc75.png",
+      "file_uri": "hogi://image/mvusbrho_8f017f2e6777cc75.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "steel-ronin.png",
+      "size": 2043349,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvusbrho_8f017f2e6777cc75.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

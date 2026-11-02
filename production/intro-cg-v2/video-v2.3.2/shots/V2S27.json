@@ -1,0 +1,377 @@
+{
+  "shot_id": "V2S27",
+  "title": "人的意志成为约束",
+  "input_fingerprint": "969da42bb5a7b6c7aaa23e887252bc29d7404fb29307f6e68a9cafbc6ed8ad56",
+  "status": "succeeded",
+  "created_at": "2026-10-30T09:45:31.863879+00:00",
+  "automatic_paid_retries": false,
+  "references": [
+    {
+      "order": 1,
+      "asset_id": "D23_HAND_START",
+      "sha256": "9e4fd87fedcd42071bac5405fbe2f24e4d7a76d9747495e2f001e5cff639d4b9",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-hand-start.png",
+      "uri": "hogi://image/mvuse6bz_b90d1a5801415ee4.png",
+      "role": "唯一完整场景与动作起态"
+    },
+    {
+      "order": 2,
+      "asset_id": "D23_TEST_SUBJECT",
+      "sha256": "20b0a164237c2efd0252282e282e2b6be9841fe9fa815af626669957aa8ab0e7",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-test-subject.jpg",
+      "uri": "hogi://image/mvusebhp_bbd4d45da0465770.jpg",
+      "role": "仅征召兵衍生红袖口及成年裸手身份"
+    },
+    {
+      "order": 3,
+      "asset_id": "D23_ENGINEER",
+      "sha256": "8120da7db8030004642b85f5a74cf7be8d888896638e8deac4a5f68129589f0e",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-engineer.jpg",
+      "uri": "hogi://image/mvused8b_4fbda574548b9a70.jpg",
+      "role": "仅盟军工程师服装和工具，人物只在背景"
+    }
+  ],
+  "generation_args": [
+    "video",
+    "generate",
+    "--model-id",
+    "52",
+    "--mode",
+    "omni2Video",
+    "--task-type",
+    "reference",
+    "--duration",
+    "5",
+    "--aspect-ratio",
+    "16:9",
+    "--resolution",
+    "720p",
+    "--prompt",
+    "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅征召兵衍生红袖口及成年裸手身份；第3张：仅盟军工程师服装和工具，人物只在背景。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：成年受试者红袖裸手近景，五指松弛搭覆在黑色控制柄上方并轻触，尚未握紧；空椅与工程师在远处虚化。\n动作：五指在原接触位置逐渐收紧，环抱同一黑色控制柄。\n镜头：极轻侧移，保持手指与柄体接触可读。\n落幅：手在原位置握稳，控制柄和背景设备保持不动。\n保持：红袖成年裸手，五指从松弛搭覆到原位收紧，不加手套或额外手指；手不平移、只收紧，不旋转控制柄、不穿透，不加植入或伤口；征召兵制服衍生的受试者不新增军衔，工程师只作远处背景；空椅、设备与后景工程师维持原位，不新增可辨资料箱、人物或操作动作\n声音：呼吸、衣料、手掌握柄摩擦与低频设备声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+    "--image",
+    "hogi://image/mvuse6bz_b90d1a5801415ee4.png",
+    "hogi://image/mvusebhp_bbd4d45da0465770.jpg",
+    "hogi://image/mvused8b_4fbda574548b9a70.jpg"
+  ],
+  "dry_run": {
+    "at": "2026-10-30T09:45:52.423351+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅征召兵衍生红袖口及成年裸手身份；第3张：仅盟军工程师服装和工具，人物只在背景。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：成年受试者红袖裸手近景，五指松弛搭覆在黑色控制柄上方并轻触，尚未握紧；空椅与工程师在远处虚化。\n动作：五指在原接触位置逐渐收紧，环抱同一黑色控制柄。\n镜头：极轻侧移，保持手指与柄体接触可读。\n落幅：手在原位置握稳，控制柄和背景设备保持不动。\n保持：红袖成年裸手，五指从松弛搭覆到原位收紧，不加手套或额外手指；手不平移、只收紧，不旋转控制柄、不穿透，不加植入或伤口；征召兵制服衍生的受试者不新增军衔，工程师只作远处背景；空椅、设备与后景工程师维持原位，不新增可辨资料箱、人物或操作动作\n声音：呼吸、衣料、手掌握柄摩擦与低频设备声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "imageUrl": [
+              "hogi://image/mvuse6bz_b90d1a5801415ee4.png",
+              "hogi://image/mvusebhp_bbd4d45da0465770.jpg",
+              "hogi://image/mvused8b_4fbda574548b9a70.jpg"
+            ],
+            "generateMode": "omni2Video",
+            "omni_reference_task_type": "reference",
+            "resolution": "720p",
+            "duration": 5,
+            "aspectRatio": "16:9"
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": true,
+                "video": true,
+                "audio": true,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [
+                "16:9",
+                "9:16",
+                "4:3",
+                "3:4",
+                "1:1",
+                "21:9",
+                "adaptive"
+              ],
+              "durations": [
+                "15",
+                "4-30"
+              ],
+              "sizes": [
+                "480p",
+                "720p",
+                "1080p"
+              ]
+            }
+          },
+          "media_type": "video",
+          "mcp_method_name": "generate_video_seedance25",
+          "model_id": 52,
+          "variant": null,
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvuse6bz_b90d1a5801415ee4.png"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvusebhp_bbd4d45da0465770.jpg"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvused8b_4fbda574548b9a70.jpg"
+            }
+          ],
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 110
+        },
+        "warnings": []
+      }
+    }
+  },
+  "prepared_request_fingerprint": "0bea7aa682809db75766ca437db5ec6eec4ac13016b8b7166d96ec1e13cb80f9",
+  "updated_at": "2026-10-30T09:54:38.832552+00:00",
+  "submission_started_at": "2026-10-30T09:48:24.780031+00:00",
+  "submission": {
+    "at": "2026-10-30T09:48:26.332680+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_video_f900a38c202631e1adc573aa00ef4bbd",
+        "local_task_id": "task_9f8eb07e722472b5",
+        "tool": "generate_video_seedance25",
+        "model": {
+          "key": "seedance25",
+          "model_id": 52,
+          "name": "Seedance 2.5"
+        },
+        "generation_mode": "omni2Video",
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "references": {
+          "images": [
+            "hogi://image/mvuse6bz_b90d1a5801415ee4.png",
+            "hogi://image/mvusebhp_bbd4d45da0465770.jpg",
+            "hogi://image/mvused8b_4fbda574548b9a70.jpg"
+          ],
+          "videos": [],
+          "audios": [],
+          "assets": []
+        },
+        "artifacts": [],
+        "request": {
+          "duration_seconds": 5,
+          "aspect_ratio": "16:9",
+          "resolution": "720p"
+        }
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_video_f900a38c202631e1adc573aa00ef4bbd --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_video_f900a38c202631e1adc573aa00ef4bbd",
+  "local_task_id": "task_9f8eb07e722472b5",
+  "latest_poll": {
+    "at": "2026-10-30T09:54:38.025457+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_9f8eb07e722472b5",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii video generate --image hogi://image/mvuse6bz_b90d1a5801415ee4.png --image hogi://image/mvusebhp_bbd4d45da0465770.jpg --image hogi://image/mvused8b_4fbda574548b9a70.jpg --prompt \"红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅征召兵衍生红袖口及成年裸手身份；第3张：仅盟军工程师服装和工具，人物只在背景。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：成年受试者红袖裸手近景，五指松弛搭覆在黑色控制柄上方并轻触，尚未握紧；空椅与工程师在远处虚化。\n动作：五指在原接触位置逐渐收紧，环抱同一黑色控制柄。\n镜头：极轻侧移，保持手指与柄体接触可读。\n落幅：手在原位置握稳，控制柄和背景设备保持不动。\n保持：红袖成年裸手，五指从松弛搭覆到原位收紧，不加手套或额外手指；手不平移、只收紧，不旋转控制柄、不穿透，不加植入或伤口；征召兵制服衍生的受试者不新增军衔，工程师只作远处背景；空椅、设备与后景工程师维持原位，不新增可辨资料箱、人物或操作动作\n声音：呼吸、衣料、手掌握柄摩擦与低频设备声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。\" --model-id 52 --duration 5 --aspect-ratio 16:9 --resolution 720p --mode omni2Video",
+          "toolName": "generate_video_seedance25",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅征召兵衍生红袖口及成年裸手身份；第3张：仅盟军工程师服装和工具，人物只在背景。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：成年受试者红袖裸手近景，五指松弛搭覆在黑色控制柄上方并轻触，尚未握紧；空椅与工程师在远处虚化。\n动作：五指在原接触位置逐渐收紧，环抱同一黑色控制柄。\n镜头：极轻侧移，保持手指与柄体接触可读。\n落幅：手在原位置握稳，控制柄和背景设备保持不动。\n保持：红袖成年裸手，五指从松弛搭覆到原位收紧，不加手套或额外手指；手不平移、只收紧，不旋转控制柄、不穿透，不加植入或伤口；征召兵制服衍生的受试者不新增军衔，工程师只作远处背景；空椅、设备与后景工程师维持原位，不新增可辨资料箱、人物或操作动作\n声音：呼吸、衣料、手掌握柄摩擦与低频设备声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "model": "seedance25",
+            "modelId": 52,
+            "sourceImage": "hogi://image/mvuse6bz_b90d1a5801415ee4.png",
+            "sourceImages": [
+              "hogi://image/mvuse6bz_b90d1a5801415ee4.png",
+              "hogi://image/mvusebhp_bbd4d45da0465770.jpg",
+              "hogi://image/mvused8b_4fbda574548b9a70.jpg"
+            ],
+            "sourceVideos": [],
+            "sourceAudios": [],
+            "generateMode": "omni2Video",
+            "mcpMethodName": "generate_video_seedance25",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "duration": 5,
+            "toolArgs": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅征召兵衍生红袖口及成年裸手身份；第3张：仅盟军工程师服装和工具，人物只在背景。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：成年受试者红袖裸手近景，五指松弛搭覆在黑色控制柄上方并轻触，尚未握紧；空椅与工程师在远处虚化。\n动作：五指在原接触位置逐渐收紧，环抱同一黑色控制柄。\n镜头：极轻侧移，保持手指与柄体接触可读。\n落幅：手在原位置握稳，控制柄和背景设备保持不动。\n保持：红袖成年裸手，五指从松弛搭覆到原位收紧，不加手套或额外手指；手不平移、只收紧，不旋转控制柄、不穿透，不加植入或伤口；征召兵制服衍生的受试者不新增军衔，工程师只作远处背景；空椅、设备与后景工程师维持原位，不新增可辨资料箱、人物或操作动作\n声音：呼吸、衣料、手掌握柄摩擦与低频设备声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "imageUrl": [
+                "hogi://image/mvuse6bz_b90d1a5801415ee4.png",
+                "hogi://image/mvusebhp_bbd4d45da0465770.jpg",
+                "hogi://image/mvused8b_4fbda574548b9a70.jpg"
+              ],
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 5,
+              "aspectRatio": "16:9",
+              "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034"
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "video",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅征召兵衍生红袖口及成年裸手身份；第3张：仅盟军工程师服装和工具，人物只在背景。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：成年受试者红袖裸手近景，五指松弛搭覆在黑色控制柄上方并轻触，尚未握紧；空椅与工程师在远处虚化。\n动作：五指在原接触位置逐渐收紧，环抱同一黑色控制柄。\n镜头：极轻侧移，保持手指与柄体接触可读。\n落幅：手在原位置握稳，控制柄和背景设备保持不动。\n保持：红袖成年裸手，五指从松弛搭覆到原位收紧，不加手套或额外手指；手不平移、只收紧，不旋转控制柄、不穿透，不加植入或伤口；征召兵制服衍生的受试者不新增军衔，工程师只作远处背景；空椅、设备与后景工程师维持原位，不新增可辨资料箱、人物或操作动作\n声音：呼吸、衣料、手掌握柄摩擦与低频设备声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "input": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅征召兵衍生红袖口及成年裸手身份；第3张：仅盟军工程师服装和工具，人物只在背景。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：成年受试者红袖裸手近景，五指松弛搭覆在黑色控制柄上方并轻触，尚未握紧；空椅与工程师在远处虚化。\n动作：五指在原接触位置逐渐收紧，环抱同一黑色控制柄。\n镜头：极轻侧移，保持手指与柄体接触可读。\n落幅：手在原位置握稳，控制柄和背景设备保持不动。\n保持：红袖成年裸手，五指从松弛搭覆到原位收紧，不加手套或额外手指；手不平移、只收紧，不旋转控制柄、不穿透，不加植入或伤口；征召兵制服衍生的受试者不新增军衔，工程师只作远处背景；空椅、设备与后景工程师维持原位，不新增可辨资料箱、人物或操作动作\n声音：呼吸、衣料、手掌握柄摩擦与低频设备声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 5,
+              "aspectRatio": "16:9"
+            },
+            "references": [
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvuse6bz_b90d1a5801415ee4.png"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvusebhp_bbd4d45da0465770.jpg"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvused8b_4fbda574548b9a70.jpg"
+              }
+            ]
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "video",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://video/c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48.mp4"
+          ],
+          "createdAt": "2026-10-30T09:48:25.527Z",
+          "updatedAt": "2026-10-30T09:52:46.587Z",
+          "backendTaskId": "async_video_f900a38c202631e1adc573aa00ef4bbd",
+          "backendAssetId": "3cef9d12-3e5e-4cc5-8500-6c01558dca57",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T09:52:46.583Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://video/c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48.mp4"
+  ],
+  "downloads": {
+    "hogi://video/c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48.mp4": {
+      "response": {
+        "at": "2026-10-30T09:52:48.457086+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S27.mp4",
+            "bytes": 4226557,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S27.mp4",
+      "bytes": 4226557,
+      "sha256": "c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "5.056000"
+        }
+      }
+    }
+  },
+  "costs": {
+    "hogi://video/c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48.mp4": {
+      "at": "2026-10-30T09:54:38.832516+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://video/c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48.mp4",
+              "status": "charged",
+              "chargedAmount": -110,
+              "chargedAt": "2026-10-30T09:48:26.828373+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:39.577069+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 110,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 5,
+                "duration": 5,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+              "consumed_points": 110
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    }
+  }
+}

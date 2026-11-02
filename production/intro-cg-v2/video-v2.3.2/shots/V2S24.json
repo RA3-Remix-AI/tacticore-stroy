@@ -1,0 +1,354 @@
+{
+  "shot_id": "V2S24",
+  "title": "未来科技的地下生意",
+  "input_fingerprint": "d1039f89cf069729d7dd6bd8f93221799a21b6b8fd998e639a6877b32b070f7c",
+  "status": "succeeded",
+  "created_at": "2026-10-30T09:45:10.761793+00:00",
+  "automatic_paid_retries": false,
+  "references": [
+    {
+      "order": 1,
+      "asset_id": "D23_LAB_ENTRY",
+      "sha256": "70d056fc63378d47e49ce09b6e4aa962530072368fcc66928fd8a5f915d852cb",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-lab-entry.png",
+      "uri": "hogi://image/mvusdpyx_adea0e63d7e03698.png",
+      "role": "唯一完整场景与动作起态"
+    },
+    {
+      "order": 2,
+      "asset_id": "D23_CONSCRIPT",
+      "sha256": "696822f77f8bfd1c26c81b8ac0996f94dfafaaaa50e85e6fdc475ea91cb2a5da",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-conscript.jpg",
+      "uri": "hogi://image/mvusdswm_ad0d09f369b14e31.jpg",
+      "role": "仅红大衣、毛皮帽及门侧持灯轮廓"
+    }
+  ],
+  "generation_args": [
+    "video",
+    "generate",
+    "--model-id",
+    "52",
+    "--mode",
+    "omni2Video",
+    "--task-type",
+    "reference",
+    "--duration",
+    "5",
+    "--aspect-ratio",
+    "16:9",
+    "--resolution",
+    "720p",
+    "--prompt",
+    "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅红大衣、毛皮帽及门侧持灯轮廓。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：地下门侧可见征召兵红大衣与毛皮帽剪影；隔离门仅留窄缝，门叶仍遮挡绝大部分实验室，灯束贴近门缝。\n动作：隔离门沿原轨道继续缓慢滑开，灯束随扩大的门缝显出空椅和封闭设备。\n镜头：门外轻轻前推，不越过门叶或变换房间。\n落幅：门后空实验空间逐渐可读，门侧征召兵不进入主景。\n保持：隔离门从窄缝沿原轨道继续打开，征召兵只持灯站门侧，不新增持枪动作；红大衣、毛皮帽和黑手套延续征召兵身份，不添加现代战术装具；不展示儿童伤害，不添加已确认身份的科学家或操作者；空椅、密封设备与小推车保持既有位置，不新增可辨资料箱或可读文件\n声音：门轨摩擦、密封气声和轻微衣料声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+    "--image",
+    "hogi://image/mvusdpyx_adea0e63d7e03698.png",
+    "hogi://image/mvusdswm_ad0d09f369b14e31.jpg"
+  ],
+  "dry_run": {
+    "at": "2026-10-30T09:45:24.139747+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅红大衣、毛皮帽及门侧持灯轮廓。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：地下门侧可见征召兵红大衣与毛皮帽剪影；隔离门仅留窄缝，门叶仍遮挡绝大部分实验室，灯束贴近门缝。\n动作：隔离门沿原轨道继续缓慢滑开，灯束随扩大的门缝显出空椅和封闭设备。\n镜头：门外轻轻前推，不越过门叶或变换房间。\n落幅：门后空实验空间逐渐可读，门侧征召兵不进入主景。\n保持：隔离门从窄缝沿原轨道继续打开，征召兵只持灯站门侧，不新增持枪动作；红大衣、毛皮帽和黑手套延续征召兵身份，不添加现代战术装具；不展示儿童伤害，不添加已确认身份的科学家或操作者；空椅、密封设备与小推车保持既有位置，不新增可辨资料箱或可读文件\n声音：门轨摩擦、密封气声和轻微衣料声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "imageUrl": [
+              "hogi://image/mvusdpyx_adea0e63d7e03698.png",
+              "hogi://image/mvusdswm_ad0d09f369b14e31.jpg"
+            ],
+            "generateMode": "omni2Video",
+            "omni_reference_task_type": "reference",
+            "resolution": "720p",
+            "duration": 5,
+            "aspectRatio": "16:9"
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": true,
+                "video": true,
+                "audio": true,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [
+                "16:9",
+                "9:16",
+                "4:3",
+                "3:4",
+                "1:1",
+                "21:9",
+                "adaptive"
+              ],
+              "durations": [
+                "15",
+                "4-30"
+              ],
+              "sizes": [
+                "480p",
+                "720p",
+                "1080p"
+              ]
+            }
+          },
+          "media_type": "video",
+          "mcp_method_name": "generate_video_seedance25",
+          "model_id": 52,
+          "variant": null,
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvusdpyx_adea0e63d7e03698.png"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvusdswm_ad0d09f369b14e31.jpg"
+            }
+          ],
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 110
+        },
+        "warnings": []
+      }
+    }
+  },
+  "prepared_request_fingerprint": "fdfdc245efd44067fba62fb4e3a9098d7cda1cf50d4f9c5eebc1444f2cc53cf4",
+  "updated_at": "2026-10-30T09:54:36.073188+00:00",
+  "submission_started_at": "2026-10-30T09:48:22.678442+00:00",
+  "submission": {
+    "at": "2026-10-30T09:48:24.777692+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_video_f1ce716b7635ae38fc3a99a6486bdef0",
+        "local_task_id": "task_55660f5c3afafd94",
+        "tool": "generate_video_seedance25",
+        "model": {
+          "key": "seedance25",
+          "model_id": 52,
+          "name": "Seedance 2.5"
+        },
+        "generation_mode": "omni2Video",
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "references": {
+          "images": [
+            "hogi://image/mvusdpyx_adea0e63d7e03698.png",
+            "hogi://image/mvusdswm_ad0d09f369b14e31.jpg"
+          ],
+          "videos": [],
+          "audios": [],
+          "assets": []
+        },
+        "artifacts": [],
+        "request": {
+          "duration_seconds": 5,
+          "aspect_ratio": "16:9",
+          "resolution": "720p"
+        }
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_video_f1ce716b7635ae38fc3a99a6486bdef0 --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_video_f1ce716b7635ae38fc3a99a6486bdef0",
+  "local_task_id": "task_55660f5c3afafd94",
+  "latest_poll": {
+    "at": "2026-10-30T09:54:35.306332+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_55660f5c3afafd94",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii video generate --image hogi://image/mvusdpyx_adea0e63d7e03698.png --image hogi://image/mvusdswm_ad0d09f369b14e31.jpg --prompt \"红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅红大衣、毛皮帽及门侧持灯轮廓。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：地下门侧可见征召兵红大衣与毛皮帽剪影；隔离门仅留窄缝，门叶仍遮挡绝大部分实验室，灯束贴近门缝。\n动作：隔离门沿原轨道继续缓慢滑开，灯束随扩大的门缝显出空椅和封闭设备。\n镜头：门外轻轻前推，不越过门叶或变换房间。\n落幅：门后空实验空间逐渐可读，门侧征召兵不进入主景。\n保持：隔离门从窄缝沿原轨道继续打开，征召兵只持灯站门侧，不新增持枪动作；红大衣、毛皮帽和黑手套延续征召兵身份，不添加现代战术装具；不展示儿童伤害，不添加已确认身份的科学家或操作者；空椅、密封设备与小推车保持既有位置，不新增可辨资料箱或可读文件\n声音：门轨摩擦、密封气声和轻微衣料声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。\" --model-id 52 --duration 5 --aspect-ratio 16:9 --resolution 720p --mode omni2Video",
+          "toolName": "generate_video_seedance25",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅红大衣、毛皮帽及门侧持灯轮廓。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：地下门侧可见征召兵红大衣与毛皮帽剪影；隔离门仅留窄缝，门叶仍遮挡绝大部分实验室，灯束贴近门缝。\n动作：隔离门沿原轨道继续缓慢滑开，灯束随扩大的门缝显出空椅和封闭设备。\n镜头：门外轻轻前推，不越过门叶或变换房间。\n落幅：门后空实验空间逐渐可读，门侧征召兵不进入主景。\n保持：隔离门从窄缝沿原轨道继续打开，征召兵只持灯站门侧，不新增持枪动作；红大衣、毛皮帽和黑手套延续征召兵身份，不添加现代战术装具；不展示儿童伤害，不添加已确认身份的科学家或操作者；空椅、密封设备与小推车保持既有位置，不新增可辨资料箱或可读文件\n声音：门轨摩擦、密封气声和轻微衣料声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "model": "seedance25",
+            "modelId": 52,
+            "sourceImage": "hogi://image/mvusdpyx_adea0e63d7e03698.png",
+            "sourceImages": [
+              "hogi://image/mvusdpyx_adea0e63d7e03698.png",
+              "hogi://image/mvusdswm_ad0d09f369b14e31.jpg"
+            ],
+            "sourceVideos": [],
+            "sourceAudios": [],
+            "generateMode": "omni2Video",
+            "mcpMethodName": "generate_video_seedance25",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "duration": 5,
+            "toolArgs": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅红大衣、毛皮帽及门侧持灯轮廓。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：地下门侧可见征召兵红大衣与毛皮帽剪影；隔离门仅留窄缝，门叶仍遮挡绝大部分实验室，灯束贴近门缝。\n动作：隔离门沿原轨道继续缓慢滑开，灯束随扩大的门缝显出空椅和封闭设备。\n镜头：门外轻轻前推，不越过门叶或变换房间。\n落幅：门后空实验空间逐渐可读，门侧征召兵不进入主景。\n保持：隔离门从窄缝沿原轨道继续打开，征召兵只持灯站门侧，不新增持枪动作；红大衣、毛皮帽和黑手套延续征召兵身份，不添加现代战术装具；不展示儿童伤害，不添加已确认身份的科学家或操作者；空椅、密封设备与小推车保持既有位置，不新增可辨资料箱或可读文件\n声音：门轨摩擦、密封气声和轻微衣料声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "imageUrl": [
+                "hogi://image/mvusdpyx_adea0e63d7e03698.png",
+                "hogi://image/mvusdswm_ad0d09f369b14e31.jpg"
+              ],
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 5,
+              "aspectRatio": "16:9",
+              "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034"
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "video",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅红大衣、毛皮帽及门侧持灯轮廓。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：地下门侧可见征召兵红大衣与毛皮帽剪影；隔离门仅留窄缝，门叶仍遮挡绝大部分实验室，灯束贴近门缝。\n动作：隔离门沿原轨道继续缓慢滑开，灯束随扩大的门缝显出空椅和封闭设备。\n镜头：门外轻轻前推，不越过门叶或变换房间。\n落幅：门后空实验空间逐渐可读，门侧征召兵不进入主景。\n保持：隔离门从窄缝沿原轨道继续打开，征召兵只持灯站门侧，不新增持枪动作；红大衣、毛皮帽和黑手套延续征召兵身份，不添加现代战术装具；不展示儿童伤害，不添加已确认身份的科学家或操作者；空椅、密封设备与小推车保持既有位置，不新增可辨资料箱或可读文件\n声音：门轨摩擦、密封气声和轻微衣料声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "input": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景与动作起态；第2张：仅红大衣、毛皮帽及门侧持灯轮廓。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：地下门侧可见征召兵红大衣与毛皮帽剪影；隔离门仅留窄缝，门叶仍遮挡绝大部分实验室，灯束贴近门缝。\n动作：隔离门沿原轨道继续缓慢滑开，灯束随扩大的门缝显出空椅和封闭设备。\n镜头：门外轻轻前推，不越过门叶或变换房间。\n落幅：门后空实验空间逐渐可读，门侧征召兵不进入主景。\n保持：隔离门从窄缝沿原轨道继续打开，征召兵只持灯站门侧，不新增持枪动作；红大衣、毛皮帽和黑手套延续征召兵身份，不添加现代战术装具；不展示儿童伤害，不添加已确认身份的科学家或操作者；空椅、密封设备与小推车保持既有位置，不新增可辨资料箱或可读文件\n声音：门轨摩擦、密封气声和轻微衣料声。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 5,
+              "aspectRatio": "16:9"
+            },
+            "references": [
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvusdpyx_adea0e63d7e03698.png"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvusdswm_ad0d09f369b14e31.jpg"
+              }
+            ]
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "video",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://video/bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822.mp4"
+          ],
+          "createdAt": "2026-10-30T09:48:23.976Z",
+          "updatedAt": "2026-10-30T09:52:36.560Z",
+          "backendTaskId": "async_video_f1ce716b7635ae38fc3a99a6486bdef0",
+          "backendAssetId": "3ca59bc1-ec8a-4686-b6fa-6c673b85944f",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T09:52:36.558Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://video/bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822.mp4"
+  ],
+  "downloads": {
+    "hogi://video/bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822.mp4": {
+      "response": {
+        "at": "2026-10-30T09:52:40.309022+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S24.mp4",
+            "bytes": 7534397,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S24.mp4",
+      "bytes": 7534397,
+      "sha256": "bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "5.056000"
+        }
+      }
+    }
+  },
+  "costs": {
+    "hogi://video/bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822.mp4": {
+      "at": "2026-10-30T09:54:36.073160+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://video/bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822.mp4",
+              "status": "charged",
+              "chargedAmount": -110,
+              "chargedAt": "2026-10-30T09:48:25.279153+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:42.139142+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 110,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 5,
+                "duration": 5,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+              "consumed_points": 110
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    }
+  }
+}

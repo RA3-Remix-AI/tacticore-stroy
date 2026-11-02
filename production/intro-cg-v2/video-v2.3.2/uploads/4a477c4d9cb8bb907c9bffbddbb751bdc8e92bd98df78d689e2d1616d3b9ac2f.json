@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:44:17.272973+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvusccqn_81a857203d830f28.png",
+      "file_uri": "hogi://image/mvusccqn_81a857203d830f28.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "sea-wing-submerged.png",
+      "size": 1731124,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvusccqn_81a857203d830f28.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

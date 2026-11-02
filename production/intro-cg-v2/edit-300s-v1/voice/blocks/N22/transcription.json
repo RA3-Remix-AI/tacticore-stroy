@@ -1,0 +1,139 @@
+{
+  "text": " By 2038, AI computation answered to human will. The first stable commanders carried both into battle.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.86,
+      "text": " By 2038, AI computation answered to human will. The first stable commanders carried both into battle.",
+      "tokens": [
+        50364,
+        3146,
+        945,
+        12625,
+        11,
+        7318,
+        24903,
+        10103,
+        281,
+        1952,
+        486,
+        13,
+        440,
+        700,
+        8351,
+        42932,
+        9094,
+        1293,
+        666,
+        4635,
+        13,
+        50764
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1728481209796408,
+      "compression_ratio": 1.063157894736842,
+      "no_speech_prob": 0.006621873937547207,
+      "words": [
+        {
+          "word": " By",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.9451501369476318
+        },
+        {
+          "word": " 2038,",
+          "start": 0.34,
+          "end": 1.44,
+          "probability": 0.9982232749462128
+        },
+        {
+          "word": " AI",
+          "start": 1.88,
+          "end": 2.06,
+          "probability": 0.9065217971801758
+        },
+        {
+          "word": " computation",
+          "start": 2.06,
+          "end": 2.72,
+          "probability": 0.9453026056289673
+        },
+        {
+          "word": " answered",
+          "start": 2.72,
+          "end": 3.24,
+          "probability": 0.9898401498794556
+        },
+        {
+          "word": " to",
+          "start": 3.24,
+          "end": 3.64,
+          "probability": 0.9975225329399109
+        },
+        {
+          "word": " human",
+          "start": 3.64,
+          "end": 3.9,
+          "probability": 0.985853910446167
+        },
+        {
+          "word": " will.",
+          "start": 3.9,
+          "end": 4.28,
+          "probability": 0.9920772910118103
+        },
+        {
+          "word": " The",
+          "start": 5.04,
+          "end": 5.2,
+          "probability": 0.9929170608520508
+        },
+        {
+          "word": " first",
+          "start": 5.2,
+          "end": 5.56,
+          "probability": 0.9977770447731018
+        },
+        {
+          "word": " stable",
+          "start": 5.56,
+          "end": 5.96,
+          "probability": 0.989059567451477
+        },
+        {
+          "word": " commanders",
+          "start": 5.96,
+          "end": 6.44,
+          "probability": 0.8495585918426514
+        },
+        {
+          "word": " carried",
+          "start": 6.44,
+          "end": 6.88,
+          "probability": 0.9933040738105774
+        },
+        {
+          "word": " both",
+          "start": 6.88,
+          "end": 7.24,
+          "probability": 0.9941788911819458
+        },
+        {
+          "word": " into",
+          "start": 7.24,
+          "end": 7.54,
+          "probability": 0.9974913597106934
+        },
+        {
+          "word": " battle.",
+          "start": 7.54,
+          "end": 7.86,
+          "probability": 0.9974995255470276
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

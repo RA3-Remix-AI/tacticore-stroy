@@ -1,0 +1,31 @@
+{
+  "status": "pass",
+  "shot_id": "V2S10",
+  "reviewer": "/root/video_qa independent reviewer; not V10 revision author",
+  "created_at": "2026-10-30T17:59:40.610647+08:00",
+  "revision_sha256": "6ee0b6e2ca4aefc752452e7f5d2ac1cd1634442d6b120bc50b80ecf380ed4413",
+  "runtime_prompt_sha256": "7c8ad1043fd1f95d91c1042999b1f7e6ee4f2bc3f45ee5371334d247ca163973",
+  "correction_input_sha256": "0d381fd8867c887ac7e18d2fc273258a1ba7361ad4ae6c59d06454b22b0b0743",
+  "prepared_state_sha256": "0c934a7bca6bc4e89572d00dc2a3ccf159df65fdb6cf3364d3b462871021469e",
+  "script_sha256": "0021ed1815f502df194cf301b9a1568cc67f76ed0aec36b23d907185cfc959e5",
+  "checks": {
+    "original_prompt_and_video_hash_bound": true,
+    "minimal_addition_only": true,
+    "sound_post_audio_tail_byte_exact": true,
+    "same_five_reference_order_and_uris": true,
+    "formal_reference_hashes_match": true,
+    "previous_technical_adapter_paths_and_hashes_preserved": true,
+    "model_mode_resolution_duration_match": true,
+    "dry_run_valid": true,
+    "no_submission_yet": true,
+    "original_success_state_retained": true,
+    "manual_single_correction_no_automatic_retry": true
+  },
+  "evidence": [
+    "Continuity constraint specifically targets the late dissolve and viewpoint swap: same sea space, low same-side angle, fixed focal length, original sun-on-right relation.",
+    "Only the paragraph before the sound section is added. Original five-reference roles, sea form identities, left-front heading, and complete sound/post tail are byte-exact.",
+    "All five uploaded image URIs match the previous technically adapted attempt, including Razor and SeaWing canvas hashes.",
+    "Repair runner requires explicit submit and exact revision/prompt hash gate; original successful video, state, and cost are retained."
+  ],
+  "scope": "Only approves this exact prepared correction request for one manual generation. Does not approve future video motion; new downloaded video requires subsequent independent actual review."
+}

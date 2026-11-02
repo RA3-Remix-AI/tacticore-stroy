@@ -1,0 +1,43 @@
+{
+  "status": "pass",
+  "reviewer": "/root/verify180",
+  "outputs": {
+    "intro-cg-180s-v2-sound.mp4": {
+      "sha256": "1f9d9f233cdad9363c66f050a4c7b6b393b897661ad67c883fa6f537823842e7",
+      "bytes": 99313322,
+      "duration_seconds": 180,
+      "frames": 5400,
+      "video_bitidentical_to_v1": true,
+      "lufs": "-16.52",
+      "true_peak_dbtp": "-1.92"
+    },
+    "intro-cg-180s-v2-sound-mobile.mp4": {
+      "sha256": "4d27c8c1f342d0789bd86260408c9d4a00f84558d578d61c114866547d06ffcb",
+      "bytes": 12376295,
+      "duration_seconds": 180,
+      "frames": 5400,
+      "video_bitidentical_to_v1": true,
+      "lufs": "-17.28",
+      "true_peak_dbtp": "-1.81"
+    }
+  },
+  "checks": [
+    "24 native cues exactsourcehashes; known dialogue29/31 plus30, uncertain25 andarchive mixes excluded",
+    "Original VO/music inputhashes unchanged",
+    "Video elementary stream hashes identical to correspondingv1 main/mobile; original32shotedit/subtitles preserved",
+    "Bothfiles actualdecoded5400frames/180s before mobile attenuation; finalmobile5400streamframes/180s and identicalvideo hash rechecked",
+    "All27 newmain mixedwindows ASR complete; V20reef/wreath phonetic variant noted, VOsource unchanged",
+    "Independentlydecoded old/newSFX PCM proves V08+8.05dB,V17+12.55,V20+12.01,V21+10.87,V27+22.81dB; grip remains restrained-35.43dBFS RMS",
+    "Finalmain/mobile loudness and truepeak measured after mobileheadroomfix; noclipping"
+  ],
+  "evidence": [
+    "final-media-checks.json",
+    "final-mix-asr.json",
+    "independent-sfx-rms.json",
+    "../sound-comparison.json"
+  ],
+  "limitations": [
+    "No subjective listening capability. Automated ASR and sourceintent do not prove every nativeclip musicfree; no musicfree claim.",
+    "No newframevisualreview required because video streams bitidentical to previouslyapprovedv1."
+  ]
+}

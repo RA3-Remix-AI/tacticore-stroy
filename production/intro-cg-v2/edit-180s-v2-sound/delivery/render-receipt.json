@@ -1,0 +1,21 @@
+{
+  "outputs": [
+    {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v2-sound/delivery/intro-cg-180s-v2-sound.mp4",
+      "sha256": "1f9d9f233cdad9363c66f050a4c7b6b393b897661ad67c883fa6f537823842e7",
+      "bytes": 99313322,
+      "picture_source": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/delivery/intro-cg-180s-v1-en-vo-bilingual.mp4"
+    },
+    {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v2-sound/delivery/intro-cg-180s-v2-sound-mobile.mp4",
+      "sha256": "4d27c8c1f342d0789bd86260408c9d4a00f84558d578d61c114866547d06ffcb",
+      "bytes": 12376295,
+      "picture_source": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/delivery/intro-cg-180s-v1-mobile.mp4",
+      "audio_gain_db": -1.2,
+      "reason": "Additional0.9dBheadroom for80kbpsAACtruepeak"
+    }
+  ],
+  "plan_sha256": "f1f6ef3e35d21eb97603e1982d4e0e9faae0f415baae76c5b07bff346521df2b",
+  "status": "independent_checks_passed_see_scope_and_limitations",
+  "independent_verification": "records/final-verification.json"
+}

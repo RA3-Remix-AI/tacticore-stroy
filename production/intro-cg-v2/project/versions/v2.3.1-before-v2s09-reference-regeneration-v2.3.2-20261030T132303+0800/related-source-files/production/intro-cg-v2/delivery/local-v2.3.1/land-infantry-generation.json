@@ -1,0 +1,106 @@
+{
+  "version": "2.3.1",
+  "generation_mode": "built-in image_gen.imagegen only",
+  "artifact_scope": "land tank and infantry single-unit production references",
+  "status": "generated_pending_independent_review",
+  "author_identity_approval": false,
+  "independent_reviewer": "root agent; not generation agent",
+  "provenance_document": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/asset-provenance-v2.3.json",
+  "classification_note": "项目冻结2018/mesh037 Remix衍生设计；不称EA直接发布原图，不把AI补足材质或低清结构解释为新增武器/能力。原图为身份结构权威，已采纳电影图仅限定具体既有单位作连续性/材质辅助。",
+  "items": [
+    {
+      "id": "R_TSUNAMI",
+      "source_class": "user_approved_remix",
+      "source_description": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "immutable_anchors": [
+        "仅单炮履带海啸结构"
+      ],
+      "selected_view": "原实机唯一海啸单炮双履带；电影辅助只取画面右侧远处海啸坦克，不继承机器人和场景",
+      "attempt": 1,
+      "maximum_attempts": 2,
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+          "role": "frozen structural identity authority",
+          "sha256": "51fb70d634bc8cebb2cdc8d7a8918a06016ebca15eee63202b87b90e6aa7f6f7",
+          "width": 965,
+          "height": 283,
+          "viewed_with": "view_image"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png",
+          "role": "accepted cinematic material and same-unit continuity; distant right tanks only",
+          "sha256": "d2e405449bf778fae2b2623c1d767e252b0d422b0c42c80fe6dba1f8f10782a9",
+          "width": 1672,
+          "height": 941,
+          "viewed_with": "view_image"
+        }
+      ],
+      "prompt": "Use case: style-transfer\nAsset type: clear SINGLE-UNIT production identity reference, reconstructed from frozen game reference plus accepted project cinematic material reference. Not a scene.\nPrimary request: make one full Tsunami Tank (R_TSUNAMI) on a clean neutral ground background. Preserve the project's 2018 Remix-derived design and the current adopted Tsunami tank identity; do not substitute a different EA design.\nInput images: Image 1 (tsunami-2018.jpg) is the frozen structural identity authority. It contains one small tank viewed steeply from above in water; retain its SINGLE main gun, TWO continuous caterpillar tracks, compact squat low flat hull, and relative turret/body proportions. Image 2 (p-land-v2.png) is ONLY an accepted material/finishing guide for the small tanks at the distant RIGHT edge of that scene. Select ONE of those small tanks as cinematic surface guidance; do NOT use the giant central robot, infantry, mechs, harbor, banners or lighting setup. Image 1 controls shape; the existing right-side tank in Image 2 assists readable metal finishing. Both refer to this same frozen project unit.\nSubject: exactly one complete low-profile Tsunami tank, one central main-gun turret with exactly one barrel, exactly two continuous side tracks. Preserve the source's angular squat armor surfaces. Gray-white metal with muted red armor markings, restrained dark structural joints and a small amount of existing cyan accent where source-supported. Clearly visible track links, wheels within tracks, existing panel seams, turret ring and barrel geometry; no added equipment.\nScene/backdrop: seamless light gray studio ground, subtle realistic contact shadow, very faint background gradient. Empty clean backdrop without environment.\nComposition/framing: landscape 3:2 image. Full tank in a clear slightly elevated front three-quarter view, pointing diagonally right, occupying OVER 75% of the image width. Include entire gun muzzle, turret, both track extremities and whole hull, leave safe margin on all four sides, no cropping. Make the tank large enough for production reference inspection. Only ONE tank.\nStyle/lighting: high-resolution sharp 3D production render, restrained cinematic metal detail with even neutral soft illumination, crisp silhouette and readable mechanisms; realistic moderate roughness, no extreme weathering.\nConstraints: visible mechanical surface reconstruction only, no invented performance or new weapon systems. No second barrel, missiles, rockets, machine gun, external launchers, radar, legs, extra tracks, giant robot parts, futuristic engine pods or new appendages. No soldiers, collage, inset, multiple views, text, label, typographic badge, watermark, bright glow, sparks, smoke, fog, sea spray or action effects. Keep identity simple and grounded in the two references.",
+      "tool_arguments": {
+        "referenced_image_paths": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png"
+        ],
+        "transparent_background": false
+      },
+      "output_hint": "Generated images are saved to /Users/kelovp/.codex/generated_images/01a18b08-cfab-7a00-8af4-8abcb62548a3 as /Users/kelovp/.codex/generated_images/01a18b08-cfab-7a00-8af4-8abcb62548a3/exec-37a7ee00-3219-430d-8577-91b0fa227f5e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "original_generated_path": "/Users/kelovp/.codex/generated_images/01a18b08-cfab-7a00-8af4-8abcb62548a3/exec-37a7ee00-3219-430d-8577-91b0fa227f5e.png",
+      "saved_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/tsunami.png",
+      "sha256": "fdaf33ecec32ab062742e6a2c41e303bfdbd9bbbeaec32e7272483be1d613551",
+      "actual_dimensions": {
+        "width": 1536,
+        "height": 1024,
+        "verified_by": "sips -g pixelWidth -g pixelHeight"
+      },
+      "independent_review": "pending"
+    },
+    {
+      "id": "R_ARCHER",
+      "source_class": "user_approved_remix",
+      "source_description": "037原模离线渲染＋身份肖像",
+      "immutable_anchors": [
+        "仅弓箭少女外观"
+      ],
+      "selected_view": "mesh037单人物设备身份；电影辅助仅右前景成年女性弓箭少女，不继承左侧帝国武士",
+      "attempt": 1,
+      "maximum_attempts": 2,
+      "references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+          "role": "frozen mesh037 structural and equipment identity authority",
+          "sha256": "9e8e6db19814f73a5063f7ccea155d941f13f9eabcdc64c525a27db507e6fa04",
+          "width": 512,
+          "height": 512,
+          "viewed_with": "view_image"
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start-r2.png",
+          "role": "accepted cinematic adult face/material/outfit continuity; foreground right female archer only",
+          "sha256": "f57264f0c41dd116bf40ae7ad6af551f170171b2bef1a9ef017ff9b9f2b3449a",
+          "width": 1672,
+          "height": 941,
+          "viewed_with": "view_image"
+        }
+      ],
+      "prompt": "Use case: identity-preserve\nAsset type: clear single-character full-body production identity reference on neutral background. Not a cinematic scene, not a new character concept.\nPrimary request: ONE adult Archer Maiden (R_ARCHER), faithfully preserving the adopted project design, with one large recurved bow held relaxed and one tall back-banner. Keep her recognizable equipment and proportions from the mesh037 model and accepted cinematic image.\nInput images: Image 1 (archer-maiden-mesh037.png) is the original frozen mesh037 model/identity authority, defining the samurai helmet with tall horn ornaments, black/red/white armor, khaki fabric and hanging skirt armor, tall single back-banner and large dark recurved bow. Image 2 (d23-infantry-start-r2.png) provides the currently accepted cinematic embodiment and material detail of ONLY the foreground adult female Archer Maiden at the RIGHT of that image. Preserve that same adult woman's visible facial identity, dark hair, helmet, outfit proportions and existing equipment. Do not borrow faces, rifle uniforms or armor from the male Imperial Warriors to the left, or from the crowd. Image 1 controls original equipment identity; Image 2 controls accepted human/material continuity.\nSubject: exactly one adult female, full head-to-toe, in black, red and white segmented samurai-inspired armor over modest khaki garment and khaki skirt elements, with the original samurai helmet and tall horn ornaments. One large recurved bow, held loosely to one side with bowstring at rest, no drawn arrow and no aiming/shooting pose. One tall narrow attached back-banner consistent with the references; retain its existing geometric red/white textile identity without adding text. Calm upright neutral standing pose, natural proportions, no new character face, no changed age, no anime proportions. Preserve original nonsexualized uniform coverage and cloth/armor relation.\nScene/backdrop: seamless light gray studio background and ground, only a soft contact shadow. No buildings, water, crowd, smoke or parade setting.\nComposition/framing: PORTRAIT 3:4 canvas. Entire complete silhouette, including helmet horn tips, the full top and bottom of the tall back-banner, both boots/feet, the whole bow including both tips and string, must fit with visible safe margin. Character plus attached banner fills approximately 85% image height, large enough for clear armor and fabric inspection. Single clear three-quarter standing view in continuity with the accepted foreground character. No cropping, no cut-off flag.\nStyle/lighting: sharp clean high-resolution realistic 3D production reference, crisp armor edges and readable fabric, subtle material wear only; neutral soft studio illumination with face visible. Restrained cinematic realism grounded in the two references.\nConstraints: original source and current adopted identity must both be preserved; don't blend with an Imperial Warrior. Exactly one person, one bow, one back-banner. No gun, rifle, sword, new quiver or equipment, no extra weapons, no new accessories or capabilities, no drawn bow, arrow flight, action, second figure, split views, montage or inset. No text, labels, typography, watermark, heavy glow, rim-light spectacle, fog or elaborate environment.",
+      "tool_arguments": {
+        "referenced_image_paths": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start-r2.png"
+        ],
+        "transparent_background": false
+      },
+      "output_hint": "Generated images are saved to /Users/kelovp/.codex/generated_images/01a18b08-cfab-7a00-8af4-8abcb62548a3 as /Users/kelovp/.codex/generated_images/01a18b08-cfab-7a00-8af4-8abcb62548a3/exec-2cec220a-5fc1-4c8d-808f-db76c759559c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "original_generated_path": "/Users/kelovp/.codex/generated_images/01a18b08-cfab-7a00-8af4-8abcb62548a3/exec-2cec220a-5fc1-4c8d-808f-db76c759559c.png",
+      "saved_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/archer-maiden.png",
+      "sha256": "41e9397cac3169626facb23955e91682236fee336018800a96e9d04264691a95",
+      "actual_dimensions": {
+        "width": 1086,
+        "height": 1448,
+        "verified_by": "sips -g pixelWidth -g pixelHeight"
+      },
+      "independent_review": "pending"
+    }
+  ]
+}

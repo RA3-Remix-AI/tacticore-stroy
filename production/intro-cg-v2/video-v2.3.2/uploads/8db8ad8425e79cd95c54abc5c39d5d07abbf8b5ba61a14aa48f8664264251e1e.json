@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:42:02.057259+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvus9fkv_50c1a1fce07701d4.png",
+      "file_uri": "hogi://image/mvus9fkv_50c1a1fce07701d4.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "v09-archer-reference.png",
+      "size": 1945012,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvus9fkv_50c1a1fce07701d4.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

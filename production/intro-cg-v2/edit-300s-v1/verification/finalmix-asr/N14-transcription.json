@@ -1,0 +1,96 @@
+{
+  "text": " To the Soviets, withdrawal looked like betrayal. They opened fire.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.94,
+      "text": " To the Soviets, withdrawal looked like betrayal. They opened fire.",
+      "tokens": [
+        50364,
+        1407,
+        264,
+        41354,
+        11,
+        30646,
+        2956,
+        411,
+        42700,
+        13,
+        814,
+        5625,
+        2610,
+        13,
+        50624
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.218268483877182,
+      "compression_ratio": 0.9428571428571428,
+      "no_speech_prob": 0.031019967049360275,
+      "words": [
+        {
+          "word": " To",
+          "start": 0.0,
+          "end": 0.38,
+          "probability": 0.8664615750312805
+        },
+        {
+          "word": " the",
+          "start": 0.38,
+          "end": 0.58,
+          "probability": 0.9937030673027039
+        },
+        {
+          "word": " Soviets,",
+          "start": 0.58,
+          "end": 1.08,
+          "probability": 0.9006447792053223
+        },
+        {
+          "word": " withdrawal",
+          "start": 1.74,
+          "end": 2.12,
+          "probability": 0.9654702544212341
+        },
+        {
+          "word": " looked",
+          "start": 2.12,
+          "end": 2.48,
+          "probability": 0.9928061366081238
+        },
+        {
+          "word": " like",
+          "start": 2.48,
+          "end": 2.7,
+          "probability": 0.999147891998291
+        },
+        {
+          "word": " betrayal.",
+          "start": 2.7,
+          "end": 3.24,
+          "probability": 0.9923385381698608
+        },
+        {
+          "word": " They",
+          "start": 3.94,
+          "end": 4.14,
+          "probability": 0.9927113056182861
+        },
+        {
+          "word": " opened",
+          "start": 4.14,
+          "end": 4.48,
+          "probability": 0.9950050711631775
+        },
+        {
+          "word": " fire.",
+          "start": 4.48,
+          "end": 4.94,
+          "probability": 0.9991014003753662
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

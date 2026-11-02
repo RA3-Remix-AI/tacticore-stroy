@@ -1,0 +1,13 @@
+{
+  "status": "approved_for_first_edit",
+  "reviewer": "/root",
+  "music_plan_sha256": "a802479bb54ab1d32203b1c850db499adb3bff16fb5bd50402c4ffd7765a8f8d",
+  "checks": {
+    "two_requested_collections": true,
+    "all_sources_exist_and_hash_match": true,
+    "300s_contiguous_with_2s_overlaps": true,
+    "source_windows_within_duration": true,
+    "calibrated_source_loudness": true
+  },
+  "limitations": "Audio-input perception unavailable; music speech scan and final technical/ASR/visual verification used; first-edit listening feedback remains user-facing review."
+}

@@ -1,0 +1,116 @@
+{
+  "version": "2.3.1",
+  "created_at": "2026-10-30T13:23:03.752878+08:00",
+  "status": "frozen_current_formal_baseline",
+  "purpose": "V2S09-only three-reference regeneration to v2.3.2; other 31 shots immutable",
+  "source_manifest": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/v2.3.1-integration-manifest.json",
+  "files": {
+    "storyboard.json": "67606dea149d7d84e9ca127da5428f567dccdc5d9cc485fb9339184c0a77396f",
+    "seedance-shot-prompts.json": "ca1643c4a41c73f4f282aa744d9783e828c361a6255a0ccb132b4d681c17d528",
+    "asset-breakdown.json": "c243735366eb74a5cf5bcd33167053641cf77caa9e4fdeb7d987e4070d047665",
+    "asset-provenance-v2.3.json": "c46cdadccd089eb8587709eea959bf3bb772263ef35fe1618e651581f56914a5",
+    "production-notes-v2.3.json": "8f64f061cd44bbe187eeee78cbafc09b5631ef912e634c7560510e5f79b68f25",
+    "asset-detail-plan-v2.3.json": "407941e78746543247c3f9b3d6dd7acec124b4089e1f4fb34b68eaa4e8001d58",
+    "integration-strategy-v2.3.json": "ed0b124efdac1c792bafea5fff33ab3330ae41303710f4722853d1db61ad850e",
+    "voiceover-v2.3-snapshot.json": "9ec9fc6e3d06c2ee03251ce5b65aa914fbeea900cc03ba2db4002f75a99bf93a",
+    "production-progress-v2.3.json": "fa64b785f4ee17cd36c5e0d0f3abaa85e6bd642a18e731d9dbcdbc4475ef3b49",
+    "seedance-shot-prompts.md": "5510a6678a5f32e73ad8bc735a85ede5820ff2f9280e9e34b73a56fce36d0f09",
+    "director-script.md": "3a8d6784c5a41e9b19ce4d407029e3f4ffeb255e21dadde08b1a80a9ae458c81",
+    "asset-breakdown.md": "9a4ada33543e66d479446b5952a976eb55ed5b6ec16a90b8733847c33bd8a302",
+    "voiceover-v2.3-snapshot.txt": "f5eace514aa24b521273415a5456140c1db76fc161dc1c49fb6bf1de2a2b25c6",
+    "production-progress.md": "edd51e42262028ca51accf1c3feac3f3c60e3f1f4d6f853862442d95213fa5f6"
+  },
+  "related_source_files": [
+    {
+      "original_path": "/Users/kelovp/.codex/generated_images/01a18aae-1964-7062-a837-e0a3357be735/exec-d9f91fa2-75e6-4cad-b2d6-98b25aa1308a.png",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/external/Users/kelovp/.codex/generated_images/01a18aae-1964-7062-a837-e0a3357be735/exec-d9f91fa2-75e6-4cad-b2d6-98b25aa1308a.png",
+      "sha256": "f57264f0c41dd116bf40ae7ad6af551f170171b2bef1a9ef017ff9b9f2b3449a"
+    },
+    {
+      "original_path": "/Users/kelovp/.codex/generated_images/01a18b08-cfab-7a00-8af4-8abcb62548a3/exec-2cec220a-5fc1-4c8d-808f-db76c759559c.png",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/external/Users/kelovp/.codex/generated_images/01a18b08-cfab-7a00-8af4-8abcb62548a3/exec-2cec220a-5fc1-4c8d-808f-db76c759559c.png",
+      "sha256": "41e9397cac3169626facb23955e91682236fee336018800a96e9d04264691a95"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start-r2.png",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start-r2.png",
+      "sha256": "f57264f0c41dd116bf40ae7ad6af551f170171b2bef1a9ef017ff9b9f2b3449a"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start.png",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start.png",
+      "sha256": "adfc7d4a7600359881f37c5c85491272395caba7692c15ab6647fd9e543ac4b2"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg",
+      "sha256": "0329f0c068e456c2487e9bf03074d8f44c22a9a99a8a029aa3f33a3f3c2c3783"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/archer-maiden.png",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/production/intro-cg-v2/assets/unit-references-v2.3.1/archer-maiden.png",
+      "sha256": "41e9397cac3169626facb23955e91682236fee336018800a96e9d04264691a95"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3/parade-generation.json",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/production/intro-cg-v2/delivery/local-v2.3/parade-generation.json",
+      "sha256": "6be3069ef8002f0b03e0ef7101048c1aebee3d0ba08ff00df0c27460f9039c09"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/land-infantry-generation.json",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/production/intro-cg-v2/delivery/local-v2.3.1/land-infantry-generation.json",
+      "sha256": "fd10e8e150f80a90fbca3abcbdfae15aa9cf9087a5bc06bc825603dba05892dc"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/other-unit-review.json",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/production/intro-cg-v2/delivery/local-v2.3.1/other-unit-review.json",
+      "sha256": "04a3577dc9f45aa6f134c9b4bcf71598abe9861e1d92cafb579fbb8610dc0436"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/v2.3.1-final-mapping.json",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/production/intro-cg-v2/project/v2.3.1-final-mapping.json",
+      "sha256": "ab6fa80f875b04735cdea43008a7b460b0f049b1e65eb842b6902d2d5ab8c4d0"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/v2.3.1-integration-manifest.json",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/production/intro-cg-v2/project/v2.3.1-integration-manifest.json",
+      "sha256": "c5af29629ee2dc0aaeee144b971e433e23fe2847e70a4e41551149feb49a021a"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/verification-v2.3.1.json",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/production/intro-cg-v2/project/verification-v2.3.1.json",
+      "sha256": "1a095328d027de169648b0c527802fbc57ec8a81c391b89b4b33b022bc051801"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.2-before-ra3-provenance-v2.3-20261030/asset-breakdown.json",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/production/intro-cg-v2/project/versions/v2.2-before-ra3-provenance-v2.3-20261030/asset-breakdown.json",
+      "sha256": "cd5a8667cd533e6358136eab519af4f454c089c71b0b9beaaade7acf22ea4c32"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/imperial-warrior-front-back.jpg",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/production/intro-cg-v2/references/canon-v2.3/imperial-warrior-front-back.jpg",
+      "sha256": "b7427cb3f095e053044274e4cc6b3a451802344c373d007d0ccc45da8581e7da"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/imperial-warrior-katana.jpg",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/production/intro-cg-v2/references/canon-v2.3/imperial-warrior-katana.jpg",
+      "sha256": "c77d078a194a67d26a84fb5003dd418365ed9be98a3279fce8453733a51f16fd"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+      "sha256": "9e8e6db19814f73a5063f7ccea155d941f13f9eabcdc64c525a27db507e6fa04"
+    },
+    {
+      "original_path": "/Users/kelovp/Work/tacticore-stroy/scripts/refresh_unit_references.py",
+      "snapshot_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800/related-source-files/scripts/refresh_unit_references.py",
+      "sha256": "1bfed989cd1ab9dab5980efd72caf4bcc4fb95284dbb69f0e71adf74fedc3a9f"
+    }
+  ],
+  "existing_v2s09_asset_ids": [
+    "D23_INFANTRY_START_R2",
+    "D23_IMPERIAL_WARRIOR",
+    "R_ARCHER"
+  ],
+  "no_git_commit": true
+}

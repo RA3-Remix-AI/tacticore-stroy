@@ -1,0 +1,42 @@
+[
+  {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/imperial-warrior-front-back.jpg",
+    "url": "https://www.ali213.net/picfile/News/2008-08/20080817173438562.jpg",
+    "source_page": "https://gl.ali213.net/html/2008/7886.html",
+    "source_class": "community_or_press_mirror_of_RA3_unit_art_not_EA_host",
+    "sha256": "b7427cb3f095e053044274e4cc6b3a451802344c373d007d0ccc45da8581e7da",
+    "bytes": 60752
+  },
+  {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/imperial-warrior-katana.jpg",
+    "url": "https://www.ali213.net/picfile/News/2008-08/20080817173439525.jpg",
+    "source_page": "https://gl.ali213.net/html/2008/7886.html",
+    "source_class": "community_or_press_mirror_of_RA3_unit_art_not_EA_host",
+    "sha256": "c77d078a194a67d26a84fb5003dd418365ed9be98a3279fce8453733a51f16fd",
+    "bytes": 105368
+  },
+  {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/conscript-concept.png",
+    "url": "https://patchwiki.biligame.com/images/redalert3/thumb/3/3a/bkg3vbi4h8ffp915a15aebm1likelnm.png/500px-%E5%8A%A8%E5%91%98%E5%85%B5%E6%A6%82%E5%BF%B5%E5%9B%BE.png",
+    "source_page": "https://wiki.biligame.com/redalert3/%E5%8A%A8%E5%91%98%E5%85%B5",
+    "source_class": "community_or_press_mirror_of_RA3_unit_art_not_EA_host",
+    "sha256": "3507152e7d6e124042a7e9638a86b336aaed6a578744a0023ca0b983bb99f34a",
+    "bytes": 358855
+  },
+  {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/conscript-concept-large.jpg",
+    "url": "https://www.gamekyo.com/Webmasters/Images/6538620080526_114125_19_big.jpg",
+    "source_page": "https://www.gamekyo.com/images19_4_27530.html",
+    "source_class": "2008_press_gallery_of_RA3_art_not_EA_host",
+    "sha256": "d31d67a7901e1530d9b0fa1670e1a1117e53011e040b22bd26f9094eea2ef4e3",
+    "bytes": 78027
+  },
+  {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/allied-engineer-concept-fragment.png",
+    "url": "https://cncnz.com/wp-content/uploads/2017/12/ra3-concept189.png",
+    "source_page": "https://cncnz.com/gallery/red-alert-3-concept-art/",
+    "source_class": "community_archive_labelled_Allied_Engineer_fragment_not_EA_host",
+    "sha256": "a1e80e7c6dcf8a2a6b5b0e6614c8d79c4e54e06ce2e69c610a08dcc4196a99c9",
+    "bytes": 804231
+  }
+]

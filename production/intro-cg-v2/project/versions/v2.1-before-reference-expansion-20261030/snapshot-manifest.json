@@ -1,0 +1,13 @@
+{
+  "version": "2.1",
+  "files": {
+    "director-script.md": "afa6771e856ffb5fa9de6e6d01bff72dfa6792ce32959c82e001ed436efc0bde",
+    "storyboard.json": "b12aad41883b07ff6815276efca716f58f65161ca096d867ad563ead46af0ed1",
+    "asset-breakdown.json": "66b4b536ef3e2c289b424c01237592ed4d39d9c1686b68d3ba8eed5f405536df",
+    "asset-breakdown.md": "1ee620e37d8a3ef8cd2aac8e09e2a703d7dd75fe4a364d5409fc740ad96c4cca",
+    "seedance-shot-prompts.json": "e5b9507185ec19204cf006fe24415aec8f1c2dc31d236844e2be13bc6e6f87d8",
+    "seedance-shot-prompts.md": "66ce97f4f3312da47295180d64acc5c78f541434dc3f8d65d5d821d97c54d765",
+    "production-progress.md": "23d7e4a539ca56bf50ec4144c54c233a00f3cb8d2b6b466e932a37d9ca6a9480",
+    "image-prompts-shot-starts-v2.1.json": "a1793e3b391778db29c5b81b3d8e95d393e064ccd1399b4c2f3c8f81db5090ba"
+  }
+}

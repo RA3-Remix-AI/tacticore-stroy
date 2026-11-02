@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:51:47.162353+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvusm0l6_ca4f85b2139c831c.png",
+      "file_uri": "hogi://image/mvusm0l6_ca4f85b2139c831c.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "R_RAZOR-canvas.png",
+      "size": 2145407,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvusm0l6_ca4f85b2139c831c.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "text": " The blast killed the chief scientist. Three fractured archives, no hive.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.2,
+      "text": " The blast killed the chief scientist.",
+      "tokens": [
+        50364,
+        440,
+        12035,
+        4652,
+        264,
+        9588,
+        12662,
+        13,
+        50484
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.33519160747528076,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.02069757506251335,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.8578670024871826
+        },
+        {
+          "word": " blast",
+          "start": 0.3,
+          "end": 0.62,
+          "probability": 0.9661592245101929
+        },
+        {
+          "word": " killed",
+          "start": 0.62,
+          "end": 1.08,
+          "probability": 0.9895976185798645
+        },
+        {
+          "word": " the",
+          "start": 1.08,
+          "end": 1.32,
+          "probability": 0.9826907515525818
+        },
+        {
+          "word": " chief",
+          "start": 1.32,
+          "end": 1.58,
+          "probability": 0.7743064165115356
+        },
+        {
+          "word": " scientist.",
+          "start": 1.58,
+          "end": 2.2,
+          "probability": 0.983799934387207
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.66,
+      "end": 4.96,
+      "text": " Three fractured archives, no hive.",
+      "tokens": [
+        50484,
+        6244,
+        17948,
+        3831,
+        25607,
+        11,
+        572,
+        42523,
+        13,
+        50622
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.33519160747528076,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.02069757506251335,
+      "words": [
+        {
+          "word": " Three",
+          "start": 2.66,
+          "end": 3.0,
+          "probability": 0.9067037105560303
+        },
+        {
+          "word": " fractured",
+          "start": 3.0,
+          "end": 3.58,
+          "probability": 0.9867130517959595
+        },
+        {
+          "word": " archives,",
+          "start": 3.58,
+          "end": 4.08,
+          "probability": 0.992111325263977
+        },
+        {
+          "word": " no",
+          "start": 4.48,
+          "end": 4.62,
+          "probability": 0.9893263578414917
+        },
+        {
+          "word": " hive.",
+          "start": 4.62,
+          "end": 4.96,
+          "probability": 0.9494045376777649
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "90e3f7a9218459212f176aaf64668fdc80c06291676fe199837cdc21bf0b9104"
+}

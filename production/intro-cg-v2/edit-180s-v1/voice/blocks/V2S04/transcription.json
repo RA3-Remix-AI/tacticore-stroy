@@ -1,0 +1,111 @@
+{
+  "text": " Gamma proton power drove vast allied computing clusters, hidden in the deep.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.52,
+      "text": " Gamma proton power drove vast allied computing clusters, hidden in the deep.",
+      "tokens": [
+        50364,
+        24723,
+        1696,
+        31728,
+        1347,
+        13226,
+        8369,
+        41969,
+        15866,
+        23313,
+        11,
+        7633,
+        294,
+        264,
+        2452,
+        13,
+        50648
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.307908746931288,
+      "compression_ratio": 1.0555555555555556,
+      "no_speech_prob": 0.03067297488451004,
+      "words": [
+        {
+          "word": " Gamma",
+          "start": 0.0,
+          "end": 0.64,
+          "probability": 0.9340380430221558
+        },
+        {
+          "word": " proton",
+          "start": 0.64,
+          "end": 0.94,
+          "probability": 0.5944247841835022
+        },
+        {
+          "word": " power",
+          "start": 0.94,
+          "end": 1.42,
+          "probability": 0.9885970950126648
+        },
+        {
+          "word": " drove",
+          "start": 1.42,
+          "end": 1.68,
+          "probability": 0.9924812316894531
+        },
+        {
+          "word": " vast",
+          "start": 1.68,
+          "end": 2.28,
+          "probability": 0.9944329857826233
+        },
+        {
+          "word": " allied",
+          "start": 2.28,
+          "end": 2.62,
+          "probability": 0.9445193409919739
+        },
+        {
+          "word": " computing",
+          "start": 2.62,
+          "end": 3.18,
+          "probability": 0.9963880777359009
+        },
+        {
+          "word": " clusters,",
+          "start": 3.18,
+          "end": 3.74,
+          "probability": 0.9950813055038452
+        },
+        {
+          "word": " hidden",
+          "start": 4.54,
+          "end": 4.8,
+          "probability": 0.9883087873458862
+        },
+        {
+          "word": " in",
+          "start": 4.8,
+          "end": 5.14,
+          "probability": 0.9961457252502441
+        },
+        {
+          "word": " the",
+          "start": 5.14,
+          "end": 5.32,
+          "probability": 0.9974817633628845
+        },
+        {
+          "word": " deep.",
+          "start": 5.32,
+          "end": 5.52,
+          "probability": 0.984501302242279
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "d7fb5914f2cf9713e86742ce4a730ae3bcf0be4ecdd9ee61dac773eb0a2c651d"
+}

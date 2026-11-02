@@ -1,0 +1,3651 @@
+{
+  "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+  "model_id": 59,
+  "model_name": "GPT-Image2.5 Sunburst",
+  "created_at": "2026-10-30T00:11:56+0800",
+  "entries": [
+    {
+      "id": "X_ORBIT_FOLDED",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_ORBIT_FOLDED",
+        "prompt": "单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n保留参考卫星外壳、实体徽记、支架和地球位置，重构为背光装甲近景及侧向中景：一组深色辐射散热翼收拢在机械铰链处，留出完整展开空间；蓝色太阳能板独立并已展开，绝不把它画成待展开散热翼。远方只有少量卫星节点，没有悬浮数据线、烟雾或对流冷却效果。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-orbit-v2.png"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/x-orbit-folded-v22.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtp9vui_023be8d5ab44a066.png"
+      ],
+      "submission_started_at": "2026-10-30T00:11:56+0800",
+      "task_id": "agent_message_execution_d53ac384-0bdd-415e-add4-dd0636d666af",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_d53ac384-0bdd-415e-add4-dd0636d666af",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T00:14:27+0800",
+      "error": "Succeeded task returned no image URI",
+      "resource_uri": "hogi://image/27852a08cedb0f2a6ba1d3b4165cb4e9abff8b5eb40e78b15ecd1d201f0d825f.jpg",
+      "output_uris": [
+        "hogi://image/27852a08cedb0f2a6ba1d3b4165cb4e9abff8b5eb40e78b15ecd1d201f0d825f.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-orbit-folded.jpg",
+      "sha256": "27852a08cedb0f2a6ba1d3b4165cb4e9abff8b5eb40e78b15ecd1d201f0d825f",
+      "bytes": 1234041,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T16:11:57.660927+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/27852a08cedb0f2a6ba1d3b4165cb4e9abff8b5eb40e78b15ecd1d201f0d825f.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_d53ac384-0bdd-415e-add4-dd0636d666af",
+        "updatedAt": "2026-10-29T16:13:32.701921+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/27852a08cedb0f2a6ba1d3b4165cb4e9abff8b5eb40e78b15ecd1d201f0d825f.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T16:12:34.06354+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:13:27.105111+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_DEEPSEA_FLOW",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_DEEPSEA_FLOW",
+        "prompt": "参考分工：第1张：主要既有场景/主体构型：bg-deepsea-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n同一密封深海计算设施，机位在一组出水格栅外侧，前景实体管线，中景完整出水格栅和封闭舱体，远景另一列舱体及小型ROV。格栅前少量海洋悬浮颗粒清楚但还未形成强水流；预留沿格栅向画面右侧扩散的空间。保留既有白蓝材质和实体鹰徽，不露出泡水服务器，不暗示这就是120公里秘密基地。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-deepsea-v2.png"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-deepsea-flow.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtp9uji_a3137760c482b010.png"
+      ],
+      "submission_started_at": "2026-10-30T00:19:19+0800",
+      "task_kind": "generation",
+      "task_id": "async_image_d1cfc725d2cdddc3f37033f80a7d4c0d",
+      "submission_response": {
+        "ok": true,
+        "type": "generation_submitted",
+        "data": {
+          "task_id": "async_image_d1cfc725d2cdddc3f37033f80a7d4c0d",
+          "local_task_id": "task_ca72254e5f056afa",
+          "tool": "generate_image_gpt_image2",
+          "model": {
+            "key": "gpt-image2",
+            "model_id": 59,
+            "name": "GPT-Image2.5 Sunburst",
+            "variant": "2.5-sunburst"
+          },
+          "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "status": "queued",
+          "artifacts": [],
+          "request": {
+            "aspect_ratio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "next": [
+          {
+            "command": "oiioii task status async_image_d1cfc725d2cdddc3f37033f80a7d4c0d --json",
+            "description": "Check task status"
+          }
+        ]
+      },
+      "last_task_status": "succeeded",
+      "last_status_at": "2026-10-30T00:21:27+0800",
+      "resource_uri": "hogi://image/a6db79b5cf83f8df174d07f7aa95c09f11f95f664f3937e83b52d723b67ca4a5.jpg",
+      "output_uris": [
+        "hogi://image/a6db79b5cf83f8df174d07f7aa95c09f11f95f664f3937e83b52d723b67ca4a5.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-deepsea-flow.jpg",
+      "sha256": "a6db79b5cf83f8df174d07f7aa95c09f11f95f664f3937e83b52d723b67ca4a5",
+      "bytes": 406103,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "id": "task_ca72254e5f056afa",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "command": "oiioii image edit --image hogi://image/mvtp9uji_a3137760c482b010.png --prompt \"参考分工：第1张：主要既有场景/主体构型：bg-deepsea-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n同一密封深海计算设施，机位在一组出水格栅外侧，前景实体管线，中景完整出水格栅和封闭舱体，远景另一列舱体及小型ROV。格栅前少量海洋悬浮颗粒清楚但还未形成强水流；预留沿格栅向画面右侧扩散的空间。保留既有白蓝材质和实体鹰徽，不露出泡水服务器，不暗示这就是120公里秘密基地。\" --model-id 59 --aspect-ratio 16:9 --resolution 2K",
+        "toolName": "generate_image_gpt_image2",
+        "inputArgs": {
+          "provider": "async_generation_openapi",
+          "prompt": "参考分工：第1张：主要既有场景/主体构型：bg-deepsea-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n同一密封深海计算设施，机位在一组出水格栅外侧，前景实体管线，中景完整出水格栅和封闭舱体，远景另一列舱体及小型ROV。格栅前少量海洋悬浮颗粒清楚但还未形成强水流；预留沿格栅向画面右侧扩散的空间。保留既有白蓝材质和实体鹰徽，不露出泡水服务器，不暗示这就是120公里秘密基地。",
+          "model": "gpt-image2",
+          "modelId": 59,
+          "variant": "2.5-sunburst",
+          "sourceImage": "hogi://image/mvtp9uji_a3137760c482b010.png",
+          "mcpMethodName": "generate_image_gpt_image2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "toolArgs": {
+            "images": [
+              "hogi://image/mvtp9uji_a3137760c482b010.png"
+            ],
+            "aspectRatio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "pendingSubmission": {
+          "transport": "openapi",
+          "mediaType": "image",
+          "prompt": "参考分工：第1张：主要既有场景/主体构型：bg-deepsea-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n同一密封深海计算设施，机位在一组出水格栅外侧，前景实体管线，中景完整出水格栅和封闭舱体，远景另一列舱体及小型ROV。格栅前少量海洋悬浮颗粒清楚但还未形成强水流；预留沿格栅向画面右侧扩散的空间。保留既有白蓝材质和实体鹰徽，不露出泡水服务器，不暗示这就是120公里秘密基地。",
+          "model": "2.5-sunburst",
+          "input": {
+            "prompt": "参考分工：第1张：主要既有场景/主体构型：bg-deepsea-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n同一密封深海计算设施，机位在一组出水格栅外侧，前景实体管线，中景完整出水格栅和封闭舱体，远景另一列舱体及小型ROV。格栅前少量海洋悬浮颗粒清楚但还未形成强水流；预留沿格栅向画面右侧扩散的空间。保留既有白蓝材质和实体鹰徽，不露出泡水服务器，不暗示这就是120公里秘密基地。",
+            "aspectRatio": "16:9",
+            "resolution": "2K",
+            "version": "2.5-sunburst"
+          },
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp9uji_a3137760c482b010.png"
+            }
+          ]
+        },
+        "backendBaseUrl": "https://api.oiioii.ai",
+        "backendTransport": "openapi",
+        "mediaType": "image",
+        "status": "succeeded",
+        "resourceUris": [
+          "hogi://image/a6db79b5cf83f8df174d07f7aa95c09f11f95f664f3937e83b52d723b67ca4a5.jpg"
+        ],
+        "createdAt": "2026-10-29T16:19:20.231Z",
+        "updatedAt": "2026-10-29T16:21:27.363Z",
+        "backendTaskId": "async_image_d1cfc725d2cdddc3f37033f80a7d4c0d",
+        "backendAssetId": "0d35ff5f-4539-4380-b266-8dc15d5bf352",
+        "progress": 100,
+        "lastSyncedAt": "2026-10-29T16:21:27.362Z"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/a6db79b5cf83f8df174d07f7aa95c09f11f95f664f3937e83b52d723b67ca4a5.jpg",
+              "status": "charged",
+              "chargedAmount": -7,
+              "chargedAt": "2026-10-29T16:19:21.147037+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:21:17.283107+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 7,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 7,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+              "consumed_points": 7
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_CHIP_INSERT",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_CHIP_INSERT",
+        "prompt": "参考分工：第1张：主要既有场景/主体构型：bg-nanofab-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n同一白红洁净产线的近景，机械夹爪稳稳夹持一枚与现有芯片相同的封装芯片，距匹配的空插座约一个芯片厚度，接点对齐但尚未接触。芯片、夹爪两指、空插座同时清楚，晶圆只在背景虚化；不把晶圆变芯片，不凭空增加手。真实微观机械尺度，单一插入轴线。 芯片平面必须水平且与水平插座平行，针脚向下，严禁保留参考中竖直悬片姿态。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-nanofab-v2.png"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-chip-insert.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtp9vg6_d0e3cb3dc284aec1.png"
+      ],
+      "submission_started_at": "2026-10-30T00:26:35+0800",
+      "task_kind": "generation",
+      "task_id": "async_image_7c3d1ccd49ff97fa7a8ef38a58ad9ba7",
+      "submission_response": {
+        "ok": true,
+        "type": "generation_submitted",
+        "data": {
+          "task_id": "async_image_7c3d1ccd49ff97fa7a8ef38a58ad9ba7",
+          "local_task_id": "task_9bb1147666939725",
+          "tool": "generate_image_gpt_image2",
+          "model": {
+            "key": "gpt-image2",
+            "model_id": 59,
+            "name": "GPT-Image2.5 Sunburst",
+            "variant": "2.5-sunburst"
+          },
+          "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "status": "queued",
+          "artifacts": [],
+          "request": {
+            "aspect_ratio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "next": [
+          {
+            "command": "oiioii task status async_image_7c3d1ccd49ff97fa7a8ef38a58ad9ba7 --json",
+            "description": "Check task status"
+          }
+        ]
+      },
+      "last_task_status": "succeeded",
+      "last_status_at": "2026-10-30T00:27:40+0800",
+      "resource_uri": "hogi://image/cd6a40f3ecb011323a70a39eec22221c8ffd820d7943e1b1b9b1b08a3f30719a.jpg",
+      "output_uris": [
+        "hogi://image/cd6a40f3ecb011323a70a39eec22221c8ffd820d7943e1b1b9b1b08a3f30719a.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-chip-insert.jpg",
+      "sha256": "cd6a40f3ecb011323a70a39eec22221c8ffd820d7943e1b1b9b1b08a3f30719a",
+      "bytes": 285930,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "id": "task_9bb1147666939725",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "command": "oiioii image edit --image hogi://image/mvtp9vg6_d0e3cb3dc284aec1.png --prompt \"参考分工：第1张：主要既有场景/主体构型：bg-nanofab-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n同一白红洁净产线的近景，机械夹爪稳稳夹持一枚与现有芯片相同的封装芯片，距匹配的空插座约一个芯片厚度，接点对齐但尚未接触。芯片、夹爪两指、空插座同时清楚，晶圆只在背景虚化；不把晶圆变芯片，不凭空增加手。真实微观机械尺度，单一插入轴线。 芯片平面必须水平且与水平插座平行，针脚向下，严禁保留参考中竖直悬片姿态。\" --model-id 59 --aspect-ratio 16:9 --resolution 2K",
+        "toolName": "generate_image_gpt_image2",
+        "inputArgs": {
+          "provider": "async_generation_openapi",
+          "prompt": "参考分工：第1张：主要既有场景/主体构型：bg-nanofab-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n同一白红洁净产线的近景，机械夹爪稳稳夹持一枚与现有芯片相同的封装芯片，距匹配的空插座约一个芯片厚度，接点对齐但尚未接触。芯片、夹爪两指、空插座同时清楚，晶圆只在背景虚化；不把晶圆变芯片，不凭空增加手。真实微观机械尺度，单一插入轴线。 芯片平面必须水平且与水平插座平行，针脚向下，严禁保留参考中竖直悬片姿态。",
+          "model": "gpt-image2",
+          "modelId": 59,
+          "variant": "2.5-sunburst",
+          "sourceImage": "hogi://image/mvtp9vg6_d0e3cb3dc284aec1.png",
+          "mcpMethodName": "generate_image_gpt_image2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "toolArgs": {
+            "images": [
+              "hogi://image/mvtp9vg6_d0e3cb3dc284aec1.png"
+            ],
+            "aspectRatio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "pendingSubmission": {
+          "transport": "openapi",
+          "mediaType": "image",
+          "prompt": "参考分工：第1张：主要既有场景/主体构型：bg-nanofab-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n同一白红洁净产线的近景，机械夹爪稳稳夹持一枚与现有芯片相同的封装芯片，距匹配的空插座约一个芯片厚度，接点对齐但尚未接触。芯片、夹爪两指、空插座同时清楚，晶圆只在背景虚化；不把晶圆变芯片，不凭空增加手。真实微观机械尺度，单一插入轴线。 芯片平面必须水平且与水平插座平行，针脚向下，严禁保留参考中竖直悬片姿态。",
+          "model": "2.5-sunburst",
+          "input": {
+            "prompt": "参考分工：第1张：主要既有场景/主体构型：bg-nanofab-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n同一白红洁净产线的近景，机械夹爪稳稳夹持一枚与现有芯片相同的封装芯片，距匹配的空插座约一个芯片厚度，接点对齐但尚未接触。芯片、夹爪两指、空插座同时清楚，晶圆只在背景虚化；不把晶圆变芯片，不凭空增加手。真实微观机械尺度，单一插入轴线。 芯片平面必须水平且与水平插座平行，针脚向下，严禁保留参考中竖直悬片姿态。",
+            "aspectRatio": "16:9",
+            "resolution": "2K",
+            "version": "2.5-sunburst"
+          },
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp9vg6_d0e3cb3dc284aec1.png"
+            }
+          ]
+        },
+        "backendBaseUrl": "https://api.oiioii.ai",
+        "backendTransport": "openapi",
+        "mediaType": "image",
+        "status": "succeeded",
+        "resourceUris": [
+          "hogi://image/cd6a40f3ecb011323a70a39eec22221c8ffd820d7943e1b1b9b1b08a3f30719a.jpg"
+        ],
+        "createdAt": "2026-10-29T16:26:35.913Z",
+        "updatedAt": "2026-10-29T16:27:39.985Z",
+        "backendTaskId": "async_image_7c3d1ccd49ff97fa7a8ef38a58ad9ba7",
+        "backendAssetId": "6915eb4c-5e87-4bb0-ae07-1a382cc05405",
+        "progress": 100,
+        "lastSyncedAt": "2026-10-29T16:27:39.985Z"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/cd6a40f3ecb011323a70a39eec22221c8ffd820d7943e1b1b9b1b08a3f30719a.jpg",
+              "status": "charged",
+              "chargedAmount": -7,
+              "chargedAt": "2026-10-29T16:26:36.850467+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:27:35.162824+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 7,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 7,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+              "consumed_points": 7
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_SOVIET_INVESTIGATOR",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_SOVIET_INVESTIGATOR",
+        "prompt": "参考分工：第1张：主要既有场景/主体构型：lab-door-start-v1.png。第2张：辅助指定主体结构/衣装：b-landing-v2.png；不复制该图背景。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n生成一名匿名成年苏联登陆兵的单人全身三分之四正面身份参考，中性灰暗设备走廊，头盔、橄榄绿作战服、普通防护背心、黑色手套和手电，与参考门口人物的体型和装备语汇一致。双脚和双手完整可见，步枪下垂安全指向地面；不新增英雄脸、等级标识或特种装备。未来23只作远中景，24只保留边缘剪影，25只锁定手套。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/lab-door-start-v1.png",
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-landing-v2.png"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-investigator.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtpa4nm_1c50224dcf632b61.png",
+        "hogi://image/mvtp9p8g_995f51c988830d43.png"
+      ],
+      "submission_started_at": "2026-10-30T00:26:35+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_3b230d62-6ddd-4e80-a90c-f6e662a374da",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_3b230d62-6ddd-4e80-a90c-f6e662a374da",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T00:28:43+0800",
+      "resource_uri": "hogi://image/9cf6259761fbf74634c5be5588a54c1f55408088e40ff72059a00b4194926060.jpg",
+      "output_uris": [
+        "hogi://image/9cf6259761fbf74634c5be5588a54c1f55408088e40ff72059a00b4194926060.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-investigator.jpg",
+      "sha256": "9cf6259761fbf74634c5be5588a54c1f55408088e40ff72059a00b4194926060",
+      "bytes": 1139319,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T16:26:36.35388+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/9cf6259761fbf74634c5be5588a54c1f55408088e40ff72059a00b4194926060.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_3b230d62-6ddd-4e80-a90c-f6e662a374da",
+        "updatedAt": "2026-10-29T16:28:25.773073+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/9cf6259761fbf74634c5be5588a54c1f55408088e40ff72059a00b4194926060.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T16:27:23.581835+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:28:20.862042+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_EMPIRE_LANDING_TROOPER",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_EMPIRE_LANDING_TROOPER",
+        "prompt": "参考分工：第1张：主要既有场景/主体构型：b-landing-v2.png。第2张：辅助指定主体结构/衣装：imperial-warrior-2018.jpg；不复制该图背景。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n单名匿名成年升阳登陆兵，完整单人全身三分之四姿态，灰色中性码头背景；依据现有帝国武士参考保持轻型白红护甲和头盔轮廓，不凭小图发明复杂背包或科技。双脚、武器与手清楚，武器低持，平静待登陆姿态。不是女性主角神崎凛、不带军官领章，不与苏联角色同画面。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-landing-v2.png",
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/imperial-warrior-2018.jpg"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-empire-landing-trooper.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtp9p8g_995f51c988830d43.png",
+        "hogi://image/mvtpav4j_11251dfe22911b5f.jpg"
+      ],
+      "submission_started_at": "2026-10-30T00:27:42+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_5a585ac0-694a-4919-a428-6f8aab0383e9",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_5a585ac0-694a-4919-a428-6f8aab0383e9",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T00:30:11+0800",
+      "resource_uri": "hogi://image/1af05e4164984a358f378ed4810e9f6fb4976329b0f3346b01fa1f216c21c535.jpg",
+      "output_uris": [
+        "hogi://image/1af05e4164984a358f378ed4810e9f6fb4976329b0f3346b01fa1f216c21c535.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-empire-landing-trooper.jpg",
+      "sha256": "1af05e4164984a358f378ed4810e9f6fb4976329b0f3346b01fa1f216c21c535",
+      "bytes": 341330,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T16:27:43.652834+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/1af05e4164984a358f378ed4810e9f6fb4976329b0f3346b01fa1f216c21c535.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_5a585ac0-694a-4919-a428-6f8aab0383e9",
+        "updatedAt": "2026-10-29T16:30:03.80775+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/1af05e4164984a358f378ed4810e9f6fb4976329b0f3346b01fa1f216c21c535.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T16:28:35.103294+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:29:59.247816+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_ADULT_TEST_SUBJECT",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_ADULT_TEST_SUBJECT",
+        "prompt": "参考分工：第1张：主要既有场景/主体构型：e-human-constraint-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n提取参考前景的橄榄色无徽制服、帆布背带和裸手，构成一名匿名成年普通士兵坐在同型试验椅上的完整单人中全景。双手松弛放在扶手上、手指尚未握紧控制柄。脸可保持低头或侧影、不是三位主角；没有头部植入装置、伤口或新增实验术式。服装手腕皮肤与参考保持一致，空椅与灰冷实验室仅为背景。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-human-constraint-v2.png"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-adult-test-subject.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtp9y0n_adec99c0abe87d47.png"
+      ],
+      "submission_started_at": "2026-10-30T00:28:45+0800",
+      "task_kind": "generation",
+      "task_id": "async_image_4abeb67aa14749790c8c5acd6f352a81",
+      "submission_response": {
+        "ok": true,
+        "type": "generation_submitted",
+        "data": {
+          "task_id": "async_image_4abeb67aa14749790c8c5acd6f352a81",
+          "local_task_id": "task_a14499642f17e55a",
+          "tool": "generate_image_gpt_image2",
+          "model": {
+            "key": "gpt-image2",
+            "model_id": 59,
+            "name": "GPT-Image2.5 Sunburst",
+            "variant": "2.5-sunburst"
+          },
+          "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "status": "queued",
+          "artifacts": [],
+          "request": {
+            "aspect_ratio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "next": [
+          {
+            "command": "oiioii task status async_image_4abeb67aa14749790c8c5acd6f352a81 --json",
+            "description": "Check task status"
+          }
+        ]
+      },
+      "last_task_status": "succeeded",
+      "last_status_at": "2026-10-30T00:29:51+0800",
+      "resource_uri": "hogi://image/eb13eb1deaef6926ef373aea41d7c01edc0f76522e502a9a70562843077ef51e.jpg",
+      "output_uris": [
+        "hogi://image/eb13eb1deaef6926ef373aea41d7c01edc0f76522e502a9a70562843077ef51e.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-adult-test-subject.jpg",
+      "sha256": "eb13eb1deaef6926ef373aea41d7c01edc0f76522e502a9a70562843077ef51e",
+      "bytes": 319969,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "id": "task_a14499642f17e55a",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "command": "oiioii image edit --image hogi://image/mvtp9y0n_adec99c0abe87d47.png --prompt \"参考分工：第1张：主要既有场景/主体构型：e-human-constraint-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n提取参考前景的橄榄色无徽制服、帆布背带和裸手，构成一名匿名成年普通士兵坐在同型试验椅上的完整单人中全景。双手松弛放在扶手上、手指尚未握紧控制柄。脸可保持低头或侧影、不是三位主角；没有头部植入装置、伤口或新增实验术式。服装手腕皮肤与参考保持一致，空椅与灰冷实验室仅为背景。\" --model-id 59 --aspect-ratio 16:9 --resolution 2K",
+        "toolName": "generate_image_gpt_image2",
+        "inputArgs": {
+          "provider": "async_generation_openapi",
+          "prompt": "参考分工：第1张：主要既有场景/主体构型：e-human-constraint-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n提取参考前景的橄榄色无徽制服、帆布背带和裸手，构成一名匿名成年普通士兵坐在同型试验椅上的完整单人中全景。双手松弛放在扶手上、手指尚未握紧控制柄。脸可保持低头或侧影、不是三位主角；没有头部植入装置、伤口或新增实验术式。服装手腕皮肤与参考保持一致，空椅与灰冷实验室仅为背景。",
+          "model": "gpt-image2",
+          "modelId": 59,
+          "variant": "2.5-sunburst",
+          "sourceImage": "hogi://image/mvtp9y0n_adec99c0abe87d47.png",
+          "mcpMethodName": "generate_image_gpt_image2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "toolArgs": {
+            "images": [
+              "hogi://image/mvtp9y0n_adec99c0abe87d47.png"
+            ],
+            "aspectRatio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "pendingSubmission": {
+          "transport": "openapi",
+          "mediaType": "image",
+          "prompt": "参考分工：第1张：主要既有场景/主体构型：e-human-constraint-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n提取参考前景的橄榄色无徽制服、帆布背带和裸手，构成一名匿名成年普通士兵坐在同型试验椅上的完整单人中全景。双手松弛放在扶手上、手指尚未握紧控制柄。脸可保持低头或侧影、不是三位主角；没有头部植入装置、伤口或新增实验术式。服装手腕皮肤与参考保持一致，空椅与灰冷实验室仅为背景。",
+          "model": "2.5-sunburst",
+          "input": {
+            "prompt": "参考分工：第1张：主要既有场景/主体构型：e-human-constraint-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n提取参考前景的橄榄色无徽制服、帆布背带和裸手，构成一名匿名成年普通士兵坐在同型试验椅上的完整单人中全景。双手松弛放在扶手上、手指尚未握紧控制柄。脸可保持低头或侧影、不是三位主角；没有头部植入装置、伤口或新增实验术式。服装手腕皮肤与参考保持一致，空椅与灰冷实验室仅为背景。",
+            "aspectRatio": "16:9",
+            "resolution": "2K",
+            "version": "2.5-sunburst"
+          },
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp9y0n_adec99c0abe87d47.png"
+            }
+          ]
+        },
+        "backendBaseUrl": "https://api.oiioii.ai",
+        "backendTransport": "openapi",
+        "mediaType": "image",
+        "status": "succeeded",
+        "resourceUris": [
+          "hogi://image/eb13eb1deaef6926ef373aea41d7c01edc0f76522e502a9a70562843077ef51e.jpg"
+        ],
+        "createdAt": "2026-10-29T16:28:46.464Z",
+        "updatedAt": "2026-10-29T16:29:50.969Z",
+        "backendTaskId": "async_image_4abeb67aa14749790c8c5acd6f352a81",
+        "backendAssetId": "930b9d0f-bf61-4584-9a36-ec4993815af6",
+        "progress": 100,
+        "lastSyncedAt": "2026-10-29T16:29:50.969Z"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/eb13eb1deaef6926ef373aea41d7c01edc0f76522e502a9a70562843077ef51e.jpg",
+              "status": "charged",
+              "chargedAmount": -7,
+              "chargedAt": "2026-10-29T16:28:47.362859+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:29:37.723415+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 7,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 7,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+              "consumed_points": 7
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_ANONYMOUS_TECHNICIAN",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_ANONYMOUS_TECHNICIAN",
+        "prompt": "参考分工：第1张：主要既有场景/主体构型：e-human-constraint-v2.png。第2张：辅助指定主体结构/衣装：e-machine-retreat-v2.png；不复制该图背景。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n单名成年技术员中全景，白色实验服、素色内衣、深色长裤、普通工作鞋，保持参考27右后方人员的朴素实验工作人员语汇。中性灰色观察间，人物微侧身看无字实体仪表，双手自然；面孔不作为叙事重点，不添加姓名徽章、军衔、武器或已知科学家身份。此图仅锁定匿名工作服与人体比例，不确立具体职责责任或与2035人员的身份延续。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-human-constraint-v2.png",
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-machine-retreat-v2.png"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-anonymous-technician.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtp9y0n_adec99c0abe87d47.png",
+        "hogi://image/mvtpa114_1e671b5a4b73e5e8.png"
+      ],
+      "submission_started_at": "2026-10-30T00:29:53+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_e5112046-19c9-4aaf-ada9-770faa9d4449",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_e5112046-19c9-4aaf-ada9-770faa9d4449",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T00:32:00+0800",
+      "resource_uri": "hogi://image/4b530e3da5619f9c903ddabe41fe42fbcaf4ac497e0720bc955449e5c874a286.jpg",
+      "output_uris": [
+        "hogi://image/4b530e3da5619f9c903ddabe41fe42fbcaf4ac497e0720bc955449e5c874a286.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-anonymous-technician.jpg",
+      "sha256": "4b530e3da5619f9c903ddabe41fe42fbcaf4ac497e0720bc955449e5c874a286",
+      "bytes": 886413,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T16:29:54.498379+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/4b530e3da5619f9c903ddabe41fe42fbcaf4ac497e0720bc955449e5c874a286.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_e5112046-19c9-4aaf-ada9-770faa9d4449",
+        "updatedAt": "2026-10-29T16:31:46.526531+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/4b530e3da5619f9c903ddabe41fe42fbcaf4ac497e0720bc955449e5c874a286.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T16:30:44.716652+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:31:43.090306+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_ALLIED_ESCORT_ID",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_ALLIED_ESCORT_ID",
+        "prompt": "参考分工：第1张：主要既有场景/主体构型：b-retreat-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n从参考中仅提取同一艘白蓝盟军舰的完整外形，冷灰阴天海上三分之四右后方中远景，整舰不裁切，保持舰桥、双联炮、桅杆、起重机、船尾矩形货舱及鹰徽位置与数量。武器不开火，尾舱门打开但没有夸张新装卸设备；不出现苏联舰队或基地，单舰适度海浪。用于身份锁定而非给单位新增正式名称、型号或能力。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-retreat-v2.png"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-escort-id.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtp9q45_8c857d08a2dd06d5.png"
+      ],
+      "submission_started_at": "2026-10-30T00:30:13+0800",
+      "task_kind": "generation",
+      "task_id": "async_image_841f59109c49161dc033a6c5f1509a3a",
+      "submission_response": {
+        "ok": true,
+        "type": "generation_submitted",
+        "data": {
+          "task_id": "async_image_841f59109c49161dc033a6c5f1509a3a",
+          "local_task_id": "task_15ea847d6f0f9d14",
+          "tool": "generate_image_gpt_image2",
+          "model": {
+            "key": "gpt-image2",
+            "model_id": 59,
+            "name": "GPT-Image2.5 Sunburst",
+            "variant": "2.5-sunburst"
+          },
+          "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "status": "queued",
+          "artifacts": [],
+          "request": {
+            "aspect_ratio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "next": [
+          {
+            "command": "oiioii task status async_image_841f59109c49161dc033a6c5f1509a3a --json",
+            "description": "Check task status"
+          }
+        ]
+      },
+      "last_task_status": "succeeded",
+      "last_status_at": "2026-10-30T00:30:57+0800",
+      "resource_uri": "hogi://image/ce18c5c04db5fab5d4197ca8523bc4d84924e05eddc43b9e619fc2a139105e62.jpg",
+      "output_uris": [
+        "hogi://image/ce18c5c04db5fab5d4197ca8523bc4d84924e05eddc43b9e619fc2a139105e62.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-escort-id.jpg",
+      "sha256": "ce18c5c04db5fab5d4197ca8523bc4d84924e05eddc43b9e619fc2a139105e62",
+      "bytes": 1225250,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "id": "task_15ea847d6f0f9d14",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "command": "oiioii image edit --image hogi://image/mvtp9q45_8c857d08a2dd06d5.png --prompt \"参考分工：第1张：主要既有场景/主体构型：b-retreat-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n从参考中仅提取同一艘白蓝盟军舰的完整外形，冷灰阴天海上三分之四右后方中远景，整舰不裁切，保持舰桥、双联炮、桅杆、起重机、船尾矩形货舱及鹰徽位置与数量。武器不开火，尾舱门打开但没有夸张新装卸设备；不出现苏联舰队或基地，单舰适度海浪。用于身份锁定而非给单位新增正式名称、型号或能力。\" --model-id 59 --aspect-ratio 16:9 --resolution 2K",
+        "toolName": "generate_image_gpt_image2",
+        "inputArgs": {
+          "provider": "async_generation_openapi",
+          "prompt": "参考分工：第1张：主要既有场景/主体构型：b-retreat-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n从参考中仅提取同一艘白蓝盟军舰的完整外形，冷灰阴天海上三分之四右后方中远景，整舰不裁切，保持舰桥、双联炮、桅杆、起重机、船尾矩形货舱及鹰徽位置与数量。武器不开火，尾舱门打开但没有夸张新装卸设备；不出现苏联舰队或基地，单舰适度海浪。用于身份锁定而非给单位新增正式名称、型号或能力。",
+          "model": "gpt-image2",
+          "modelId": 59,
+          "variant": "2.5-sunburst",
+          "sourceImage": "hogi://image/mvtp9q45_8c857d08a2dd06d5.png",
+          "mcpMethodName": "generate_image_gpt_image2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "toolArgs": {
+            "images": [
+              "hogi://image/mvtp9q45_8c857d08a2dd06d5.png"
+            ],
+            "aspectRatio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "pendingSubmission": {
+          "transport": "openapi",
+          "mediaType": "image",
+          "prompt": "参考分工：第1张：主要既有场景/主体构型：b-retreat-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n从参考中仅提取同一艘白蓝盟军舰的完整外形，冷灰阴天海上三分之四右后方中远景，整舰不裁切，保持舰桥、双联炮、桅杆、起重机、船尾矩形货舱及鹰徽位置与数量。武器不开火，尾舱门打开但没有夸张新装卸设备；不出现苏联舰队或基地，单舰适度海浪。用于身份锁定而非给单位新增正式名称、型号或能力。",
+          "model": "2.5-sunburst",
+          "input": {
+            "prompt": "参考分工：第1张：主要既有场景/主体构型：b-retreat-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n从参考中仅提取同一艘白蓝盟军舰的完整外形，冷灰阴天海上三分之四右后方中远景，整舰不裁切，保持舰桥、双联炮、桅杆、起重机、船尾矩形货舱及鹰徽位置与数量。武器不开火，尾舱门打开但没有夸张新装卸设备；不出现苏联舰队或基地，单舰适度海浪。用于身份锁定而非给单位新增正式名称、型号或能力。",
+            "aspectRatio": "16:9",
+            "resolution": "2K",
+            "version": "2.5-sunburst"
+          },
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp9q45_8c857d08a2dd06d5.png"
+            }
+          ]
+        },
+        "backendBaseUrl": "https://api.oiioii.ai",
+        "backendTransport": "openapi",
+        "mediaType": "image",
+        "status": "succeeded",
+        "resourceUris": [
+          "hogi://image/ce18c5c04db5fab5d4197ca8523bc4d84924e05eddc43b9e619fc2a139105e62.jpg"
+        ],
+        "createdAt": "2026-10-29T16:30:13.933Z",
+        "updatedAt": "2026-10-29T16:30:57.170Z",
+        "backendTaskId": "async_image_841f59109c49161dc033a6c5f1509a3a",
+        "backendAssetId": "ed5e282d-2629-4aef-b952-792e719077c8",
+        "progress": 100,
+        "lastSyncedAt": "2026-10-29T16:30:57.169Z"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/ce18c5c04db5fab5d4197ca8523bc4d84924e05eddc43b9e619fc2a139105e62.jpg",
+              "status": "charged",
+              "chargedAmount": -7,
+              "chargedAt": "2026-10-29T16:30:14.745392+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:30:53.537801+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 7,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 7,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+              "consumed_points": 7
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_SOVIET_GUNSHIP_ID",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_SOVIET_GUNSHIP_ID",
+        "prompt": "参考分工：第1张：主要既有场景/主体构型：b-break-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n只提取原参考近景苏联水面炮舰的舰体/舰炮结构，整艘单舰三分之四侧后方，灰天海面，暗红与旧金属重工业材质。锁定原炮管数与炮塔轮廓，炮口无火焰、无炮弹、无烟，炮塔朝中性前向。删除原图一切水下Iron插图、视窗、拼贴和多画幅，背景仅空海。不得改成钢铁堡垒，也不给新舰命名或添加功能。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-break-v2.png"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtp9lyd_5193768633482073.png"
+      ],
+      "submission_started_at": "2026-10-30T00:30:59+0800",
+      "task_kind": "generation",
+      "task_id": "async_image_8e1c1500f8a4cafb59cce6eb14f019d2",
+      "submission_response": {
+        "ok": true,
+        "type": "generation_submitted",
+        "data": {
+          "task_id": "async_image_8e1c1500f8a4cafb59cce6eb14f019d2",
+          "local_task_id": "task_2b23e2d0aa8d593c",
+          "tool": "generate_image_gpt_image2",
+          "model": {
+            "key": "gpt-image2",
+            "model_id": 59,
+            "name": "GPT-Image2.5 Sunburst",
+            "variant": "2.5-sunburst"
+          },
+          "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "status": "queued",
+          "artifacts": [],
+          "request": {
+            "aspect_ratio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "next": [
+          {
+            "command": "oiioii task status async_image_8e1c1500f8a4cafb59cce6eb14f019d2 --json",
+            "description": "Check task status"
+          }
+        ]
+      },
+      "last_task_status": "succeeded",
+      "last_status_at": "2026-10-30T00:32:04+0800",
+      "resource_uri": "hogi://image/fb39ea5ed86aa334d178225c3d7ca7dc7cd35bc6a095b9b30e0b4753d43ee95d.jpg",
+      "output_uris": [
+        "hogi://image/fb39ea5ed86aa334d178225c3d7ca7dc7cd35bc6a095b9b30e0b4753d43ee95d.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id.jpg",
+      "sha256": "fb39ea5ed86aa334d178225c3d7ca7dc7cd35bc6a095b9b30e0b4753d43ee95d",
+      "bytes": 367887,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "id": "task_2b23e2d0aa8d593c",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "command": "oiioii image edit --image hogi://image/mvtp9lyd_5193768633482073.png --prompt \"参考分工：第1张：主要既有场景/主体构型：b-break-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n只提取原参考近景苏联水面炮舰的舰体/舰炮结构，整艘单舰三分之四侧后方，灰天海面，暗红与旧金属重工业材质。锁定原炮管数与炮塔轮廓，炮口无火焰、无炮弹、无烟，炮塔朝中性前向。删除原图一切水下Iron插图、视窗、拼贴和多画幅，背景仅空海。不得改成钢铁堡垒，也不给新舰命名或添加功能。\" --model-id 59 --aspect-ratio 16:9 --resolution 2K",
+        "toolName": "generate_image_gpt_image2",
+        "inputArgs": {
+          "provider": "async_generation_openapi",
+          "prompt": "参考分工：第1张：主要既有场景/主体构型：b-break-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n只提取原参考近景苏联水面炮舰的舰体/舰炮结构，整艘单舰三分之四侧后方，灰天海面，暗红与旧金属重工业材质。锁定原炮管数与炮塔轮廓，炮口无火焰、无炮弹、无烟，炮塔朝中性前向。删除原图一切水下Iron插图、视窗、拼贴和多画幅，背景仅空海。不得改成钢铁堡垒，也不给新舰命名或添加功能。",
+          "model": "gpt-image2",
+          "modelId": 59,
+          "variant": "2.5-sunburst",
+          "sourceImage": "hogi://image/mvtp9lyd_5193768633482073.png",
+          "mcpMethodName": "generate_image_gpt_image2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "toolArgs": {
+            "images": [
+              "hogi://image/mvtp9lyd_5193768633482073.png"
+            ],
+            "aspectRatio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "pendingSubmission": {
+          "transport": "openapi",
+          "mediaType": "image",
+          "prompt": "参考分工：第1张：主要既有场景/主体构型：b-break-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n只提取原参考近景苏联水面炮舰的舰体/舰炮结构，整艘单舰三分之四侧后方，灰天海面，暗红与旧金属重工业材质。锁定原炮管数与炮塔轮廓，炮口无火焰、无炮弹、无烟，炮塔朝中性前向。删除原图一切水下Iron插图、视窗、拼贴和多画幅，背景仅空海。不得改成钢铁堡垒，也不给新舰命名或添加功能。",
+          "model": "2.5-sunburst",
+          "input": {
+            "prompt": "参考分工：第1张：主要既有场景/主体构型：b-break-v2.png。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n只提取原参考近景苏联水面炮舰的舰体/舰炮结构，整艘单舰三分之四侧后方，灰天海面，暗红与旧金属重工业材质。锁定原炮管数与炮塔轮廓，炮口无火焰、无炮弹、无烟，炮塔朝中性前向。删除原图一切水下Iron插图、视窗、拼贴和多画幅，背景仅空海。不得改成钢铁堡垒，也不给新舰命名或添加功能。",
+            "aspectRatio": "16:9",
+            "resolution": "2K",
+            "version": "2.5-sunburst"
+          },
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp9lyd_5193768633482073.png"
+            }
+          ]
+        },
+        "backendBaseUrl": "https://api.oiioii.ai",
+        "backendTransport": "openapi",
+        "mediaType": "image",
+        "status": "succeeded",
+        "resourceUris": [
+          "hogi://image/fb39ea5ed86aa334d178225c3d7ca7dc7cd35bc6a095b9b30e0b4753d43ee95d.jpg"
+        ],
+        "createdAt": "2026-10-29T16:31:00.123Z",
+        "updatedAt": "2026-10-29T16:32:04.157Z",
+        "backendTaskId": "async_image_8e1c1500f8a4cafb59cce6eb14f019d2",
+        "backendAssetId": "494d1ca4-6753-4580-8e48-f0af6c1c7c0c",
+        "progress": 100,
+        "lastSyncedAt": "2026-10-29T16:32:04.156Z"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/fb39ea5ed86aa334d178225c3d7ca7dc7cd35bc6a095b9b30e0b4753d43ee95d.jpg",
+              "status": "charged",
+              "chargedAmount": -7,
+              "chargedAt": "2026-10-29T16:31:00.922015+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:31:57.417625+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 7,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 7,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+              "consumed_points": 7
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_AMBUSH_BEFORE_HIT",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_AMBUSH_BEFORE_HIT",
+        "prompt": "参考分工：第1张：主要既有场景/主体构型：b-ambush-v2.png。第2张：辅助指定主体结构/衣装：iron-fortress-sea-v1.png；不复制该图背景。第3张：辅助指定主体结构/衣装：giga-air-v2.png；不复制该图背景。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n单一接近水面低机位，近中景苏联舰群和海形Iron低伏水线，保留暗红重甲及横展六足轮廓，不站立、不加防空。远方画面右上仅极小的完整无躯干机械鬼头作为威胁源。最靠近舰队前沿的目标水面在中心偏右保持完整，尚无爆炸、水柱、弹道或碎片；阴天冷灰海况与撤离图一致，给一次水柱爆发留足画面空间。绝不剖面/画中画。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-ambush-v2.png",
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-ambush-before-hit.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtp9iws_5746bd9e093d76b1.png",
+        "hogi://image/mvtp8t98_108c4752d98fcb2c.png",
+        "hogi://image/mvtp8nnj_5ec881e63dc7442b.png"
+      ],
+      "submission_started_at": "2026-10-30T00:32:02+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_49ed9e9e-8537-47b0-b5da-88275676f007",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_49ed9e9e-8537-47b0-b5da-88275676f007",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T00:34:31+0800",
+      "resource_uri": "hogi://image/c01402eebc5eea74b4c2e8d7fad294959dc950aa6d170c16b57f46597a1d9957.jpg",
+      "output_uris": [
+        "hogi://image/c01402eebc5eea74b4c2e8d7fad294959dc950aa6d170c16b57f46597a1d9957.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-ambush-before-hit.jpg",
+      "sha256": "c01402eebc5eea74b4c2e8d7fad294959dc950aa6d170c16b57f46597a1d9957",
+      "bytes": 1019029,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T16:32:04.315446+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/c01402eebc5eea74b4c2e8d7fad294959dc950aa6d170c16b57f46597a1d9957.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_49ed9e9e-8537-47b0-b5da-88275676f007",
+        "updatedAt": "2026-10-29T16:34:27.004952+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/c01402eebc5eea74b4c2e8d7fad294959dc950aa6d170c16b57f46597a1d9957.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T16:33:18.988287+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:34:20.868882+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_HAMMER_COMMAND_START",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_HAMMER_COMMAND_START",
+        "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为铁锤本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图冷暖装甲光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。视线略向前下方观察，尚未抬眼，双肩稳固；留出后续仅抬眼向前的自然空间。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/source.png"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-hammer-command-start.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvs1qg2k_913738bf721a1f8e.png"
+      ],
+      "submission_started_at": "2026-10-30T00:32:06+0800",
+      "task_kind": "generation",
+      "task_id": "async_image_af481944cd3779433dd7f3166ea6d2d6",
+      "submission_response": {
+        "ok": true,
+        "type": "generation_submitted",
+        "data": {
+          "task_id": "async_image_af481944cd3779433dd7f3166ea6d2d6",
+          "local_task_id": "task_5e417b525a2522e9",
+          "tool": "generate_image_gpt_image2",
+          "model": {
+            "key": "gpt-image2",
+            "model_id": 59,
+            "name": "GPT-Image2.5 Sunburst",
+            "variant": "2.5-sunburst"
+          },
+          "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "status": "queued",
+          "artifacts": [],
+          "request": {
+            "aspect_ratio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "next": [
+          {
+            "command": "oiioii task status async_image_af481944cd3779433dd7f3166ea6d2d6 --json",
+            "description": "Check task status"
+          }
+        ]
+      },
+      "last_task_status": "succeeded",
+      "last_status_at": "2026-10-30T00:35:59+0800",
+      "resource_uri": "hogi://image/612ffd9c2725cdec85a4fc75ffffa3cf7def8ea4300681b9911b81bdea9c95a9.jpg",
+      "output_uris": [
+        "hogi://image/612ffd9c2725cdec85a4fc75ffffa3cf7def8ea4300681b9911b81bdea9c95a9.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-hammer-command-start.jpg",
+      "sha256": "612ffd9c2725cdec85a4fc75ffffa3cf7def8ea4300681b9911b81bdea9c95a9",
+      "bytes": 266045,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "id": "task_5e417b525a2522e9",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "command": "oiioii image edit --image hogi://image/mvs1qg2k_913738bf721a1f8e.png --prompt \"参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为铁锤本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图冷暖装甲光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。视线略向前下方观察，尚未抬眼，双肩稳固；留出后续仅抬眼向前的自然空间。\" --model-id 59 --aspect-ratio 16:9 --resolution 2K",
+        "toolName": "generate_image_gpt_image2",
+        "inputArgs": {
+          "provider": "async_generation_openapi",
+          "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为铁锤本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图冷暖装甲光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。视线略向前下方观察，尚未抬眼，双肩稳固；留出后续仅抬眼向前的自然空间。",
+          "model": "gpt-image2",
+          "modelId": 59,
+          "variant": "2.5-sunburst",
+          "sourceImage": "hogi://image/mvs1qg2k_913738bf721a1f8e.png",
+          "mcpMethodName": "generate_image_gpt_image2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "toolArgs": {
+            "images": [
+              "hogi://image/mvs1qg2k_913738bf721a1f8e.png"
+            ],
+            "aspectRatio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "pendingSubmission": {
+          "transport": "openapi",
+          "mediaType": "image",
+          "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为铁锤本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图冷暖装甲光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。视线略向前下方观察，尚未抬眼，双肩稳固；留出后续仅抬眼向前的自然空间。",
+          "model": "2.5-sunburst",
+          "input": {
+            "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为铁锤本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图冷暖装甲光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。视线略向前下方观察，尚未抬眼，双肩稳固；留出后续仅抬眼向前的自然空间。",
+            "aspectRatio": "16:9",
+            "resolution": "2K",
+            "version": "2.5-sunburst"
+          },
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvs1qg2k_913738bf721a1f8e.png"
+            }
+          ]
+        },
+        "backendBaseUrl": "https://api.oiioii.ai",
+        "backendTransport": "openapi",
+        "mediaType": "image",
+        "status": "succeeded",
+        "resourceUris": [
+          "hogi://image/612ffd9c2725cdec85a4fc75ffffa3cf7def8ea4300681b9911b81bdea9c95a9.jpg"
+        ],
+        "createdAt": "2026-10-29T16:32:07.239Z",
+        "updatedAt": "2026-10-29T16:35:59.163Z",
+        "backendTaskId": "async_image_af481944cd3779433dd7f3166ea6d2d6",
+        "backendAssetId": "ab1dde4f-e85e-4217-a73d-546d2d69e793",
+        "progress": 100,
+        "lastSyncedAt": "2026-10-29T16:35:59.161Z"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/612ffd9c2725cdec85a4fc75ffffa3cf7def8ea4300681b9911b81bdea9c95a9.jpg",
+              "status": "charged",
+              "chargedAmount": -7,
+              "chargedAt": "2026-10-29T16:32:08.011066+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:35:49.879203+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 7,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 7,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+              "consumed_points": 7
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_BASTION_COMMAND_START",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_BASTION_COMMAND_START",
+        "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为伊芙琳·卡特本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图冷光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。目光落在画面下方虚焦的实体台面边缘，尚未抬向前方；人物姿态安静，不添加操作动作或可读屏幕。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-bastion-command-start.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvs1qwtf_cfc9e21b3a7607b0.png"
+      ],
+      "submission_started_at": "2026-10-30T00:34:34+0800",
+      "task_kind": "generation",
+      "task_id": "async_image_390585086c3e8b84dd88744ac39d2500",
+      "submission_response": {
+        "ok": true,
+        "type": "generation_submitted",
+        "data": {
+          "task_id": "async_image_390585086c3e8b84dd88744ac39d2500",
+          "local_task_id": "task_25eceec579b694de",
+          "tool": "generate_image_gpt_image2",
+          "model": {
+            "key": "gpt-image2",
+            "model_id": 59,
+            "name": "GPT-Image2.5 Sunburst",
+            "variant": "2.5-sunburst"
+          },
+          "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "status": "queued",
+          "artifacts": [],
+          "request": {
+            "aspect_ratio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "next": [
+          {
+            "command": "oiioii task status async_image_390585086c3e8b84dd88744ac39d2500 --json",
+            "description": "Check task status"
+          }
+        ]
+      },
+      "last_task_status": "succeeded",
+      "last_status_at": "2026-10-30T00:35:39+0800",
+      "resource_uri": "hogi://image/45a14edcf89c48cef8c43f8012495936d7dce98c70c28469920742794591d804.jpg",
+      "output_uris": [
+        "hogi://image/45a14edcf89c48cef8c43f8012495936d7dce98c70c28469920742794591d804.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-bastion-command-start.jpg",
+      "sha256": "45a14edcf89c48cef8c43f8012495936d7dce98c70c28469920742794591d804",
+      "bytes": 828458,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "id": "task_25eceec579b694de",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "command": "oiioii image edit --image hogi://image/mvs1qwtf_cfc9e21b3a7607b0.png --prompt \"参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为伊芙琳·卡特本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图冷光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。目光落在画面下方虚焦的实体台面边缘，尚未抬向前方；人物姿态安静，不添加操作动作或可读屏幕。\" --model-id 59 --aspect-ratio 16:9 --resolution 2K",
+        "toolName": "generate_image_gpt_image2",
+        "inputArgs": {
+          "provider": "async_generation_openapi",
+          "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为伊芙琳·卡特本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图冷光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。目光落在画面下方虚焦的实体台面边缘，尚未抬向前方；人物姿态安静，不添加操作动作或可读屏幕。",
+          "model": "gpt-image2",
+          "modelId": 59,
+          "variant": "2.5-sunburst",
+          "sourceImage": "hogi://image/mvs1qwtf_cfc9e21b3a7607b0.png",
+          "mcpMethodName": "generate_image_gpt_image2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "toolArgs": {
+            "images": [
+              "hogi://image/mvs1qwtf_cfc9e21b3a7607b0.png"
+            ],
+            "aspectRatio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "pendingSubmission": {
+          "transport": "openapi",
+          "mediaType": "image",
+          "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为伊芙琳·卡特本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图冷光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。目光落在画面下方虚焦的实体台面边缘，尚未抬向前方；人物姿态安静，不添加操作动作或可读屏幕。",
+          "model": "2.5-sunburst",
+          "input": {
+            "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为伊芙琳·卡特本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图冷光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。目光落在画面下方虚焦的实体台面边缘，尚未抬向前方；人物姿态安静，不添加操作动作或可读屏幕。",
+            "aspectRatio": "16:9",
+            "resolution": "2K",
+            "version": "2.5-sunburst"
+          },
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvs1qwtf_cfc9e21b3a7607b0.png"
+            }
+          ]
+        },
+        "backendBaseUrl": "https://api.oiioii.ai",
+        "backendTransport": "openapi",
+        "mediaType": "image",
+        "status": "succeeded",
+        "resourceUris": [
+          "hogi://image/45a14edcf89c48cef8c43f8012495936d7dce98c70c28469920742794591d804.jpg"
+        ],
+        "createdAt": "2026-10-29T16:34:35.206Z",
+        "updatedAt": "2026-10-29T16:35:39.091Z",
+        "backendTaskId": "async_image_390585086c3e8b84dd88744ac39d2500",
+        "backendAssetId": "c93a5a0d-7cdb-495b-97d2-59cb9865ae65",
+        "progress": 100,
+        "lastSyncedAt": "2026-10-29T16:35:39.090Z"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/45a14edcf89c48cef8c43f8012495936d7dce98c70c28469920742794591d804.jpg",
+              "status": "charged",
+              "chargedAmount": -7,
+              "chargedAt": "2026-10-29T16:34:36.087562+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:35:20.987037+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 7,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 7,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+              "consumed_points": 7
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_GHOST_COMMAND_START",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_GHOST_COMMAND_START",
+        "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为神崎凛本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图暖边光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。保持原侧向海面观察的头部方向，视线仍朝侧方，尚未转向画外战线；没有新增敌人、敌舰或战斗动作。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-ghost-command-start.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvs1r1x2_48f3a5fd888544d6.png"
+      ],
+      "submission_started_at": "2026-10-30T00:35:41+0800",
+      "task_kind": "generation",
+      "task_id": "async_image_e78c1adde9654eea1be520b946337f14",
+      "submission_response": {
+        "ok": true,
+        "type": "generation_submitted",
+        "data": {
+          "task_id": "async_image_e78c1adde9654eea1be520b946337f14",
+          "local_task_id": "task_8155322819088d88",
+          "tool": "generate_image_gpt_image2",
+          "model": {
+            "key": "gpt-image2",
+            "model_id": 59,
+            "name": "GPT-Image2.5 Sunburst",
+            "variant": "2.5-sunburst"
+          },
+          "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "status": "queued",
+          "artifacts": [],
+          "request": {
+            "aspect_ratio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "next": [
+          {
+            "command": "oiioii task status async_image_e78c1adde9654eea1be520b946337f14 --json",
+            "description": "Check task status"
+          }
+        ]
+      },
+      "last_task_status": "succeeded",
+      "last_status_at": "2026-10-30T00:36:25+0800",
+      "resource_uri": "hogi://image/4d9436fc7d8001e59edbbed47b764c7b973e199e10622dd311a8cc48ddf8e5a4.jpg",
+      "output_uris": [
+        "hogi://image/4d9436fc7d8001e59edbbed47b764c7b973e199e10622dd311a8cc48ddf8e5a4.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-ghost-command-start.jpg",
+      "sha256": "4d9436fc7d8001e59edbbed47b764c7b973e199e10622dd311a8cc48ddf8e5a4",
+      "bytes": 1022609,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "id": "task_8155322819088d88",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "command": "oiioii image edit --image hogi://image/mvs1r1x2_48f3a5fd888544d6.png --prompt \"参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为神崎凛本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图暖边光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。保持原侧向海面观察的头部方向，视线仍朝侧方，尚未转向画外战线；没有新增敌人、敌舰或战斗动作。\" --model-id 59 --aspect-ratio 16:9 --resolution 2K",
+        "toolName": "generate_image_gpt_image2",
+        "inputArgs": {
+          "provider": "async_generation_openapi",
+          "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为神崎凛本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图暖边光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。保持原侧向海面观察的头部方向，视线仍朝侧方，尚未转向画外战线；没有新增敌人、敌舰或战斗动作。",
+          "model": "gpt-image2",
+          "modelId": 59,
+          "variant": "2.5-sunburst",
+          "sourceImage": "hogi://image/mvs1r1x2_48f3a5fd888544d6.png",
+          "mcpMethodName": "generate_image_gpt_image2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "toolArgs": {
+            "images": [
+              "hogi://image/mvs1r1x2_48f3a5fd888544d6.png"
+            ],
+            "aspectRatio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "pendingSubmission": {
+          "transport": "openapi",
+          "mediaType": "image",
+          "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为神崎凛本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图暖边光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。保持原侧向海面观察的头部方向，视线仍朝侧方，尚未转向画外战线；没有新增敌人、敌舰或战斗动作。",
+          "model": "2.5-sunburst",
+          "input": {
+            "prompt": "参考分工：第1张：唯一主体身份与服装锁定。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n唯一身份参考为神崎凛本人source原图。严格保持同一张脸、年龄、发型、体型、制服剪裁、徽章位置、全部现有装备与原图暖边光，禁止换脸、美化改龄或新增义体、芯片、发光眼。重构为同一原图环境内的中近景，背景保持原有材质和空间语汇，增加明确前后层次但不新建指挥基地或战争事件。保持原侧向海面观察的头部方向，视线仍朝侧方，尚未转向画外战线；没有新增敌人、敌舰或战斗动作。",
+            "aspectRatio": "16:9",
+            "resolution": "2K",
+            "version": "2.5-sunburst"
+          },
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvs1r1x2_48f3a5fd888544d6.png"
+            }
+          ]
+        },
+        "backendBaseUrl": "https://api.oiioii.ai",
+        "backendTransport": "openapi",
+        "mediaType": "image",
+        "status": "succeeded",
+        "resourceUris": [
+          "hogi://image/4d9436fc7d8001e59edbbed47b764c7b973e199e10622dd311a8cc48ddf8e5a4.jpg"
+        ],
+        "createdAt": "2026-10-29T16:35:41.972Z",
+        "updatedAt": "2026-10-29T16:36:25.169Z",
+        "backendTaskId": "async_image_e78c1adde9654eea1be520b946337f14",
+        "backendAssetId": "7b667582-09fb-4d1f-84e7-e77cf3059ac9",
+        "progress": 100,
+        "lastSyncedAt": "2026-10-29T16:36:25.169Z"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/4d9436fc7d8001e59edbbed47b764c7b973e199e10622dd311a8cc48ddf8e5a4.jpg",
+              "status": "charged",
+              "chargedAmount": -7,
+              "chargedAt": "2026-10-29T16:35:42.815046+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:36:17.585926+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 7,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 7,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+              "consumed_points": 7
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_ROTOR_IDENTITY",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_ROTOR_IDENTITY",
+        "prompt": "参考分工：第1张：主要既有场景/主体构型：ra3-parade-air-37s.jpg。第2张：辅助指定主体结构/衣装：ra3-parade-air-34s.jpg；不复制该图背景。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n提取参考1左上完整可见小型旋翼机、参考2只补侧向比例。单架完整未命名旋翼小机在中性阴天海上空域，中远景，保持单旋翼、狭长下垂机身及细长侧下支架/腿状结构，主体尺寸足以锁定外轮廓但不假造近景内部机械。无喷气发动机改型、无固定翼替代、无新增武器或标记；不命名为VX或天狗，不把参考右侧巨型鬼头当作旋翼机。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg",
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-34s.jpg"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtpb5gy_7243967e39986144.jpg",
+        "hogi://image/mvtpb4fb_c1e03e5b605b4493.jpg"
+      ],
+      "submission_started_at": "2026-10-30T00:36:01+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_2eaa6b4a-e2ff-4b33-9773-c3fc0d9fbe44",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_2eaa6b4a-e2ff-4b33-9773-c3fc0d9fbe44",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T00:37:48+0800",
+      "resource_uri": "hogi://image/9ec0ba845075585bb81ac3a458bddbee20f5d285b43ef98e16adfa1d210e1f23.jpg",
+      "output_uris": [
+        "hogi://image/9ec0ba845075585bb81ac3a458bddbee20f5d285b43ef98e16adfa1d210e1f23.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity.jpg",
+      "sha256": "9ec0ba845075585bb81ac3a458bddbee20f5d285b43ef98e16adfa1d210e1f23",
+      "bytes": 215233,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T16:36:02.849155+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/9ec0ba845075585bb81ac3a458bddbee20f5d285b43ef98e16adfa1d210e1f23.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_2eaa6b4a-e2ff-4b33-9773-c3fc0d9fbe44",
+        "updatedAt": "2026-10-29T16:37:43.030769+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/9ec0ba845075585bb81ac3a458bddbee20f5d285b43ef98e16adfa1d210e1f23.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T16:36:49.433458+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:37:38.776584+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_ONI_FOOT_START",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_ONI_FOOT_START",
+        "prompt": "参考分工：第1张：主要既有场景/主体构型：p-land-v2.png。第2张：辅助指定主体结构/衣装：king-oni-2018.jpg；不复制该图背景。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n参考1只锁定甲板材质、行军轴线和其他队列；参考2锁定拳臂鬼王足部、腿与装甲比例。路沿极低机位，近景一只鬼王机械足离甲板约半个足高，脚底与地面有清楚间隙，另一支撑足着地；给向画面右前方落足留足空间。鬼王足部和腿完整结构可读，后方海啸履带与钢铁浪人分离队列虚化延伸，绝不改成持剑鬼王、穿地或脚底已经落稳。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png",
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-oni-foot-start.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtpa7ny_60d1285a2f37b0ad.png",
+        "hogi://image/mvtpawtr_435be20e058f6088.jpg"
+      ],
+      "submission_started_at": "2026-10-30T00:36:27+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_0e1ab8bb-3c96-4816-98b8-bf7c7ef12e30",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_0e1ab8bb-3c96-4816-98b8-bf7c7ef12e30",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T00:38:14+0800",
+      "resource_uri": "hogi://image/190b80a610840f9fd4f65d930cd62e642a9d7f65303fd532a6ca8fd1bc605ba8.jpg",
+      "output_uris": [
+        "hogi://image/190b80a610840f9fd4f65d930cd62e642a9d7f65303fd532a6ca8fd1bc605ba8.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-oni-foot-start.jpg",
+      "sha256": "190b80a610840f9fd4f65d930cd62e642a9d7f65303fd532a6ca8fd1bc605ba8",
+      "bytes": 1519459,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T16:36:28.980128+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/190b80a610840f9fd4f65d930cd62e642a9d7f65303fd532a6ca8fd1bc605ba8.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_0e1ab8bb-3c96-4816-98b8-bf7c7ef12e30",
+        "updatedAt": "2026-10-29T16:38:14.261356+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/190b80a610840f9fd4f65d930cd62e642a9d7f65303fd532a6ca8fd1bc605ba8.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T16:37:14.7309+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:38:11.316234+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_SOVIET_GUNSHIP_ID_R2",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_SOVIET_GUNSHIP_ID_R2",
+        "prompt": "单张16:9横幅红警3预渲染电影CG，实体舰船工业材质；唯一参考图仅锁定双联炮塔的结构，不继承其甲板近景摄影机。\n必须保持同一双联炮塔、恰好2根炮管、红星图案与红色/橄榄绿旧金属材质。重构为舰外高处远距离观察一整艘匿名苏联水面炮舰，船首至船尾全部完整入画，船体占画宽约65%，四周至少15%水面留白。\n单舰朝画面左前方，三分之四侧后视，能读出完整船艏、船身侧面、船尾、吃水线和尾流。前甲板只有一座参考中的同型双联主炮，后方是一座比例紧凑的舰桥；船体是本片视觉提案，不命名为任何官方舰级。\n阴灰天、冷灰海面，舰炮没有开火，炮口无焰无烟无弹道。不要额外巨炮、三联炮、六足或钢铁堡垒轮廓；不要全屏炮塔特写，不裁断舰体，不复制参考背景，不要画中画、剖面图、拼贴、文字、UI或水印。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id.jpg"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id-r2.png"
+      },
+      "reference_uris": [
+        "hogi://image/fb39ea5ed86aa334d178225c3d7ca7dc7cd35bc6a095b9b30e0b4753d43ee95d.jpg"
+      ],
+      "submission_started_at": "2026-10-30T00:47:54+0800",
+      "task_kind": "generation",
+      "task_id": "async_image_3631bf0be3ec33b7c4281e06e85a3bfa",
+      "submission_response": {
+        "ok": true,
+        "type": "generation_submitted",
+        "data": {
+          "task_id": "async_image_3631bf0be3ec33b7c4281e06e85a3bfa",
+          "local_task_id": "task_918e343b4eb14fbc",
+          "tool": "generate_image_gpt_image2",
+          "model": {
+            "key": "gpt-image2",
+            "model_id": 59,
+            "name": "GPT-Image2.5 Sunburst",
+            "variant": "2.5-sunburst"
+          },
+          "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "status": "queued",
+          "artifacts": [],
+          "request": {
+            "aspect_ratio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "next": [
+          {
+            "command": "oiioii task status async_image_3631bf0be3ec33b7c4281e06e85a3bfa --json",
+            "description": "Check task status"
+          }
+        ]
+      },
+      "last_task_status": "succeeded",
+      "last_status_at": "2026-10-30T00:48:39+0800",
+      "resource_uri": "hogi://image/6cc66930efc4cbf1b6142ff0139129e98217eabc993ef4438a295e564627d1e4.jpg",
+      "output_uris": [
+        "hogi://image/6cc66930efc4cbf1b6142ff0139129e98217eabc993ef4438a295e564627d1e4.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-soviet-gunship-id-r2.jpg",
+      "sha256": "6cc66930efc4cbf1b6142ff0139129e98217eabc993ef4438a295e564627d1e4",
+      "bytes": 1324921,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "id": "task_918e343b4eb14fbc",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "command": "oiioii image edit --image hogi://image/fb39ea5ed86aa334d178225c3d7ca7dc7cd35bc6a095b9b30e0b4753d43ee95d.jpg --prompt \"单张16:9横幅红警3预渲染电影CG，实体舰船工业材质；唯一参考图仅锁定双联炮塔的结构，不继承其甲板近景摄影机。\n必须保持同一双联炮塔、恰好2根炮管、红星图案与红色/橄榄绿旧金属材质。重构为舰外高处远距离观察一整艘匿名苏联水面炮舰，船首至船尾全部完整入画，船体占画宽约65%，四周至少15%水面留白。\n单舰朝画面左前方，三分之四侧后视，能读出完整船艏、船身侧面、船尾、吃水线和尾流。前甲板只有一座参考中的同型双联主炮，后方是一座比例紧凑的舰桥；船体是本片视觉提案，不命名为任何官方舰级。\n阴灰天、冷灰海面，舰炮没有开火，炮口无焰无烟无弹道。不要额外巨炮、三联炮、六足或钢铁堡垒轮廓；不要全屏炮塔特写，不裁断舰体，不复制参考背景，不要画中画、剖面图、拼贴、文字、UI或水印。\" --model-id 59 --aspect-ratio 16:9 --resolution 2K",
+        "toolName": "generate_image_gpt_image2",
+        "inputArgs": {
+          "provider": "async_generation_openapi",
+          "prompt": "单张16:9横幅红警3预渲染电影CG，实体舰船工业材质；唯一参考图仅锁定双联炮塔的结构，不继承其甲板近景摄影机。\n必须保持同一双联炮塔、恰好2根炮管、红星图案与红色/橄榄绿旧金属材质。重构为舰外高处远距离观察一整艘匿名苏联水面炮舰，船首至船尾全部完整入画，船体占画宽约65%，四周至少15%水面留白。\n单舰朝画面左前方，三分之四侧后视，能读出完整船艏、船身侧面、船尾、吃水线和尾流。前甲板只有一座参考中的同型双联主炮，后方是一座比例紧凑的舰桥；船体是本片视觉提案，不命名为任何官方舰级。\n阴灰天、冷灰海面，舰炮没有开火，炮口无焰无烟无弹道。不要额外巨炮、三联炮、六足或钢铁堡垒轮廓；不要全屏炮塔特写，不裁断舰体，不复制参考背景，不要画中画、剖面图、拼贴、文字、UI或水印。",
+          "model": "gpt-image2",
+          "modelId": 59,
+          "variant": "2.5-sunburst",
+          "sourceImage": "hogi://image/fb39ea5ed86aa334d178225c3d7ca7dc7cd35bc6a095b9b30e0b4753d43ee95d.jpg",
+          "mcpMethodName": "generate_image_gpt_image2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "toolArgs": {
+            "images": [
+              "hogi://image/fb39ea5ed86aa334d178225c3d7ca7dc7cd35bc6a095b9b30e0b4753d43ee95d.jpg"
+            ],
+            "aspectRatio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "pendingSubmission": {
+          "transport": "openapi",
+          "mediaType": "image",
+          "prompt": "单张16:9横幅红警3预渲染电影CG，实体舰船工业材质；唯一参考图仅锁定双联炮塔的结构，不继承其甲板近景摄影机。\n必须保持同一双联炮塔、恰好2根炮管、红星图案与红色/橄榄绿旧金属材质。重构为舰外高处远距离观察一整艘匿名苏联水面炮舰，船首至船尾全部完整入画，船体占画宽约65%，四周至少15%水面留白。\n单舰朝画面左前方，三分之四侧后视，能读出完整船艏、船身侧面、船尾、吃水线和尾流。前甲板只有一座参考中的同型双联主炮，后方是一座比例紧凑的舰桥；船体是本片视觉提案，不命名为任何官方舰级。\n阴灰天、冷灰海面，舰炮没有开火，炮口无焰无烟无弹道。不要额外巨炮、三联炮、六足或钢铁堡垒轮廓；不要全屏炮塔特写，不裁断舰体，不复制参考背景，不要画中画、剖面图、拼贴、文字、UI或水印。",
+          "model": "2.5-sunburst",
+          "input": {
+            "prompt": "单张16:9横幅红警3预渲染电影CG，实体舰船工业材质；唯一参考图仅锁定双联炮塔的结构，不继承其甲板近景摄影机。\n必须保持同一双联炮塔、恰好2根炮管、红星图案与红色/橄榄绿旧金属材质。重构为舰外高处远距离观察一整艘匿名苏联水面炮舰，船首至船尾全部完整入画，船体占画宽约65%，四周至少15%水面留白。\n单舰朝画面左前方，三分之四侧后视，能读出完整船艏、船身侧面、船尾、吃水线和尾流。前甲板只有一座参考中的同型双联主炮，后方是一座比例紧凑的舰桥；船体是本片视觉提案，不命名为任何官方舰级。\n阴灰天、冷灰海面，舰炮没有开火，炮口无焰无烟无弹道。不要额外巨炮、三联炮、六足或钢铁堡垒轮廓；不要全屏炮塔特写，不裁断舰体，不复制参考背景，不要画中画、剖面图、拼贴、文字、UI或水印。",
+            "aspectRatio": "16:9",
+            "resolution": "2K",
+            "version": "2.5-sunburst"
+          },
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/fb39ea5ed86aa334d178225c3d7ca7dc7cd35bc6a095b9b30e0b4753d43ee95d.jpg"
+            }
+          ]
+        },
+        "backendBaseUrl": "https://api.oiioii.ai",
+        "backendTransport": "openapi",
+        "mediaType": "image",
+        "status": "succeeded",
+        "resourceUris": [
+          "hogi://image/6cc66930efc4cbf1b6142ff0139129e98217eabc993ef4438a295e564627d1e4.jpg"
+        ],
+        "createdAt": "2026-10-29T16:47:55.300Z",
+        "updatedAt": "2026-10-29T16:48:39.471Z",
+        "backendTaskId": "async_image_3631bf0be3ec33b7c4281e06e85a3bfa",
+        "backendAssetId": "d38446e0-d6d8-48fc-adb5-ef8367d7b7d4",
+        "progress": 100,
+        "lastSyncedAt": "2026-10-29T16:48:39.470Z"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/6cc66930efc4cbf1b6142ff0139129e98217eabc993ef4438a295e564627d1e4.jpg",
+              "status": "charged",
+              "chargedAmount": -7,
+              "chargedAt": "2026-10-29T16:47:56.181313+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:48:39.289964+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 7,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 7,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+              "consumed_points": 7
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_LANDING_TWO_REEFS",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_LANDING_TWO_REEFS",
+        "prompt": "参考分工：第1张：双岸地理构图，删除原巨大远岛军事设施。第2张：近岸苏联队列衣装和体型。第3张：远岸升阳队列衣装和体型。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n海面上方斜俯广角，两处面积有限的天然礁岛被明确宽水道隔开。近处岛礁局部露出实验基地钢壁及一个小入口，远处另一礁岛仅小型独立钢门，不是升阳军事基地：无大塔楼、巨大旗帜或基地建筑。近侧苏联登陆艇、远侧升阳登陆艇各朝自己的岸线收速，艇头尚未碰岸、跳板收起，船内少量成年普通士兵作比例。两队绝不共享同一门或并肩，冷灰海况与上一镜一致。 冷灰阴天，绝不继承第3张升阳士兵身份参考中的落日、大基地、巨幅旗帜或军港建筑，第三张仅锁衣装与人体比例。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-landing-v2.png",
+          "X_SOVIET_INVESTIGATOR",
+          "X_EMPIRE_LANDING_TROOPER"
+        ],
+        "dependencies": [
+          "X_SOVIET_INVESTIGATOR",
+          "X_EMPIRE_LANDING_TROOPER"
+        ],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-landing-two-reefs.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtp9p8g_995f51c988830d43.png",
+        "hogi://image/9cf6259761fbf74634c5be5588a54c1f55408088e40ff72059a00b4194926060.jpg",
+        "hogi://image/1af05e4164984a358f378ed4810e9f6fb4976329b0f3346b01fa1f216c21c535.jpg"
+      ],
+      "submission_started_at": "2026-10-30T00:51:25+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_aa3dd1a3-e4fd-47b6-8287-70bc6ed89197",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_aa3dd1a3-e4fd-47b6-8287-70bc6ed89197",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T00:54:35+0800",
+      "resource_uri": "hogi://image/b657ccd263d5c87764ff417c92dfb82cc11a282f0524f4fa4cc535eb2a52978e.jpg",
+      "output_uris": [
+        "hogi://image/b657ccd263d5c87764ff417c92dfb82cc11a282f0524f4fa4cc535eb2a52978e.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-landing-two-reefs.jpg",
+      "sha256": "b657ccd263d5c87764ff417c92dfb82cc11a282f0524f4fa4cc535eb2a52978e",
+      "bytes": 527110,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T16:51:26.428014+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/b657ccd263d5c87764ff417c92dfb82cc11a282f0524f4fa4cc535eb2a52978e.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_aa3dd1a3-e4fd-47b6-8287-70bc6ed89197",
+        "updatedAt": "2026-10-29T16:54:21.378601+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/b657ccd263d5c87764ff417c92dfb82cc11a282f0524f4fa4cc535eb2a52978e.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T16:52:17.649881+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:54:16.769642+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_PLATFORM_RETREAT_START",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_PLATFORM_RETREAT_START",
+        "prompt": "参考分工：第1张：平台、掩体与观察室完整身份/环境，调整为暴露起态。第2张：窗后远景匿名技术员衣装体型。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n保持参考同一台履带试验平台的车体、传感器和武器结构，炮口不射击。将它置于防护墙右侧外露区域，距左侧墙后安全位置约一车长；画面左侧留宽阔无遮挡车道，车辆前朝右、后部朝左，准备沿原车辙倒退入左侧掩体。上方观察室仍在同一侧，窗内匿名技术员只能作远景小人；远方右侧少量局部战斗，不新增大战役、阵营徽记或英雄。起态不能已经藏好。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-machine-retreat-v2.png",
+          "X_ANONYMOUS_TECHNICIAN"
+        ],
+        "dependencies": [
+          "X_ANONYMOUS_TECHNICIAN"
+        ],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-platform-retreat-start.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtpa114_1e671b5a4b73e5e8.png",
+        "hogi://image/4b530e3da5619f9c903ddabe41fe42fbcaf4ac497e0720bc955449e5c874a286.jpg"
+      ],
+      "submission_started_at": "2026-10-30T00:51:25+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_49d0baa6-a0cd-4fc2-95cb-b1dbc20b3db2",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_49d0baa6-a0cd-4fc2-95cb-b1dbc20b3db2",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T00:54:55+0800",
+      "resource_uri": "hogi://image/be52c429974aeb6b6e154182cd9aff76b7e498bf3afad32f05605d854c63fc4a.jpg",
+      "output_uris": [
+        "hogi://image/be52c429974aeb6b6e154182cd9aff76b7e498bf3afad32f05605d854c63fc4a.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-platform-retreat-start.jpg",
+      "sha256": "be52c429974aeb6b6e154182cd9aff76b7e498bf3afad32f05605d854c63fc4a",
+      "bytes": 1253959,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T16:51:26.406256+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/be52c429974aeb6b6e154182cd9aff76b7e498bf3afad32f05605d854c63fc4a.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_49d0baa6-a0cd-4fc2-95cb-b1dbc20b3db2",
+        "updatedAt": "2026-10-29T16:54:48.825857+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/be52c429974aeb6b6e154182cd9aff76b7e498bf3afad32f05605d854c63fc4a.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T16:52:22.82212+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:54:43.903572+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_HAND_RELAXED_START",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_HAND_RELAXED_START",
+        "prompt": "参考分工：第1张：近景扶手/控制柄/手腕材质与镜位。第2张：成年受试者同制服袖口及裸手身份，只截取手部。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n严格保留参考同一扶手、黑色实体控制柄、橄榄色无徽制服袖口、裸手皮肤与近景镜位。仅把手指调整为放松伸展、轻悬在控制柄旁：指尖尚未环抱柄体，拇指与食指之间留清楚空隙，腕部自然靠扶手，五指解剖正确。后方空椅及远处白大褂技术员位置延续，背景虚化。无植入装置、伤口或新UI。随后主动作只握紧，不旋转控制柄。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-human-constraint-v2.png",
+          "X_ADULT_TEST_SUBJECT"
+        ],
+        "dependencies": [
+          "X_ADULT_TEST_SUBJECT"
+        ],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-hand-relaxed-start.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtp9y0n_adec99c0abe87d47.png",
+        "hogi://image/eb13eb1deaef6926ef373aea41d7c01edc0f76522e502a9a70562843077ef51e.jpg"
+      ],
+      "submission_started_at": "2026-10-30T00:54:37+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_84f6b2cf-030b-4e47-a6be-45e03d51e432",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_84f6b2cf-030b-4e47-a6be-45e03d51e432",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T00:56:45+0800",
+      "resource_uri": "hogi://image/1e3798eb91e44b5b2fae99b3979e2825b7750bbaac6fdeb557deb987de3e73c2.jpg",
+      "output_uris": [
+        "hogi://image/1e3798eb91e44b5b2fae99b3979e2825b7750bbaac6fdeb557deb987de3e73c2.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-hand-relaxed-start.jpg",
+      "sha256": "1e3798eb91e44b5b2fae99b3979e2825b7750bbaac6fdeb557deb987de3e73c2",
+      "bytes": 284224,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T16:54:38.565213+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/1e3798eb91e44b5b2fae99b3979e2825b7750bbaac6fdeb557deb987de3e73c2.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_84f6b2cf-030b-4e47-a6be-45e03d51e432",
+        "updatedAt": "2026-10-29T16:56:38.051087+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/1e3798eb91e44b5b2fae99b3979e2825b7750bbaac6fdeb557deb987de3e73c2.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T16:55:19.463599+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T16:56:33.81134+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_ROTOR_IDENTITY_R2",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_ROTOR_IDENTITY_R2",
+        "prompt": "单张16:9高质量红警3预渲染电影CG，单架未命名小型旋翼飞行单位的完整三分之四侧视身份参考。\n唯一输入图中，只提取左上角约x100—280、y70—270的小型飞行单位；完全忽略占画面中央的巨型人形机甲，不取其任何肩部、胸部或躯干结构。\n主机必须只有一根中央竖直旋翼轴和一个顶部水平旋翼盘，不得双翼端旋翼，不得并列双旋翼。\n机身是狭长、垂直下垂的红白构型，两侧下方只有原小机可见的细长支架／足；全部比例来自小机可见轮廓，不额外添加炮、翅膀、喷气发动机或巨型机甲装甲。\n生成单架完整小机，占画面宽约40%，机身、完整旋翼盘与下支架全部入画，不裁切。背景只有简单阴云天空，无海岛、舰队或其他机械。物理结构清楚，保持原机简洁轮廓。\n不要双侧旋翼、宽厚机甲胸肩、拼贴、画中画、文字、UI、水印或型号标注。不擅自命名VX或天狗。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtpb5gy_7243967e39986144.jpg"
+      ],
+      "submission_started_at": "2026-10-30T00:57:54+0800",
+      "task_kind": "generation",
+      "task_id": "async_image_719708f5eb48fd0526356fcf4a58466b",
+      "submission_response": {
+        "ok": true,
+        "type": "generation_submitted",
+        "data": {
+          "task_id": "async_image_719708f5eb48fd0526356fcf4a58466b",
+          "local_task_id": "task_88c1c79ce2e20e3c",
+          "tool": "generate_image_gpt_image2",
+          "model": {
+            "key": "gpt-image2",
+            "model_id": 59,
+            "name": "GPT-Image2.5 Sunburst",
+            "variant": "2.5-sunburst"
+          },
+          "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "status": "queued",
+          "artifacts": [],
+          "request": {
+            "aspect_ratio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "next": [
+          {
+            "command": "oiioii task status async_image_719708f5eb48fd0526356fcf4a58466b --json",
+            "description": "Check task status"
+          }
+        ]
+      },
+      "last_task_status": "succeeded",
+      "last_status_at": "2026-10-30T01:00:23+0800",
+      "resource_uri": "hogi://image/348b564e711ba5955003196bc2ec0358be801a2126bec313989b3f6c0d1fed1d.jpg",
+      "output_uris": [
+        "hogi://image/348b564e711ba5955003196bc2ec0358be801a2126bec313989b3f6c0d1fed1d.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-identity-r2.jpg",
+      "sha256": "348b564e711ba5955003196bc2ec0358be801a2126bec313989b3f6c0d1fed1d",
+      "bytes": 127508,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "id": "task_88c1c79ce2e20e3c",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "command": "oiioii image edit --image hogi://image/mvtpb5gy_7243967e39986144.jpg --prompt \"单张16:9高质量红警3预渲染电影CG，单架未命名小型旋翼飞行单位的完整三分之四侧视身份参考。\n唯一输入图中，只提取左上角约x100—280、y70—270的小型飞行单位；完全忽略占画面中央的巨型人形机甲，不取其任何肩部、胸部或躯干结构。\n主机必须只有一根中央竖直旋翼轴和一个顶部水平旋翼盘，不得双翼端旋翼，不得并列双旋翼。\n机身是狭长、垂直下垂的红白构型，两侧下方只有原小机可见的细长支架／足；全部比例来自小机可见轮廓，不额外添加炮、翅膀、喷气发动机或巨型机甲装甲。\n生成单架完整小机，占画面宽约40%，机身、完整旋翼盘与下支架全部入画，不裁切。背景只有简单阴云天空，无海岛、舰队或其他机械。物理结构清楚，保持原机简洁轮廓。\n不要双侧旋翼、宽厚机甲胸肩、拼贴、画中画、文字、UI、水印或型号标注。不擅自命名VX或天狗。\" --model-id 59 --aspect-ratio 16:9 --resolution 2K",
+        "toolName": "generate_image_gpt_image2",
+        "inputArgs": {
+          "provider": "async_generation_openapi",
+          "prompt": "单张16:9高质量红警3预渲染电影CG，单架未命名小型旋翼飞行单位的完整三分之四侧视身份参考。\n唯一输入图中，只提取左上角约x100—280、y70—270的小型飞行单位；完全忽略占画面中央的巨型人形机甲，不取其任何肩部、胸部或躯干结构。\n主机必须只有一根中央竖直旋翼轴和一个顶部水平旋翼盘，不得双翼端旋翼，不得并列双旋翼。\n机身是狭长、垂直下垂的红白构型，两侧下方只有原小机可见的细长支架／足；全部比例来自小机可见轮廓，不额外添加炮、翅膀、喷气发动机或巨型机甲装甲。\n生成单架完整小机，占画面宽约40%，机身、完整旋翼盘与下支架全部入画，不裁切。背景只有简单阴云天空，无海岛、舰队或其他机械。物理结构清楚，保持原机简洁轮廓。\n不要双侧旋翼、宽厚机甲胸肩、拼贴、画中画、文字、UI、水印或型号标注。不擅自命名VX或天狗。",
+          "model": "gpt-image2",
+          "modelId": 59,
+          "variant": "2.5-sunburst",
+          "sourceImage": "hogi://image/mvtpb5gy_7243967e39986144.jpg",
+          "mcpMethodName": "generate_image_gpt_image2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "toolArgs": {
+            "images": [
+              "hogi://image/mvtpb5gy_7243967e39986144.jpg"
+            ],
+            "aspectRatio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "pendingSubmission": {
+          "transport": "openapi",
+          "mediaType": "image",
+          "prompt": "单张16:9高质量红警3预渲染电影CG，单架未命名小型旋翼飞行单位的完整三分之四侧视身份参考。\n唯一输入图中，只提取左上角约x100—280、y70—270的小型飞行单位；完全忽略占画面中央的巨型人形机甲，不取其任何肩部、胸部或躯干结构。\n主机必须只有一根中央竖直旋翼轴和一个顶部水平旋翼盘，不得双翼端旋翼，不得并列双旋翼。\n机身是狭长、垂直下垂的红白构型，两侧下方只有原小机可见的细长支架／足；全部比例来自小机可见轮廓，不额外添加炮、翅膀、喷气发动机或巨型机甲装甲。\n生成单架完整小机，占画面宽约40%，机身、完整旋翼盘与下支架全部入画，不裁切。背景只有简单阴云天空，无海岛、舰队或其他机械。物理结构清楚，保持原机简洁轮廓。\n不要双侧旋翼、宽厚机甲胸肩、拼贴、画中画、文字、UI、水印或型号标注。不擅自命名VX或天狗。",
+          "model": "2.5-sunburst",
+          "input": {
+            "prompt": "单张16:9高质量红警3预渲染电影CG，单架未命名小型旋翼飞行单位的完整三分之四侧视身份参考。\n唯一输入图中，只提取左上角约x100—280、y70—270的小型飞行单位；完全忽略占画面中央的巨型人形机甲，不取其任何肩部、胸部或躯干结构。\n主机必须只有一根中央竖直旋翼轴和一个顶部水平旋翼盘，不得双翼端旋翼，不得并列双旋翼。\n机身是狭长、垂直下垂的红白构型，两侧下方只有原小机可见的细长支架／足；全部比例来自小机可见轮廓，不额外添加炮、翅膀、喷气发动机或巨型机甲装甲。\n生成单架完整小机，占画面宽约40%，机身、完整旋翼盘与下支架全部入画，不裁切。背景只有简单阴云天空，无海岛、舰队或其他机械。物理结构清楚，保持原机简洁轮廓。\n不要双侧旋翼、宽厚机甲胸肩、拼贴、画中画、文字、UI、水印或型号标注。不擅自命名VX或天狗。",
+            "aspectRatio": "16:9",
+            "resolution": "2K",
+            "version": "2.5-sunburst"
+          },
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtpb5gy_7243967e39986144.jpg"
+            }
+          ]
+        },
+        "backendBaseUrl": "https://api.oiioii.ai",
+        "backendTransport": "openapi",
+        "mediaType": "image",
+        "status": "succeeded",
+        "resourceUris": [
+          "hogi://image/348b564e711ba5955003196bc2ec0358be801a2126bec313989b3f6c0d1fed1d.jpg"
+        ],
+        "createdAt": "2026-10-29T16:57:55.359Z",
+        "updatedAt": "2026-10-29T17:00:23.607Z",
+        "backendTaskId": "async_image_719708f5eb48fd0526356fcf4a58466b",
+        "backendAssetId": "c5b1b7ac-9516-4491-91f0-33ed4770dd3d",
+        "progress": 100,
+        "lastSyncedAt": "2026-10-29T17:00:23.606Z"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/348b564e711ba5955003196bc2ec0358be801a2126bec313989b3f6c0d1fed1d.jpg",
+              "status": "charged",
+              "chargedAmount": -7,
+              "chargedAt": "2026-10-29T16:57:56.314369+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T17:00:13.437604+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 7,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 7,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+              "consumed_points": 7
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_COALITION_AXIS",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_COALITION_AXIS",
+        "prompt": "参考分工：第1张：完整航路、舰群空间基准；以文字要求统一灰天。第2张：盟军配角舰完整身份，不复制其海面。第3张：苏联配角炮舰完整身份，不复制其海面。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n以参考1的两条航路与舰群分离关系为布局，统一成阴云、冷灰水色和低雾；此时尚未开战，不要火焰浓烟。苏联舰群位于画面中部偏右一条航路，白蓝盟军舰群在左侧并行航路；两队间有足够水面，前方右远处是独立礁区而非阅兵岛。低空广角，所有舰艏沿共同斜向前进，海形Iron保持低伏横展六足构型，宙斯若见仅远处空中剪影。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-approach-v2.png",
+          "X_ALLIED_ESCORT_ID",
+          "X_SOVIET_GUNSHIP_ID_R2"
+        ],
+        "dependencies": [
+          "X_ALLIED_ESCORT_ID",
+          "X_SOVIET_GUNSHIP_ID_R2"
+        ],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-coalition-axis.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtp9jmq_7b15690a6968c6e2.png",
+        "hogi://image/ce18c5c04db5fab5d4197ca8523bc4d84924e05eddc43b9e619fc2a139105e62.jpg",
+        "hogi://image/6cc66930efc4cbf1b6142ff0139129e98217eabc993ef4438a295e564627d1e4.jpg"
+      ],
+      "submission_started_at": "2026-10-30T00:57:54+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_026043fb-9de6-4344-96d1-c0a1900b8ba8",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_026043fb-9de6-4344-96d1-c0a1900b8ba8",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T01:00:23+0800",
+      "resource_uri": "hogi://image/fba3c18cb4b10128b1f20ee73bd1f63e113923fd373e17dbd2c03fc7650ca003.jpg",
+      "output_uris": [
+        "hogi://image/fba3c18cb4b10128b1f20ee73bd1f63e113923fd373e17dbd2c03fc7650ca003.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-coalition-axis.jpg",
+      "sha256": "fba3c18cb4b10128b1f20ee73bd1f63e113923fd373e17dbd2c03fc7650ca003",
+      "bytes": 1344211,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T16:57:55.823519+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/fba3c18cb4b10128b1f20ee73bd1f63e113923fd373e17dbd2c03fc7650ca003.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_026043fb-9de6-4344-96d1-c0a1900b8ba8",
+        "updatedAt": "2026-10-29T17:00:07.201348+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/fba3c18cb4b10128b1f20ee73bd1f63e113923fd373e17dbd2c03fc7650ca003.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T16:59:03.908258+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T17:00:03.457097+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_GUN_TURN_START",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_GUN_TURN_START",
+        "prompt": "参考分工：第1张：炮后机位/炮塔与甲板，必须删除原插图和已开火状态。第2张：近景苏联炮舰身份。第3张：左远方盟舰身份。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n单个苏联水面炮塔后侧低机位，炮塔座、原炮管数量和湿钢甲板清楚，炮口目前朝画面中前方，左侧留出可转炮的空间。远中景左侧白蓝盟军舰正在偏离航路；右远处只少量既有战斗余烟。炮塔未开火、没有膛口焰、没有弹道；不画水下Iron，不做双景窗或插图。全图同一水平海面和冷灰阴天，同一B轴不跨轴。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-break-v2.png",
+          "X_SOVIET_GUNSHIP_ID",
+          "X_ALLIED_ESCORT_ID"
+        ],
+        "dependencies": [
+          "X_SOVIET_GUNSHIP_ID",
+          "X_ALLIED_ESCORT_ID"
+        ],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-gun-turn-start.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtp9lyd_5193768633482073.png",
+        "hogi://image/fb39ea5ed86aa334d178225c3d7ca7dc7cd35bc6a095b9b30e0b4753d43ee95d.jpg",
+        "hogi://image/ce18c5c04db5fab5d4197ca8523bc4d84924e05eddc43b9e619fc2a139105e62.jpg"
+      ],
+      "submission_started_at": "2026-10-30T01:00:25+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_9c89312f-3dba-4fd2-9515-8e0a20c5170a",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_9c89312f-3dba-4fd2-9515-8e0a20c5170a",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T01:02:34+0800",
+      "resource_uri": "hogi://image/b5e997320fcce4714e85236cfa475d259a042a14e4c969aa68a54fe7b95ca486.jpg",
+      "output_uris": [
+        "hogi://image/b5e997320fcce4714e85236cfa475d259a042a14e4c969aa68a54fe7b95ca486.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-gun-turn-start.jpg",
+      "sha256": "b5e997320fcce4714e85236cfa475d259a042a14e4c969aa68a54fe7b95ca486",
+      "bytes": 1265846,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T17:00:27.077737+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/b5e997320fcce4714e85236cfa475d259a042a14e4c969aa68a54fe7b95ca486.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_9c89312f-3dba-4fd2-9515-8e0a20c5170a",
+        "updatedAt": "2026-10-29T17:02:21.788031+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/b5e997320fcce4714e85236cfa475d259a042a14e4c969aa68a54fe7b95ca486.jpg",
+              "status": "charged",
+              "chargedAmount": -7,
+              "chargedAt": "2026-10-29T17:01:16.69375+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T17:02:15.391485+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 7,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 7,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+              "consumed_points": 7
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_PARADE_AXIS_MASTER",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_PARADE_AXIS_MASTER",
+        "prompt": "参考分工：第1张：海上工业浮岛完整空间，替换错误喷气机。第2张：海形Giga身份，不混空形。第3张：未命名旋翼小机身份。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n以参考1为唯一完整海上工业浮岛场景与光照，真实海面基座/水线，海军航道、陆上队列、空中航线层次分离。严格保持参考2海形超级要塞的低伏四向舷体和中央塔楼，不能嫁接机械鬼头。只把参考1可能存在的喷气飞机全部换为参考3已锁定轮廓的未命名单旋翼小机，不发明VX名称。空中鬼头仍仅极远景慢速巡航，近景旋翼沿画面左向右A轴。无开火，舰群与陆队同向赴前线，低空广角可读三个层次。 旋翼小机必须按R2身份参考，只能单个顶部中央旋翼盘，禁止复制失败旧版的双侧旋翼或巨型机甲肩胸。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-master-v3.png",
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+          "X_ROTOR_IDENTITY_R2"
+        ],
+        "dependencies": [
+          "X_ROTOR_IDENTITY_R2"
+        ],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-parade-axis-master.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtpaa9t_336527bdefaed2d7.png",
+        "hogi://image/mvtp8tji_ca9bd0b970b11e12.png",
+        "hogi://image/348b564e711ba5955003196bc2ec0358be801a2126bec313989b3f6c0d1fed1d.jpg"
+      ],
+      "submission_started_at": "2026-10-30T01:03:07+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_17d5ee9a-3b6e-4f5c-86ea-d4570bd24b7c",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_17d5ee9a-3b6e-4f5c-86ea-d4570bd24b7c",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T01:05:37+0800",
+      "resource_uri": "hogi://image/bb393a9e1edb2b529f8c20fbd03b7f27cc5aa13eff702efe6725094a909ba9bf.jpg",
+      "output_uris": [
+        "hogi://image/bb393a9e1edb2b529f8c20fbd03b7f27cc5aa13eff702efe6725094a909ba9bf.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-parade-axis-master.jpg",
+      "sha256": "bb393a9e1edb2b529f8c20fbd03b7f27cc5aa13eff702efe6725094a909ba9bf",
+      "bytes": 1754995,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T17:03:09.155902+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/bb393a9e1edb2b529f8c20fbd03b7f27cc5aa13eff702efe6725094a909ba9bf.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_17d5ee9a-3b6e-4f5c-86ea-d4570bd24b7c",
+        "updatedAt": "2026-10-29T17:05:20.542718+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/bb393a9e1edb2b529f8c20fbd03b7f27cc5aa13eff702efe6725094a909ba9bf.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T17:04:16.247152+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T17:05:16.504716+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_ROTOR_PARADE_START",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_ROTOR_PARADE_START",
+        "prompt": "参考分工：第1张：海面浮岛/光照，不继承原鬼头近景占比。第2张：近景单旋翼小机主体身份。第3张：远景无躯干Giga鬼头身份。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n参考1仅作海面浮岛和天气材质，重新分配主体尺度。近景左侧是参考2已锁定未命名单旋翼小机编队，完整旋翼盘和细长下垂机身可见，准备左向右掠过画面；右侧预留行进空间。参考3无躯干机械鬼头缩小到远景高空，明显比近机更远但物理尺度巨大，低层海上浮岛始终贴水线，不漂在天上。没有喷气机、固定翼改型、已命名VX或机型变形，没有混拼背景。 旋翼小机必须按R2身份参考，只能单个顶部中央旋翼盘，禁止复制失败旧版的双侧旋翼或巨型机甲肩胸。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-air-v2.png",
+          "X_ROTOR_IDENTITY_R2",
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png"
+        ],
+        "dependencies": [
+          "X_ROTOR_IDENTITY_R2"
+        ],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-parade-start.png"
+      },
+      "reference_uris": [
+        "hogi://image/mvtpa5mg_613b7d9c50ef4cc8.png",
+        "hogi://image/348b564e711ba5955003196bc2ec0358be801a2126bec313989b3f6c0d1fed1d.jpg",
+        "hogi://image/mvtp8nnj_5ec881e63dc7442b.png"
+      ],
+      "submission_started_at": "2026-10-30T01:03:07+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_4e55cd9d-8447-4554-8a14-318a1f167927",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_4e55cd9d-8447-4554-8a14-318a1f167927",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T01:08:04+0800",
+      "resource_uri": "hogi://image/17a446c72520497c24fe76276b242ac730647896c27a8999e34ffb2d14392aa2.jpg",
+      "output_uris": [
+        "hogi://image/17a446c72520497c24fe76276b242ac730647896c27a8999e34ffb2d14392aa2.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-rotor-parade-start.jpg",
+      "sha256": "17a446c72520497c24fe76276b242ac730647896c27a8999e34ffb2d14392aa2",
+      "bytes": 354795,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T17:03:09.148325+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/17a446c72520497c24fe76276b242ac730647896c27a8999e34ffb2d14392aa2.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_4e55cd9d-8447-4554-8a14-318a1f167927",
+        "updatedAt": "2026-10-29T17:08:01.948487+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/17a446c72520497c24fe76276b242ac730647896c27a8999e34ffb2d14392aa2.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T17:03:59.87809+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T17:07:57.055564+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_CROSSFIRE_AXIS",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_CROSSFIRE_AXIS",
+        "prompt": "参考分工：第1张：统一B轴海域与两方舰群关系。第2张：局部露钢礁体身份，仅放一处。第3张：升阳右远方空形威胁身份。\n单张16:9横幅、红警3预渲染电影CG风格，实体材质、机械重量、克制阵营色与真实空间纵深。不是九宫格、三视图或拼贴。参考图只约束指定身份/材质，不拼接多场景。无可读文字、字幕、UI、水印或新命名；匿名配角均成年，不出现三位主角2035身份或新增剧情事实。静帧表现动作开始前，后续只发生一个主动作。\n一个连续高斜角广角海面：白蓝盟军舰队在画面左方朝左退，苏联舰队居中，升阳舰群与空中无躯干鬼头极小地位于右远方。三群分离的真实尺度与射向可读，但开场尚未画新一轮炮火。近中景仅一处自然礁岩局部露出钢壁，保留其水线和门体比例，不放巨大军事基地或阅兵台。统一灰天低雾、浪向，禁止多视窗、不同海平面、苏升混编或阵营互换。",
+        "references": [
+          "X_COALITION_AXIS",
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png"
+        ],
+        "dependencies": [
+          "X_COALITION_AXIS"
+        ],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-crossfire-axis.png"
+      },
+      "reference_uris": [
+        "hogi://image/fba3c18cb4b10128b1f20ee73bd1f63e113923fd373e17dbd2c03fc7650ca003.jpg",
+        "hogi://image/mvtp8kjg_ae13645a0973768b.png",
+        "hogi://image/mvtp8nnj_5ec881e63dc7442b.png"
+      ],
+      "submission_started_at": "2026-10-30T01:05:41+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_92e2df1d-64c1-411f-90a9-456b3a903011",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_92e2df1d-64c1-411f-90a9-456b3a903011",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T01:07:49+0800",
+      "resource_uri": "hogi://image/e4870cbbf2b59cc7c70039e10f54cbb9d0060a7a8ec32a05050bd4eb5aad05d2.jpg",
+      "output_uris": [
+        "hogi://image/e4870cbbf2b59cc7c70039e10f54cbb9d0060a7a8ec32a05050bd4eb5aad05d2.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-crossfire-axis.jpg",
+      "sha256": "e4870cbbf2b59cc7c70039e10f54cbb9d0060a7a8ec32a05050bd4eb5aad05d2",
+      "bytes": 1346409,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T17:05:43.082837+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/e4870cbbf2b59cc7c70039e10f54cbb9d0060a7a8ec32a05050bd4eb5aad05d2.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_92e2df1d-64c1-411f-90a9-456b3a903011",
+        "updatedAt": "2026-10-29T17:07:42.198292+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/e4870cbbf2b59cc7c70039e10f54cbb9d0060a7a8ec32a05050bd4eb5aad05d2.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T17:06:35.056944+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T17:07:37.283547+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_ALLIED_TURN_START",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_ALLIED_TURN_START",
+        "prompt": "单张16:9横幅、红警3预渲染电影CG，真实机械重量、湿钢材、冷灰阴云海面；不是拼贴或多视窗。\n参考1锁定唯一B轴海域、天气、苏盟位置与初始航向，参考2只锁定同一艘白蓝盟军舰的完整身份。\n摄影机固定在盟舰右后方偏低位置，舰尾、右舷、尚未开火的炮位与舰桥同时可读，完整舰体主体不截断。\n此刻盟舰仍沿原并行航路前进，舰艏尚未左转，尾流沿船轴笔直，画面左侧留出即将避战转出的宽水面；不画已转出的弧形尾流。\n苏军舰群处于右侧远背景，有一处既有受击余烟和较小远水柱，绝不把火力打在盟舰上；远礁仅维持海域定位，无阅兵台或大型基地。\n盟舰炮口无火焰、弹道或烟；舰型、炮管数、尾舱及鹰徽严格依参考2。\n全图一个海平面、统一阴天光照和前中后景，不跨轴、不将阵营左右互换。无可读文字、UI、水印、近景人物或三位主角。\n此图只表现单次向画面左方避战转弯开始前的完整起态。",
+        "references": [
+          "X_COALITION_AXIS",
+          "X_ALLIED_ESCORT_ID"
+        ],
+        "dependencies": [
+          "X_COALITION_AXIS",
+          "X_ALLIED_ESCORT_ID"
+        ],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start.png"
+      },
+      "reference_uris": [
+        "hogi://image/fba3c18cb4b10128b1f20ee73bd1f63e113923fd373e17dbd2c03fc7650ca003.jpg",
+        "hogi://image/ce18c5c04db5fab5d4197ca8523bc4d84924e05eddc43b9e619fc2a139105e62.jpg"
+      ],
+      "submission_started_at": "2026-10-30T01:07:51+0800",
+      "task_kind": "media",
+      "task_id": "agent_message_execution_39d095c6-4f25-42aa-a5c8-f06a34156e7b",
+      "submission_response": {
+        "ok": true,
+        "type": "media_create",
+        "data": {
+          "submission": {
+            "mediaType": "image",
+            "stage": "queued",
+            "status": "pending",
+            "taskId": "agent_message_execution_39d095c6-4f25-42aa-a5c8-f06a34156e7b",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+          },
+          "uploadedReferences": []
+        }
+      },
+      "last_task_status": "completed",
+      "last_status_at": "2026-10-30T01:09:59+0800",
+      "resource_uri": "hogi://image/9c1da66291014f99e2c63d8c0ef2306e0f8b613fbc1c51f41d372022575aad21.jpg",
+      "output_uris": [
+        "hogi://image/9c1da66291014f99e2c63d8c0ef2306e0f8b613fbc1c51f41d372022575aad21.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start.jpg",
+      "sha256": "9c1da66291014f99e2c63d8c0ef2306e0f8b613fbc1c51f41d372022575aad21",
+      "bytes": 1418741,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "createdAt": "2026-10-29T17:07:53.015943+00:00",
+        "error": null,
+        "mediaType": "image",
+        "progress": 100,
+        "result": {
+          "mediaType": "image",
+          "outputUris": [
+            "hogi://image/9c1da66291014f99e2c63d8c0ef2306e0f8b613fbc1c51f41d372022575aad21.jpg"
+          ]
+        },
+        "stage": "completed",
+        "status": "completed",
+        "taskId": "agent_message_execution_39d095c6-4f25-42aa-a5c8-f06a34156e7b",
+        "updatedAt": "2026-10-29T17:09:47.392406+00:00",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/9c1da66291014f99e2c63d8c0ef2306e0f8b613fbc1c51f41d372022575aad21.jpg",
+              "status": "charged",
+              "chargedAmount": -28,
+              "chargedAt": "2026-10-29T17:08:40.708634+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T17:09:43.093238+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 28,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 28,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 28 盒饭，分辨率 2K = 28 盒饭",
+              "consumed_points": 28
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_CROSSFIRE_AXIS_R2",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_CROSSFIRE_AXIS_R2",
+        "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。参考图是唯一主空间，保持完整机位、苏联中部舰群、右远升阳、冷灰阴天海面及唯一暴露钢壁礁石的位置和形状不变。只将画面左侧全部白蓝盟舰物理转为船首朝画面左侧、船尾朝画面右侧，保持同一舰型；清楚呈现前尖船首和后部起重机、矩形尾舱，表达向左撤离，尾流必须位于它们的右后方。不得整体镜像或水平翻转画面，不得把苏舰转向、移位或改型，不得移动右远升阳。不得增加炮火、火光、水柱、弹道或烟云。本图是交叉火力发生前的完整静帧起态。不得拼贴、多窗、增加文字、UI、水印、人物或新剧情元素。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-crossfire-axis.jpg"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-crossfire-axis-r2.png"
+      },
+      "reference_uris": [
+        "hogi://image/e4870cbbf2b59cc7c70039e10f54cbb9d0060a7a8ec32a05050bd4eb5aad05d2.jpg"
+      ],
+      "submission_started_at": "2026-10-30T01:12:37+0800",
+      "task_kind": "generation",
+      "task_id": "async_image_17d11bbdeaf4a05283789a03495de235",
+      "submission_response": {
+        "ok": true,
+        "type": "generation_submitted",
+        "data": {
+          "task_id": "async_image_17d11bbdeaf4a05283789a03495de235",
+          "local_task_id": "task_606a5d0fb7fa22a6",
+          "tool": "generate_image_gpt_image2",
+          "model": {
+            "key": "gpt-image2",
+            "model_id": 59,
+            "name": "GPT-Image2.5 Sunburst",
+            "variant": "2.5-sunburst"
+          },
+          "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "status": "queued",
+          "artifacts": [],
+          "request": {
+            "aspect_ratio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "next": [
+          {
+            "command": "oiioii task status async_image_17d11bbdeaf4a05283789a03495de235 --json",
+            "description": "Check task status"
+          }
+        ]
+      },
+      "last_task_status": "succeeded",
+      "last_status_at": "2026-10-30T01:13:42+0800",
+      "resource_uri": "hogi://image/2ad2301926687326c9dfa5818d4809b56c378b18e7be06d3e960e69a25f3d4ef.jpg",
+      "output_uris": [
+        "hogi://image/2ad2301926687326c9dfa5818d4809b56c378b18e7be06d3e960e69a25f3d4ef.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-crossfire-axis-r2.jpg",
+      "sha256": "2ad2301926687326c9dfa5818d4809b56c378b18e7be06d3e960e69a25f3d4ef",
+      "bytes": 1315610,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "id": "task_606a5d0fb7fa22a6",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "command": "oiioii image edit --image hogi://image/e4870cbbf2b59cc7c70039e10f54cbb9d0060a7a8ec32a05050bd4eb5aad05d2.jpg --prompt \"单图局部编辑，16:9横幅、红警3预渲染电影CG。参考图是唯一主空间，保持完整机位、苏联中部舰群、右远升阳、冷灰阴天海面及唯一暴露钢壁礁石的位置和形状不变。只将画面左侧全部白蓝盟舰物理转为船首朝画面左侧、船尾朝画面右侧，保持同一舰型；清楚呈现前尖船首和后部起重机、矩形尾舱，表达向左撤离，尾流必须位于它们的右后方。不得整体镜像或水平翻转画面，不得把苏舰转向、移位或改型，不得移动右远升阳。不得增加炮火、火光、水柱、弹道或烟云。本图是交叉火力发生前的完整静帧起态。不得拼贴、多窗、增加文字、UI、水印、人物或新剧情元素。\" --model-id 59 --aspect-ratio 16:9 --resolution 2K",
+        "toolName": "generate_image_gpt_image2",
+        "inputArgs": {
+          "provider": "async_generation_openapi",
+          "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。参考图是唯一主空间，保持完整机位、苏联中部舰群、右远升阳、冷灰阴天海面及唯一暴露钢壁礁石的位置和形状不变。只将画面左侧全部白蓝盟舰物理转为船首朝画面左侧、船尾朝画面右侧，保持同一舰型；清楚呈现前尖船首和后部起重机、矩形尾舱，表达向左撤离，尾流必须位于它们的右后方。不得整体镜像或水平翻转画面，不得把苏舰转向、移位或改型，不得移动右远升阳。不得增加炮火、火光、水柱、弹道或烟云。本图是交叉火力发生前的完整静帧起态。不得拼贴、多窗、增加文字、UI、水印、人物或新剧情元素。",
+          "model": "gpt-image2",
+          "modelId": 59,
+          "variant": "2.5-sunburst",
+          "sourceImage": "hogi://image/e4870cbbf2b59cc7c70039e10f54cbb9d0060a7a8ec32a05050bd4eb5aad05d2.jpg",
+          "mcpMethodName": "generate_image_gpt_image2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "toolArgs": {
+            "images": [
+              "hogi://image/e4870cbbf2b59cc7c70039e10f54cbb9d0060a7a8ec32a05050bd4eb5aad05d2.jpg"
+            ],
+            "aspectRatio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "pendingSubmission": {
+          "transport": "openapi",
+          "mediaType": "image",
+          "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。参考图是唯一主空间，保持完整机位、苏联中部舰群、右远升阳、冷灰阴天海面及唯一暴露钢壁礁石的位置和形状不变。只将画面左侧全部白蓝盟舰物理转为船首朝画面左侧、船尾朝画面右侧，保持同一舰型；清楚呈现前尖船首和后部起重机、矩形尾舱，表达向左撤离，尾流必须位于它们的右后方。不得整体镜像或水平翻转画面，不得把苏舰转向、移位或改型，不得移动右远升阳。不得增加炮火、火光、水柱、弹道或烟云。本图是交叉火力发生前的完整静帧起态。不得拼贴、多窗、增加文字、UI、水印、人物或新剧情元素。",
+          "model": "2.5-sunburst",
+          "input": {
+            "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。参考图是唯一主空间，保持完整机位、苏联中部舰群、右远升阳、冷灰阴天海面及唯一暴露钢壁礁石的位置和形状不变。只将画面左侧全部白蓝盟舰物理转为船首朝画面左侧、船尾朝画面右侧，保持同一舰型；清楚呈现前尖船首和后部起重机、矩形尾舱，表达向左撤离，尾流必须位于它们的右后方。不得整体镜像或水平翻转画面，不得把苏舰转向、移位或改型，不得移动右远升阳。不得增加炮火、火光、水柱、弹道或烟云。本图是交叉火力发生前的完整静帧起态。不得拼贴、多窗、增加文字、UI、水印、人物或新剧情元素。",
+            "aspectRatio": "16:9",
+            "resolution": "2K",
+            "version": "2.5-sunburst"
+          },
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/e4870cbbf2b59cc7c70039e10f54cbb9d0060a7a8ec32a05050bd4eb5aad05d2.jpg"
+            }
+          ]
+        },
+        "backendBaseUrl": "https://api.oiioii.ai",
+        "backendTransport": "openapi",
+        "mediaType": "image",
+        "status": "succeeded",
+        "resourceUris": [
+          "hogi://image/2ad2301926687326c9dfa5818d4809b56c378b18e7be06d3e960e69a25f3d4ef.jpg"
+        ],
+        "createdAt": "2026-10-29T17:12:37.877Z",
+        "updatedAt": "2026-10-29T17:13:42.777Z",
+        "backendTaskId": "async_image_17d11bbdeaf4a05283789a03495de235",
+        "backendAssetId": "7a08c6ed-1238-4a58-8b4d-9dd70833a830",
+        "progress": 100,
+        "lastSyncedAt": "2026-10-29T17:13:42.776Z"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/2ad2301926687326c9dfa5818d4809b56c378b18e7be06d3e960e69a25f3d4ef.jpg",
+              "status": "charged",
+              "chargedAmount": -7,
+              "chargedAt": "2026-10-29T17:12:38.733003+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T17:13:24.394471+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 7,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 7,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+              "consumed_points": 7
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_ALLIED_TURN_START_R2",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_ALLIED_TURN_START_R2",
+        "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。保持近景盟舰右后方机位、白蓝舰体、尾部鹰徽、货舱、直线尾流以及冷灰阴天水面完全不变。仅调整右远方红色苏联舰队的物理航向：每艘苏舰同样舰尾朝镜头/画面右下，尖船艏朝画面左上，与近景盟舰当前航向平行。此时两支舰队均尚未转向，全部直线前进，无弯曲尾流，不增加炮火、水柱、烟云或弹道。不得翻转整张图，不换阵营，不改近远船体身份、炮塔或舰桥构型。画面左侧继续留出盟舰下一刻转出的空间。本图是盟舰随后向画面左方转弯之前的完整静帧起态，不提前转弯。无文字、UI、水印、拼贴、多窗或新人物。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start.jpg"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start-r2.png"
+      },
+      "reference_uris": [
+        "hogi://image/9c1da66291014f99e2c63d8c0ef2306e0f8b613fbc1c51f41d372022575aad21.jpg"
+      ],
+      "submission_started_at": "2026-10-30T01:14:36+0800",
+      "task_kind": "generation",
+      "task_id": "async_image_1c077041bb8718de9190a211e6e96735",
+      "submission_response": {
+        "ok": true,
+        "type": "generation_submitted",
+        "data": {
+          "task_id": "async_image_1c077041bb8718de9190a211e6e96735",
+          "local_task_id": "task_a20b2a9a7d36bafc",
+          "tool": "generate_image_gpt_image2",
+          "model": {
+            "key": "gpt-image2",
+            "model_id": 59,
+            "name": "GPT-Image2.5 Sunburst",
+            "variant": "2.5-sunburst"
+          },
+          "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "status": "queued",
+          "artifacts": [],
+          "request": {
+            "aspect_ratio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "next": [
+          {
+            "command": "oiioii task status async_image_1c077041bb8718de9190a211e6e96735 --json",
+            "description": "Check task status"
+          }
+        ]
+      },
+      "last_task_status": "succeeded",
+      "last_status_at": "2026-10-30T01:15:19+0800",
+      "resource_uri": "hogi://image/9e74fc35ed3761f1b91f1f23b7cc4015114e51863156dc3c44a0af72c493990f.jpg",
+      "output_uris": [
+        "hogi://image/9e74fc35ed3761f1b91f1f23b7cc4015114e51863156dc3c44a0af72c493990f.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start-r2.jpg",
+      "sha256": "9e74fc35ed3761f1b91f1f23b7cc4015114e51863156dc3c44a0af72c493990f",
+      "bytes": 455875,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "id": "task_a20b2a9a7d36bafc",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "command": "oiioii image edit --image hogi://image/9c1da66291014f99e2c63d8c0ef2306e0f8b613fbc1c51f41d372022575aad21.jpg --prompt \"单图局部编辑，16:9横幅、红警3预渲染电影CG。保持近景盟舰右后方机位、白蓝舰体、尾部鹰徽、货舱、直线尾流以及冷灰阴天水面完全不变。仅调整右远方红色苏联舰队的物理航向：每艘苏舰同样舰尾朝镜头/画面右下，尖船艏朝画面左上，与近景盟舰当前航向平行。此时两支舰队均尚未转向，全部直线前进，无弯曲尾流，不增加炮火、水柱、烟云或弹道。不得翻转整张图，不换阵营，不改近远船体身份、炮塔或舰桥构型。画面左侧继续留出盟舰下一刻转出的空间。本图是盟舰随后向画面左方转弯之前的完整静帧起态，不提前转弯。无文字、UI、水印、拼贴、多窗或新人物。\" --model-id 59 --aspect-ratio 16:9 --resolution 2K",
+        "toolName": "generate_image_gpt_image2",
+        "inputArgs": {
+          "provider": "async_generation_openapi",
+          "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。保持近景盟舰右后方机位、白蓝舰体、尾部鹰徽、货舱、直线尾流以及冷灰阴天水面完全不变。仅调整右远方红色苏联舰队的物理航向：每艘苏舰同样舰尾朝镜头/画面右下，尖船艏朝画面左上，与近景盟舰当前航向平行。此时两支舰队均尚未转向，全部直线前进，无弯曲尾流，不增加炮火、水柱、烟云或弹道。不得翻转整张图，不换阵营，不改近远船体身份、炮塔或舰桥构型。画面左侧继续留出盟舰下一刻转出的空间。本图是盟舰随后向画面左方转弯之前的完整静帧起态，不提前转弯。无文字、UI、水印、拼贴、多窗或新人物。",
+          "model": "gpt-image2",
+          "modelId": 59,
+          "variant": "2.5-sunburst",
+          "sourceImage": "hogi://image/9c1da66291014f99e2c63d8c0ef2306e0f8b613fbc1c51f41d372022575aad21.jpg",
+          "mcpMethodName": "generate_image_gpt_image2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "toolArgs": {
+            "images": [
+              "hogi://image/9c1da66291014f99e2c63d8c0ef2306e0f8b613fbc1c51f41d372022575aad21.jpg"
+            ],
+            "aspectRatio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "pendingSubmission": {
+          "transport": "openapi",
+          "mediaType": "image",
+          "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。保持近景盟舰右后方机位、白蓝舰体、尾部鹰徽、货舱、直线尾流以及冷灰阴天水面完全不变。仅调整右远方红色苏联舰队的物理航向：每艘苏舰同样舰尾朝镜头/画面右下，尖船艏朝画面左上，与近景盟舰当前航向平行。此时两支舰队均尚未转向，全部直线前进，无弯曲尾流，不增加炮火、水柱、烟云或弹道。不得翻转整张图，不换阵营，不改近远船体身份、炮塔或舰桥构型。画面左侧继续留出盟舰下一刻转出的空间。本图是盟舰随后向画面左方转弯之前的完整静帧起态，不提前转弯。无文字、UI、水印、拼贴、多窗或新人物。",
+          "model": "2.5-sunburst",
+          "input": {
+            "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。保持近景盟舰右后方机位、白蓝舰体、尾部鹰徽、货舱、直线尾流以及冷灰阴天水面完全不变。仅调整右远方红色苏联舰队的物理航向：每艘苏舰同样舰尾朝镜头/画面右下，尖船艏朝画面左上，与近景盟舰当前航向平行。此时两支舰队均尚未转向，全部直线前进，无弯曲尾流，不增加炮火、水柱、烟云或弹道。不得翻转整张图，不换阵营，不改近远船体身份、炮塔或舰桥构型。画面左侧继续留出盟舰下一刻转出的空间。本图是盟舰随后向画面左方转弯之前的完整静帧起态，不提前转弯。无文字、UI、水印、拼贴、多窗或新人物。",
+            "aspectRatio": "16:9",
+            "resolution": "2K",
+            "version": "2.5-sunburst"
+          },
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/9c1da66291014f99e2c63d8c0ef2306e0f8b613fbc1c51f41d372022575aad21.jpg"
+            }
+          ]
+        },
+        "backendBaseUrl": "https://api.oiioii.ai",
+        "backendTransport": "openapi",
+        "mediaType": "image",
+        "status": "succeeded",
+        "resourceUris": [
+          "hogi://image/9e74fc35ed3761f1b91f1f23b7cc4015114e51863156dc3c44a0af72c493990f.jpg"
+        ],
+        "createdAt": "2026-10-29T17:14:36.726Z",
+        "updatedAt": "2026-10-29T17:15:19.820Z",
+        "backendTaskId": "async_image_1c077041bb8718de9190a211e6e96735",
+        "backendAssetId": "1258513f-4753-4241-94f8-d2fb86162142",
+        "progress": 100,
+        "lastSyncedAt": "2026-10-29T17:15:19.818Z"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/9e74fc35ed3761f1b91f1f23b7cc4015114e51863156dc3c44a0af72c493990f.jpg",
+              "status": "charged",
+              "chargedAmount": -7,
+              "chargedAt": "2026-10-29T17:14:37.531034+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T17:15:19.671656+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 7,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 7,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+              "consumed_points": 7
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    },
+    {
+      "id": "X_ALLIED_TURN_START_R3",
+      "status": "downloaded",
+      "spec": {
+        "id": "X_ALLIED_TURN_START_R3",
+        "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。必须精确保留近景白蓝盟舰、后舱鹰徽、直尾流、右后方摄影机位和灰天海面，完全不修改这些区域。彻底删除原图所有右侧红色苏舰，不要翻转原舰模型。然后在更远处右侧航路重新绘制3艘小比例苏舰的背面：只能看见清晰宽平的矩形舰艉、后甲板及背对镜头的舰桥；尖船艏位于远端，被舰桥遮挡，三舰朝共同的画面左上消失点航行。三道笔直尾流必须从舰艉向画面右下前景延伸。不要出现迎面尖船艏，不要出现朝镜头的双联炮管。苏舰保持小比例，只需红色/橄榄色轮廓及后向航迹辨认阵营，不增加或设计新武器。两支舰队同向平行直航，尚未转弯；近景盟舰随后才向画面左侧转弯。本图不画弯曲尾流，不新增炮火、水柱、烟云、UI、文字、水印、人物、拼贴或多窗。禁止整体镜像或改动近景盟舰。",
+        "references": [
+          "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start-r2.jpg"
+        ],
+        "dependencies": [],
+        "target_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start-r3.png"
+      },
+      "reference_uris": [
+        "hogi://image/9e74fc35ed3761f1b91f1f23b7cc4015114e51863156dc3c44a0af72c493990f.jpg"
+      ],
+      "submission_started_at": "2026-10-30T01:20:11+0800",
+      "task_kind": "generation",
+      "task_id": "async_image_f5d5ba29dbe91487e925455c5207c96a",
+      "submission_response": {
+        "ok": true,
+        "type": "generation_submitted",
+        "data": {
+          "task_id": "async_image_f5d5ba29dbe91487e925455c5207c96a",
+          "local_task_id": "task_7c9691d82d248eed",
+          "tool": "generate_image_gpt_image2",
+          "model": {
+            "key": "gpt-image2",
+            "model_id": 59,
+            "name": "GPT-Image2.5 Sunburst",
+            "variant": "2.5-sunburst"
+          },
+          "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "status": "queued",
+          "artifacts": [],
+          "request": {
+            "aspect_ratio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "next": [
+          {
+            "command": "oiioii task status async_image_f5d5ba29dbe91487e925455c5207c96a --json",
+            "description": "Check task status"
+          }
+        ]
+      },
+      "last_task_status": "succeeded",
+      "last_status_at": "2026-10-30T01:23:00+0800",
+      "resource_uri": "hogi://image/6336d07e53fcaebff57b0c0e99b46b32097e59915d1d522c6bd84aa834a8032b.jpg",
+      "output_uris": [
+        "hogi://image/6336d07e53fcaebff57b0c0e99b46b32097e59915d1d522c6bd84aa834a8032b.jpg"
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-allied-turn-start-r3.jpg",
+      "sha256": "6336d07e53fcaebff57b0c0e99b46b32097e59915d1d522c6bd84aa834a8032b",
+      "bytes": 447123,
+      "review_status": "pending_independent_static_review",
+      "terminal_response": {
+        "id": "task_7c9691d82d248eed",
+        "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "command": "oiioii image edit --image hogi://image/9e74fc35ed3761f1b91f1f23b7cc4015114e51863156dc3c44a0af72c493990f.jpg --prompt \"单图局部编辑，16:9横幅、红警3预渲染电影CG。必须精确保留近景白蓝盟舰、后舱鹰徽、直尾流、右后方摄影机位和灰天海面，完全不修改这些区域。彻底删除原图所有右侧红色苏舰，不要翻转原舰模型。然后在更远处右侧航路重新绘制3艘小比例苏舰的背面：只能看见清晰宽平的矩形舰艉、后甲板及背对镜头的舰桥；尖船艏位于远端，被舰桥遮挡，三舰朝共同的画面左上消失点航行。三道笔直尾流必须从舰艉向画面右下前景延伸。不要出现迎面尖船艏，不要出现朝镜头的双联炮管。苏舰保持小比例，只需红色/橄榄色轮廓及后向航迹辨认阵营，不增加或设计新武器。两支舰队同向平行直航，尚未转弯；近景盟舰随后才向画面左侧转弯。本图不画弯曲尾流，不新增炮火、水柱、烟云、UI、文字、水印、人物、拼贴或多窗。禁止整体镜像或改动近景盟舰。\" --model-id 59 --aspect-ratio 16:9 --resolution 2K",
+        "toolName": "generate_image_gpt_image2",
+        "inputArgs": {
+          "provider": "async_generation_openapi",
+          "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。必须精确保留近景白蓝盟舰、后舱鹰徽、直尾流、右后方摄影机位和灰天海面，完全不修改这些区域。彻底删除原图所有右侧红色苏舰，不要翻转原舰模型。然后在更远处右侧航路重新绘制3艘小比例苏舰的背面：只能看见清晰宽平的矩形舰艉、后甲板及背对镜头的舰桥；尖船艏位于远端，被舰桥遮挡，三舰朝共同的画面左上消失点航行。三道笔直尾流必须从舰艉向画面右下前景延伸。不要出现迎面尖船艏，不要出现朝镜头的双联炮管。苏舰保持小比例，只需红色/橄榄色轮廓及后向航迹辨认阵营，不增加或设计新武器。两支舰队同向平行直航，尚未转弯；近景盟舰随后才向画面左侧转弯。本图不画弯曲尾流，不新增炮火、水柱、烟云、UI、文字、水印、人物、拼贴或多窗。禁止整体镜像或改动近景盟舰。",
+          "model": "gpt-image2",
+          "modelId": 59,
+          "variant": "2.5-sunburst",
+          "sourceImage": "hogi://image/9e74fc35ed3761f1b91f1f23b7cc4015114e51863156dc3c44a0af72c493990f.jpg",
+          "mcpMethodName": "generate_image_gpt_image2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "toolArgs": {
+            "images": [
+              "hogi://image/9e74fc35ed3761f1b91f1f23b7cc4015114e51863156dc3c44a0af72c493990f.jpg"
+            ],
+            "aspectRatio": "16:9",
+            "resolution": "2K"
+          }
+        },
+        "pendingSubmission": {
+          "transport": "openapi",
+          "mediaType": "image",
+          "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。必须精确保留近景白蓝盟舰、后舱鹰徽、直尾流、右后方摄影机位和灰天海面，完全不修改这些区域。彻底删除原图所有右侧红色苏舰，不要翻转原舰模型。然后在更远处右侧航路重新绘制3艘小比例苏舰的背面：只能看见清晰宽平的矩形舰艉、后甲板及背对镜头的舰桥；尖船艏位于远端，被舰桥遮挡，三舰朝共同的画面左上消失点航行。三道笔直尾流必须从舰艉向画面右下前景延伸。不要出现迎面尖船艏，不要出现朝镜头的双联炮管。苏舰保持小比例，只需红色/橄榄色轮廓及后向航迹辨认阵营，不增加或设计新武器。两支舰队同向平行直航，尚未转弯；近景盟舰随后才向画面左侧转弯。本图不画弯曲尾流，不新增炮火、水柱、烟云、UI、文字、水印、人物、拼贴或多窗。禁止整体镜像或改动近景盟舰。",
+          "model": "2.5-sunburst",
+          "input": {
+            "prompt": "单图局部编辑，16:9横幅、红警3预渲染电影CG。必须精确保留近景白蓝盟舰、后舱鹰徽、直尾流、右后方摄影机位和灰天海面，完全不修改这些区域。彻底删除原图所有右侧红色苏舰，不要翻转原舰模型。然后在更远处右侧航路重新绘制3艘小比例苏舰的背面：只能看见清晰宽平的矩形舰艉、后甲板及背对镜头的舰桥；尖船艏位于远端，被舰桥遮挡，三舰朝共同的画面左上消失点航行。三道笔直尾流必须从舰艉向画面右下前景延伸。不要出现迎面尖船艏，不要出现朝镜头的双联炮管。苏舰保持小比例，只需红色/橄榄色轮廓及后向航迹辨认阵营，不增加或设计新武器。两支舰队同向平行直航，尚未转弯；近景盟舰随后才向画面左侧转弯。本图不画弯曲尾流，不新增炮火、水柱、烟云、UI、文字、水印、人物、拼贴或多窗。禁止整体镜像或改动近景盟舰。",
+            "aspectRatio": "16:9",
+            "resolution": "2K",
+            "version": "2.5-sunburst"
+          },
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/9e74fc35ed3761f1b91f1f23b7cc4015114e51863156dc3c44a0af72c493990f.jpg"
+            }
+          ]
+        },
+        "backendBaseUrl": "https://api.oiioii.ai",
+        "backendTransport": "openapi",
+        "mediaType": "image",
+        "status": "succeeded",
+        "resourceUris": [
+          "hogi://image/6336d07e53fcaebff57b0c0e99b46b32097e59915d1d522c6bd84aa834a8032b.jpg"
+        ],
+        "createdAt": "2026-10-29T17:20:11.954Z",
+        "updatedAt": "2026-10-29T17:23:00.808Z",
+        "backendTaskId": "async_image_f5d5ba29dbe91487e925455c5207c96a",
+        "backendAssetId": "06f8006e-0ce3-4653-9cd4-b60ce1e94932",
+        "progress": 100,
+        "lastSyncedAt": "2026-10-29T17:23:00.807Z"
+      },
+      "cost_response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://image/6336d07e53fcaebff57b0c0e99b46b32097e59915d1d522c6bd84aa834a8032b.jpg",
+              "status": "charged",
+              "chargedAmount": -7,
+              "chargedAt": "2026-10-29T17:20:12.707465+00:00",
+              "generation": {
+                "mcpMethodName": "generate_image_gpt_image2",
+                "model": "2.5-sunburst",
+                "type": "1",
+                "success": true,
+                "createdAt": "2026-10-29T17:22:58.016537+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 7,
+                "pricingId": 59,
+                "pricingName": "GPT-Image2.5 Sunburst",
+                "pricingNameAliases": [],
+                "reason": "AI生图服务",
+                "tier": "member",
+                "unitPrice": 7,
+                "isVideoGeneration": false,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "referenceVideoDuration": 0,
+                "resolution": "2K",
+                "model": "2.5-sunburst",
+                "mcpMethodName": "generate_image_gpt_image2"
+              },
+              "pricingExplanation": "GPT-Image2.5 Sunburst：会员按次单价 7 盒饭，分辨率 2K = 7 盒饭",
+              "consumed_points": 7
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-10-30T01:23:03+0800"
+}

@@ -1,0 +1,300 @@
+{
+  "text": " Soviet troops seized eastern samples and records. The Empire took western data. Both captured researchers. Extraction technology passed to all three powers, but no one held a complete record.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.1,
+      "text": " Soviet troops seized eastern samples and records.",
+      "tokens": [
+        50364,
+        11348,
+        11522,
+        33912,
+        19346,
+        10938,
+        293,
+        7724,
+        13,
+        50539
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24817265634951385,
+      "compression_ratio": 1.3642857142857143,
+      "no_speech_prob": 0.016460835933685303,
+      "words": [
+        {
+          "word": " Soviet",
+          "start": 0.0,
+          "end": 0.7,
+          "probability": 0.9825060367584229
+        },
+        {
+          "word": " troops",
+          "start": 0.7,
+          "end": 1.08,
+          "probability": 0.9908621311187744
+        },
+        {
+          "word": " seized",
+          "start": 1.08,
+          "end": 1.54,
+          "probability": 0.9960358738899231
+        },
+        {
+          "word": " eastern",
+          "start": 1.54,
+          "end": 2.02,
+          "probability": 0.6074225306510925
+        },
+        {
+          "word": " samples",
+          "start": 2.02,
+          "end": 2.46,
+          "probability": 0.9988528490066528
+        },
+        {
+          "word": " and",
+          "start": 2.46,
+          "end": 2.78,
+          "probability": 0.995177149772644
+        },
+        {
+          "word": " records.",
+          "start": 2.78,
+          "end": 3.1,
+          "probability": 0.9986977577209473
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.8,
+      "end": 5.4,
+      "text": " The Empire took western data.",
+      "tokens": [
+        50539,
+        440,
+        12197,
+        1890,
+        13231,
+        1412,
+        13,
+        50654
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24817265634951385,
+      "compression_ratio": 1.3642857142857143,
+      "no_speech_prob": 0.016460835933685303,
+      "words": [
+        {
+          "word": " The",
+          "start": 3.8,
+          "end": 3.94,
+          "probability": 0.9937829375267029
+        },
+        {
+          "word": " Empire",
+          "start": 3.94,
+          "end": 4.34,
+          "probability": 0.5052177309989929
+        },
+        {
+          "word": " took",
+          "start": 4.34,
+          "end": 4.64,
+          "probability": 0.9988331198692322
+        },
+        {
+          "word": " western",
+          "start": 4.64,
+          "end": 5.04,
+          "probability": 0.7549306154251099
+        },
+        {
+          "word": " data.",
+          "start": 5.04,
+          "end": 5.4,
+          "probability": 0.9992231130599976
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 6.02,
+      "end": 7.6,
+      "text": " Both captured researchers.",
+      "tokens": [
+        50654,
+        6767,
+        11828,
+        10309,
+        13,
+        50764
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24817265634951385,
+      "compression_ratio": 1.3642857142857143,
+      "no_speech_prob": 0.016460835933685303,
+      "words": [
+        {
+          "word": " Both",
+          "start": 6.02,
+          "end": 6.32,
+          "probability": 0.9963108897209167
+        },
+        {
+          "word": " captured",
+          "start": 6.32,
+          "end": 6.88,
+          "probability": 0.9960464835166931
+        },
+        {
+          "word": " researchers.",
+          "start": 6.88,
+          "end": 7.6,
+          "probability": 0.9930478930473328
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 8.4,
+      "end": 11.02,
+      "text": " Extraction technology passed to all three powers,",
+      "tokens": [
+        50764,
+        9881,
+        26766,
+        2899,
+        4678,
+        281,
+        439,
+        1045,
+        8674,
+        11,
+        50929
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24817265634951385,
+      "compression_ratio": 1.3642857142857143,
+      "no_speech_prob": 0.016460835933685303,
+      "words": [
+        {
+          "word": " Extraction",
+          "start": 8.4,
+          "end": 8.8,
+          "probability": 0.9908786118030548
+        },
+        {
+          "word": " technology",
+          "start": 8.8,
+          "end": 9.38,
+          "probability": 0.9809929728507996
+        },
+        {
+          "word": " passed",
+          "start": 9.38,
+          "end": 9.76,
+          "probability": 0.9956116080284119
+        },
+        {
+          "word": " to",
+          "start": 9.76,
+          "end": 10.04,
+          "probability": 0.9920924305915833
+        },
+        {
+          "word": " all",
+          "start": 10.04,
+          "end": 10.3,
+          "probability": 0.9987260699272156
+        },
+        {
+          "word": " three",
+          "start": 10.3,
+          "end": 10.58,
+          "probability": 0.9534937143325806
+        },
+        {
+          "word": " powers,",
+          "start": 10.58,
+          "end": 11.02,
+          "probability": 0.9848971366882324
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 11.54,
+      "end": 13.3,
+      "text": " but no one held a complete record.",
+      "tokens": [
+        50929,
+        457,
+        572,
+        472,
+        5167,
+        257,
+        3566,
+        2136,
+        13,
+        51044
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24817265634951385,
+      "compression_ratio": 1.3642857142857143,
+      "no_speech_prob": 0.016460835933685303,
+      "words": [
+        {
+          "word": " but",
+          "start": 11.54,
+          "end": 11.76,
+          "probability": 0.9921199083328247
+        },
+        {
+          "word": " no",
+          "start": 11.76,
+          "end": 12.02,
+          "probability": 0.9975554943084717
+        },
+        {
+          "word": " one",
+          "start": 12.02,
+          "end": 12.2,
+          "probability": 0.9561192393302917
+        },
+        {
+          "word": " held",
+          "start": 12.2,
+          "end": 12.38,
+          "probability": 0.9979292154312134
+        },
+        {
+          "word": " a",
+          "start": 12.38,
+          "end": 12.72,
+          "probability": 0.9969084858894348
+        },
+        {
+          "word": " complete",
+          "start": 12.72,
+          "end": 12.94,
+          "probability": 0.9988899827003479
+        },
+        {
+          "word": " record.",
+          "start": 12.94,
+          "end": 13.3,
+          "probability": 0.999396562576294
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

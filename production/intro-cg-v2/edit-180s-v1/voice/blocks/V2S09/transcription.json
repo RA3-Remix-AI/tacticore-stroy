@@ -1,0 +1,82 @@
+{
+  "text": " These parading troops would soon reach the front.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.68,
+      "text": " These parading troops would soon reach the front.",
+      "tokens": [
+        50364,
+        1981,
+        971,
+        8166,
+        11522,
+        576,
+        2321,
+        2524,
+        264,
+        1868,
+        13,
+        50508
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.27937883597153884,
+      "compression_ratio": 0.8596491228070176,
+      "no_speech_prob": 0.045157548040151596,
+      "words": [
+        {
+          "word": " These",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.57883620262146
+        },
+        {
+          "word": " parading",
+          "start": 0.34,
+          "end": 0.88,
+          "probability": 0.9868630170822144
+        },
+        {
+          "word": " troops",
+          "start": 0.88,
+          "end": 1.32,
+          "probability": 0.9842325448989868
+        },
+        {
+          "word": " would",
+          "start": 1.32,
+          "end": 1.68,
+          "probability": 0.9955180287361145
+        },
+        {
+          "word": " soon",
+          "start": 1.68,
+          "end": 1.98,
+          "probability": 0.9947439432144165
+        },
+        {
+          "word": " reach",
+          "start": 1.98,
+          "end": 2.24,
+          "probability": 0.9975252747535706
+        },
+        {
+          "word": " the",
+          "start": 2.24,
+          "end": 2.54,
+          "probability": 0.9982214570045471
+        },
+        {
+          "word": " front.",
+          "start": 2.54,
+          "end": 2.68,
+          "probability": 0.9865075349807739
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "6fc817b54d942d788fe1bea204fe68c9b88a606a5bb404477a6242101e4d0b8b"
+}

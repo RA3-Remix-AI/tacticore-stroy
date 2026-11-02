@@ -1,0 +1,18 @@
+{
+  "shot_id": "V2S21",
+  "formal_prompt_sha256": "afde0f1c628fccba221c672fd1d55e36b5d5cd17db2128e0944123bc6ea5fa8b",
+  "runtime_prompt_sha256": "8c9d3126e4a2a2cb548d0b137568b0a31759ea5b11b3c9e0f282be770876a4fb",
+  "revision_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-revisions/V2S21-r2.json",
+  "revision_sha256": "22464fb8700b115fcd7f697de37b1ddc81e1d5753156e272b477cfc5ba26e7d2",
+  "first_video_sha256": "eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642",
+  "first_video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S21.mp4",
+  "original_task_id": "async_video_f461dcc5a858d04ba0aad338e9dbfbff",
+  "original_state_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/shots/V2S21.json",
+  "reference_ids": [
+    "D23_CROSSFIRE_START_R2"
+  ],
+  "policy": "Explicitly authorized second V21 quality correction, isolated r2 directory; prior original and r1 artifacts preserved. No automatic retry or selection.",
+  "revision_key": "V2S21-r2",
+  "mode": "firstframe2Video",
+  "previous_correction_video_sha256": "6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c"
+}

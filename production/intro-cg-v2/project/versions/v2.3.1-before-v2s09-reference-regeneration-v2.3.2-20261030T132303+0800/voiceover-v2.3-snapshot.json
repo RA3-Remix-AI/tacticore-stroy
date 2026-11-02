@@ -1,0 +1,391 @@
+{
+  "version": "2.3",
+  "source": "v2.2 exact VO; only V2S19 radio changed to authorized V4 launch command",
+  "duration_seconds": 180,
+  "shots": [
+    {
+      "shot_id": "V2S01",
+      "start_seconds": 0,
+      "duration_seconds": 5,
+      "voiceover": "上一代挑起的争端，从未结束。",
+      "radio_proposal": null,
+      "title": "原版CG剪影：上一代的争端"
+    },
+    {
+      "shot_id": "V2S02",
+      "start_seconds": 5,
+      "duration_seconds": 5,
+      "voiceover": "2023，推理AI上线，秘密传遍三方。",
+      "radio_proposal": null,
+      "title": "2023：推理进入战争"
+    },
+    {
+      "shot_id": "V2S03",
+      "start_seconds": 10,
+      "duration_seconds": 6,
+      "voiceover": "苏联把算力送上轨道，用太阳供能，用辐射散热。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "苏联：把工厂的头脑送上轨道"
+    },
+    {
+      "shot_id": "V2S04",
+      "start_seconds": 16,
+      "duration_seconds": 6,
+      "voiceover": "盟军以伽马质子供能，把庞大集群藏进深海。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "盟军：深海的计算城市"
+    },
+    {
+      "shot_id": "V2S05",
+      "start_seconds": 22,
+      "duration_seconds": 5,
+      "voiceover": "神崎凛家族的纳米制程，让升阳反超。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "升阳：更小的芯片"
+    },
+    {
+      "shot_id": "V2S06",
+      "start_seconds": 27,
+      "duration_seconds": 5,
+      "voiceover": "军备补齐短板，社会压力又把三方推向战争。",
+      "radio_proposal": null,
+      "title": "补齐短板，再次走向战争"
+    },
+    {
+      "shot_id": "V2S07",
+      "start_seconds": 32,
+      "duration_seconds": 7,
+      "voiceover": "2035，升阳阅兵，为出征列阵。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "浮岛2.0：海上城市醒来"
+    },
+    {
+      "shot_id": "V2S08",
+      "start_seconds": 39,
+      "duration_seconds": 6,
+      "voiceover": "",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "陆上重装：地面承重"
+    },
+    {
+      "shot_id": "V2S09",
+      "start_seconds": 45,
+      "duration_seconds": 6,
+      "voiceover": "这些受阅的部队，即将奔赴前线。",
+      "radio_proposal": {
+        "text": "間隔を保て。",
+        "status": "dramatization_proposal_not_canon",
+        "speaker": "升阳匿名队列军官",
+        "language": "ja-JP",
+        "translation_zh": "保持间距。"
+      },
+      "title": "步兵：整齐的人与机器"
+    },
+    {
+      "shot_id": "V2S10",
+      "start_seconds": 51,
+      "duration_seconds": 7,
+      "voiceover": "",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "海军：展开的超级要塞"
+    },
+    {
+      "shot_id": "V2S11",
+      "start_seconds": 58,
+      "duration_seconds": 6,
+      "voiceover": "",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "空军：从海面到天空"
+    },
+    {
+      "shot_id": "V2S12",
+      "start_seconds": 64,
+      "duration_seconds": 6,
+      "voiceover": "每一方，都以为自己补齐了短板。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "自动化前身：赤鳍穿过阅兵航线"
+    },
+    {
+      "shot_id": "V2S13",
+      "start_seconds": 70,
+      "duration_seconds": 3,
+      "voiceover": "苏联舰队，整备出港。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "同期：苏联舰队整备离港"
+    },
+    {
+      "shot_id": "V2S14",
+      "start_seconds": 73,
+      "duration_seconds": 3,
+      "voiceover": "盟军舰队，也已启程。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "同期：盟军舰队整备离港"
+    },
+    {
+      "shot_id": "V2S15",
+      "start_seconds": 76,
+      "duration_seconds": 8,
+      "voiceover": "没人准备退让。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "浮岛大阅兵的顶点"
+    },
+    {
+      "shot_id": "V2S16",
+      "start_seconds": 84,
+      "duration_seconds": 6,
+      "voiceover": "联合舰队，在浮岛一百二十公里外进入伏击海域。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "距离：一百二十公里外"
+    },
+    {
+      "shot_id": "V2S17",
+      "start_seconds": 90,
+      "duration_seconds": 6,
+      "voiceover": "海中的钢铁堡垒，没有防空。",
+      "radio_proposal": {
+        "text": "Нас обстреливают издалека!",
+        "status": "dramatization_proposal_not_canon",
+        "speaker": "苏联匿名舰员",
+        "language": "ru-RU",
+        "translation_zh": "遭远距打击！"
+      },
+      "title": "海形钢铁堡垒的缺口"
+    },
+    {
+      "shot_id": "V2S18",
+      "start_seconds": 96,
+      "duration_seconds": 5,
+      "voiceover": "盟军却接到命令：不能打。",
+      "radio_proposal": {
+        "text": "Disengage.",
+        "status": "dramatization_proposal_not_canon",
+        "speaker": "盟军匿名舰员",
+        "language": "en-US",
+        "translation_zh": "脱离交战。"
+      },
+      "title": "盟军不能打"
+    },
+    {
+      "shot_id": "V2S19",
+      "start_seconds": 101,
+      "duration_seconds": 5,
+      "voiceover": "苏联把退却当成背叛。",
+      "radio_proposal": {
+        "text": "Огонь!",
+        "status": "dramatization_proposal_not_canon",
+        "speaker": "苏联匿名军官",
+        "language": "ru-RU",
+        "translation_zh": "开火！"
+      },
+      "title": "苏联把退却当成背叛"
+    },
+    {
+      "shot_id": "V2S20",
+      "start_seconds": 106,
+      "duration_seconds": 5,
+      "voiceover": "一枚火箭，撕开了礁石的外壳。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "礁石露出钢壁"
+    },
+    {
+      "shot_id": "V2S21",
+      "start_seconds": 111,
+      "duration_seconds": 6,
+      "voiceover": "钢墙之下，是盟军不敢交火的理由。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "默契，不是新同盟"
+    },
+    {
+      "shot_id": "V2S22",
+      "start_seconds": 117,
+      "duration_seconds": 7,
+      "voiceover": "他们撤走的，只有部分实验品和数据。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "盟军带走一部分"
+    },
+    {
+      "shot_id": "V2S23",
+      "start_seconds": 124,
+      "duration_seconds": 6,
+      "voiceover": "东区样本和数据归苏联，西区数据归升阳。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "两处岛礁，两份残卷"
+    },
+    {
+      "shot_id": "V2S24",
+      "start_seconds": 130,
+      "duration_seconds": 5,
+      "voiceover": "未来科技的生物子公司，以儿童意识训练AI。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "未来科技的地下生意"
+    },
+    {
+      "shot_id": "V2S25",
+      "start_seconds": 135,
+      "duration_seconds": 5,
+      "voiceover": "总科学家死于爆炸。三方残卷，拼不出蜂巢。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "蜂巢没有建成"
+    },
+    {
+      "shot_id": "V2S26",
+      "start_seconds": 140,
+      "duration_seconds": 5,
+      "voiceover": "远程指挥受阻，机器又开始避战。",
+      "radio_proposal": {
+        "text": "Advance.",
+        "status": "dramatization_proposal_not_canon",
+        "speaker": "盟军匿名试验员（制作提案）",
+        "language": "en-US",
+        "translation_zh": "执行进攻。"
+      },
+      "title": "机器学会避战"
+    },
+    {
+      "shot_id": "V2S27",
+      "start_seconds": 145,
+      "duration_seconds": 5,
+      "voiceover": "士兵承担失败，人的意志被用来约束AI。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "人的意志成为约束"
+    },
+    {
+      "shot_id": "V2S28",
+      "start_seconds": 150,
+      "duration_seconds": 3,
+      "voiceover": "战争无赢家，军工仍获利。",
+      "radio_proposal": {
+        "text": "",
+        "status": "none",
+        "speaker": null
+      },
+      "title": "没有输的宣传，更多的拨款"
+    },
+    {
+      "shot_id": "V2S29",
+      "start_seconds": 153,
+      "duration_seconds": 8,
+      "voiceover": "2038。人的意志，接住了机器的算力。",
+      "radio_proposal": {
+        "text": "Сосредоточить силы. Прорыв!",
+        "status": "dramatization_proposal_not_canon",
+        "speaker": "铁锤",
+        "language": "ru-RU",
+        "translation_zh": "集中主力，突破。"
+      },
+      "title": "2038：铁锤"
+    },
+    {
+      "shot_id": "V2S30",
+      "start_seconds": 161,
+      "duration_seconds": 8,
+      "voiceover": "三个指挥官，三种战争的答案。",
+      "radio_proposal": {
+        "text": "Keep the reserves back.",
+        "status": "dramatization_proposal_not_canon",
+        "speaker": "堡垒",
+        "language": "en-US",
+        "translation_zh": "预备队，留在后方。"
+      },
+      "title": "堡垒：守住下一步"
+    },
+    {
+      "shot_id": "V2S31",
+      "start_seconds": 169,
+      "duration_seconds": 8,
+      "voiceover": "",
+      "radio_proposal": {
+        "text": "側面を開け。退路を確保しろ。",
+        "status": "dramatization_proposal_not_canon",
+        "speaker": "幽灵",
+        "language": "ja-JP",
+        "translation_zh": "侧翼开路，留好退路。"
+      },
+      "title": "幽灵：始终有退路"
+    },
+    {
+      "shot_id": "V2S32",
+      "start_seconds": 177,
+      "duration_seconds": 3,
+      "voiceover": "",
+      "radio_proposal": null,
+      "title": "题名：战争进入人的内部"
+    }
+  ]
+}

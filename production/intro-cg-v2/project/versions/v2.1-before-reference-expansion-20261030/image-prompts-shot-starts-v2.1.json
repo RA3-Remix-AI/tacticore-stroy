@@ -1,0 +1,115 @@
+{
+  "version": "2.1-shot-start-gap-fill",
+  "date": "2026-10-29",
+  "engine": "mixed: built-in image_gen (3 assets); user-authorized oiioii-cli Sunburst ID59 (1 asset)",
+  "status": "all_generated_3_static_passed_1_pending_review",
+  "video_submitted": false,
+  "assets": [
+    {
+      "id": "B_EVAC_CARGO_START",
+      "shot": "V2S22",
+      "file": "b-evac-cargo-start-v1.png",
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-retreat-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/lab-discovery-v1.png"
+      ],
+      "prompt": "Use case: stylized-concept. Create one cinematic 16:9 production still, Red Alert 3 prerendered cinematic industrial realism, matching provided references. Image 1 is exact ship materials, open stern cargo hatch, weather, sea and evacuation context; image 2 only scientific equipment case materials. NEW CAMERA inside the SAME ship's stern cargo bay looking out through its broad rectangular open hatch. Low camera near deck, interior foreground rails lead toward the threshold and the exterior aft work deck. A single sealed heavy scientific transport case sits on a wheeled low trolley ON THE OUTER DECK just short of the threshold, ready to be winched IN toward camera; visible taut winch cable physically attached, intact rails/ramp continuous across threshold. Case not already inside. Strong foreground/midground/background depth. Warm amber hatch lamps, cold silver blue hull, damp steel, distant ocean and tiny blurred battle smoke only outside. Exterior heading continuity consistent with ship evacuating away from battle, no readable heading UI. Do not invent new ship class. No people required, no open biological sample, no victims, no text/labels/UI/watermark, no montage. High detail single coherent wide frame 16:9, intended as beginning of a 7-second cargo loading action.",
+      "target_path": "production/intro-cg-v2/assets/scenes/b-evac-cargo-start-v1.png",
+      "status": "existing_visual_reference",
+      "exists": true,
+      "sha256": "42fa43187586c82ee940b6ea8ba04681ee806e5410a42d134e7de12d49bd2501",
+      "review_status": "static_visual_review_passed",
+      "generation_attempts": 2,
+      "generation_note": "首轮HTTP 429未返回图片；重试成功。",
+      "review_note": "独立静帧复核PASS：箱体在门外轮车上，绳索连接舱内卷扬，有入舱空间；运动尚未验证。",
+      "generation_source_path": "/Users/kelovp/.codex/generated_images/01a187e9-ace8-73e0-8326-f0a9f26096ab/exec-989e5062-0dca-4b4c-94d1-329a8bd74555.png"
+    },
+    {
+      "id": "LAB_DOOR_START",
+      "shot": "V2S24",
+      "file": "lab-door-start-v1.png",
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/lab-discovery-v1.png"
+      ],
+      "prompt": "Use case: stylized-concept. Derive a new beginning-state cinematic still from the reference underground laboratory. 16:9 wide Red Alert 3 prerendered CG, same cold blue-white industrial lighting, worn gray steel, damp floor, sparse red practical lights, physical cables, empty chairs and cylindrical apparatus. Change camera to eye level in a narrow adjoining entrance corridor facing a large sliding isolation door into this SAME laboratory. A single solid heavy steel door leaf covers about 80 percent of the opening, partially retracted into a visible side pocket, leaving a narrow vertical 20 percent opening through which only a fragment of EMPTY medical chair and an empty glass cylinder can be glimpsed. Door track, frame and moving leaf physically plausible. The door is the clear foreground main subject and has room to slide fully open later. One anonymous ADULT military investigator cropped in silhouette at far left with flashlight toward the opening; no face, no faction insignia, no second faction, no recognizable commander. Keep room details as reference through gap, not an entirely new facility. No occupied beds, no children, no bodies or injury, no horror gore, no readable lettering, logos, holograms or watermark. This image is the partial-closed START of a 5-second sliding-door reveal, NOT the open-room end state.",
+      "target_path": "production/intro-cg-v2/assets/scenes/lab-door-start-v1.png",
+      "status": "existing_visual_reference",
+      "exists": true,
+      "sha256": "6f457f6046362ee48dc44107c8a52543d33f336a324e98348bcbb2bc64ffe925",
+      "review_status": "static_visual_review_passed",
+      "generation_attempts": 1,
+      "review_note": "独立静帧复核PASS：门叶遮挡约80%，窄缝可见空椅和圆筒，单方匿名成年剪影；开门运动尚未验证。",
+      "generation_source_path": "/Users/kelovp/.codex/generated_images/01a187e9-ace8-73e0-8326-f0a9f26096ab/exec-1392d65e-8b49-4dc5-9a24-de16dfed98c8.png"
+    },
+    {
+      "id": "LAB_BURNT_DOCUMENT_START",
+      "shot": "V2S25",
+      "file": "lab-burnt-document-start-v1.jpg",
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/lab-discovery-v1.png"
+      ],
+      "prompt": "Use case: stylized-concept. Create a single 16:9 cinematic close-up insert in the SAME cold damp industrial underground laboratory as reference. Reference only establishes brushed metal equipment tables, cold blue-white lighting, gray laboratory devices and distant soft red practical light. Oblique overhead close-up of a scorched incomplete research paper on a stainless-steel evidence table. Large blank off-white sheet with burnt irregular missing edges, partial curled-up edge and a few tiny charcoal fragments; center remains visibly BLANK for later editing overlays, NO diagrams, NO legible text, NO hive symbol. One anatomically correct anonymous adult investigator gloved hand approaches the raised curl from lower right, fingers poised just BEFORE gently flattening it, not already flattening. Foreground paper is tack sharp; sealed instrument case and lab tubing softly out of focus in background. Fine charred paper fibers, subtle moisture on table but dry paper. Cinematic physical materials, Red Alert 3 prerendered CG. No people faces, no bodies, no violence, no speculative identities, no holograms or UI, no text, no watermark. Research original objective and scientist death will be conveyed by post-production captions, do NOT print these. Beginning-state frame for one 5-second action.",
+      "target_path": "production/intro-cg-v2/assets/scenes/lab-burnt-document-start-v1.jpg",
+      "status": "existing_visual_reference",
+      "exists": true,
+      "review_status": "static_visual_review_passed",
+      "generation_attempts": 4,
+      "generation_note": "内置image_gen三次HTTP429均无图；用户授权后oiioii-cli Sunburst ID59一次生成成功，实际图片扣费7积分。",
+      "review_note": "独立静帧审核通过：空白纸面、焦黑缺边与右侧卷边清楚，成年调查者手套靠近但尚未压平，湿冷金属实验桌与背景设备匹配；无可读文字、图表或UI。仅静帧起态通过，动作尚未验证。",
+      "sha256": "6efd1bc05af2048ba256bf45172ed5fed93e884316354c7c34dd7d0c7ed27ced",
+      "generation": {
+        "provider": "oiioii-cli",
+        "model_id": 59,
+        "model_key": "gpt-image2",
+        "model_name": "GPT-Image2.5 Sunburst",
+        "variant": "2.5-sunburst",
+        "workspace_id": "a6c5c91f-0fb1-45d3-94dd-a330ca4bb995",
+        "task_id": "async_image_e58b586959383148311a87a7dab4adcb",
+        "asset_id": "ced5f62f-dd9a-43f1-9ab9-326e51cb8e55",
+        "resource_uri": "hogi://image/6efd1bc05af2048ba256bf45172ed5fed93e884316354c7c34dd7d0c7ed27ced.jpg",
+        "reference_image_uploaded": true,
+        "reference_image_uri": "hogi://image/mvto0g5e_a640fb6f432c6b7e.png",
+        "aspect_ratio": "16:9",
+        "resolution": "2K",
+        "format": "JPEG",
+        "actual_image_points": 7,
+        "authorization": "用户明确授权限流时使用oiioii-cli，并指定Sunburst ID59。",
+        "submission_record": "sunburst-burnt-document-submission.json",
+        "result_record": "sunburst-burnt-document-result.json",
+        "cost_record": "sunburst-burnt-document-cost.json"
+      },
+      "generation_attempts_by_engine": {
+        "built_in_image_gen": 3,
+        "oiioii_cli": 1
+      }
+    },
+    {
+      "id": "REEF_INTACT_START",
+      "shot": "V2S20",
+      "file": "reef-intact-start-v1.png",
+      "refs": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Edit this reference into the BEFORE-IMPACT state of the same scene, preserving EXACT camera position, lens, composition, scale, overcast sky, cold daylight and choppy foreground sea. Cover ALL visible steel wall, metal door, ladder and metal framing completely with thick continuous natural dark rocky reef crust consistent with surrounding rock. The entire right-hand cliff face must appear as intact natural gray-black rock from crest to waterline, irregular yet structurally plausible; no hint of a hidden door, metal, rectilinear wall or artificial facilities. Remove ALL floating debris, dust/smoke clouds and impact spray; normal wind-driven sea spray/waves may remain. Preserve distant left reef silhouettes and horizon. This is the quiet instant just before a rocket will enter from screen-right in a later video; do NOT show rocket, explosion or impact yet. Single 16:9 wide cinematic CG still, same material style as reference. No new ships, people, structures, insignia, text or watermark.",
+      "target_path": "production/intro-cg-v2/assets/scenes/reef-intact-start-v1.png",
+      "status": "existing_visual_reference",
+      "exists": true,
+      "review_status": "static_visual_review_passed",
+      "generation_attempts": 2,
+      "sha256": "a8af5bb72ce5c841be63ccc2423899dd9d8bb294bb99403021e5c46f7720d456",
+      "review_note": "独立静帧复核PASS：低海面镜位、地平线、天色、前浪和左远礁一致；钢壁、门、梯被自然岩层覆盖，无空中碎石和尘烟，仅正常浪花；命中露钢动作尚未验证。",
+      "generation_source_path": "/Users/kelovp/.codex/generated_images/01a187e9-ace8-73e0-8326-f0a9f26096ab/exec-49244332-fc8e-4aa7-b16e-5a80288b488b.png"
+    }
+  ],
+  "generatedAssetCount": 4,
+  "missingAssetCount": 0,
+  "projectImageGenerationPreference": {
+    "primary": "built-in image_gen",
+    "fallback_allowed_when": "built-in image_gen rate limited",
+    "fallback_provider": "oiioii-cli",
+    "selected_model_id": 59,
+    "selected_model_name": "GPT-Image2.5 Sunburst",
+    "user_explicitly_authorized": true,
+    "model_distinction": "GPT-Image2.5 Sunburst ID59不等同于Oii Image 2.5 Pro。"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "text": " In 2023, the Allies deployed their first reasoning AI. Espionage soon carried the technology to their rivals.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.38,
+      "text": " In 2023, the Allies deployed their first reasoning AI.",
+      "tokens": [
+        50364,
+        682,
+        44377,
+        11,
+        264,
+        44949,
+        17826,
+        641,
+        700,
+        21577,
+        7318,
+        13,
+        50572
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.20628337506894712,
+      "compression_ratio": 1.1354166666666667,
+      "no_speech_prob": 0.004620478954166174,
+      "words": [
+        {
+          "word": " In",
+          "start": 0.0,
+          "end": 0.36,
+          "probability": 0.9739562273025513
+        },
+        {
+          "word": " 2023,",
+          "start": 0.36,
+          "end": 1.22,
+          "probability": 0.9879449605941772
+        },
+        {
+          "word": " the",
+          "start": 1.74,
+          "end": 1.92,
+          "probability": 0.9916662573814392
+        },
+        {
+          "word": " Allies",
+          "start": 1.92,
+          "end": 2.18,
+          "probability": 0.7642309069633484
+        },
+        {
+          "word": " deployed",
+          "start": 2.18,
+          "end": 2.62,
+          "probability": 0.9987930059432983
+        },
+        {
+          "word": " their",
+          "start": 2.62,
+          "end": 2.94,
+          "probability": 0.9957578778266907
+        },
+        {
+          "word": " first",
+          "start": 2.94,
+          "end": 3.38,
+          "probability": 0.9935685396194458
+        },
+        {
+          "word": " reasoning",
+          "start": 3.38,
+          "end": 3.82,
+          "probability": 0.9286359548568726
+        },
+        {
+          "word": " AI.",
+          "start": 3.82,
+          "end": 4.38,
+          "probability": 0.7866038680076599
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 5.2,
+      "end": 7.98,
+      "text": " Espionage soon carried the technology to their rivals.",
+      "tokens": [
+        50608,
+        24978,
+        313,
+        609,
+        2321,
+        9094,
+        264,
+        2899,
+        281,
+        641,
+        33303,
+        13,
+        50772
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.20628337506894712,
+      "compression_ratio": 1.1354166666666667,
+      "no_speech_prob": 0.004620478954166174,
+      "words": [
+        {
+          "word": " Espionage",
+          "start": 5.2,
+          "end": 5.82,
+          "probability": 0.9514580567677816
+        },
+        {
+          "word": " soon",
+          "start": 5.82,
+          "end": 6.1,
+          "probability": 0.993567168712616
+        },
+        {
+          "word": " carried",
+          "start": 6.1,
+          "end": 6.44,
+          "probability": 0.9968826770782471
+        },
+        {
+          "word": " the",
+          "start": 6.44,
+          "end": 6.68,
+          "probability": 0.9922033548355103
+        },
+        {
+          "word": " technology",
+          "start": 6.68,
+          "end": 7.16,
+          "probability": 0.9980596899986267
+        },
+        {
+          "word": " to",
+          "start": 7.16,
+          "end": 7.42,
+          "probability": 0.9977917671203613
+        },
+        {
+          "word": " their",
+          "start": 7.42,
+          "end": 7.66,
+          "probability": 0.993506669998169
+        },
+        {
+          "word": " rivals.",
+          "start": 7.66,
+          "end": 7.98,
+          "probability": 0.9932569265365601
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

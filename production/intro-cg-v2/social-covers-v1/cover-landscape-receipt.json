@@ -1,0 +1,14 @@
+{
+  "mode": "built-in image_gen",
+  "output_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/social-covers-v1/cover-landscape-16x9.png",
+  "source_generated_path": "/Users/kelovp/.codex/generated_images/01a18da4-d16b-7e90-881f-f039fdb92fce/exec-189dcbbe-b0e1-4e35-ae51-b81ff9fb2d97.png",
+  "sha256": "3818b09c549949c74e3a124c844730392c748159ae558952f88ba71a55fdeed2",
+  "bytes": 2941317,
+  "actual_size": [
+    1672,
+    941
+  ],
+  "requested_aspect_ratio": "16:9",
+  "prompt_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/social-covers-v1/cover-landscape-prompt.txt",
+  "author_visual_check": "Three recognizable commanders, Chinese title and supportingtext rendered correctly, dramatic navy/warm cinematic montage, root independentreview pending"
+}

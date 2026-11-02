@@ -1,0 +1,110 @@
+{
+  "text": " The joint fleet entered an ambush, 120 kilometers from the floating island.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.92,
+      "text": " The joint fleet entered an ambush, 120 kilometers from the floating island.",
+      "tokens": [
+        50364,
+        440,
+        7225,
+        19396,
+        9065,
+        364,
+        38143,
+        11,
+        10411,
+        13904,
+        490,
+        264,
+        12607,
+        6077,
+        13,
+        50614
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3061557938070858,
+      "compression_ratio": 1.0135135135135136,
+      "no_speech_prob": 0.03401103988289833,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.8414430022239685
+        },
+        {
+          "word": " joint",
+          "start": 0.3,
+          "end": 0.56,
+          "probability": 0.5280895233154297
+        },
+        {
+          "word": " fleet",
+          "start": 0.56,
+          "end": 0.88,
+          "probability": 0.9944992065429688
+        },
+        {
+          "word": " entered",
+          "start": 0.88,
+          "end": 1.2,
+          "probability": 0.9936654567718506
+        },
+        {
+          "word": " an",
+          "start": 1.2,
+          "end": 1.54,
+          "probability": 0.973527729511261
+        },
+        {
+          "word": " ambush,",
+          "start": 1.54,
+          "end": 1.94,
+          "probability": 0.9925099611282349
+        },
+        {
+          "word": " 120",
+          "start": 2.56,
+          "end": 3.14,
+          "probability": 0.9616132378578186
+        },
+        {
+          "word": " kilometers",
+          "start": 3.14,
+          "end": 3.84,
+          "probability": 0.48198840022087097
+        },
+        {
+          "word": " from",
+          "start": 3.84,
+          "end": 4.12,
+          "probability": 0.9961877465248108
+        },
+        {
+          "word": " the",
+          "start": 4.12,
+          "end": 4.34,
+          "probability": 0.9964002370834351
+        },
+        {
+          "word": " floating",
+          "start": 4.34,
+          "end": 4.54,
+          "probability": 0.9829398393630981
+        },
+        {
+          "word": " island.",
+          "start": 4.54,
+          "end": 4.92,
+          "probability": 0.9864923357963562
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "124823db76caa1458f1797b710fe90ccb90eaa037de2d24baa31259d4870cacd"
+}

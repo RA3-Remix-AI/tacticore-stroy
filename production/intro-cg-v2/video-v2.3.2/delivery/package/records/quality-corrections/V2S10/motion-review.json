@@ -1,0 +1,36 @@
+{
+  "status": "pass",
+  "shot_id": "V2S10",
+  "reviewer": "/root/video_qa independent actual video reviewer; not V10 revision author",
+  "created_at": "2026-10-30T18:08:45.989674+08:00",
+  "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S10/outputs/V2S10.mp4",
+  "video_sha256": "a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12",
+  "task_id": "async_video_08978762be14d23d4b00fb34769714a6",
+  "resource_uris": [
+    "hogi://video/a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12.mp4"
+  ],
+  "actual_view_completed": true,
+  "method": "Actually viewed decoded 3fps time sequence covering the complete approximately seven-second clip, including late frames.",
+  "evidence": [
+    "All sampled frames retain the same low-oblique same-side sea space; sun remains at screen right and shoreline orientation stays consistent. No late dissolve, alternate high-angle scene, or viewpoint reversal appears.",
+    "Central sea-form tower and radial hull retain their geometry and waterline throughout. The fortress cruises with persistent sea motion while the foreground hydrofoil moves toward screen left and leaves the near frame with a continuous wake.",
+    "Small ships remain separated from the fortress and sea surface. No gunfire, floating-head transformation, obvious unit fusion, readable text, or watermark is visible in the samples."
+  ],
+  "contact_sheet": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/qa-batch-a/V2S10-correction-dense.jpg",
+  "technical": {
+    "video": [
+      [
+        1280,
+        720,
+        "24/1",
+        "7.041667"
+      ]
+    ],
+    "audio_track_count": 1
+  },
+  "approved_for_selection": true,
+  "limitations": [
+    "This is sampled-frame visual approval, not frame-by-frame motion or audio-content listening approval."
+  ],
+  "original_and_candidate_unmodified": true
+}

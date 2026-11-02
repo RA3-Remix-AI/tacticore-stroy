@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:44:52.218692+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvusd57a_13a3d57790cc4d4e.png",
+      "file_uri": "hogi://image/mvusd57a_13a3d57790cc4d4e.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "d23-turn-start.png",
+      "size": 3035315,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvusd57a_13a3d57790cc4d4e.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "text": " In their own harbors, Soviet crews prepared to sail. Their new sea power promised to close a dangerous gap.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.64,
+      "text": " In their own harbors, Soviet crews prepared to sail.",
+      "tokens": [
+        50364,
+        682,
+        641,
+        1065,
+        2233,
+        65,
+        830,
+        11,
+        11348,
+        31477,
+        4927,
+        281,
+        15758,
+        13,
+        50540
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.22599600101339407,
+      "compression_ratio": 1.1888888888888889,
+      "no_speech_prob": 0.010398229584097862,
+      "words": [
+        {
+          "word": " In",
+          "start": 0.0,
+          "end": 0.28,
+          "probability": 0.905850350856781
+        },
+        {
+          "word": " their",
+          "start": 0.28,
+          "end": 0.52,
+          "probability": 0.9969416260719299
+        },
+        {
+          "word": " own",
+          "start": 0.52,
+          "end": 0.82,
+          "probability": 0.9970667958259583
+        },
+        {
+          "word": " harbors,",
+          "start": 0.82,
+          "end": 1.6,
+          "probability": 0.9372361501057943
+        },
+        {
+          "word": " Soviet",
+          "start": 2.02,
+          "end": 2.22,
+          "probability": 0.8894475698471069
+        },
+        {
+          "word": " crews",
+          "start": 2.22,
+          "end": 2.6,
+          "probability": 0.989046037197113
+        },
+        {
+          "word": " prepared",
+          "start": 2.6,
+          "end": 3.06,
+          "probability": 0.9516430497169495
+        },
+        {
+          "word": " to",
+          "start": 3.06,
+          "end": 3.4,
+          "probability": 0.9993688464164734
+        },
+        {
+          "word": " sail.",
+          "start": 3.4,
+          "end": 3.64,
+          "probability": 0.9992067217826843
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.56,
+      "end": 7.78,
+      "text": " Their new sea power promised to close a dangerous gap.",
+      "tokens": [
+        50584,
+        6710,
+        777,
+        4158,
+        1347,
+        10768,
+        281,
+        1998,
+        257,
+        5795,
+        7417,
+        13,
+        50760
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.22599600101339407,
+      "compression_ratio": 1.1888888888888889,
+      "no_speech_prob": 0.010398229584097862,
+      "words": [
+        {
+          "word": " Their",
+          "start": 4.56,
+          "end": 4.78,
+          "probability": 0.9867410063743591
+        },
+        {
+          "word": " new",
+          "start": 4.78,
+          "end": 5.06,
+          "probability": 0.9971175193786621
+        },
+        {
+          "word": " sea",
+          "start": 5.06,
+          "end": 5.4,
+          "probability": 0.9413997530937195
+        },
+        {
+          "word": " power",
+          "start": 5.4,
+          "end": 5.72,
+          "probability": 0.9382812976837158
+        },
+        {
+          "word": " promised",
+          "start": 5.72,
+          "end": 6.1,
+          "probability": 0.9943300485610962
+        },
+        {
+          "word": " to",
+          "start": 6.1,
+          "end": 6.46,
+          "probability": 0.998997151851654
+        },
+        {
+          "word": " close",
+          "start": 6.46,
+          "end": 6.62,
+          "probability": 0.9980202913284302
+        },
+        {
+          "word": " a",
+          "start": 6.62,
+          "end": 6.94,
+          "probability": 0.9975861310958862
+        },
+        {
+          "word": " dangerous",
+          "start": 6.94,
+          "end": 7.44,
+          "probability": 0.9971542358398438
+        },
+        {
+          "word": " gap.",
+          "start": 7.44,
+          "end": 7.78,
+          "probability": 0.9952722191810608
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

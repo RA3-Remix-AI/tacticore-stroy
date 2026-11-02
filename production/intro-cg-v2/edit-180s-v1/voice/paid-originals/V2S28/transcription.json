@@ -1,0 +1,80 @@
+{
+  "text": " No winners. Armsmakers still profited.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.08,
+      "text": " No winners.",
+      "tokens": [
+        50364,
+        883,
+        17193,
+        13,
+        50414
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.794928755078997,
+      "compression_ratio": 0.8636363636363636,
+      "no_speech_prob": 0.05156197026371956,
+      "words": [
+        {
+          "word": " No",
+          "start": 0.0,
+          "end": 0.54,
+          "probability": 0.7578869462013245
+        },
+        {
+          "word": " winners.",
+          "start": 0.54,
+          "end": 1.08,
+          "probability": 0.9518713355064392
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.56,
+      "end": 4.12,
+      "text": " Armsmakers still profited.",
+      "tokens": [
+        50414,
+        42561,
+        15870,
+        920,
+        1740,
+        1226,
+        13,
+        50572
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.794928755078997,
+      "compression_ratio": 0.8636363636363636,
+      "no_speech_prob": 0.05156197026371956,
+      "words": [
+        {
+          "word": " Armsmakers",
+          "start": 2.56,
+          "end": 3.14,
+          "probability": 0.5893667340278625
+        },
+        {
+          "word": " still",
+          "start": 3.14,
+          "end": 3.68,
+          "probability": 0.9896458983421326
+        },
+        {
+          "word": " profited.",
+          "start": 3.68,
+          "end": 4.12,
+          "probability": 0.987407922744751
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "5534957da4bbe918933261428d2537400d8756db44ba19f6d1f7387671d7bccb"
+}

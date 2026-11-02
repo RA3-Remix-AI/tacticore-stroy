@@ -1,0 +1,67 @@
+{
+  "text": " The Soviets saw retreat as betrayal.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.48,
+      "text": " The Soviets saw retreat as betrayal.",
+      "tokens": [
+        50364,
+        440,
+        41354,
+        1866,
+        15505,
+        382,
+        42700,
+        13,
+        50494
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3337847709655762,
+      "compression_ratio": 0.8571428571428571,
+      "no_speech_prob": 0.05301171913743019,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.7335298657417297
+        },
+        {
+          "word": " Soviets",
+          "start": 0.3,
+          "end": 0.74,
+          "probability": 0.9522109627723694
+        },
+        {
+          "word": " saw",
+          "start": 0.74,
+          "end": 1.02,
+          "probability": 0.9963271021842957
+        },
+        {
+          "word": " retreat",
+          "start": 1.02,
+          "end": 1.6,
+          "probability": 0.9731822609901428
+        },
+        {
+          "word": " as",
+          "start": 1.6,
+          "end": 1.98,
+          "probability": 0.9926798343658447
+        },
+        {
+          "word": " betrayal.",
+          "start": 1.98,
+          "end": 2.48,
+          "probability": 0.9940430521965027
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "46cb34e27b396893b339019b39fba2c6a7a6cbe8fce2646c4b99a7e4db483341"
+}

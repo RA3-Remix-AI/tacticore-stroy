@@ -1,0 +1,212 @@
+{
+  "text": " The allied fleet departed as well. Zeus was ready. Across the sea, preparations hardened into a decision. No retreat.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.38,
+      "text": " The allied fleet departed as well.",
+      "tokens": [
+        50364,
+        440,
+        41969,
+        19396,
+        47018,
+        382,
+        731,
+        13,
+        50496
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.30585979692863696,
+      "compression_ratio": 1.17,
+      "no_speech_prob": 0.006872913334518671,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.38,
+          "probability": 0.8816989660263062
+        },
+        {
+          "word": " allied",
+          "start": 0.38,
+          "end": 0.66,
+          "probability": 0.8008670806884766
+        },
+        {
+          "word": " fleet",
+          "start": 0.66,
+          "end": 1.0,
+          "probability": 0.996513307094574
+        },
+        {
+          "word": " departed",
+          "start": 1.0,
+          "end": 1.46,
+          "probability": 0.9969183206558228
+        },
+        {
+          "word": " as",
+          "start": 1.46,
+          "end": 1.78,
+          "probability": 0.9886115193367004
+        },
+        {
+          "word": " well.",
+          "start": 1.78,
+          "end": 2.38,
+          "probability": 0.9975581169128418
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.92,
+      "end": 4.04,
+      "text": " Zeus was ready.",
+      "tokens": [
+        50496,
+        35003,
+        390,
+        1919,
+        13,
+        50596
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.30585979692863696,
+      "compression_ratio": 1.17,
+      "no_speech_prob": 0.006872913334518671,
+      "words": [
+        {
+          "word": " Zeus",
+          "start": 2.92,
+          "end": 3.12,
+          "probability": 0.9697768092155457
+        },
+        {
+          "word": " was",
+          "start": 3.12,
+          "end": 3.56,
+          "probability": 0.9979488253593445
+        },
+        {
+          "word": " ready.",
+          "start": 3.56,
+          "end": 4.04,
+          "probability": 0.9991719722747803
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.84,
+      "end": 8.08,
+      "text": " Across the sea, preparations hardened into a decision.",
+      "tokens": [
+        50596,
+        34527,
+        264,
+        4158,
+        11,
+        34122,
+        42605,
+        666,
+        257,
+        3537,
+        13,
+        50792
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.30585979692863696,
+      "compression_ratio": 1.17,
+      "no_speech_prob": 0.006872913334518671,
+      "words": [
+        {
+          "word": " Across",
+          "start": 4.84,
+          "end": 5.12,
+          "probability": 0.9920563101768494
+        },
+        {
+          "word": " the",
+          "start": 5.12,
+          "end": 5.4,
+          "probability": 0.9986170530319214
+        },
+        {
+          "word": " sea,",
+          "start": 5.4,
+          "end": 5.76,
+          "probability": 0.9848901629447937
+        },
+        {
+          "word": " preparations",
+          "start": 6.46,
+          "end": 6.6,
+          "probability": 0.9794502854347229
+        },
+        {
+          "word": " hardened",
+          "start": 6.6,
+          "end": 7.14,
+          "probability": 0.998218834400177
+        },
+        {
+          "word": " into",
+          "start": 7.14,
+          "end": 7.5,
+          "probability": 0.9936277866363525
+        },
+        {
+          "word": " a",
+          "start": 7.5,
+          "end": 7.8,
+          "probability": 0.9956383109092712
+        },
+        {
+          "word": " decision.",
+          "start": 7.8,
+          "end": 8.08,
+          "probability": 0.9969504475593567
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 8.72,
+      "end": 9.6,
+      "text": " No retreat.",
+      "tokens": [
+        50792,
+        883,
+        15505,
+        13,
+        50856
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.30585979692863696,
+      "compression_ratio": 1.17,
+      "no_speech_prob": 0.006872913334518671,
+      "words": [
+        {
+          "word": " No",
+          "start": 8.72,
+          "end": 9.08,
+          "probability": 0.8145846128463745
+        },
+        {
+          "word": " retreat.",
+          "start": 9.08,
+          "end": 9.6,
+          "probability": 0.9890457987785339
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

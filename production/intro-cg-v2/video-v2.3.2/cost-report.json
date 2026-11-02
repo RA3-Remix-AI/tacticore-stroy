@@ -1,0 +1,4061 @@
+{
+  "at": "2026-10-30T10:17:48.556085+00:00",
+  "scope": "Original and separately retained quality-correction outputs; no image cost. Successful-output charge uses live points cost chargedAmount; failed-attempt attribution may be unavailable.",
+  "downloaded_shots": 28,
+  "original_downloaded_outputs": 28,
+  "correction_downloaded_outputs": 4,
+  "downloaded_outputs": 32,
+  "downloaded_total_seconds": 192.16,
+  "settled_output_count": 32,
+  "settled_output_consumed_points": 4180,
+  "remaining_unsettled_output_uris": [],
+  "planned_generated_seconds": 165,
+  "estimated_generation_points": 3630,
+  "current_balance": {
+    "ok": true,
+    "type": "points_balance",
+    "data": {
+      "points": 1902,
+      "tier": "plus",
+      "description": "当前用户是 plus 会员，可以使用所有模型。",
+      "disabledModels": []
+    }
+  },
+  "account_ledger_since_runtime_start": [
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T10:08:05.197847+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -154,
+      "createdAt": "2026-10-30T10:00:07.903312+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T09:58:50.138556+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T09:57:38.765252+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -154,
+      "createdAt": "2026-10-30T09:53:07.604669+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -176,
+      "createdAt": "2026-10-30T09:49:46.32795+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/f6a96350c381e86b4fb5dba127fe7767394baa333e0b59154d14eb1da04e6790.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": 176,
+      "createdAt": "2026-10-30T09:49:34.874751+00:00",
+      "model": "seedance2.5",
+      "reason": "冻结取消，积分返还",
+      "status": "success",
+      "taskId": "dbacf36a-c076-4721-b9c9-75123ff430a7",
+      "type": "limited_freeze_return"
+    },
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T09:49:21.335715+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/be7c6eeb95d0e5747fb917d900755037a3c43f6737ef90251c76809fe8d81251.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": 132,
+      "createdAt": "2026-10-30T09:49:07.947296+00:00",
+      "model": "seedance2.5",
+      "reason": "冻结取消，积分返还",
+      "status": "success",
+      "taskId": "1bd2bc48-3431-41da-a3a7-55a706105dc3",
+      "type": "limited_freeze_return"
+    },
+    {
+      "amount": -176,
+      "createdAt": "2026-10-30T09:48:29.741892+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/fc20e6929a042aa4ff77277d93b0e5bd510cc0ecc69622cb462aaf6797d8a82c.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -176,
+      "createdAt": "2026-10-30T09:48:29.643436+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -176,
+      "createdAt": "2026-10-30T09:48:28.213146+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "dbacf36a-c076-4721-b9c9-75123ff430a7",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -88,
+      "createdAt": "2026-10-30T09:48:27.970297+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -110,
+      "createdAt": "2026-10-30T09:48:26.828373+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -110,
+      "createdAt": "2026-10-30T09:48:26.695677+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/b0e7b986735c5301481783c312fabae1dbe0e99fc82aa2438e1ab08205499b0b.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -110,
+      "createdAt": "2026-10-30T09:48:25.279153+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -110,
+      "createdAt": "2026-10-30T09:48:25.120846+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T09:48:23.610497+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/4e1a1d48adbab5b3f3d40dc5335354b6cfcecc4188cc86fc7d2f80f1753184af.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -154,
+      "createdAt": "2026-10-30T09:48:23.152439+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/c9fd537df33c1e18b5cd9b279401fae190a1ea909716da7e47d070fd4233afc3.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T09:48:22.078538+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -110,
+      "createdAt": "2026-10-30T09:48:21.757289+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/9a9c0974a7f4b96cffc48087425acb1a97ac1268d8d502e23bc33747eb1ae4aa.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -110,
+      "createdAt": "2026-10-30T09:48:20.687768+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -110,
+      "createdAt": "2026-10-30T09:48:20.520877+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/04182164fd8f4e9c22514b1ace3b4c902510e22b3a36ff14dc6a42dee551a8da.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T09:48:19.352666+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T09:48:19.181402+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/2b490a0a6f50f373713c7ce35319714c4fdee980c3bd7a2534b515bdc6c90da5.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -88,
+      "createdAt": "2026-10-30T09:48:17.92168+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -176,
+      "createdAt": "2026-10-30T09:48:17.819076+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/1d97cd0b8736960d1333346c7ecc73b587a7ce5cbd590596e1c4c8225209c3dd.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -88,
+      "createdAt": "2026-10-30T09:48:15.871486+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T09:48:15.748225+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/6b0d2c3ec45076a9206ddbb158643ef75c59d60530f4586469630682ae695360.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T09:48:14.564002+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/3f22b3189b6f4ad2f4bd682483bdacdc264fbcb322d5a68182d0ed67234f916b.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T09:48:13.084593+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "1bd2bc48-3431-41da-a3a7-55a706105dc3",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -154,
+      "createdAt": "2026-10-30T09:48:12.920941+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/206b7ec1b4439da59d169b0ef8cc035626ec40154d700097d7d15038f667edc7.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -110,
+      "createdAt": "2026-10-30T09:48:11.454827+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/d6f62f2ca983a83086d63bba2eeb53617b7449d0476f6223741aa41ee9004d37.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T09:48:11.408061+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/ea958648a4306c989b686e1da46c941724e31fe48f3bba4d591385260abab515.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T09:43:34.995016+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/bdd74ee88c1be05c59a8918cb57d2e7a43adfc4aa4b88aeedcae955e22cac91b.mp4",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": 132,
+      "createdAt": "2026-10-30T09:43:27.988961+00:00",
+      "model": "seedance2.5",
+      "reason": "冻结取消，积分返还",
+      "status": "success",
+      "taskId": "dbbf2e10-29c6-454b-98d3-1e2bca0ab784",
+      "type": "limited_freeze_return"
+    },
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T09:43:06.129158+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "dbbf2e10-29c6-454b-98d3-1e2bca0ab784",
+      "type": "points_consume_video"
+    },
+    {
+      "amount": -132,
+      "createdAt": "2026-10-30T09:43:05.922192+00:00",
+      "model": "seedance2.5",
+      "reason": "积分核销(冻结确认)",
+      "status": "success",
+      "taskId": "hogi://video/e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c.mp4",
+      "type": "points_consume_video"
+    }
+  ],
+  "account_ledger_net_consumed_points": 4180,
+  "account_ledger_scope_caveat": "Account-wide entries since runtime start; raw task UUIDs can differ from async task IDs. Refund/freeze-return is not automatically attributable to a shot. Some in-flight or returned entries can settle asynchronously.",
+  "ledger_has_more": true,
+  "first_attempt_archives": [
+    {
+      "shot_id": "V2S10",
+      "task_id": "async_video_697f899c2b89c307f9a52ff6b279dbe6",
+      "error": {
+        "code": "GENAI_SEEDANCE25_REFERENCE_IMAGE_ASPECT_RATIO_OUT_OF_RANGE",
+        "message": "Seedance2.5 第 4 张参考图 hogi://image/mvusc4hz_df79830375ee909c.png 宽高比 2.50（1983x793）超出支持范围 [0.4, 2.5]，请调整图片比例后重试"
+      },
+      "output_uris": [],
+      "billing_status": "No output URI for points-cost lookup. No task-ID-matched charge/refund in exposed ledger; exact failed-attempt billing not independently attributable. Do not treat absent output as proof of zero charge."
+    }
+  ],
+  "technical_issues": [],
+  "shots": [
+    {
+      "shot_id": "V2S10",
+      "generation_stage": "quality_correction",
+      "generation_status": "succeeded",
+      "task_id": "async_video_08978762be14d23d4b00fb34769714a6",
+      "outputs": [
+        {
+          "uri": "hogi://video/a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12.mp4",
+          "sha256": "a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12",
+          "bytes": 10481033,
+          "duration_seconds": 7.071995,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12.mp4",
+            "status": "charged",
+            "chargedAmount": -154,
+            "chargedAt": "2026-10-30T10:00:07.903312+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T10:03:55.074391+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 154,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 7,
+              "duration": 7,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 7s，分辨率 720p = 154 盒饭",
+            "consumed_points": 154
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S11",
+      "generation_stage": "quality_correction",
+      "generation_status": "succeeded",
+      "task_id": "async_video_540f7353238df47220c346006696e0bb",
+      "outputs": [
+        {
+          "uri": "hogi://video/c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4.mp4",
+          "sha256": "c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4",
+          "bytes": 8218612,
+          "duration_seconds": 6.048,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4.mp4",
+            "status": "charged",
+            "chargedAmount": -132,
+            "chargedAt": "2026-10-30T09:57:38.765252+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T10:01:31.513834+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 132,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 6,
+              "duration": 6,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+            "consumed_points": 132
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S21",
+      "generation_stage": "quality_correction",
+      "generation_status": "succeeded",
+      "task_id": "async_video_1718161426eeccc2fb57fcc6a1250e51",
+      "outputs": [
+        {
+          "uri": "hogi://video/6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c.mp4",
+          "sha256": "6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c",
+          "bytes": 12041238,
+          "duration_seconds": 6.08,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c.mp4",
+            "status": "charged",
+            "chargedAmount": -132,
+            "chargedAt": "2026-10-30T09:58:50.138556+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T10:02:21.704408+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 132,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 6,
+              "duration": 6,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+            "consumed_points": 132
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S21",
+      "generation_stage": "quality_correction",
+      "generation_status": "succeeded",
+      "task_id": "async_video_7e160e58d88cfc25e46682179c205beb",
+      "outputs": [
+        {
+          "uri": "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4",
+          "sha256": "e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617",
+          "bytes": 12933276,
+          "duration_seconds": 6.048,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4",
+            "status": "charged",
+            "chargedAmount": -132,
+            "chargedAt": "2026-10-30T10:08:05.197847+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T10:16:53.936324+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 132,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 6,
+              "duration": 6,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+            "consumed_points": 132
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S03",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_bec247ebee53324debb3d2416eb8959e",
+      "outputs": [
+        {
+          "uri": "hogi://video/e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c.mp4",
+          "sha256": "e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c",
+          "bytes": 6973455,
+          "duration_seconds": 6.08,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c.mp4",
+            "status": "charged",
+            "chargedAmount": -132,
+            "chargedAt": "2026-10-30T09:43:05.922192+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:46:37.274624+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 132,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 6,
+              "duration": 6,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+            "consumed_points": 132
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S04",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_0a10fe81d79d10a6b1a77f731f834760",
+      "outputs": [
+        {
+          "uri": "hogi://video/ea958648a4306c989b686e1da46c941724e31fe48f3bba4d591385260abab515.mp4",
+          "sha256": "ea958648a4306c989b686e1da46c941724e31fe48f3bba4d591385260abab515",
+          "bytes": 10459165,
+          "duration_seconds": 6.08,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/ea958648a4306c989b686e1da46c941724e31fe48f3bba4d591385260abab515.mp4",
+            "status": "charged",
+            "chargedAmount": -132,
+            "chargedAt": "2026-10-30T09:48:11.408061+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:46.107577+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 132,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 6,
+              "duration": 6,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+            "consumed_points": 132
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S05",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_ad3e74efb2a1f52e817e9ef76b30d4d2",
+      "outputs": [
+        {
+          "uri": "hogi://video/d6f62f2ca983a83086d63bba2eeb53617b7449d0476f6223741aa41ee9004d37.mp4",
+          "sha256": "d6f62f2ca983a83086d63bba2eeb53617b7449d0476f6223741aa41ee9004d37",
+          "bytes": 3240455,
+          "duration_seconds": 5.056009,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/d6f62f2ca983a83086d63bba2eeb53617b7449d0476f6223741aa41ee9004d37.mp4",
+            "status": "charged",
+            "chargedAmount": -110,
+            "chargedAt": "2026-10-30T09:48:11.454827+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:50:29.657787+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 110,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 5,
+              "duration": 5,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+            "consumed_points": 110
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S07",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_d1f16af050a5e674e8cd668763bab158",
+      "outputs": [
+        {
+          "uri": "hogi://video/206b7ec1b4439da59d169b0ef8cc035626ec40154d700097d7d15038f667edc7.mp4",
+          "sha256": "206b7ec1b4439da59d169b0ef8cc035626ec40154d700097d7d15038f667edc7",
+          "bytes": 13975495,
+          "duration_seconds": 7.072,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/206b7ec1b4439da59d169b0ef8cc035626ec40154d700097d7d15038f667edc7.mp4",
+            "status": "charged",
+            "chargedAmount": -154,
+            "chargedAt": "2026-10-30T09:48:12.920941+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:55:32.451033+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 154,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 7,
+              "duration": 7,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 7s，分辨率 720p = 154 盒饭",
+            "consumed_points": 154
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S08",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_267bfb7c03837872aac94babb6fa30b0",
+      "outputs": [
+        {
+          "uri": "hogi://video/be7c6eeb95d0e5747fb917d900755037a3c43f6737ef90251c76809fe8d81251.mp4",
+          "sha256": "be7c6eeb95d0e5747fb917d900755037a3c43f6737ef90251c76809fe8d81251",
+          "bytes": 9284770,
+          "duration_seconds": 6.08,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/be7c6eeb95d0e5747fb917d900755037a3c43f6737ef90251c76809fe8d81251.mp4",
+            "status": "charged",
+            "chargedAmount": -132,
+            "chargedAt": "2026-10-30T09:49:21.335715+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:59.093874+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 132,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 6,
+              "duration": 6,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+            "consumed_points": 132
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S09",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_7e0608737fabbf0d69f3e046de2c8464",
+      "outputs": [
+        {
+          "uri": "hogi://video/bdd74ee88c1be05c59a8918cb57d2e7a43adfc4aa4b88aeedcae955e22cac91b.mp4",
+          "sha256": "bdd74ee88c1be05c59a8918cb57d2e7a43adfc4aa4b88aeedcae955e22cac91b",
+          "bytes": 11180677,
+          "duration_seconds": 6.08,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/bdd74ee88c1be05c59a8918cb57d2e7a43adfc4aa4b88aeedcae955e22cac91b.mp4",
+            "status": "charged",
+            "chargedAmount": -132,
+            "chargedAt": "2026-10-30T09:43:34.995016+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:46:08.171496+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 132,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 6,
+              "duration": 6,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+            "consumed_points": 132
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S10",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_b6f6c2c6148fe67a445778bd91fd29bf",
+      "outputs": [
+        {
+          "uri": "hogi://video/87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289.mp4",
+          "sha256": "87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289",
+          "bytes": 9507620,
+          "duration_seconds": 7.071995,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289.mp4",
+            "status": "charged",
+            "chargedAmount": -154,
+            "chargedAt": "2026-10-30T09:53:07.604669+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:56:03.8856+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 154,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 7,
+              "duration": 7,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 7s，分辨率 720p = 154 盒饭",
+            "consumed_points": 154
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S11",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_734653d16af931670dd79b42a0e624fc",
+      "outputs": [
+        {
+          "uri": "hogi://video/3f22b3189b6f4ad2f4bd682483bdacdc264fbcb322d5a68182d0ed67234f916b.mp4",
+          "sha256": "3f22b3189b6f4ad2f4bd682483bdacdc264fbcb322d5a68182d0ed67234f916b",
+          "bytes": 7676958,
+          "duration_seconds": 6.08,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/3f22b3189b6f4ad2f4bd682483bdacdc264fbcb322d5a68182d0ed67234f916b.mp4",
+            "status": "charged",
+            "chargedAmount": -132,
+            "chargedAt": "2026-10-30T09:48:14.564002+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:40.551568+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 132,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 6,
+              "duration": 6,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+            "consumed_points": 132
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S12",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_de0ab4376f5b46f85def7770771aeefa",
+      "outputs": [
+        {
+          "uri": "hogi://video/6b0d2c3ec45076a9206ddbb158643ef75c59d60530f4586469630682ae695360.mp4",
+          "sha256": "6b0d2c3ec45076a9206ddbb158643ef75c59d60530f4586469630682ae695360",
+          "bytes": 8200206,
+          "duration_seconds": 6.08,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/6b0d2c3ec45076a9206ddbb158643ef75c59d60530f4586469630682ae695360.mp4",
+            "status": "charged",
+            "chargedAmount": -132,
+            "chargedAt": "2026-10-30T09:48:15.748225+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:52:49.889355+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 132,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 6,
+              "duration": 6,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+            "consumed_points": 132
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S13",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_f7539f83235af6fa1f9850f780968be5",
+      "outputs": [
+        {
+          "uri": "hogi://video/ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055.mp4",
+          "sha256": "ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055",
+          "bytes": 8088973,
+          "duration_seconds": 4.064,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055.mp4",
+            "status": "charged",
+            "chargedAmount": -88,
+            "chargedAt": "2026-10-30T09:48:15.871486+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:34.799048+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 88,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 4,
+              "duration": 4,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 4s，分辨率 720p = 88 盒饭",
+            "consumed_points": 88
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S14",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_6e367774ac763bfd6ae3d29b38cc2ca9",
+      "outputs": [
+        {
+          "uri": "hogi://video/6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5.mp4",
+          "sha256": "6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5",
+          "bytes": 5467691,
+          "duration_seconds": 4.064,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5.mp4",
+            "status": "charged",
+            "chargedAmount": -88,
+            "chargedAt": "2026-10-30T09:48:17.92168+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:56:24.524434+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 88,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 4,
+              "duration": 4,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 4s，分辨率 720p = 88 盒饭",
+            "consumed_points": 88
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S15",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_745fd95acc64d7cdf75caea5df069d08",
+      "outputs": [
+        {
+          "uri": "hogi://video/1d97cd0b8736960d1333346c7ecc73b587a7ce5cbd590596e1c4c8225209c3dd.mp4",
+          "sha256": "1d97cd0b8736960d1333346c7ecc73b587a7ce5cbd590596e1c4c8225209c3dd",
+          "bytes": 13888431,
+          "duration_seconds": 8.064,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/1d97cd0b8736960d1333346c7ecc73b587a7ce5cbd590596e1c4c8225209c3dd.mp4",
+            "status": "charged",
+            "chargedAmount": -176,
+            "chargedAt": "2026-10-30T09:48:17.819076+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:44.331512+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 176,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 8,
+              "duration": 8,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 8s，分辨率 720p = 176 盒饭",
+            "consumed_points": 176
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S16",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_e514c05e8e200566c4c945d6c839e250",
+      "outputs": [
+        {
+          "uri": "hogi://video/2b490a0a6f50f373713c7ce35319714c4fdee980c3bd7a2534b515bdc6c90da5.mp4",
+          "sha256": "2b490a0a6f50f373713c7ce35319714c4fdee980c3bd7a2534b515bdc6c90da5",
+          "bytes": 10602850,
+          "duration_seconds": 6.08,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/2b490a0a6f50f373713c7ce35319714c4fdee980c3bd7a2534b515bdc6c90da5.mp4",
+            "status": "charged",
+            "chargedAmount": -132,
+            "chargedAt": "2026-10-30T09:48:19.181402+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:55:13.994+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 132,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 6,
+              "duration": 6,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+            "consumed_points": 132
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S17",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_faef3a32f6a797c2325d4d4c4508f8ab",
+      "outputs": [
+        {
+          "uri": "hogi://video/2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f.mp4",
+          "sha256": "2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f",
+          "bytes": 9051185,
+          "duration_seconds": 6.08,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f.mp4",
+            "status": "charged",
+            "chargedAmount": -132,
+            "chargedAt": "2026-10-30T09:48:19.352666+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:56.123434+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 132,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 6,
+              "duration": 6,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+            "consumed_points": 132
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S18",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_68f6d8f3e9ddef169afb134dd141cb36",
+      "outputs": [
+        {
+          "uri": "hogi://video/04182164fd8f4e9c22514b1ace3b4c902510e22b3a36ff14dc6a42dee551a8da.mp4",
+          "sha256": "04182164fd8f4e9c22514b1ace3b4c902510e22b3a36ff14dc6a42dee551a8da",
+          "bytes": 8313570,
+          "duration_seconds": 5.056,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/04182164fd8f4e9c22514b1ace3b4c902510e22b3a36ff14dc6a42dee551a8da.mp4",
+            "status": "charged",
+            "chargedAmount": -110,
+            "chargedAt": "2026-10-30T09:48:20.520877+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:46.445168+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 110,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 5,
+              "duration": 5,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+            "consumed_points": 110
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S19",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_d5669ee3552e4acb6d8533026fc0a850",
+      "outputs": [
+        {
+          "uri": "hogi://video/d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381.mp4",
+          "sha256": "d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381",
+          "bytes": 5990179,
+          "duration_seconds": 5.056009,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381.mp4",
+            "status": "charged",
+            "chargedAmount": -110,
+            "chargedAt": "2026-10-30T09:48:20.687768+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:52:07.916052+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 110,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 5,
+              "duration": 5,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+            "consumed_points": 110
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S20",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_e2e86301f61698e001f8936e0686657b",
+      "outputs": [
+        {
+          "uri": "hogi://video/9a9c0974a7f4b96cffc48087425acb1a97ac1268d8d502e23bc33747eb1ae4aa.mp4",
+          "sha256": "9a9c0974a7f4b96cffc48087425acb1a97ac1268d8d502e23bc33747eb1ae4aa",
+          "bytes": 7598561,
+          "duration_seconds": 5.056,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/9a9c0974a7f4b96cffc48087425acb1a97ac1268d8d502e23bc33747eb1ae4aa.mp4",
+            "status": "charged",
+            "chargedAmount": -110,
+            "chargedAt": "2026-10-30T09:48:21.757289+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:26.870577+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 110,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 5,
+              "duration": 5,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+            "consumed_points": 110
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S21",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_f461dcc5a858d04ba0aad338e9dbfbff",
+      "outputs": [
+        {
+          "uri": "hogi://video/eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642.mp4",
+          "sha256": "eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642",
+          "bytes": 11947015,
+          "duration_seconds": 6.08,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642.mp4",
+            "status": "charged",
+            "chargedAmount": -132,
+            "chargedAt": "2026-10-30T09:48:22.078538+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:58.442915+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 132,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 6,
+              "duration": 6,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+            "consumed_points": 132
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S22",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_79f76fb7e411c17a6c0b5f7418728f75",
+      "outputs": [
+        {
+          "uri": "hogi://video/c9fd537df33c1e18b5cd9b279401fae190a1ea909716da7e47d070fd4233afc3.mp4",
+          "sha256": "c9fd537df33c1e18b5cd9b279401fae190a1ea909716da7e47d070fd4233afc3",
+          "bytes": 6045394,
+          "duration_seconds": 7.072,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/c9fd537df33c1e18b5cd9b279401fae190a1ea909716da7e47d070fd4233afc3.mp4",
+            "status": "charged",
+            "chargedAmount": -154,
+            "chargedAt": "2026-10-30T09:48:23.152439+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:53.041685+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 154,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 7,
+              "duration": 7,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 7s，分辨率 720p = 154 盒饭",
+            "consumed_points": 154
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S23",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_2dea5adf433844fd3f65448552de308d",
+      "outputs": [
+        {
+          "uri": "hogi://video/4e1a1d48adbab5b3f3d40dc5335354b6cfcecc4188cc86fc7d2f80f1753184af.mp4",
+          "sha256": "4e1a1d48adbab5b3f3d40dc5335354b6cfcecc4188cc86fc7d2f80f1753184af",
+          "bytes": 12517057,
+          "duration_seconds": 6.08,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/4e1a1d48adbab5b3f3d40dc5335354b6cfcecc4188cc86fc7d2f80f1753184af.mp4",
+            "status": "charged",
+            "chargedAmount": -132,
+            "chargedAt": "2026-10-30T09:48:23.610497+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:49.274366+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 132,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 6,
+              "duration": 6,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+            "consumed_points": 132
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S24",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_f1ce716b7635ae38fc3a99a6486bdef0",
+      "outputs": [
+        {
+          "uri": "hogi://video/bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822.mp4",
+          "sha256": "bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822",
+          "bytes": 7534397,
+          "duration_seconds": 5.056,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822.mp4",
+            "status": "charged",
+            "chargedAmount": -110,
+            "chargedAt": "2026-10-30T09:48:25.279153+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:42.139142+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 110,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 5,
+              "duration": 5,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+            "consumed_points": 110
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S25",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_2b2d689b3f4fc02773fabc9c7e242d88",
+      "outputs": [
+        {
+          "uri": "hogi://video/ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96.mp4",
+          "sha256": "ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96",
+          "bytes": 5982310,
+          "duration_seconds": 5.056,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96.mp4",
+            "status": "charged",
+            "chargedAmount": -110,
+            "chargedAt": "2026-10-30T09:48:25.120846+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:28.799924+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 110,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 5,
+              "duration": 5,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+            "consumed_points": 110
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S26",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_9b0f985a39f856429ca488042138070b",
+      "outputs": [
+        {
+          "uri": "hogi://video/b0e7b986735c5301481783c312fabae1dbe0e99fc82aa2438e1ab08205499b0b.mp4",
+          "sha256": "b0e7b986735c5301481783c312fabae1dbe0e99fc82aa2438e1ab08205499b0b",
+          "bytes": 6267929,
+          "duration_seconds": 5.056,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/b0e7b986735c5301481783c312fabae1dbe0e99fc82aa2438e1ab08205499b0b.mp4",
+            "status": "charged",
+            "chargedAmount": -110,
+            "chargedAt": "2026-10-30T09:48:26.695677+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:25.064382+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 110,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 5,
+              "duration": 5,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+            "consumed_points": 110
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S27",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_f900a38c202631e1adc573aa00ef4bbd",
+      "outputs": [
+        {
+          "uri": "hogi://video/c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48.mp4",
+          "sha256": "c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48",
+          "bytes": 4226557,
+          "duration_seconds": 5.056,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48.mp4",
+            "status": "charged",
+            "chargedAmount": -110,
+            "chargedAt": "2026-10-30T09:48:26.828373+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:39.577069+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 110,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 5,
+              "duration": 5,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+            "consumed_points": 110
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S28",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_bf628c7f63c6f51f81a659244f9e19af",
+      "outputs": [
+        {
+          "uri": "hogi://video/3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790.mp4",
+          "sha256": "3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790",
+          "bytes": 2227466,
+          "duration_seconds": 4.064,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790.mp4",
+            "status": "charged",
+            "chargedAmount": -88,
+            "chargedAt": "2026-10-30T09:48:27.970297+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:52:01.479667+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 88,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 4,
+              "duration": 4,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 4s，分辨率 720p = 88 盒饭",
+            "consumed_points": 88
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S29",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_27d7cab2d08aa2711f48df92aeb95fef",
+      "outputs": [
+        {
+          "uri": "hogi://video/f6a96350c381e86b4fb5dba127fe7767394baa333e0b59154d14eb1da04e6790.mp4",
+          "sha256": "f6a96350c381e86b4fb5dba127fe7767394baa333e0b59154d14eb1da04e6790",
+          "bytes": 7557850,
+          "duration_seconds": 8.063991,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/f6a96350c381e86b4fb5dba127fe7767394baa333e0b59154d14eb1da04e6790.mp4",
+            "status": "charged",
+            "chargedAmount": -176,
+            "chargedAt": "2026-10-30T09:49:46.32795+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:53:31.190593+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 176,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 8,
+              "duration": 8,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 8s，分辨率 720p = 176 盒饭",
+            "consumed_points": 176
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S30",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_ad9ac7b9e9565a5b44eeb8858a1c23b1",
+      "outputs": [
+        {
+          "uri": "hogi://video/fc20e6929a042aa4ff77277d93b0e5bd510cc0ecc69622cb462aaf6797d8a82c.mp4",
+          "sha256": "fc20e6929a042aa4ff77277d93b0e5bd510cc0ecc69622cb462aaf6797d8a82c",
+          "bytes": 7424019,
+          "duration_seconds": 8.064,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/fc20e6929a042aa4ff77277d93b0e5bd510cc0ecc69622cb462aaf6797d8a82c.mp4",
+            "status": "charged",
+            "chargedAmount": -176,
+            "chargedAt": "2026-10-30T09:48:29.741892+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:52:37.259444+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 176,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 8,
+              "duration": 8,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 8s，分辨率 720p = 176 盒饭",
+            "consumed_points": 176
+          }
+        }
+      ]
+    },
+    {
+      "shot_id": "V2S31",
+      "generation_stage": "original",
+      "generation_status": "succeeded",
+      "task_id": "async_video_31b9998b27cab50a09e8b6fb509776a4",
+      "outputs": [
+        {
+          "uri": "hogi://video/80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb.mp4",
+          "sha256": "80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb",
+          "bytes": 6648266,
+          "duration_seconds": 8.064,
+          "dimensions": [
+            [
+              1280,
+              720
+            ]
+          ],
+          "audio_tracks": 1,
+          "cost": {
+            "uri": "hogi://video/80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb.mp4",
+            "status": "charged",
+            "chargedAmount": -176,
+            "chargedAt": "2026-10-30T09:48:29.643436+00:00",
+            "generation": {
+              "mcpMethodName": "generate_video_seedance25",
+              "type": "2",
+              "success": true,
+              "createdAt": "2026-10-30T09:51:56.592964+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 176,
+              "pricingId": 52,
+              "pricingName": "Seedance 2.5",
+              "pricingNameAliases": [],
+              "reason": "AI生视频服务",
+              "tier": "member",
+              "unitPrice": 22,
+              "isVideoGeneration": true,
+              "audioPricingMode": "fixed",
+              "usesAudioDurationPricing": false,
+              "billedDuration": 8,
+              "duration": 8,
+              "referenceVideoDuration": 0,
+              "resolution": "720p",
+              "mcpMethodName": "generate_video_seedance25"
+            },
+            "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 8s，分辨率 720p = 176 盒饭",
+            "consumed_points": 176
+          }
+        }
+      ]
+    }
+  ],
+  "live_cost_response": {
+    "ok": true,
+    "data": {
+      "entries": [
+        {
+          "uri": "hogi://video/04182164fd8f4e9c22514b1ace3b4c902510e22b3a36ff14dc6a42dee551a8da.mp4",
+          "status": "charged",
+          "chargedAmount": -110,
+          "chargedAt": "2026-10-30T09:48:20.520877+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:46.445168+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 110,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 5,
+            "duration": 5,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+          "consumed_points": 110
+        },
+        {
+          "uri": "hogi://video/1d97cd0b8736960d1333346c7ecc73b587a7ce5cbd590596e1c4c8225209c3dd.mp4",
+          "status": "charged",
+          "chargedAmount": -176,
+          "chargedAt": "2026-10-30T09:48:17.819076+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:44.331512+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 176,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 8,
+            "duration": 8,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 8s，分辨率 720p = 176 盒饭",
+          "consumed_points": 176
+        },
+        {
+          "uri": "hogi://video/206b7ec1b4439da59d169b0ef8cc035626ec40154d700097d7d15038f667edc7.mp4",
+          "status": "charged",
+          "chargedAmount": -154,
+          "chargedAt": "2026-10-30T09:48:12.920941+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:55:32.451033+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 154,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 7,
+            "duration": 7,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 7s，分辨率 720p = 154 盒饭",
+          "consumed_points": 154
+        },
+        {
+          "uri": "hogi://video/2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f.mp4",
+          "status": "charged",
+          "chargedAmount": -132,
+          "chargedAt": "2026-10-30T09:48:19.352666+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:56.123434+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 132,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 6,
+            "duration": 6,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+          "consumed_points": 132
+        },
+        {
+          "uri": "hogi://video/2b490a0a6f50f373713c7ce35319714c4fdee980c3bd7a2534b515bdc6c90da5.mp4",
+          "status": "charged",
+          "chargedAmount": -132,
+          "chargedAt": "2026-10-30T09:48:19.181402+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:55:13.994+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 132,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 6,
+            "duration": 6,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+          "consumed_points": 132
+        },
+        {
+          "uri": "hogi://video/3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790.mp4",
+          "status": "charged",
+          "chargedAmount": -88,
+          "chargedAt": "2026-10-30T09:48:27.970297+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:52:01.479667+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 88,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 4,
+            "duration": 4,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 4s，分辨率 720p = 88 盒饭",
+          "consumed_points": 88
+        },
+        {
+          "uri": "hogi://video/3f22b3189b6f4ad2f4bd682483bdacdc264fbcb322d5a68182d0ed67234f916b.mp4",
+          "status": "charged",
+          "chargedAmount": -132,
+          "chargedAt": "2026-10-30T09:48:14.564002+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:40.551568+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 132,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 6,
+            "duration": 6,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+          "consumed_points": 132
+        },
+        {
+          "uri": "hogi://video/4e1a1d48adbab5b3f3d40dc5335354b6cfcecc4188cc86fc7d2f80f1753184af.mp4",
+          "status": "charged",
+          "chargedAmount": -132,
+          "chargedAt": "2026-10-30T09:48:23.610497+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:49.274366+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 132,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 6,
+            "duration": 6,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+          "consumed_points": 132
+        },
+        {
+          "uri": "hogi://video/6b0d2c3ec45076a9206ddbb158643ef75c59d60530f4586469630682ae695360.mp4",
+          "status": "charged",
+          "chargedAmount": -132,
+          "chargedAt": "2026-10-30T09:48:15.748225+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:52:49.889355+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 132,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 6,
+            "duration": 6,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+          "consumed_points": 132
+        },
+        {
+          "uri": "hogi://video/6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5.mp4",
+          "status": "charged",
+          "chargedAmount": -88,
+          "chargedAt": "2026-10-30T09:48:17.92168+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:56:24.524434+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 88,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 4,
+            "duration": 4,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 4s，分辨率 720p = 88 盒饭",
+          "consumed_points": 88
+        },
+        {
+          "uri": "hogi://video/6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c.mp4",
+          "status": "charged",
+          "chargedAmount": -132,
+          "chargedAt": "2026-10-30T09:58:50.138556+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T10:02:21.704408+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 132,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 6,
+            "duration": 6,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+          "consumed_points": 132
+        },
+        {
+          "uri": "hogi://video/80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb.mp4",
+          "status": "charged",
+          "chargedAmount": -176,
+          "chargedAt": "2026-10-30T09:48:29.643436+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:56.592964+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 176,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 8,
+            "duration": 8,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 8s，分辨率 720p = 176 盒饭",
+          "consumed_points": 176
+        },
+        {
+          "uri": "hogi://video/87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289.mp4",
+          "status": "charged",
+          "chargedAmount": -154,
+          "chargedAt": "2026-10-30T09:53:07.604669+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:56:03.8856+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 154,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 7,
+            "duration": 7,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 7s，分辨率 720p = 154 盒饭",
+          "consumed_points": 154
+        },
+        {
+          "uri": "hogi://video/9a9c0974a7f4b96cffc48087425acb1a97ac1268d8d502e23bc33747eb1ae4aa.mp4",
+          "status": "charged",
+          "chargedAmount": -110,
+          "chargedAt": "2026-10-30T09:48:21.757289+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:26.870577+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 110,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 5,
+            "duration": 5,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+          "consumed_points": 110
+        },
+        {
+          "uri": "hogi://video/a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12.mp4",
+          "status": "charged",
+          "chargedAmount": -154,
+          "chargedAt": "2026-10-30T10:00:07.903312+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T10:03:55.074391+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 154,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 7,
+            "duration": 7,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 7s，分辨率 720p = 154 盒饭",
+          "consumed_points": 154
+        },
+        {
+          "uri": "hogi://video/ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96.mp4",
+          "status": "charged",
+          "chargedAmount": -110,
+          "chargedAt": "2026-10-30T09:48:25.120846+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:28.799924+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 110,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 5,
+            "duration": 5,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+          "consumed_points": 110
+        },
+        {
+          "uri": "hogi://video/b0e7b986735c5301481783c312fabae1dbe0e99fc82aa2438e1ab08205499b0b.mp4",
+          "status": "charged",
+          "chargedAmount": -110,
+          "chargedAt": "2026-10-30T09:48:26.695677+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:25.064382+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 110,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 5,
+            "duration": 5,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+          "consumed_points": 110
+        },
+        {
+          "uri": "hogi://video/bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822.mp4",
+          "status": "charged",
+          "chargedAmount": -110,
+          "chargedAt": "2026-10-30T09:48:25.279153+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:42.139142+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 110,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 5,
+            "duration": 5,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+          "consumed_points": 110
+        },
+        {
+          "uri": "hogi://video/bdd74ee88c1be05c59a8918cb57d2e7a43adfc4aa4b88aeedcae955e22cac91b.mp4",
+          "status": "charged",
+          "chargedAmount": -132,
+          "chargedAt": "2026-10-30T09:43:34.995016+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:46:08.171496+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 132,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 6,
+            "duration": 6,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+          "consumed_points": 132
+        },
+        {
+          "uri": "hogi://video/be7c6eeb95d0e5747fb917d900755037a3c43f6737ef90251c76809fe8d81251.mp4",
+          "status": "charged",
+          "chargedAmount": -132,
+          "chargedAt": "2026-10-30T09:49:21.335715+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:59.093874+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 132,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 6,
+            "duration": 6,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+          "consumed_points": 132
+        },
+        {
+          "uri": "hogi://video/c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4.mp4",
+          "status": "charged",
+          "chargedAmount": -132,
+          "chargedAt": "2026-10-30T09:57:38.765252+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T10:01:31.513834+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 132,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 6,
+            "duration": 6,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+          "consumed_points": 132
+        },
+        {
+          "uri": "hogi://video/c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48.mp4",
+          "status": "charged",
+          "chargedAmount": -110,
+          "chargedAt": "2026-10-30T09:48:26.828373+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:39.577069+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 110,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 5,
+            "duration": 5,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+          "consumed_points": 110
+        },
+        {
+          "uri": "hogi://video/c9fd537df33c1e18b5cd9b279401fae190a1ea909716da7e47d070fd4233afc3.mp4",
+          "status": "charged",
+          "chargedAmount": -154,
+          "chargedAt": "2026-10-30T09:48:23.152439+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:53.041685+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 154,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 7,
+            "duration": 7,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 7s，分辨率 720p = 154 盒饭",
+          "consumed_points": 154
+        },
+        {
+          "uri": "hogi://video/d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381.mp4",
+          "status": "charged",
+          "chargedAmount": -110,
+          "chargedAt": "2026-10-30T09:48:20.687768+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:52:07.916052+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 110,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 5,
+            "duration": 5,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+          "consumed_points": 110
+        },
+        {
+          "uri": "hogi://video/d6f62f2ca983a83086d63bba2eeb53617b7449d0476f6223741aa41ee9004d37.mp4",
+          "status": "charged",
+          "chargedAmount": -110,
+          "chargedAt": "2026-10-30T09:48:11.454827+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:50:29.657787+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 110,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 5,
+            "duration": 5,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+          "consumed_points": 110
+        },
+        {
+          "uri": "hogi://video/e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c.mp4",
+          "status": "charged",
+          "chargedAmount": -132,
+          "chargedAt": "2026-10-30T09:43:05.922192+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:46:37.274624+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 132,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 6,
+            "duration": 6,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+          "consumed_points": 132
+        },
+        {
+          "uri": "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4",
+          "status": "charged",
+          "chargedAmount": -132,
+          "chargedAt": "2026-10-30T10:08:05.197847+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T10:16:53.936324+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 132,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 6,
+            "duration": 6,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+          "consumed_points": 132
+        },
+        {
+          "uri": "hogi://video/ea958648a4306c989b686e1da46c941724e31fe48f3bba4d591385260abab515.mp4",
+          "status": "charged",
+          "chargedAmount": -132,
+          "chargedAt": "2026-10-30T09:48:11.408061+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:46.107577+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 132,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 6,
+            "duration": 6,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+          "consumed_points": 132
+        },
+        {
+          "uri": "hogi://video/eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642.mp4",
+          "status": "charged",
+          "chargedAmount": -132,
+          "chargedAt": "2026-10-30T09:48:22.078538+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:58.442915+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 132,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 6,
+            "duration": 6,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+          "consumed_points": 132
+        },
+        {
+          "uri": "hogi://video/ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055.mp4",
+          "status": "charged",
+          "chargedAmount": -88,
+          "chargedAt": "2026-10-30T09:48:15.871486+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:51:34.799048+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 88,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 4,
+            "duration": 4,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 4s，分辨率 720p = 88 盒饭",
+          "consumed_points": 88
+        },
+        {
+          "uri": "hogi://video/f6a96350c381e86b4fb5dba127fe7767394baa333e0b59154d14eb1da04e6790.mp4",
+          "status": "charged",
+          "chargedAmount": -176,
+          "chargedAt": "2026-10-30T09:49:46.32795+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:53:31.190593+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 176,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 8,
+            "duration": 8,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 8s，分辨率 720p = 176 盒饭",
+          "consumed_points": 176
+        },
+        {
+          "uri": "hogi://video/fc20e6929a042aa4ff77277d93b0e5bd510cc0ecc69622cb462aaf6797d8a82c.mp4",
+          "status": "charged",
+          "chargedAmount": -176,
+          "chargedAt": "2026-10-30T09:48:29.741892+00:00",
+          "generation": {
+            "mcpMethodName": "generate_video_seedance25",
+            "type": "2",
+            "success": true,
+            "createdAt": "2026-10-30T09:52:37.259444+00:00"
+          },
+          "pricingBreakdown": {
+            "amount": 176,
+            "pricingId": 52,
+            "pricingName": "Seedance 2.5",
+            "pricingNameAliases": [],
+            "reason": "AI生视频服务",
+            "tier": "member",
+            "unitPrice": 22,
+            "isVideoGeneration": true,
+            "audioPricingMode": "fixed",
+            "usesAudioDurationPricing": false,
+            "billedDuration": 8,
+            "duration": 8,
+            "referenceVideoDuration": 0,
+            "resolution": "720p",
+            "mcpMethodName": "generate_video_seedance25"
+          },
+          "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 8s，分辨率 720p = 176 盒饭",
+          "consumed_points": 176
+        }
+      ]
+    },
+    "batches": [
+      {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://video/04182164fd8f4e9c22514b1ace3b4c902510e22b3a36ff14dc6a42dee551a8da.mp4",
+              "status": "charged",
+              "chargedAmount": -110,
+              "chargedAt": "2026-10-30T09:48:20.520877+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:46.445168+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 110,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 5,
+                "duration": 5,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+              "consumed_points": 110
+            },
+            {
+              "uri": "hogi://video/1d97cd0b8736960d1333346c7ecc73b587a7ce5cbd590596e1c4c8225209c3dd.mp4",
+              "status": "charged",
+              "chargedAmount": -176,
+              "chargedAt": "2026-10-30T09:48:17.819076+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:44.331512+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 176,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 8,
+                "duration": 8,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 8s，分辨率 720p = 176 盒饭",
+              "consumed_points": 176
+            },
+            {
+              "uri": "hogi://video/206b7ec1b4439da59d169b0ef8cc035626ec40154d700097d7d15038f667edc7.mp4",
+              "status": "charged",
+              "chargedAmount": -154,
+              "chargedAt": "2026-10-30T09:48:12.920941+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:55:32.451033+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 154,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 7,
+                "duration": 7,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 7s，分辨率 720p = 154 盒饭",
+              "consumed_points": 154
+            },
+            {
+              "uri": "hogi://video/2639e701049c9cf2a58a9aa69578d5ea4ce87775b6008059c0f779dcaf0d2a6f.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T09:48:19.352666+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:56.123434+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            },
+            {
+              "uri": "hogi://video/2b490a0a6f50f373713c7ce35319714c4fdee980c3bd7a2534b515bdc6c90da5.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T09:48:19.181402+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:55:13.994+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            },
+            {
+              "uri": "hogi://video/3d5010bd91bcd85ecfd37929f4b5d20187fc15eda7d42149cc1b66abda1ff790.mp4",
+              "status": "charged",
+              "chargedAmount": -88,
+              "chargedAt": "2026-10-30T09:48:27.970297+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:52:01.479667+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 88,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 4,
+                "duration": 4,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 4s，分辨率 720p = 88 盒饭",
+              "consumed_points": 88
+            },
+            {
+              "uri": "hogi://video/3f22b3189b6f4ad2f4bd682483bdacdc264fbcb322d5a68182d0ed67234f916b.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T09:48:14.564002+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:40.551568+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            },
+            {
+              "uri": "hogi://video/4e1a1d48adbab5b3f3d40dc5335354b6cfcecc4188cc86fc7d2f80f1753184af.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T09:48:23.610497+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:49.274366+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            },
+            {
+              "uri": "hogi://video/6b0d2c3ec45076a9206ddbb158643ef75c59d60530f4586469630682ae695360.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T09:48:15.748225+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:52:49.889355+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            },
+            {
+              "uri": "hogi://video/6d42eaa58dbbf5e1de4ad051576791efebb4ce9e94b78bd6116daf95a66a23b5.mp4",
+              "status": "charged",
+              "chargedAmount": -88,
+              "chargedAt": "2026-10-30T09:48:17.92168+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:56:24.524434+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 88,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 4,
+                "duration": 4,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 4s，分辨率 720p = 88 盒饭",
+              "consumed_points": 88
+            },
+            {
+              "uri": "hogi://video/6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T09:58:50.138556+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T10:02:21.704408+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            },
+            {
+              "uri": "hogi://video/80395b2c76d4f6a6fd6698eeeb8b03c4b9098b91965a9f26665752ee19e3d0bb.mp4",
+              "status": "charged",
+              "chargedAmount": -176,
+              "chargedAt": "2026-10-30T09:48:29.643436+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:56.592964+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 176,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 8,
+                "duration": 8,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 8s，分辨率 720p = 176 盒饭",
+              "consumed_points": 176
+            },
+            {
+              "uri": "hogi://video/87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289.mp4",
+              "status": "charged",
+              "chargedAmount": -154,
+              "chargedAt": "2026-10-30T09:53:07.604669+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:56:03.8856+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 154,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 7,
+                "duration": 7,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 7s，分辨率 720p = 154 盒饭",
+              "consumed_points": 154
+            },
+            {
+              "uri": "hogi://video/9a9c0974a7f4b96cffc48087425acb1a97ac1268d8d502e23bc33747eb1ae4aa.mp4",
+              "status": "charged",
+              "chargedAmount": -110,
+              "chargedAt": "2026-10-30T09:48:21.757289+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:26.870577+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 110,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 5,
+                "duration": 5,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+              "consumed_points": 110
+            },
+            {
+              "uri": "hogi://video/a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12.mp4",
+              "status": "charged",
+              "chargedAmount": -154,
+              "chargedAt": "2026-10-30T10:00:07.903312+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T10:03:55.074391+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 154,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 7,
+                "duration": 7,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 7s，分辨率 720p = 154 盒饭",
+              "consumed_points": 154
+            },
+            {
+              "uri": "hogi://video/ac1e6d8fefc2c73b7b06c2e50b25f1f7ec85b74190dd1a3091b4f8ca8feeae96.mp4",
+              "status": "charged",
+              "chargedAmount": -110,
+              "chargedAt": "2026-10-30T09:48:25.120846+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:28.799924+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 110,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 5,
+                "duration": 5,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+              "consumed_points": 110
+            },
+            {
+              "uri": "hogi://video/b0e7b986735c5301481783c312fabae1dbe0e99fc82aa2438e1ab08205499b0b.mp4",
+              "status": "charged",
+              "chargedAmount": -110,
+              "chargedAt": "2026-10-30T09:48:26.695677+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:25.064382+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 110,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 5,
+                "duration": 5,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+              "consumed_points": 110
+            },
+            {
+              "uri": "hogi://video/bb266a1af66dc45d8bf07e700f001fe6627451dd219cbdd203f8fa001057e822.mp4",
+              "status": "charged",
+              "chargedAmount": -110,
+              "chargedAt": "2026-10-30T09:48:25.279153+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:42.139142+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 110,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 5,
+                "duration": 5,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+              "consumed_points": 110
+            },
+            {
+              "uri": "hogi://video/bdd74ee88c1be05c59a8918cb57d2e7a43adfc4aa4b88aeedcae955e22cac91b.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T09:43:34.995016+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:46:08.171496+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            },
+            {
+              "uri": "hogi://video/be7c6eeb95d0e5747fb917d900755037a3c43f6737ef90251c76809fe8d81251.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T09:49:21.335715+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:59.093874+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      },
+      {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://video/c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T09:57:38.765252+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T10:01:31.513834+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            },
+            {
+              "uri": "hogi://video/c94a0d0ef525779bdec4295ab767c5e7116c45f1c58cfa6a73ee7bb51427cd48.mp4",
+              "status": "charged",
+              "chargedAmount": -110,
+              "chargedAt": "2026-10-30T09:48:26.828373+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:39.577069+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 110,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 5,
+                "duration": 5,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+              "consumed_points": 110
+            },
+            {
+              "uri": "hogi://video/c9fd537df33c1e18b5cd9b279401fae190a1ea909716da7e47d070fd4233afc3.mp4",
+              "status": "charged",
+              "chargedAmount": -154,
+              "chargedAt": "2026-10-30T09:48:23.152439+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:53.041685+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 154,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 7,
+                "duration": 7,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 7s，分辨率 720p = 154 盒饭",
+              "consumed_points": 154
+            },
+            {
+              "uri": "hogi://video/d1e9d4f372c7f876c4d4b36fa126f0aafc963b040a77d832f4f1913e86585381.mp4",
+              "status": "charged",
+              "chargedAmount": -110,
+              "chargedAt": "2026-10-30T09:48:20.687768+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:52:07.916052+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 110,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 5,
+                "duration": 5,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+              "consumed_points": 110
+            },
+            {
+              "uri": "hogi://video/d6f62f2ca983a83086d63bba2eeb53617b7449d0476f6223741aa41ee9004d37.mp4",
+              "status": "charged",
+              "chargedAmount": -110,
+              "chargedAt": "2026-10-30T09:48:11.454827+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:50:29.657787+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 110,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 5,
+                "duration": 5,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 5s，分辨率 720p = 110 盒饭",
+              "consumed_points": 110
+            },
+            {
+              "uri": "hogi://video/e5dd80ee6bfd6c649f2f69d54f809687da6f858b3d256e71a51f759d94ff8e5c.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T09:43:05.922192+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:46:37.274624+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            },
+            {
+              "uri": "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T10:08:05.197847+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T10:16:53.936324+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            },
+            {
+              "uri": "hogi://video/ea958648a4306c989b686e1da46c941724e31fe48f3bba4d591385260abab515.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T09:48:11.408061+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:46.107577+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            },
+            {
+              "uri": "hogi://video/eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T09:48:22.078538+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:58.442915+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            },
+            {
+              "uri": "hogi://video/ee3dc443cf8d182fdd0a6928b5d8c0bfcaf8bb3284cec150b830bead3d5cd055.mp4",
+              "status": "charged",
+              "chargedAmount": -88,
+              "chargedAt": "2026-10-30T09:48:15.871486+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:51:34.799048+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 88,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 4,
+                "duration": 4,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 4s，分辨率 720p = 88 盒饭",
+              "consumed_points": 88
+            },
+            {
+              "uri": "hogi://video/f6a96350c381e86b4fb5dba127fe7767394baa333e0b59154d14eb1da04e6790.mp4",
+              "status": "charged",
+              "chargedAmount": -176,
+              "chargedAt": "2026-10-30T09:49:46.32795+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:53:31.190593+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 176,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 8,
+                "duration": 8,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 8s，分辨率 720p = 176 盒饭",
+              "consumed_points": 176
+            },
+            {
+              "uri": "hogi://video/fc20e6929a042aa4ff77277d93b0e5bd510cc0ecc69622cb462aaf6797d8a82c.mp4",
+              "status": "charged",
+              "chargedAmount": -176,
+              "chargedAt": "2026-10-30T09:48:29.741892+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:52:37.259444+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 176,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 8,
+                "duration": 8,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 8s，分辨率 720p = 176 盒饭",
+              "consumed_points": 176
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    ]
+  }
+}

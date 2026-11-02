@@ -1,0 +1,19 @@
+{
+  "shot_id": "V2S10",
+  "formal_prompt_sha256": "bfd0f00d050aacbe206e263090e0987ae04d9618f30b71d95a85821a866df19b",
+  "runtime_prompt_sha256": "7c8ad1043fd1f95d91c1042999b1f7e6ee4f2bc3f45ee5371334d247ca163973",
+  "revision_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-revisions/V2S10.json",
+  "revision_sha256": "6ee0b6e2ca4aefc752452e7f5d2ac1cd1634442d6b120bc50b80ecf380ed4413",
+  "first_video_sha256": "87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289",
+  "first_video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S10.mp4",
+  "original_task_id": "async_video_b6f6c2c6148fe67a445778bd91fd29bf",
+  "original_state_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/shots/V2S10.json",
+  "reference_ids": [
+    "D23_NAVAL_START",
+    "U_GIGA_SEA",
+    "U_CRIMSON",
+    "R_RAZOR",
+    "R_SEAWING"
+  ],
+  "policy": "Exactly one explicitly prepared quality correction per shot. Original state/video/charge preserved. New output requires subsequent actual motion review; proposed selection is not an approval."
+}

@@ -1,0 +1,53 @@
+{
+  "status": "pass",
+  "reviewer": "/root/verify180",
+  "scope": "Independent original180s timeline, selectedsources, outputdecode, actualmixedspeech, subtitle and sampledvisual review",
+  "outputs": {
+    "intro-cg-180s-v1-en-vo-bilingual.mp4": {
+      "sha256": "a66ac3496274e3c9ae871f6d45500a53bd814056654ce1f93584cf045d42e7b3",
+      "bytes": 99292279,
+      "duration_seconds": 180,
+      "decoded_frames": 5400,
+      "loudness_lufs": "-16.51",
+      "true_peak_dbtp": "-1.69",
+      "faststart": true
+    },
+    "intro-cg-180s-v1-mobile.mp4": {
+      "sha256": "6d60ad7dd263275f5365fd700a9e16c81cd05a96bfb7fea923bd9df729ac7085",
+      "bytes": 12378750,
+      "duration_seconds": 180,
+      "decoded_frames": 5400,
+      "loudness_lufs": "-16.41",
+      "true_peak_dbtp": "-1.01",
+      "faststart": true
+    }
+  },
+  "checks": [
+    "32 exact original storyboard shots/order/start/end/duration;28AI+3archive+1title",
+    "No holds or global acceleration; approvedV10/V11/V21-r2 exact sourcehashes",
+    "27originalChinese narration blocks exact;32bilingual subtitlecues insideparentwindows",
+    "FinalAAC mixed27windows independentlyASRtranscribed, no missingclauses; V05namephoneticspelling/V28compoundtokenization noted",
+    "AllVO sourcehashes verified; placement insideoriginalwindows; maxspeed1.077785",
+    "Actual final720p frames2/85.9/138/151.5/154/163/171 reviewed: captions legible, no collision, oldarchiveZHremoved, commander names correct",
+    "Mobile854x480 baseline3.1 yuv420p AAC faststart;sample85.9 readable",
+    "All52originalinput hashes unchanged"
+  ],
+  "evidence": [
+    "initial-review.json",
+    "final-media-checks.json",
+    "final-mix-asr.json",
+    "final-2.png",
+    "final-85.9.png",
+    "final-138.png",
+    "final-151.5.png",
+    "final-154.png",
+    "final-163.png",
+    "final-171.png",
+    "mobile-85.9.png"
+  ],
+  "limitations": [
+    "No subjective audio listening capability; audio checks use actualmixedASR and measuredloudness/peaks.",
+    "Visual review is sampled, noteveryframe semanticapproval.",
+    "Mobile lightencode hasexpectedcompression detail loss; main720p ispreferredquality."
+  ]
+}

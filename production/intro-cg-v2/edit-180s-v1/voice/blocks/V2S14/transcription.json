@@ -1,0 +1,53 @@
+{
+  "text": " The Allies sailed too.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.56,
+      "text": " The Allies sailed too.",
+      "tokens": [
+        50364,
+        440,
+        44949,
+        49339,
+        886,
+        13,
+        50444
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.42697277665138245,
+      "compression_ratio": 0.7333333333333333,
+      "no_speech_prob": 0.037056926637887955,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.44,
+          "probability": 0.8103918433189392
+        },
+        {
+          "word": " Allies",
+          "start": 0.44,
+          "end": 0.76,
+          "probability": 0.7742332816123962
+        },
+        {
+          "word": " sailed",
+          "start": 0.76,
+          "end": 1.16,
+          "probability": 0.99031001329422
+        },
+        {
+          "word": " too.",
+          "start": 1.16,
+          "end": 1.56,
+          "probability": 0.8506925106048584
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "026acae0048c4a2eff0fc8cb8dbdd1f4e1fe09800d7123ffb12ab8e7ce4c5238"
+}

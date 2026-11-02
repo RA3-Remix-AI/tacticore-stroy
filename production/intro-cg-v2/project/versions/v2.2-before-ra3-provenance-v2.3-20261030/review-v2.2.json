@@ -1,0 +1,200 @@
+{
+  "version": "2.2",
+  "reviewer": "independent_verify_handoff",
+  "scope": "static_visual_only_no_motion_validation",
+  "entries": [
+    {
+      "id": "X_SOVIET_INVESTIGATOR",
+      "status": "pass",
+      "evidence": "完整成年单人、橄榄服/钢盔/黑手套/手电，与门口参考一致；双手双脚可见。",
+      "use_constraints": "仅人物装备身份，非具体历史职务"
+    },
+    {
+      "id": "X_EMPIRE_LANDING_TROOPER",
+      "status": "pass",
+      "evidence": "完整成年白红甲兵、下垂步枪与靴手套可辨。",
+      "use_constraints": "仅角色身份允许使用，必须排除落日大基地和艇队背景；不是登陆镜完整场景"
+    },
+    {
+      "id": "X_ALLIED_ESCORT_ID",
+      "status": "pass",
+      "evidence": "完整撤离舰艏尾、舰桥、后货舱/起重机及鹰徽一致，灰天单一海景。",
+      "use_constraints": "身份参考，不作为转向起态"
+    },
+    {
+      "id": "X_SOVIET_GUNSHIP_ID",
+      "status": "fail",
+      "evidence": "仅炮塔和局部甲板近景，船艏/船尾/完整舰桥与整船比例均缺失，不能锁完整舰身份。",
+      "use_constraints": "需要补完整单舰三分之四图；本图只可另作炮塔参考",
+      "restricted_use": {
+        "status": "pass",
+        "scope": "V2S19 turret identity only",
+        "evidence": "双联炮/炮塔/红星与甲板局部清楚，无开火；不能代表整船或战场。"
+      },
+      "role_specific_approvals": [
+        {
+          "shot_id": "V2S19",
+          "role": "turret_detail_only",
+          "status": "pass",
+          "evidence": "单一双联主炮、炮塔红星与局部甲板细节明确，未开火；仅批准炮塔构型，不代表完整舰体。"
+        }
+      ]
+    },
+    {
+      "id": "X_ANONYMOUS_TECHNICIAN",
+      "status": "pass",
+      "evidence": "成年白衣侧背身、素色内衣深裤工作鞋，实体仪表和冷灰观察间，无姓名军衔。",
+      "use_constraints": "仅静帧身份，非动作验收"
+    },
+    {
+      "id": "X_ADULT_TEST_SUBJECT",
+      "status": "pass",
+      "evidence": "成年无徽橄榄制服士兵坐同型试验椅，双手自然搭扶手，非英雄脸，无植入伤口。",
+      "use_constraints": "仅静帧身份，非动作验收"
+    },
+    {
+      "id": "X_ROTOR_IDENTITY",
+      "status": "fail",
+      "evidence": "错误生成双侧旋翼和宽横翼；要求及37秒左上参考均为单旋翼、狭长下垂机身。不能传播为旋翼身份。",
+      "use_constraints": "仅静帧身份，非动作验收"
+    },
+    {
+      "id": "X_SOVIET_GUNSHIP_ID_R2",
+      "status": "pass",
+      "evidence": "完整船艏到船尾单舰，前甲板单座双联主炮、红星、舰桥桅杆一致，轮廓周围有水面留白，无开火/六足/拼贴。",
+      "use_constraints": "仅整舰身份，非战场轴线或动作验收"
+    },
+    {
+      "id": "X_ORBIT_FOLDED",
+      "status": "pass",
+      "evidence": "深色折叠散热翼与铰链清楚，独立蓝色太阳能板已展开；背景卫星、地球和阳光处于同一空间，无数据连线。",
+      "use_constraints": "散热翼近景起态，蓝色板不可误作待展开散热翼"
+    },
+    {
+      "id": "X_DEEPSEA_FLOW",
+      "status": "pass",
+      "evidence": "密封白蓝舱体、实体鹰徽、完整出水格栅与前景管线清楚，少量悬浮颗粒但无强流；单一深海空间。",
+      "use_constraints": "水流需从格栅向右侧展开；小ROV偏前景，不继承其精确位置"
+    },
+    {
+      "id": "X_CHIP_INSERT",
+      "status": "pass",
+      "evidence": "芯片平行悬于水平插槽上，夹爪夹侧边、引脚向下且存在清楚间隙，符合未插入起态；晶圆仅作背景。",
+      "use_constraints": "只进行垂直落下插入，不旋转芯片"
+    },
+    {
+      "id": "X_ONI_FOOT_START",
+      "status": "pass",
+      "evidence": "机械足清楚悬空、另一足支撑，前右落足空间完整；拳臂未改剑，后方履带/人形队列独立，同一甲板无拼贴。",
+      "use_constraints": "近景足部起态，只做一次落足；背景队列不扩展新单位"
+    },
+    {
+      "id": "X_HAMMER_COMMAND_START",
+      "status": "pass",
+      "evidence": "与原source比对，同一脸型疤痕/发型/红肩甲/胸甲与耳机，原场地语汇保留，视线向左下略低，尚可抬眼。",
+      "use_constraints": "只抬眼，不增加动作；背景不是新增剧情基地"
+    },
+    {
+      "id": "X_BASTION_COMMAND_START",
+      "status": "pass",
+      "evidence": "与原source比对，年龄/卷灰发/脸型及深色高领肩甲一致，目光落下，实体台面虚焦；原冷色场地无新事件。",
+      "use_constraints": "原手持设备在画外不代表删除；镜头限上半身抬眼"
+    },
+    {
+      "id": "X_GHOST_COMMAND_START",
+      "status": "pass",
+      "evidence": "与原source比对，同一短发/脸型/披风/耳机/原有琥珀色头侧与腰部设备；侧向目光未正对观众，场地和暖边光延续。",
+      "use_constraints": "腰部原有实体屏幕可保留，但不读文字或扩展成悬浮UI；只转向画外"
+    },
+    {
+      "id": "E_PROFIT_V3",
+      "status": "pass",
+      "evidence": "成年西装手握实体印章悬于空白纸面，未落章且无印迹；背景匿名工人和工厂，桌面红蓝绿物件分离，无阵营共同签署标记。",
+      "use_constraints": "作为V2S28完整场景与盖章起态；只一次落章"
+    },
+    {
+      "id": "X_AMBUSH_BEFORE_HIT",
+      "status": "pass",
+      "evidence": "与海形原图比对，低伏六足/暗红重甲与前排构型延续；完整灰海单一视角，远右上小型无躯干机械头，前方水面未爆炸无弹道。",
+      "use_constraints": "用于V2S17水面受击起态和相对空间；背景舰仅作尺度，具体炮舰身份由R2锁定"
+    },
+    {
+      "id": "X_LANDING_TWO_REEFS",
+      "status": "pass",
+      "evidence": "两礁间宽水道清楚，近岸苏兵与远岸白红兵各艇各门；艇尚未碰岸、跳板收起，远礁无巨型基地旗帜。",
+      "use_constraints": "冷灰地理场景，两队分别接近各自岸线，不汇流同门"
+    },
+    {
+      "id": "X_PLATFORM_RETREAT_START",
+      "status": "pass",
+      "evidence": "完整履带平台在墙右外露区域，后部红灯朝左，左侧安全通道留空；观察室远景白衣成年人，炮口未射击。",
+      "use_constraints": "只沿既有轴线向左后退；不生成新增战役，远处火点仅背景"
+    },
+    {
+      "id": "X_HAND_RELAXED_START",
+      "status": "pass",
+      "evidence": "成年裸手自然搭扶手，拇指和四指与控制柄留间隙、未环抱，五指可读；同橄榄袖口，背景空椅技术员虚化。",
+      "use_constraints": "只握紧控制柄，不扭转；不增加植入或伤口"
+    },
+    {
+      "id": "X_ROTOR_IDENTITY_R2",
+      "status": "pass",
+      "evidence": "单一顶部旋翼轴/盘，红白窄长下垂机身和细支架完整可读，未继承巨大机甲胸肩，无双翼端旋翼；同一阴云天空。",
+      "use_constraints": "身份通过；桨叶运动模糊接近左画缘，后续场景须为整个旋翼留边，不按此近裁构图"
+    },
+    {
+      "id": "X_COALITION_AXIS",
+      "status": "pass",
+      "evidence": "冷灰阴天同一海面，左侧白蓝鹰徽盟舰、右侧暗红双联炮苏舰分列并行，前右独立礁区明确；海形Iron低姿横展六足，未开战无火烟或拼贴。",
+      "use_constraints": "锁B轴航路和冷灰天气；Iron在前左而非苏舰右列，只保留两舰群分离关系，不将机械腿站立化；远处飞舰保持剪影"
+    },
+    {
+      "id": "X_GUN_TURN_START",
+      "status": "pass",
+      "evidence": "连续同一甲板炮后侧视角，双联主炮、旋转座与湿钢甲板可读；炮口未开火，无弹道/水下Iron/插图；白蓝盟舰在左前方偏离，右远处既有余烟，冷灰海面连贯。",
+      "use_constraints": "起态炮管朝中前偏左，尚无开火；后续向更左侧盟舰转炮后按V2S19既定动作仅开火一次，不增加额外炮击，不拼贴。"
+    },
+    {
+      "id": "X_PARADE_AXIS_MASTER",
+      "status": "pass",
+      "evidence": "海上工业浮岛真实水线，近处海形四向低伏舷体/中央塔楼、极远空中鬼头明确分离，单顶部旋翼编队无喷气固定翼，海陆空层次可读。",
+      "use_constraints": "仅场景A轴；边缘旋翼可局部出画，但视频主体经过时保持单旋翼形态"
+    },
+    {
+      "id": "X_ROTOR_PARADE_START",
+      "status": "pass",
+      "evidence": "近左单旋翼窄机身编队符合R2，右侧留空间；右后鬼头被大气透视区隔为远层且无躯干，浮岛贴真实海面水线。",
+      "use_constraints": "鬼头视觉仍较大但必须保持远层低速；运动主体仅近机左向右，不拉近鬼头"
+    },
+    {
+      "id": "X_CROSSFIRE_AXIS",
+      "status": "fail",
+      "evidence": "冷灰海面、左盟中苏右远升阳、单礁钢壁与无火起态成立，但左侧盟舰船艏全部朝画面右前，与中苏舰同向，未形成要求的朝左撤退，关键B轴方向错误。",
+      "use_constraints": "需R2将盟舰完整船艏转向画面左侧并保留左退航迹，其余阵营/礁壁空间保持；不得用于V2S21正式参考"
+    },
+    {
+      "id": "X_ALLIED_TURN_START",
+      "status": "fail",
+      "evidence": "完整近盟舰后视、直尾流、未开火与右侧苏舰位置成立；但近舰尾部鹰徽/货舱朝右下、艏朝左上，右苏舰艏朝右下，近盟舰与苏舰已反向，违反转弯前同向并行起态。",
+      "use_constraints": "需R2保留近盟舰后视，同时重构右远苏舰为舰尾朝镜头、舰艏朝左上同向前进；左侧留转向空间，不得继承coalition正面艏图视角。"
+    },
+    {
+      "id": "X_CROSSFIRE_AXIS_R2",
+      "status": "pass",
+      "evidence": "左盟舰艏已朝左、舰尾及航迹向右后，中央苏舰朝右前和右远升阳保持原位；前右单礁钢壁、冷灰海况及无新火/水柱起态保留，无整体镜像。",
+      "use_constraints": "盟舰继续向左撤退，苏与升阳各自从中右向左开火；不统一编队或交换左右。"
+    },
+    {
+      "id": "X_ALLIED_TURN_START_R2",
+      "status": "fail",
+      "evidence": "局部修订未改变关键航向：右侧苏舰仍尖艏/前双联炮在右下、舰桥烟囱在左上；近盟舰尾舱鹰徽在右下而艏左上。两阵营仍反向，不能判为转弯前同向并行。",
+      "use_constraints": "需R3清楚重构右侧苏舰为方形舰艉朝镜头/右下，舰艏向左上离去；建议全新局部重绘并缩远苏舰，勿再次复制前侧船艏图。"
+    },
+    {
+      "id": "X_ALLIED_TURN_START_R3",
+      "status": "pass",
+      "evidence": "近盟舰后视、尾舱鹰徽和完整船体保留；右远三艘小苏舰现为平宽舰艉朝镜头，直尾流延伸右下，艏指左上，与近盟舰同向。炮口无火，未有转弯弧线。",
+      "use_constraints": "批准近盟舰单次左转及右远三苏舰同向空间；左后其它盟舰仅作远景尺度，不复制其朝镜头船艏方向，应在视频中保持同向航行且不增转向动作。"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: English,Helvetica,28,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,2,0.6,2,65,65,90,1
+Style: Chinese,Heiti SC,24,&H00E6E6E6,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,2,0.6,2,65,65,36,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.70,0:00:04.69,English,,0,0,0,,For decades, three powers fought a war none could finish.
+Dialogue: 0,0:00:00.70,0:00:04.69,Chinese,,0,0,0,,数十年来，三个强权陷在无法结束的战争里。
+Dialogue: 0,0:00:05.34,0:00:07.57,English,,0,0,0,,Each ruled its strongest battlefield.
+Dialogue: 0,0:00:05.34,0:00:07.57,Chinese,,0,0,0,,它们各自掌控擅长的战场。
+Dialogue: 0,0:00:08.32,0:00:11.43,English,,0,0,0,,Beyond it, every advance became another cost.
+Dialogue: 0,0:00:08.32,0:00:11.43,Chinese,,0,0,0,,走出优势，每次推进都成为新的消耗。
+Dialogue: 0,0:00:16.60,0:00:19.29,English,,0,0,0,,In twenty twenty-three, the Allies deployed
+Dialogue: 0,0:00:16.60,0:00:19.29,Chinese,,0,0,0,,2023年，盟军部署了
+Dialogue: 0,0:00:19.29,0:00:21.05,English,,0,0,0,,their first reasoning AI.
+Dialogue: 0,0:00:19.29,0:00:21.05,Chinese,,0,0,0,,初代推理AI。
+Dialogue: 0,0:00:21.80,0:00:24.65,English,,0,0,0,,Espionage soon carried the technology to their rivals.
+Dialogue: 0,0:00:21.80,0:00:24.65,Chinese,,0,0,0,,间谍活动很快把技术带给了他们的对手。
+Dialogue: 0,0:00:26.40,0:00:29.59,English,,0,0,0,,The Soviets moved their computing power into orbit:
+Dialogue: 0,0:00:26.40,0:00:29.59,Chinese,,0,0,0,,苏联把算力送上轨道：
+Dialogue: 0,0:00:30.16,0:00:31.23,English,,0,0,0,,sunlight for energy,
+Dialogue: 0,0:00:30.16,0:00:31.23,Chinese,,0,0,0,,用日光供能，
+Dialogue: 0,0:00:31.90,0:00:33.35,English,,0,0,0,,radiators to carry the heat away.
+Dialogue: 0,0:00:31.90,0:00:33.35,Chinese,,0,0,0,,用散热翼把热量辐射出去。
+Dialogue: 0,0:00:36.50,0:00:39.65,English,,0,0,0,,The Allies built vast clusters beneath the ocean,
+Dialogue: 0,0:00:36.50,0:00:39.65,Chinese,,0,0,0,,盟军在深海建起庞大的计算集群，
+Dialogue: 0,0:00:40.12,0:00:42.95,English,,0,0,0,,powered by FutureTech's gamma-proton technology,
+Dialogue: 0,0:00:40.12,0:00:42.95,Chinese,,0,0,0,,以未来科技的伽马质子技术供能，
+Dialogue: 0,0:00:43.34,0:00:44.61,English,,0,0,0,,cooled by deep water.
+Dialogue: 0,0:00:43.34,0:00:44.61,Chinese,,0,0,0,,借深海冷水散热。
+Dialogue: 0,0:00:48.50,0:00:50.83,English,,0,0,0,,A breakthrough in nanoscale fabrication
+Dialogue: 0,0:00:48.50,0:00:50.83,Chinese,,0,0,0,,纳米制程的一次突破，
+Dialogue: 0,0:00:50.83,0:00:54.43,English,,0,0,0,,by Kanzaki Rin's family let the Empire overtake them,
+Dialogue: 0,0:00:50.83,0:00:54.43,Chinese,,0,0,0,,让神崎凛家族帮助升阳实现反超；
+Dialogue: 0,0:00:54.92,0:00:58.17,English,,0,0,0,,multiplying computation without multiplying the cost.
+Dialogue: 0,0:00:54.92,0:00:58.17,Chinese,,0,0,0,,算力成倍增长，代价却未同比增加。
+Dialogue: 0,0:00:59.60,0:01:03.77,English,,0,0,0,,Production surged. New weapons narrowed old weaknesses.
+Dialogue: 0,0:00:59.60,0:01:03.77,Chinese,,0,0,0,,生产力激增，新武器补上了旧短板。
+Dialogue: 0,0:01:04.54,0:01:06.11,English,,0,0,0,,Under growing pressure at home,
+Dialogue: 0,0:01:04.54,0:01:06.11,Chinese,,0,0,0,,国内压力不断加重，
+Dialogue: 0,0:01:06.60,0:01:08.95,English,,0,0,0,,all three powers chose to widen the war.
+Dialogue: 0,0:01:06.60,0:01:08.95,Chinese,,0,0,0,,三方都选择扩大战争。
+Dialogue: 0,0:01:13.16,0:01:13.85,English,,0,0,0,,Twenty thirty-five.
+Dialogue: 0,0:01:13.16,0:01:13.85,Chinese,,0,0,0,,2035年。
+Dialogue: 0,0:01:15.00,0:01:17.81,English,,0,0,0,,The Empire assembled its forces at the floating island.
+Dialogue: 0,0:01:15.00,0:01:17.81,Chinese,,0,0,0,,升阳在浮岛集结部队。
+Dialogue: 0,0:01:18.34,0:01:20.61,English,,0,0,0,,The parade was a formation for departure.
+Dialogue: 0,0:01:18.34,0:01:20.61,Chinese,,0,0,0,,阅兵也是出征前的列阵。
+Dialogue: 0,0:01:21.26,0:01:23.31,English,,0,0,0,,These troops were bound for the front.
+Dialogue: 0,0:01:21.26,0:01:23.31,Chinese,,0,0,0,,这些受阅的军队，即将奔赴前线。
+Dialogue: 0,0:01:51.80,0:01:55.07,English,,0,0,0,,Every machine was an answer to an old weakness.
+Dialogue: 0,0:01:51.80,0:01:55.07,Chinese,,0,0,0,,每一部机器都回应着一个旧弱点。
+Dialogue: 0,0:01:56.00,0:01:57.23,English,,0,0,0,,Every government believed
+Dialogue: 0,0:01:56.00,0:01:57.23,Chinese,,0,0,0,,每一个政府都相信，
+Dialogue: 0,0:01:57.23,0:01:58.97,English,,0,0,0,,it was ready for another war.
+Dialogue: 0,0:01:57.23,0:01:58.97,Chinese,,0,0,0,,自己已经准备好再打一场战争。
+Dialogue: 0,0:02:02.40,0:02:06.11,English,,0,0,0,,In their own harbors, Soviet crews prepared to sail.
+Dialogue: 0,0:02:02.40,0:02:06.11,Chinese,,0,0,0,,在自己的军港，苏联舰员准备启航。
+Dialogue: 0,0:02:06.96,0:02:08.57,English,,0,0,0,,Their new sea power promised
+Dialogue: 0,0:02:06.96,0:02:08.57,Chinese,,0,0,0,,新的海上力量让他们相信，
+Dialogue: 0,0:02:08.57,0:02:10.25,English,,0,0,0,,to close a dangerous gap.
+Dialogue: 0,0:02:08.57,0:02:10.25,Chinese,,0,0,0,,危险的短板终于有望补齐。
+Dialogue: 0,0:02:12.20,0:02:16.31,English,,0,0,0,,The Allied fleet departed as well. Zeus was ready.
+Dialogue: 0,0:02:12.20,0:02:16.31,Chinese,,0,0,0,,盟军舰队也已启程，宙斯已经就绪。
+Dialogue: 0,0:02:17.04,0:02:20.35,English,,0,0,0,,Across the sea, preparations hardened into a decision:
+Dialogue: 0,0:02:17.04,0:02:20.35,Chinese,,0,0,0,,海的两端，备战逐渐变成一个决定：
+Dialogue: 0,0:02:20.92,0:02:21.87,English,,0,0,0,,no retreat.
+Dialogue: 0,0:02:20.92,0:02:21.87,Chinese,,0,0,0,,不再退让。
+Dialogue: 0,0:02:30.10,0:02:33.03,English,,0,0,0,,Their cooperation was only a surface agreement.
+Dialogue: 0,0:02:30.10,0:02:33.03,Chinese,,0,0,0,,他们的合作只停留在表面。
+Dialogue: 0,0:02:33.94,0:02:36.11,English,,0,0,0,,One hundred and twenty kilometers from the island,
+Dialogue: 0,0:02:33.94,0:02:36.11,Chinese,,0,0,0,,距浮岛一百二十公里外，
+Dialogue: 0,0:02:36.50,0:02:39.65,English,,0,0,0,,the fleets entered waters already chosen for an ambush.
+Dialogue: 0,0:02:36.50,0:02:39.65,Chinese,,0,0,0,,舰队驶入了早已布下伏击的海域。
+Dialogue: 0,0:02:49.30,0:02:51.87,English,,0,0,0,,The Empire struck from long range.
+Dialogue: 0,0:02:49.30,0:02:51.87,Chinese,,0,0,0,,升阳从远处发动打击。
+Dialogue: 0,0:02:52.38,0:02:53.77,English,,0,0,0,,In its sea configuration,
+Dialogue: 0,0:02:52.38,0:02:53.77,Chinese,,0,0,0,,海中形态的
+Dialogue: 0,0:02:54.20,0:02:58.13,English,,0,0,0,,Iron Fortress had no air defense. Soviet losses mounted.
+Dialogue: 0,0:02:54.20,0:02:58.13,Chinese,,0,0,0,,钢铁堡垒没有防空能力，苏军损失扩大。
+Dialogue: 0,0:03:01.10,0:03:03.13,English,,0,0,0,,Then the Allies received an order:
+Dialogue: 0,0:03:01.10,0:03:03.13,Chinese,,0,0,0,,这时，盟军接到了一道命令：
+Dialogue: 0,0:03:03.82,0:03:05.17,English,,0,0,0,,do not engage.
+Dialogue: 0,0:03:03.82,0:03:05.17,Chinese,,0,0,0,,不能交战。
+Dialogue: 0,0:03:05.90,0:03:09.17,English,,0,0,0,,To the Soviets, withdrawal looked like betrayal.
+Dialogue: 0,0:03:05.90,0:03:09.17,Chinese,,0,0,0,,在苏联看来，退却就是背叛。
+Dialogue: 0,0:03:09.79,0:03:10.85,English,,0,0,0,,They opened fire.
+Dialogue: 0,0:03:09.79,0:03:10.85,Chinese,,0,0,0,,他们开火了。
+Dialogue: 0,0:03:11.40,0:03:14.47,English,,0,0,0,,An Imperial rocket stripped the rock from a reef.
+Dialogue: 0,0:03:11.40,0:03:14.47,Chinese,,0,0,0,,升阳的一枚火箭剥开了礁石。
+Dialogue: 0,0:03:15.20,0:03:16.71,English,,0,0,0,,Beneath it stood steel.
+Dialogue: 0,0:03:15.20,0:03:16.71,Chinese,,0,0,0,,岩层之下，是钢铁外壁。
+Dialogue: 0,0:03:17.44,0:03:20.39,English,,0,0,0,,Now Soviet and Imperial crews understood
+Dialogue: 0,0:03:17.44,0:03:20.39,Chinese,,0,0,0,,苏联与升阳的舰员这才明白，
+Dialogue: 0,0:03:20.39,0:03:22.13,English,,0,0,0,,what the Allies had been protecting.
+Dialogue: 0,0:03:20.39,0:03:22.13,Chinese,,0,0,0,,盟军一直在保护什么。
+Dialogue: 0,0:03:25.00,0:03:27.18,English,,0,0,0,,They turned against the withdrawing fleet,
+Dialogue: 0,0:03:25.00,0:03:27.18,Chinese,,0,0,0,,他们共同攻击正在撤退的舰队，
+Dialogue: 0,0:03:27.37,0:03:28.87,English,,0,0,0,,without becoming allies.
+Dialogue: 0,0:03:27.37,0:03:28.87,Chinese,,0,0,0,,却并未结成同盟。
+Dialogue: 0,0:03:30.44,0:03:32.26,English,,0,0,0,,The evacuation saved only part
+Dialogue: 0,0:03:30.44,0:03:32.26,Chinese,,0,0,0,,盟军撤离时，只带走了
+Dialogue: 0,0:03:32.26,0:03:34.18,English,,0,0,0,,of the experimental material and data.
+Dialogue: 0,0:03:32.26,0:03:34.18,Chinese,,0,0,0,,部分实验品和数据。
+Dialogue: 0,0:03:35.10,0:03:38.23,English,,0,0,0,,Soviet troops seized eastern samples and records.
+Dialogue: 0,0:03:35.10,0:03:38.23,Chinese,,0,0,0,,苏军取得东区的样本和资料。
+Dialogue: 0,0:03:38.86,0:03:42.79,English,,0,0,0,,The Empire took western data. Both captured researchers.
+Dialogue: 0,0:03:38.86,0:03:42.79,Chinese,,0,0,0,,升阳取得西区数据，双方各俘获科研人员。
+Dialogue: 0,0:03:43.46,0:03:46.15,English,,0,0,0,,Extraction technology passed to all three powers,
+Dialogue: 0,0:03:43.46,0:03:46.15,Chinese,,0,0,0,,曳取技术就此流入三方，
+Dialogue: 0,0:03:46.58,0:03:48.43,English,,0,0,0,,but no one held a complete record.
+Dialogue: 0,0:03:46.58,0:03:48.43,Chinese,,0,0,0,,却没有任何一方掌握完整资料。
+Dialogue: 0,0:03:48.80,0:03:50.19,English,,0,0,0,,The laboratories belonged
+Dialogue: 0,0:03:48.80,0:03:50.19,Chinese,,0,0,0,,这些实验室属于
+Dialogue: 0,0:03:50.19,0:03:52.71,English,,0,0,0,,to FutureTech's biotechnology subsidiary.
+Dialogue: 0,0:03:50.19,0:03:52.71,Chinese,,0,0,0,,未来科技旗下的生物科技子公司。
+Dialogue: 0,0:03:53.52,0:03:56.61,English,,0,0,0,,Children's consciousness had been used to train AI.
+Dialogue: 0,0:03:53.52,0:03:56.61,Chinese,,0,0,0,,他们用儿童的意识训练AI。
+Dialogue: 0,0:03:57.26,0:03:58.37,English,,0,0,0,,Many had died.
+Dialogue: 0,0:03:57.26,0:03:58.37,Chinese,,0,0,0,,许多儿童因此死亡。
+Dialogue: 0,0:03:58.70,0:04:01.55,English,,0,0,0,,The chief scientist was killed in an explosion.
+Dialogue: 0,0:03:58.70,0:04:01.55,Chinese,,0,0,0,,总科学家死于一场爆炸。
+Dialogue: 0,0:04:02.36,0:04:04.53,English,,0,0,0,,The surviving fragments could not complete
+Dialogue: 0,0:04:02.36,0:04:04.53,Chinese,,0,0,0,,残存的碎片，无法完成
+Dialogue: 0,0:04:04.53,0:04:06.21,English,,0,0,0,,the intended hive command system.
+Dialogue: 0,0:04:04.53,0:04:06.21,Chinese,,0,0,0,,原定的蜂巢指挥中枢。
+Dialogue: 0,0:04:06.70,0:04:09.13,English,,0,0,0,,Jamming drove the search for autonomy.
+Dialogue: 0,0:04:06.70,0:04:09.13,Chinese,,0,0,0,,通信干扰推动了对自主能力的探索。
+Dialogue: 0,0:04:09.81,0:04:12.24,English,,0,0,0,,Autonomous machines began to avoid battle.
+Dialogue: 0,0:04:09.81,0:04:12.24,Chinese,,0,0,0,,自主机器却开始回避战斗。
+Dialogue: 0,0:04:12.82,0:04:15.79,English,,0,0,0,,Ordinary soldiers paid for failed human trials.
+Dialogue: 0,0:04:12.82,0:04:15.79,Chinese,,0,0,0,,普通士兵承担人体试验失败的代价。
+Dialogue: 0,0:04:16.59,0:04:18.99,English,,0,0,0,,Human will became the restraint on AI.
+Dialogue: 0,0:04:16.59,0:04:18.99,Chinese,,0,0,0,,人的意志最终被用来约束AI。
+Dialogue: 0,0:04:19.50,0:04:21.15,English,,0,0,0,,No nation had won.
+Dialogue: 0,0:04:19.50,0:04:21.15,Chinese,,0,0,0,,没有哪个国家赢得战争。
+Dialogue: 0,0:04:21.96,0:04:24.37,English,,0,0,0,,The military industries secured more funding.
+Dialogue: 0,0:04:21.96,0:04:24.37,Chinese,,0,0,0,,军工集团拿到了更多拨款。
+Dialogue: 0,0:04:25.06,0:04:26.61,English,,0,0,0,,The experiments continued.
+Dialogue: 0,0:04:25.06,0:04:26.61,Chinese,,0,0,0,,实验继续进行。
+Dialogue: 0,0:04:28.70,0:04:30.21,English,,0,0,0,,By twenty thirty-eight,
+Dialogue: 0,0:04:28.70,0:04:30.21,Chinese,,0,0,0,,到了2038年，
+Dialogue: 0,0:04:30.58,0:04:33.05,English,,0,0,0,,AI computation answered to human will.
+Dialogue: 0,0:04:30.58,0:04:33.05,Chinese,,0,0,0,,AI算力受到人的意志约束。
+Dialogue: 0,0:04:33.74,0:04:36.63,English,,0,0,0,,The first stable commanders carried both into battle.
+Dialogue: 0,0:04:33.74,0:04:36.63,Chinese,,0,0,0,,首批稳定可用的指挥官带着两者走向战场。
+Dialogue: 0,0:04:39.10,0:04:42.41,English,,0,0,0,,Hammer. Bastion. Ghost.
+Dialogue: 0,0:04:39.10,0:04:42.41,Chinese,,0,0,0,,铁锤，堡垒，幽灵。
+Dialogue: 0,0:04:43.24,0:04:44.69,English,,0,0,0,,Three professional soldiers
+Dialogue: 0,0:04:43.24,0:04:44.69,Chinese,,0,0,0,,三位职业军人，
+Dialogue: 0,0:04:44.69,0:04:46.41,English,,0,0,0,,who had fought at the floating island.
+Dialogue: 0,0:04:44.69,0:04:46.41,Chinese,,0,0,0,,曾亲自参加浮岛之战。
+Dialogue: 0,0:04:47.02,0:04:49.49,English,,0,0,0,,Three different answers to the same war.
+Dialogue: 0,0:04:47.02,0:04:49.49,Chinese,,0,0,0,,对同一场战争，给出了三种不同的答案。
+Dialogue: 0,0:04:52.20,0:04:54.17,English,,0,0,0,,The war had not ended.
+Dialogue: 0,0:04:52.20,0:04:54.17,Chinese,,0,0,0,,战争没有结束。
+Dialogue: 0,0:04:54.74,0:04:57.49,English,,0,0,0,,It had moved inside the people commanding it.
+Dialogue: 0,0:04:54.74,0:04:57.49,Chinese,,0,0,0,,它已进入指挥这场战争的人体之内。

@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:44:01.486199+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvusc1iq_c011fc145519bc0f.png",
+      "file_uri": "hogi://image/mvusc1iq_c011fc145519bc0f.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "tsunami.png",
+      "size": 2487850,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvusc1iq_c011fc145519bc0f.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

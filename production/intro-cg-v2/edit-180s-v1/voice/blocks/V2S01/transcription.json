@@ -1,0 +1,68 @@
+{
+  "text": " The last generation's war never ended.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.6,
+      "text": " The last generation's war never ended.",
+      "tokens": [
+        50364,
+        440,
+        1036,
+        5125,
+        311,
+        1516,
+        1128,
+        4590,
+        13,
+        50504
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3860006332397461,
+      "compression_ratio": 0.8260869565217391,
+      "no_speech_prob": 0.04088696464896202,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.28,
+          "probability": 0.7448901534080505
+        },
+        {
+          "word": " last",
+          "start": 0.28,
+          "end": 0.58,
+          "probability": 0.8656236529350281
+        },
+        {
+          "word": " generation's",
+          "start": 0.58,
+          "end": 1.42,
+          "probability": 0.9404637813568115
+        },
+        {
+          "word": " war",
+          "start": 1.42,
+          "end": 1.68,
+          "probability": 0.9909002780914307
+        },
+        {
+          "word": " never",
+          "start": 1.68,
+          "end": 2.12,
+          "probability": 0.994628369808197
+        },
+        {
+          "word": " ended.",
+          "start": 2.12,
+          "end": 2.6,
+          "probability": 0.9963535070419312
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "43b155f9ab9e30291eda995be388be99456da8b43327b1e25a261f4049a9c76c"
+}

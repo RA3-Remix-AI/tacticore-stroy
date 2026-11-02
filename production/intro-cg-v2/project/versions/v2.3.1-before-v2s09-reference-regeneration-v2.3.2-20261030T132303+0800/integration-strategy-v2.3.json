@@ -1,0 +1,362 @@
+{
+  "version": "2.3.1",
+  "status": "implemented_local_package",
+  "research_source": "../research/seedance25-asset-practice-v2.3.json",
+  "baseline_snapshot": "versions/v2.2-before-ra3-provenance-v2.3-20261030",
+  "formal_files_modified": true,
+  "invariants": {
+    "shots": 32,
+    "edit_seconds": 180,
+    "generated_shots": 28,
+    "generation_seconds": 165,
+    "voiceover_and_radio": "所有旁白逐字不变；除主进程明确授权V2S19的拟议无线电由转炮改开火外，其它radio逐字不变。",
+    "video_uploaded": false,
+    "video_submitted": false,
+    "story_bible_modified": false
+  },
+  "current_findings": {
+    "executable_prompt_characters": {
+      "min": 579,
+      "mean": 919,
+      "max": 1230
+    },
+    "issue": "现行prompt混有逐图审核、制作边界、重复起态与长规范；不能机械截断，否则会丢掉关键身份和动作约束。"
+  },
+  "prompt_contract": {
+    "execution_fields": [
+      "ordered_reference_roles",
+      "recognizable_RA3_anchors_when_needed",
+      "opening",
+      "one_primary_action",
+      "camera",
+      "end",
+      "sound",
+      "up_to_four_decisive_structural_constraints"
+    ],
+    "editorial_target": "约300–650汉字，允许有依据的例外；不是模型官方字数上限。",
+    "production_notes": [
+      "完整来源与分类",
+      "全部审核证据及使用限制",
+      "设定边界及故事背景",
+      "旧prompt追溯",
+      "配音/音乐/字幕计划",
+      "为什么选某参考/删除某参考",
+      "约束筛选理由"
+    ],
+    "required_constraint_routing": "逐条判断审核限制：当前镜运动/结构必须遵守的压缩进execution；已由首图固定且无需动作约束的记入production_notes，独立审查不能遗漏。",
+    "reference_policy": "项目继续1–5张，第一张唯一主空间，其他图仅主体或关键局部；这是项目选择，不误引为2.5通用最优数量。",
+    "semantic_mode": "现有canvas普通参考绑定不等于准确first_frame；未验证CLI首帧契约前不改变此描述。",
+    "timing": "2.5支持时间标记；当前短镜可继续不加密集时间点，明确是项目选择。"
+  },
+  "provenance_contract": {
+    "source_classes": {
+      "ra3_original": "可核对的RA3原作单位/角色/物件，记录原作名称与具体图源；变形单位海陆空形态分别建记录。",
+      "user_approved_remix": "用户已确认的Remix单位或角色；记录确认依据和冻结源图，始终注明衍生原创。",
+      "ra3_structure_based_story_prop": "剧情需要的道具/场景/匿名人物提案，由具体RA3结构或服装部件支撑；记录允许推演范围，明确不是原作已有单位或命名人物。"
+    },
+    "required_asset_fields": [
+      "id",
+      "source_class",
+      "sources[{path_or_url,visible_part,original_entity,verification}]",
+      "immutable_anchors",
+      "permitted_extrapolation",
+      "used_by_shots",
+      "actual_path",
+      "real_dimensions_and_format",
+      "independent_identity_review",
+      "independent_static_review"
+    ],
+    "conditional_fields": {
+      "user_approved_remix": "user_approval_evidence",
+      "ra3_structure_based_story_prop": "not_original_ra3_unit=true"
+    },
+    "no_auto_classification": "不凭红星/鹰徽/红白配色就归为原作；来源不明确时保持未决。",
+    "coverage": "所有可辨人物/载具/主道具纳入来源；旧图可作材质辅助，但不得替代明确原作结构锚。"
+  },
+  "integration_sequence": [
+    "冻结当前v2.2正式12文档及关联来源/审图记录，按实际文件重新hash",
+    "收到主进程具体资产和镜头替换表后建立provenance台账，不提前选择舰型或动作",
+    "按真实生成扩展名绑定draft refs，逐图静帧/身份独立PASS才解除pending",
+    "人工精写28个execution短prompt，保留32镜全部VO/radio与后期注释",
+    "同步storyboard camera/action/asset_ids、director连续正文及逐镜正文、资产清单、进度、完整旁白快照",
+    "独立审核内容/来源/短prompt关键约束/当前引用/无失败版本误用；生成视频开关保持false",
+    "审批完成后提升现行文件，更新storyboard引用hash和integration manifest",
+    "远端Oii同步取消：用户当前仅要求本地资产、提示词与引用。"
+  ],
+  "implementation": {
+    "script": "/Users/kelovp/Work/tacticore-stroy/scripts/finalize_v23.py",
+    "mapping": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/v2.3-final-mapping.json",
+    "capabilities": [
+      "冻结v2.2校验",
+      "实际格式与SHA256引用",
+      "逐镜执行提示词",
+      "导演全文及storyboard统一",
+      "来源与制作注释",
+      "旁白一致性与授权无线电例外核对",
+      "独立哈希审核后本地提升"
+    ],
+    "not_performed": [
+      "Oii项目操作",
+      "视频生成",
+      "远端画布同步"
+    ]
+  },
+  "deferred_decisions": [
+    "视频动作、时序及跨镜连续性需实际生成后核验；本轮不生成视频。"
+  ],
+  "authorized_radio_exception": {
+    "shot_id": "V2S19",
+    "before": "Развернуть орудия!／转炮！",
+    "after": "Огонь!／开火！",
+    "reason": "原作无畏级武器纠错为单枚V4发射"
+  },
+  "next_stage": "Only upon separate video-production instruction; no video task submitted by this local artifact workflow.",
+  "unit_reference_quality_revision": {
+    "version": "2.3.1",
+    "baseline": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3-before-unit-reference-quality-v2.3.1-20261030T121919+0800",
+    "mapping": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/v2.3.1-final-mapping.json",
+    "asset_ids": [
+      "R_KING",
+      "R_RONIN",
+      "R_TSUNAMI",
+      "R_ARCHER",
+      "R_RAZOR",
+      "R_SEAWING"
+    ],
+    "scope": "Unit-reference image clarity only; story and execution text unchanged",
+    "assets": [
+      {
+        "asset_id": "R_KING",
+        "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+        "previous_sha256": "2933d194225d53178fbd68a03b86d07b3f4638ddd649e0d61fd713959b8e0aa5",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/king-oni.png",
+        "sha256": "ab7864948887a214f30fdeadf3a0e9d608c2d294356563f64934c1da81465b13",
+        "real_dimensions_and_format": {
+          "width": 1086,
+          "height": 1448,
+          "format": "PNG"
+        },
+        "used_by_shots": [
+          "V2S08"
+        ],
+        "review": {
+          "id": "R_KING",
+          "status": "pass",
+          "reviewer": "/root/research_unit_sources (independent reviewer; did not create either image or its prompts)",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/king-oni.png",
+          "sha256": "ab7864948887a214f30fdeadf3a0e9d608c2d294356563f64934c1da81465b13",
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/mech-review.json",
+          "reviewed_at": "2026-10-30T12:30:21.058902+08:00",
+          "actual_view_completed": true,
+          "real_dimensions_and_format": {
+            "width": 1086,
+            "height": 1448,
+            "format": "PNG"
+          },
+          "source_images_actually_viewed": [
+            "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+            "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png",
+            "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-oni-foot-start.jpg"
+          ],
+          "evidence": [
+            "实际查看king-oni.png、冻结king-oni-2018.jpg、已采纳p-land-v2.png及x-oni-foot-start.jpg后判定。1086×1448的新图中装甲分层、拳指分节、膝踝关节和足甲边缘清楚，主体占高约93%，没有雾或过暗丢失结构。",
+            "双粗大拳臂、两腿宽矩形足、方块躯干、短头盔青蓝面部、两侧红色翼状肩甲仍与冻结源和既有电影解释连续；未变成持剑、持枪、加盾或多臂单位。双拳和足部厚重结构延续p-land及x-oni-foot-start，不以截图开放指节和电影握拳差别误判为新武器。",
+            "白灰、青绿、黑色主甲及红肩涂装直接承接已采纳p-land；低前3/4视角是既有电影解释的隔离展示，区别于实机俯视属于已说明的视点改变。",
+            "头顶细杆、左右肩尖、双拳和双足均完整在框内，但没有达到prompt所称8%空白：最高杆顶约1.5%、肩尖侧边约2%、最低足底约5.5%。这使构图较紧，仍足以作完整身份参考，不能再裁切。",
+            "未发现阻止其作本项目电影参考的主体轮廓或武器数量漂移。铆钉、面板缝、细杆精确构造、内部机械等仅为重建细节；原2018源不提供同等精确的真值证据。"
+          ],
+          "use_constraints": [
+            "仅作为项目已采纳Remix鬼王电影解释的高清身份/材质参考；不是高清原始游戏文件、EA官方图或模型事实。",
+            "保留两只拳臂、两腿宽足和红色横向肩甲；不从细节图新增枪炮、刀剑、盾牌、可伸缩武器或背部装备。",
+            "顶部与左右肩尖余量较紧；保持整图，不再裁切或用横向填满构图。需要更宽留边时可扩充中性背景，不重画主体。",
+            "精确内部、背面、足底和遮挡部位不可由此认定；涉及新视角/机构动作时仍使用冻结原图及已有镜头约束。"
+          ],
+          "record_sha256": "470f58a7dd7d5aaa68a4daba9df3a7be757c3ebc720c79fbbe154b3c0319e3bb"
+        },
+        "scope": "Reference clarity only; identity/order/roles/action unchanged"
+      },
+      {
+        "asset_id": "R_RONIN",
+        "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+        "previous_sha256": "aaa2beb842b31ffb448caf956a9e881e2e9217ef93968e7c444ad814fd2d9525",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/steel-ronin.png",
+        "sha256": "11d37d0c497ad89bf27673938fcaf7298e09786da7ba6e70d079041d7aaf40f6",
+        "real_dimensions_and_format": {
+          "width": 1086,
+          "height": 1448,
+          "format": "PNG"
+        },
+        "used_by_shots": [
+          "V2S08"
+        ],
+        "review": {
+          "id": "R_RONIN",
+          "status": "pass",
+          "reviewer": "/root/research_unit_sources (independent reviewer; did not create either image or its prompts)",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/steel-ronin.png",
+          "sha256": "11d37d0c497ad89bf27673938fcaf7298e09786da7ba6e70d079041d7aaf40f6",
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/mech-review.json",
+          "reviewed_at": "2026-10-30T12:30:21.059967+08:00",
+          "actual_view_completed": true,
+          "real_dimensions_and_format": {
+            "width": 1086,
+            "height": 1448,
+            "format": "PNG"
+          },
+          "source_images_actually_viewed": [
+            "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+            "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png"
+          ],
+          "evidence": [
+            "实际查看steel-ronin.png、冻结steel-ronin-2018.jpg及已采纳p-land-v2.png左侧持刀浪人后判定。1086×1448新图头盔、肩甲边缘、肘膝踝和整段刀刃均可读，主体占高约93%，可作为清晰隔离参考。",
+            "两条显著长红黑背鳍/背旗、较窄腰身、两条细长关节腿、短头盔侧突饰及唯一一把朝下长刀保留；没有混入鬼王巨拳、第三背鳍、第二把剑、步枪或人类步兵造型。持刀手与刀柄连接可读，刀刃独立于双腿，没有明显穿身融合。",
+            "白灰甲、青绿关节区、红肩和红黑背鳍延续p-land中的既有浪人电影解释；电影重建比小截图更厚实的胸甲与肩甲仍处于其已采纳视觉语言，未改变细腰持刀浪人的主身份。",
+            "两根长背鳍尖、左右肢体、双足和完整刀尖均在框内。构图留边偏紧，背鳍最高处约1.5%、最低刀尖约5%，并未实现prompt的8%上边距；无主体截断，仍可用但不得继续裁切。",
+            "低前3/4与实机俯视不同，已按同版既有电影解释接受。刀刃曲率、铆钉/面板、指节和背鳍内部连接均属于新重建的解释，不能反向写入原作精确规格。未发现必须拒绝的主轮廓或武器数量漂移。"
+          ],
+          "use_constraints": [
+            "仅作冻结Remix钢铁浪人的项目电影造型参考，明确标记AI受约束重建；不是EA官方原图或037/2018精确模型证据。",
+            "固定两根长背鳍/旗、单把下垂长刀、细腰双腿机甲；不得增加第二剑、枪炮、第三背鳍或换成鬼王拳机。",
+            "保持完整画幅，尤其背鳍与刀尖；需多留边时扩展中性背景，不再裁切主体。",
+            "刀长、曲率、甲片分块、内部/背面机构只作此图视觉解释，不能宣称为原作真值；新机构或背面镜头仍需冻结来源约束。"
+          ],
+          "record_sha256": "470f58a7dd7d5aaa68a4daba9df3a7be757c3ebc720c79fbbe154b3c0319e3bb"
+        },
+        "scope": "Reference clarity only; identity/order/roles/action unchanged"
+      },
+      {
+        "asset_id": "R_TSUNAMI",
+        "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+        "previous_sha256": "51fb70d634bc8cebb2cdc8d7a8918a06016ebca15eee63202b87b90e6aa7f6f7",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/tsunami.png",
+        "sha256": "fdaf33ecec32ab062742e6a2c41e303bfdbd9bbbeaec32e7272483be1d613551",
+        "real_dimensions_and_format": {
+          "width": 1536,
+          "height": 1024,
+          "format": "PNG"
+        },
+        "used_by_shots": [
+          "V2S08"
+        ],
+        "review": {
+          "id": "R_TSUNAMI",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/tsunami.png",
+          "evidence": "Viewed source screenshot, accepted P_LAND and new PNG: one low squat tank, exactly one large main cannon, two continuous track assemblies, beveled sloped front hull, red-white selected project paint and cyan front lamps match accepted cinema interpretation. Entire muzzle, tracks and rear remain visible on neutral floor. Armor junctions/track links clearly readable, no extra turret or new weapon appendages.",
+          "use_constraints": [
+            "Reference only single-cannon tracked land identity for V08 background ranks; do not replace King Oni foot as primary action scene.",
+            "Do not infer amphibious transition, new weapons, exact unseen hatches/roadwheel count or engineering specifications from generated detail.",
+            "Source remains frozen Remix 2018 silhouette plus adopted project P_LAND paint, not newly verified official canon."
+          ],
+          "status": "pass",
+          "reviewer": "root_independent_visual_review_of_other_worker",
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/other-unit-review.json",
+          "sha256": "fdaf33ecec32ab062742e6a2c41e303bfdbd9bbbeaec32e7272483be1d613551",
+          "record_sha256": "04a3577dc9f45aa6f134c9b4bcf71598abe9861e1d92cafb579fbb8610dc0436"
+        },
+        "scope": "Reference clarity only; identity/order/roles/action unchanged"
+      },
+      {
+        "asset_id": "R_ARCHER",
+        "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+        "previous_sha256": "9e8e6db19814f73a5063f7ccea155d941f13f9eabcdc64c525a27db507e6fa04",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/archer-maiden.png",
+        "sha256": "41e9397cac3169626facb23955e91682236fee336018800a96e9d04264691a95",
+        "real_dimensions_and_format": {
+          "width": 1086,
+          "height": 1448,
+          "format": "PNG"
+        },
+        "used_by_shots": [
+          "V2S09"
+        ],
+        "review": {
+          "id": "R_ARCHER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/archer-maiden.png",
+          "evidence": "Viewed original mesh037 and current infantry-R2 movie frame against actual new PNG: one adult female archer, twin-horn samurai helmet, red/ivory/black armor over khaki costume/skirt plates, one large recurved bow at rest and one tall back banner. Complete horns, banner, bow ends and both feet inside portrait. Subject fills height; cloth, hand armor, bow string and plate boundaries sharply readable without scene clutter.",
+          "use_constraints": [
+            "Locks this project's mesh037-derived archer costume/bow/banner; is distinct from Imperial Warrior and not EA base-game source art.",
+            "Only marching/resting bow use. Do not draw/fire bow or add arrows, new weapons, named identity or biography.",
+            "Face/material completion follows adopted movie reference; it is not a recovered mesh face texture. Gray studio must not contaminate parade scene."
+          ],
+          "status": "pass",
+          "reviewer": "root_independent_visual_review_of_other_worker",
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/other-unit-review.json",
+          "sha256": "41e9397cac3169626facb23955e91682236fee336018800a96e9d04264691a95",
+          "record_sha256": "04a3577dc9f45aa6f134c9b4bcf71598abe9861e1d92cafb579fbb8610dc0436"
+        },
+        "scope": "Reference clarity only; identity/order/roles/action unchanged"
+      },
+      {
+        "asset_id": "R_RAZOR",
+        "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+        "previous_sha256": "9e658f872bd41bf902799881f38416f11dde272e37a19382c6ba40d43c078405",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/razor-cruiser.png",
+        "sha256": "b5939e1a328408915fa8264258324350f1ab62500224dc779fc01928893d88a4",
+        "real_dimensions_and_format": {
+          "width": 1983,
+          "height": 793,
+          "format": "PNG"
+        },
+        "used_by_shots": [
+          "V2S10"
+        ],
+        "review": {
+          "id": "R_RAZOR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/razor-cruiser.png",
+          "evidence": "Viewed original 2018 screenshot and actual new PNG: one right-facing cruiser, long narrow prow, stepped center bridge, broad split aft and short side structures retained. Whole bow/aft/mast inside frame. The unit now occupies most width with clearly resolved hull edges/panel boundaries against calm gray water. Cyan inset regions and small red mounting accents correspond to source rather than new faction design.",
+          "use_constraints": [
+            "Identity silhouette/material reference only; generated fine fittings or interpreted mounts do not establish exact gun counts, capabilities or unseen mechanisms.",
+            "Do not inherit neutral water/background into parade master, force different headings, add attacks or change class.",
+            "Classified as constrained reconstruction of accepted 2018 Remix design, not recovered original EA artwork."
+          ],
+          "status": "pass",
+          "reviewer": "root_independent_visual_review_of_other_worker",
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/other-unit-review.json",
+          "sha256": "b5939e1a328408915fa8264258324350f1ab62500224dc779fc01928893d88a4",
+          "record_sha256": "04a3577dc9f45aa6f134c9b4bcf71598abe9861e1d92cafb579fbb8610dc0436"
+        },
+        "scope": "Reference clarity only; identity/order/roles/action unchanged"
+      },
+      {
+        "asset_id": "R_SEAWING",
+        "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/sea-wing-submerged-2018.jpg",
+        "previous_sha256": "b239c95a87dc4b1633076c113566b324c8f30879e3f1ea64fd5b05963cec8a9e",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/sea-wing-submerged.png",
+        "sha256": "4a477c4d9cb8bb907c9bffbddbb751bdc8e92bd98df78d689e2d1616d3b9ac2f",
+        "real_dimensions_and_format": {
+          "width": 2168,
+          "height": 725,
+          "format": "PNG"
+        },
+        "used_by_shots": [
+          "V2S10"
+        ],
+        "review": {
+          "id": "R_SEAWING",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/sea-wing-submerged.png",
+          "evidence": "Viewed old pixel-small water-mode screenshot and new PNG: right tapered prow, compact armored central body, two short swept side fin panels and aft dark recess retained in one top-oblique subject. Full silhouette exposed, no trailing foam or light cone obscuring geometry. Native output makes panel/fin edges readable and leaves margin on each side.",
+          "use_constraints": [
+            "Water mode ONLY; never use as aerial/transformed shape, do not unfold extra wings.",
+            "Only broad outline and visible fin/body relationship are source-backed; small AI paneling is production reconstruction, not exact original mechanical proof.",
+            "No new torpedo/weapon mechanism or firing action; neutral underwater field must not replace primary scene."
+          ],
+          "status": "pass",
+          "reviewer": "root_independent_visual_review_of_other_worker",
+          "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/other-unit-review.json",
+          "sha256": "4a477c4d9cb8bb907c9bffbddbb751bdc8e92bd98df78d689e2d1616d3b9ac2f",
+          "record_sha256": "04a3577dc9f45aa6f134c9b4bcf71598abe9861e1d92cafb579fbb8610dc0436"
+        },
+        "scope": "Reference clarity only; identity/order/roles/action unchanged"
+      }
+    ],
+    "video_uploaded": false,
+    "video_submitted": false,
+    "oii_project_touched": false,
+    "paid_cli_calls": 0,
+    "source_search": {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.1/source-search.json",
+      "sha256": "263b3d83f9d35eeec0559dda44005ecef8ea8405ebb490ebd8cae5ad6051fcdf",
+      "conclusion": "No verified higher-resolution same-design original was found; five original CDN files exactly match frozen source bytes. New assets are constrained AI cinema reconstructions."
+    }
+  }
+}

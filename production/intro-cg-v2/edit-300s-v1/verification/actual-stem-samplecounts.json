@@ -1,0 +1,55 @@
+{
+  "status": "pass",
+  "files": [
+    {
+      "file": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/render/final-mix.wav",
+      "codec": "pcm_s24le",
+      "sample_rate": 48000,
+      "channels": 2,
+      "decoded_samples_per_channel": 14400000,
+      "decoded_duration_seconds": 300.0,
+      "format_duration": "300.000000",
+      "bytes": 86400102
+    },
+    {
+      "file": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/render/music-ducked.wav",
+      "codec": "pcm_s24le",
+      "sample_rate": 48000,
+      "channels": 2,
+      "decoded_samples_per_channel": 14400000,
+      "decoded_duration_seconds": 300.0,
+      "format_duration": "300.000000",
+      "bytes": 86400102
+    },
+    {
+      "file": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/render/music.wav",
+      "codec": "pcm_s24le",
+      "sample_rate": 48000,
+      "channels": 2,
+      "decoded_samples_per_channel": 14400000,
+      "decoded_duration_seconds": 300.0,
+      "format_duration": "300.000000",
+      "bytes": 86400282
+    },
+    {
+      "file": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/render/sfx.wav",
+      "codec": "pcm_s24le",
+      "sample_rate": 48000,
+      "channels": 2,
+      "decoded_samples_per_channel": 14400000,
+      "decoded_duration_seconds": 300.0,
+      "format_duration": "300.000000",
+      "bytes": 86400102
+    },
+    {
+      "file": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/render/voiceover.wav",
+      "codec": "pcm_s24le",
+      "sample_rate": 48000,
+      "channels": 2,
+      "decoded_samples_per_channel": 14400000,
+      "decoded_duration_seconds": 300.0,
+      "format_duration": "300.000000",
+      "bytes": 86400102
+    }
+  ]
+}

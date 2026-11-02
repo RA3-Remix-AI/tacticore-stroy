@@ -1,0 +1,52 @@
+{
+  "shot_id": "V2S10",
+  "status": "new_correction_downloaded_pending_actual_motion_review",
+  "excluded_first_draft": {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S10.mp4",
+    "sha256": "87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289",
+    "task_id": "async_video_b6f6c2c6148fe67a445778bd91fd29bf",
+    "reason": "实际3fps密集抽帧约5.0至5.7秒显示整幅叠化到另一较高俯视机位，太阳从右侧变到左侧，主舰透视和背景同时切换；违反单镜头空间连续性。"
+  },
+  "candidate_downloads": {
+    "hogi://video/a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12.mp4": {
+      "response": {
+        "at": "2026-10-30T10:06:16.421396+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S10/outputs/V2S10.mp4",
+            "bytes": 10481033,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S10/outputs/V2S10.mp4",
+      "bytes": 10481033,
+      "sha256": "a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "7.071995"
+        }
+      }
+    }
+  },
+  "candidate_task_id": "async_video_08978762be14d23d4b00fb34769714a6",
+  "automatic_final_selection": false,
+  "first_draft_retained": true
+}

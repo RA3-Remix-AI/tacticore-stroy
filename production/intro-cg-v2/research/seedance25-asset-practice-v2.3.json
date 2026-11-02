@@ -1,0 +1,148 @@
+{
+  "date": "2026-10-30",
+  "scope": "Read-only official-source research and local CLI contract review; no generation or remote changes",
+  "model": "Seedance 2.5, not Stable Diffusion",
+  "sources": [
+    {
+      "id": "S25_GUIDE",
+      "title": "Doubao Seedance 2.5 提示词指南",
+      "url": "https://docs.volcengine.com/docs/ark/seedance-2-5-prompt-guide?lang=zh",
+      "verified": "public web text opened; sections input advice, mappings, frame modes, timing"
+    },
+    {
+      "id": "S25_LAUNCH",
+      "title": "一镜成片，随心参考｜Seedance 2.5 正式发布",
+      "url": "https://seed.bytedance.com/zh/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+      "published": "2026-07-31",
+      "verified": "public official article opened"
+    },
+    {
+      "id": "S20_GUIDE",
+      "title": "Doubao Seedance 2.0 系列提示词指南",
+      "url": "https://docs.volcengine.com/docs/ark/seedance-2-0-prompt-guide?lang=zh",
+      "verified": "search excerpt and prior local research; older version, not sole current authority"
+    },
+    {
+      "id": "CLI_README",
+      "path": "/Users/kelovp/.local/share/oiioii-cli/npm/lib/node_modules/@oiioii/cli/README.md",
+      "verified": "lines 384-397 read directly"
+    },
+    {
+      "id": "CLI_CATALOG",
+      "path": "production/intro-cg-v2/delivery/oiioii-handoff/video-models.json",
+      "verified": "saved live response inspected, model 52"
+    }
+  ],
+  "official_facts": [
+    {
+      "fact": "2.5 supports up to 30 images, 10 videos and 10 audio inputs; 50 is the combined count.",
+      "source": "S25_LAUNCH"
+    },
+    {
+      "fact": "It supports 30-second generation and enhanced multi-subject, scene and prop referencing; complex interactions can still fail.",
+      "source": "S25_LAUNCH"
+    },
+    {
+      "fact": "Images may be up to 4K. For more than five subjects, separate single-view inputs are preferred over composite multi-view images.",
+      "source": "S25_GUIDE"
+    },
+    {
+      "fact": "Bind input order and reference purpose in prompt text. Partial references must name the relevant part; avoid redundant descriptions of accurate references.",
+      "source": "S25_GUIDE"
+    },
+    {
+      "fact": "Explicit first_frame/last_frame roles lock framing; ordinary image-reference prompts do not provide the same exact frame contract.",
+      "source": "S25_GUIDE"
+    },
+    {
+      "fact": "Independent ordered keyframes align more closely than storyboard grids. Avoid cluttered, oversharpened grids and excessive in-image text.",
+      "source": "S25_GUIDE"
+    },
+    {
+      "fact": "The 1–5-image recommendation applies specifically to image-guided video editing, not every reference-generation task.",
+      "source": "S25_GUIDE"
+    },
+    {
+      "fact": "Timestamps are supported; overfilled intervals and repetition-frequency demands can undermine results.",
+      "source": "S25_GUIDE"
+    }
+  ],
+  "cli_contract": {
+    "model_id": 52,
+    "method": "generate_video_seedance25",
+    "ratio": "16:9",
+    "resolution": "720p",
+    "duration_range_seconds": [
+      4,
+      30
+    ],
+    "catalog_image_limit": 50,
+    "official_image_limit": 30,
+    "effective_project_policy": "Do not submit more than 30 images despite catalog value50. Current project 1–5 references fits both; this count is project policy, not universal official optimum.",
+    "indexed_mentions": "canvas create/node update converts @图片N to [Image:image/...]; direct video generation syntax must be separately verified.",
+    "frame_mode": "Existing canvas bindings are ordinary semantic media references, not explicit first_frame/last_frame roles."
+  },
+  "project_asset_design_inferences": [
+    {
+      "rule": "Create a RA3 provenance record per hero prop/person/vehicle: exact original unit or accepted Remix design, source image/path, visible immutable anchors, and permitted extrapolation.",
+      "reason": "RA3 relevance is a user constraint; model documentation does not certify lore correctness."
+    },
+    {
+      "rule": "For an identity asset, use one complete subject, an uncluttered neutral backdrop and readable silhouette; preserve weapon tip, feet, rotor blades and hull ends with breathing room.",
+      "reason": "Project production choice to expose shape without scene contamination."
+    },
+    {
+      "rule": "Prioritize distinctive RA3 silhouette, faction insignia, weapon form/count, armor panels, uniform cut, straps, gloves and boots. Add material grain and fasteners only after these are correct.",
+      "reason": "More generic greebles do not improve franchise identity or motion reliability."
+    },
+    {
+      "rule": "Prepare independent front three-quarter, side/rear, and only needed detail views for reused close subjects. Do not upload every view to every shot; pick the camera-relevant view and decisive detail.",
+      "reason": "Project production policy to make unseen geometry explicit without competing backgrounds."
+    },
+    {
+      "rule": "For a wide battle, create one scene master with stable coast/horizon, ship headings, waterline, lighting, contact shadows, scale and negative motion space. Separate identity plates constrain ship/person only.",
+      "reason": "An identity sheet cannot solve spatial staging."
+    },
+    {
+      "rule": "For contact actions, provide an uncluttered close starting state showing hand, control grip, finger separation, sleeve and contact surface. Provide a second detail only if it adds missing geometry.",
+      "reason": "Project action design choice; the starting state must permit the requested motion."
+    },
+    {
+      "rule": "Compose scene references at target16:9. Generate 2K where practical, never fake an upscaled image as newly resolved detail; preserve true format, dimensions and source metadata.",
+      "reason": "2K is this production choice, not an official minimum; documented upper bound is4K."
+    },
+    {
+      "rule": "Keep skin, cloth, painted metal and rubber visually distinct; avoid crushed shadows, extreme bloom, tiny high-frequency engraving and artificial oversharpening that obscure shape.",
+      "reason": "Independent visual legibility criteria rather than model-specific guarantee."
+    },
+    {
+      "rule": "Prompt structure: ordered reference roles; RA3 unit/character anchors; visible opening; one primary event; camera path; end state; sound; brief invariants. Keep long lore and review notes outside executable prompt.",
+      "reason": "Project policy for short mechanical shots; Seedance2.5 itself supports longer multi-shot narratives."
+    },
+    {
+      "rule": "Use explicit counts for stable foreground hero units, while background ranks can be a repeated formation. Never feed mixed land/sea/air forms of a transforming RA3 unit as interchangeable appearance refs.",
+      "reason": "Project continuity constraint."
+    }
+  ],
+  "recommended_acceptance_gate": [
+    "Source-backed RA3 identity: original or clearly labelled approved Remix derivative, no generic replacement passed off as canonical.",
+    "Inspect actual output pixels against input sources, including uniform/weapon silhouette and mechanical count.",
+    "Main subject and needed details are unobscured at delivery scale.",
+    "No contradictory identity or environment across references in the same shot.",
+    "Opening image supports the intended movement; static-image approval does not certify video movement.",
+    "Shot text, reference ordering, remote bindings and readback all agree."
+  ],
+  "important_corrections_to_existing_guidance": [
+    "Existing research/seedance-prompt-guidance.md is explicitly2.0; retain as history and do not label it2.5.",
+    "2.5 officially supports timestamps; avoiding exact timing is a conservative project choice, not a2.5 capability absence.",
+    "More references are not always better, but do not misquote the1–5 editing recommendation as a universal generation limit.",
+    "The catalog max50 images conflicts with official30; observe the stricter official image cap."
+  ],
+  "official_skill_reference": {
+    "name": "sd25-pe",
+    "discovery": "Official2.5 guide links this optional prompting skill",
+    "distribution_url": "https://arkdocs.tos-cn-beijing.volces.com/skills/",
+    "installed": false,
+    "note": "No install or execution performed; parent may inspect as documentation if useful."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "technical_checks_pass_pending_independent_audiovisual_review",
+  "output_sha256": "bcf59bac5f2ae38edeb91ab1c56335670395739f81f0bfde7bdb91832a2a362f",
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "30/1",
+    "duration": "300.000000",
+    "nb_read_frames": "9000"
+  },
+  "aac_loudness": {
+    "input_i": "-16.22",
+    "input_tp": "-1.64",
+    "input_lra": "5.60",
+    "input_thresh": "-26.40",
+    "output_i": "-15.77",
+    "output_tp": "-1.50",
+    "output_lra": "5.60",
+    "output_thresh": "-25.91",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.23"
+  },
+  "archive_cleanup": "records/archive-cleanup/applied-cleanup.json"
+}

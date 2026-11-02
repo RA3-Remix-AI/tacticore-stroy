@@ -1,0 +1,169 @@
+{
+  "status": "technical_analysis_not_listening_approval",
+  "plan_sha256": "b9febb44c7a2d57ddee53a0efb50ef7024a245c3003f492bb342d477e16575a1",
+  "timeline_fully_covered": true,
+  "cues": [
+    {
+      "id": "M01",
+      "title": "The Calm Before...",
+      "timeline": [
+        0,
+        37
+      ],
+      "source_window": [
+        3.0,
+        40.0
+      ],
+      "source_sha256": "4eb56249b320721b5b4ee4537ec686d6929f8da0124d3aa97dde5069d821fde2",
+      "source_loudness": {
+        "input_i": "-12.17",
+        "input_tp": "0.25",
+        "input_lra": "6.40",
+        "input_thresh": "-22.58",
+        "output_i": "-14.37",
+        "output_tp": "-1.50",
+        "output_lra": "5.10",
+        "output_thresh": "-24.60",
+        "normalization_type": "dynamic",
+        "target_offset": "-1.63"
+      },
+      "planned_gain_db": -15.0,
+      "approx_unducked_i_after_gain": -27.17
+    },
+    {
+      "id": "M02",
+      "title": "The Download",
+      "timeline": [
+        35,
+        74
+      ],
+      "source_window": [
+        7.0,
+        46.0
+      ],
+      "source_sha256": "d49eb784f8480ae807071fb56039f19da8278b0ff72c1af7862b3f97f2213e63",
+      "source_loudness": {
+        "input_i": "-7.51",
+        "input_tp": "0.63",
+        "input_lra": "4.90",
+        "input_thresh": "-17.58",
+        "output_i": "-14.99",
+        "output_tp": "-5.85",
+        "output_lra": "3.10",
+        "output_thresh": "-24.99",
+        "normalization_type": "dynamic",
+        "target_offset": "-1.01"
+      },
+      "planned_gain_db": -16.0,
+      "approx_unducked_i_after_gain": -23.509999999999998
+    },
+    {
+      "id": "M03",
+      "title": "Hell March 3",
+      "timeline": [
+        72,
+        157
+      ],
+      "source_window": [
+        25.0,
+        110.0
+      ],
+      "source_sha256": "b7371d41a874f5744a1f73e25a6a0911c515f477b418fa0dbccc75ae5677098e",
+      "source_loudness": {
+        "input_i": "-15.21",
+        "input_tp": "-1.94",
+        "input_lra": "1.30",
+        "input_thresh": "-25.21",
+        "output_i": "-15.84",
+        "output_tp": "-2.60",
+        "output_lra": "1.10",
+        "output_thresh": "-25.84",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.16"
+      },
+      "planned_gain_db": -19.0,
+      "approx_unducked_i_after_gain": -34.21
+    },
+    {
+      "id": "M04",
+      "title": "Abolishment",
+      "timeline": [
+        155,
+        232
+      ],
+      "source_window": [
+        8.0,
+        85.0
+      ],
+      "source_sha256": "ca6419a3cbbfd1d30222e8b0a546989a2e0c10d0fda46169119c8219fafc258a",
+      "source_loudness": {
+        "input_i": "-14.53",
+        "input_tp": "-1.18",
+        "input_lra": "4.80",
+        "input_thresh": "-24.53",
+        "output_i": "-14.81",
+        "output_tp": "-1.50",
+        "output_lra": "3.30",
+        "output_thresh": "-24.81",
+        "normalization_type": "dynamic",
+        "target_offset": "-1.19"
+      },
+      "planned_gain_db": -18.0,
+      "approx_unducked_i_after_gain": -32.53
+    },
+    {
+      "id": "M05",
+      "title": "Lying in Wait",
+      "timeline": [
+        230,
+        270
+      ],
+      "source_window": [
+        8.0,
+        48.0
+      ],
+      "source_sha256": "3b1bdd5449a18cd0536f237d819c825f2817216e102875261d5aae3f22c991ad",
+      "source_loudness": {
+        "input_i": "-8.17",
+        "input_tp": "0.62",
+        "input_lra": "3.00",
+        "input_thresh": "-18.17",
+        "output_i": "-15.76",
+        "output_tp": "-6.92",
+        "output_lra": "2.70",
+        "output_thresh": "-25.76",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.24"
+      },
+      "planned_gain_db": -16.0,
+      "approx_unducked_i_after_gain": -24.17
+    },
+    {
+      "id": "M06",
+      "title": "The Calm Before...",
+      "timeline": [
+        268,
+        300
+      ],
+      "source_window": [
+        32.0,
+        64.0
+      ],
+      "source_sha256": "4eb56249b320721b5b4ee4537ec686d6929f8da0124d3aa97dde5069d821fde2",
+      "source_loudness": {
+        "input_i": "-11.01",
+        "input_tp": "0.70",
+        "input_lra": "2.90",
+        "input_thresh": "-21.09",
+        "output_i": "-15.97",
+        "output_tp": "-4.23",
+        "output_lra": "3.10",
+        "output_thresh": "-26.06",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.03"
+      },
+      "planned_gain_db": -15.0,
+      "approx_unducked_i_after_gain": -26.009999999999998
+    }
+  ]
+}

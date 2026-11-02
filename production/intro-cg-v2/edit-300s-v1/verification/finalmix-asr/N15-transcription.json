@@ -1,0 +1,219 @@
+{
+  "text": " An Imperial rocket stripped the rock from a reef. Beneath it stood steel. Now Soviet and Imperial crews understood what the Allies had been protecting.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.26,
+      "text": " An Imperial rocket stripped the rock from a reef. Beneath it stood steel.",
+      "tokens": [
+        50364,
+        1107,
+        21395,
+        13012,
+        33221,
+        264,
+        3727,
+        490,
+        257,
+        25345,
+        13,
+        27702,
+        998,
+        309,
+        9371,
+        8269,
+        13,
+        50620
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.14663272745469036,
+      "compression_ratio": 1.2905982905982907,
+      "no_speech_prob": 0.011345630511641502,
+      "words": [
+        {
+          "word": " An",
+          "start": 0.0,
+          "end": 0.38,
+          "probability": 0.9182372689247131
+        },
+        {
+          "word": " Imperial",
+          "start": 0.38,
+          "end": 0.92,
+          "probability": 0.7038415670394897
+        },
+        {
+          "word": " rocket",
+          "start": 0.92,
+          "end": 1.4,
+          "probability": 0.9761390686035156
+        },
+        {
+          "word": " stripped",
+          "start": 1.4,
+          "end": 1.84,
+          "probability": 0.9875184893608093
+        },
+        {
+          "word": " the",
+          "start": 1.84,
+          "end": 2.1,
+          "probability": 0.9901397824287415
+        },
+        {
+          "word": " rock",
+          "start": 2.1,
+          "end": 2.28,
+          "probability": 0.9643130302429199
+        },
+        {
+          "word": " from",
+          "start": 2.28,
+          "end": 2.54,
+          "probability": 0.9950985312461853
+        },
+        {
+          "word": " a",
+          "start": 2.54,
+          "end": 2.76,
+          "probability": 0.9923093318939209
+        },
+        {
+          "word": " reef.",
+          "start": 2.76,
+          "end": 3.02,
+          "probability": 0.9884430766105652
+        },
+        {
+          "word": " Beneath",
+          "start": 3.84,
+          "end": 4.18,
+          "probability": 0.9968502521514893
+        },
+        {
+          "word": " it",
+          "start": 4.18,
+          "end": 4.5,
+          "probability": 0.9955386519432068
+        },
+        {
+          "word": " stood",
+          "start": 4.5,
+          "end": 4.8,
+          "probability": 0.9469766616821289
+        },
+        {
+          "word": " steel.",
+          "start": 4.8,
+          "end": 5.26,
+          "probability": 0.9956738352775574
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 6.1,
+      "end": 10.68,
+      "text": " Now Soviet and Imperial crews understood what the Allies had been protecting.",
+      "tokens": [
+        50660,
+        823,
+        11348,
+        293,
+        21395,
+        31477,
+        7320,
+        437,
+        264,
+        44949,
+        632,
+        668,
+        12316,
+        13,
+        50912
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.14663272745469036,
+      "compression_ratio": 1.2905982905982907,
+      "no_speech_prob": 0.011345630511641502,
+      "words": [
+        {
+          "word": " Now",
+          "start": 6.1,
+          "end": 6.5,
+          "probability": 0.9971446394920349
+        },
+        {
+          "word": " Soviet",
+          "start": 6.5,
+          "end": 6.94,
+          "probability": 0.9132413864135742
+        },
+        {
+          "word": " and",
+          "start": 6.94,
+          "end": 7.22,
+          "probability": 0.9980157613754272
+        },
+        {
+          "word": " Imperial",
+          "start": 7.22,
+          "end": 7.74,
+          "probability": 0.9819328188896179
+        },
+        {
+          "word": " crews",
+          "start": 7.74,
+          "end": 8.18,
+          "probability": 0.9957616925239563
+        },
+        {
+          "word": " understood",
+          "start": 8.18,
+          "end": 8.94,
+          "probability": 0.9955303072929382
+        },
+        {
+          "word": " what",
+          "start": 8.94,
+          "end": 9.26,
+          "probability": 0.9966893196105957
+        },
+        {
+          "word": " the",
+          "start": 9.26,
+          "end": 9.58,
+          "probability": 0.9969191551208496
+        },
+        {
+          "word": " Allies",
+          "start": 9.58,
+          "end": 9.8,
+          "probability": 0.9585956335067749
+        },
+        {
+          "word": " had",
+          "start": 9.8,
+          "end": 10.0,
+          "probability": 0.9956678152084351
+        },
+        {
+          "word": " been",
+          "start": 10.0,
+          "end": 10.24,
+          "probability": 0.999561607837677
+        },
+        {
+          "word": " protecting.",
+          "start": 10.24,
+          "end": 10.68,
+          "probability": 0.9995218515396118
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

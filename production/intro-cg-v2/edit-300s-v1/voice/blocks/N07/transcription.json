@@ -1,0 +1,213 @@
+{
+  "text": " 2035. The Empire assembled its forces at the floating island. The parade was a formation for departure. These troops were bound for the front.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.6600000000000008,
+      "end": 5.24,
+      "text": " 2035. The Empire assembled its forces at the floating island.",
+      "tokens": [
+        50364,
+        945,
+        8794,
+        13,
+        440,
+        12197,
+        24204,
+        1080,
+        5874,
+        412,
+        264,
+        12607,
+        6077,
+        13,
+        50648
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.19358951905194452,
+      "compression_ratio": 1.2678571428571428,
+      "no_speech_prob": 0.010934494435787201,
+      "words": [
+        {
+          "word": " 2035.",
+          "start": 0.6600000000000008,
+          "end": 1.28,
+          "probability": 0.9526657164096832
+        },
+        {
+          "word": " The",
+          "start": 2.5,
+          "end": 2.66,
+          "probability": 0.9680279493331909
+        },
+        {
+          "word": " Empire",
+          "start": 2.66,
+          "end": 3.04,
+          "probability": 0.6569148898124695
+        },
+        {
+          "word": " assembled",
+          "start": 3.04,
+          "end": 3.56,
+          "probability": 0.9913743138313293
+        },
+        {
+          "word": " its",
+          "start": 3.56,
+          "end": 3.84,
+          "probability": 0.9791344404220581
+        },
+        {
+          "word": " forces",
+          "start": 3.84,
+          "end": 4.2,
+          "probability": 0.9980009198188782
+        },
+        {
+          "word": " at",
+          "start": 4.2,
+          "end": 4.42,
+          "probability": 0.9883975386619568
+        },
+        {
+          "word": " the",
+          "start": 4.42,
+          "end": 4.62,
+          "probability": 0.9908774495124817
+        },
+        {
+          "word": " floating",
+          "start": 4.62,
+          "end": 4.84,
+          "probability": 0.7331250905990601
+        },
+        {
+          "word": " island.",
+          "start": 4.84,
+          "end": 5.24,
+          "probability": 0.9530622363090515
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 5.84,
+      "end": 10.74,
+      "text": " The parade was a formation for departure. These troops were bound for the front.",
+      "tokens": [
+        50648,
+        440,
+        26128,
+        390,
+        257,
+        11723,
+        337,
+        25866,
+        13,
+        1981,
+        11522,
+        645,
+        5472,
+        337,
+        264,
+        1868,
+        13,
+        50908
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.19358951905194452,
+      "compression_ratio": 1.2678571428571428,
+      "no_speech_prob": 0.010934494435787201,
+      "words": [
+        {
+          "word": " The",
+          "start": 5.84,
+          "end": 6.08,
+          "probability": 0.9946141839027405
+        },
+        {
+          "word": " parade",
+          "start": 6.08,
+          "end": 6.44,
+          "probability": 0.8484334349632263
+        },
+        {
+          "word": " was",
+          "start": 6.44,
+          "end": 6.7,
+          "probability": 0.9985780715942383
+        },
+        {
+          "word": " a",
+          "start": 6.7,
+          "end": 6.84,
+          "probability": 0.9965370893478394
+        },
+        {
+          "word": " formation",
+          "start": 6.84,
+          "end": 7.32,
+          "probability": 0.9962414503097534
+        },
+        {
+          "word": " for",
+          "start": 7.32,
+          "end": 7.56,
+          "probability": 0.9981891512870789
+        },
+        {
+          "word": " departure.",
+          "start": 7.56,
+          "end": 8.04,
+          "probability": 0.9968522191047668
+        },
+        {
+          "word": " These",
+          "start": 8.76,
+          "end": 9.08,
+          "probability": 0.9934858679771423
+        },
+        {
+          "word": " troops",
+          "start": 9.08,
+          "end": 9.46,
+          "probability": 0.9964883327484131
+        },
+        {
+          "word": " were",
+          "start": 9.46,
+          "end": 9.84,
+          "probability": 0.9975376129150391
+        },
+        {
+          "word": " bound",
+          "start": 9.84,
+          "end": 10.1,
+          "probability": 0.9968101382255554
+        },
+        {
+          "word": " for",
+          "start": 10.1,
+          "end": 10.34,
+          "probability": 0.9981232285499573
+        },
+        {
+          "word": " the",
+          "start": 10.34,
+          "end": 10.56,
+          "probability": 0.9987239241600037
+        },
+        {
+          "word": " front.",
+          "start": 10.56,
+          "end": 10.74,
+          "probability": 0.9631962180137634
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

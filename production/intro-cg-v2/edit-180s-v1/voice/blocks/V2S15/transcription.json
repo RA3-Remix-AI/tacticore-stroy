@@ -1,0 +1,53 @@
+{
+  "text": " No one would yield.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.4,
+      "text": " No one would yield.",
+      "tokens": [
+        50364,
+        883,
+        472,
+        576,
+        11257,
+        13,
+        50464
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.49904659390449524,
+      "compression_ratio": 0.7037037037037037,
+      "no_speech_prob": 0.011510112322866917,
+      "words": [
+        {
+          "word": " No",
+          "start": 0.0,
+          "end": 0.48,
+          "probability": 0.5040532350540161
+        },
+        {
+          "word": " one",
+          "start": 0.48,
+          "end": 0.74,
+          "probability": 0.9424601793289185
+        },
+        {
+          "word": " would",
+          "start": 0.74,
+          "end": 1.02,
+          "probability": 0.9945908784866333
+        },
+        {
+          "word": " yield.",
+          "start": 1.02,
+          "end": 1.4,
+          "probability": 0.9809045195579529
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "3d42ce13adac7cb2372a1cf1926a52818e30a1a895dbc0600543a819dca0ce17"
+}

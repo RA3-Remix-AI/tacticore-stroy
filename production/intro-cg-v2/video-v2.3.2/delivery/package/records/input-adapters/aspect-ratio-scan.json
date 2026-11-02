@@ -1,0 +1,467 @@
+{
+  "binding_count": 77,
+  "unique_images": 57,
+  "allowed_ratio": [
+    0.4,
+    2.5
+  ],
+  "out_of_range_count": 2,
+  "entries": [
+    {
+      "asset_id": "X_ORBIT_FOLDED",
+      "sha256": "27852a08cedb0f2a6ba1d3b4165cb4e9abff8b5eb40e78b15ecd1d201f0d825f",
+      "width": 2560,
+      "height": 1440,
+      "ratio": 1.7777777777777777,
+      "compliant": true
+    },
+    {
+      "asset_id": "BG_ORBIT",
+      "sha256": "7e48aba4236ad57fd353aa562dc72ad69b2e259c84488868ee16235a03ee9969",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "X_DEEPSEA_FLOW",
+      "sha256": "a6db79b5cf83f8df174d07f7aa95c09f11f95f664f3937e83b52d723b67ca4a5",
+      "width": 2048,
+      "height": 1152,
+      "ratio": 1.7777777777777777,
+      "compliant": true
+    },
+    {
+      "asset_id": "BG_DEEPSEA",
+      "sha256": "472195b80d5e5accf72819f2c413de869ae0ea95cf822f8676c045b5c63b0380",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "X_CHIP_INSERT",
+      "sha256": "cd6a40f3ecb011323a70a39eec22221c8ffd820d7943e1b1b9b1b08a3f30719a",
+      "width": 2048,
+      "height": 1152,
+      "ratio": 1.7777777777777777,
+      "compliant": true
+    },
+    {
+      "asset_id": "BG_NANOFAB",
+      "sha256": "fcf7cc59bdc8e16105ebba9b05097a36aa7bc5c3b49e4bd6ef0187220b2b9a51",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_PARADE_MASTER",
+      "sha256": "afae195cec226955a8a3cbf5514bb856b19ad2072615465c2815d037f6d69858",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "U_GIGA_SEA",
+      "sha256": "b349f7bfd2b821191c9d75495e0a041922e00a06a86367e9e53c20cae6824585",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "U_GIGA_AIR",
+      "sha256": "7734c59dd4fff69cd6c7d9bbbd851d87342c04fb331f9341df2f72fde1a4864c",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "X_ROTOR_IDENTITY_R2",
+      "sha256": "348b564e711ba5955003196bc2ec0358be801a2126bec313989b3f6c0d1fed1d",
+      "width": 2048,
+      "height": 1152,
+      "ratio": 1.7777777777777777,
+      "compliant": true
+    },
+    {
+      "asset_id": "X_ONI_FOOT_START",
+      "sha256": "190b80a610840f9fd4f65d930cd62e642a9d7f65303fd532a6ca8fd1bc605ba8",
+      "width": 2560,
+      "height": 1440,
+      "ratio": 1.7777777777777777,
+      "compliant": true
+    },
+    {
+      "asset_id": "R_KING",
+      "sha256": "ab7864948887a214f30fdeadf3a0e9d608c2d294356563f64934c1da81465b13",
+      "width": 1086,
+      "height": 1448,
+      "ratio": 0.75,
+      "compliant": true
+    },
+    {
+      "asset_id": "P_LAND",
+      "sha256": "d2e405449bf778fae2b2623c1d767e252b0d422b0c42c80fe6dba1f8f10782a9",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "R_RONIN",
+      "sha256": "11d37d0c497ad89bf27673938fcaf7298e09786da7ba6e70d079041d7aaf40f6",
+      "width": 1086,
+      "height": 1448,
+      "ratio": 0.75,
+      "compliant": true
+    },
+    {
+      "asset_id": "R_TSUNAMI",
+      "sha256": "fdaf33ecec32ab062742e6a2c41e303bfdbd9bbbeaec32e7272483be1d613551",
+      "width": 1536,
+      "height": 1024,
+      "ratio": 1.5,
+      "compliant": true
+    },
+    {
+      "asset_id": "V09_INFANTRY_START",
+      "sha256": "c0693782953e64a1b3d1e5ae218aa0495e304588fbb6e8475ac50a9647d465e1",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "V09_ARCHER_REFERENCE",
+      "sha256": "8db8ad8425e79cd95c54abc5c39d5d07abbf8b5ba61a14aa48f8664264251e1e",
+      "width": 1086,
+      "height": 1448,
+      "ratio": 0.75,
+      "compliant": true
+    },
+    {
+      "asset_id": "V09_WARRIOR_REFERENCE",
+      "sha256": "dfcd5febaa2d229da6bc5ca0a3f10f52ccf890780d02d19b94afdb37068a9c13",
+      "width": 1086,
+      "height": 1448,
+      "ratio": 0.75,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_NAVAL_START",
+      "sha256": "dcfdcf9fbc46d267cb0681ec06fc1b272cc5c0d4c579e851a909ce6ff274572e",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "U_CRIMSON",
+      "sha256": "d788aa7cd9e1d068cec96874bdb37ba4d38223f31611c6b2eabb71a9178c7629",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "R_RAZOR",
+      "sha256": "b5939e1a328408915fa8264258324350f1ab62500224dc779fc01928893d88a4",
+      "width": 1983,
+      "height": 793,
+      "ratio": 2.5006305170239598,
+      "compliant": false
+    },
+    {
+      "asset_id": "R_SEAWING",
+      "sha256": "4a477c4d9cb8bb907c9bffbddbb751bdc8e92bd98df78d689e2d1616d3b9ac2f",
+      "width": 2168,
+      "height": 725,
+      "ratio": 2.990344827586207,
+      "compliant": false
+    },
+    {
+      "asset_id": "D23_AIR_START",
+      "sha256": "d88b122a1fbad64d3d61e9dae867070ccf213b745da6775a9ec17e56e8f34e08",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_CRIMSON_START",
+      "sha256": "c97596f25298c0d5b9861a5f8165ba444164e8853f063f72ccccea7b6057338e",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "B_SOVIET_DEPART",
+      "sha256": "2b005100b1cd373fe1528fa861fb3640b831c111bc4db09565a695fc7edae2cf",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "U_IRON_SEA",
+      "sha256": "278e1b5b277ef83fa0eb1e47dd5d1dc7fc54fb5becccf8ec41732ea5247bb198",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "B_ALLIED_DEPART",
+      "sha256": "f29576849607373b56528677e62c46b71f764614567c2c674b8779fbbf3ad443",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "U_COLD",
+      "sha256": "6c76ff2d81688f666e07d91c14061be90f1751d059b3e39d4cb1b4ef2e600078",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "U_ZEUS",
+      "sha256": "41be871f672b4a364bdfa2c1899c31f4fb291877e2171d2e9467ecb3a10a1fc6",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_FLEET_START",
+      "sha256": "c42aa18488916d4cae2de8929d8bbc56ba7506e1d9f136e6d1ad6f46cc1457a2",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_ASSAULT_DESTROYER_R2",
+      "sha256": "fe5d7ab338e2d8e3c701caf4ac88fd06a94f215522816c3631054734582ee196",
+      "width": 2048,
+      "height": 1152,
+      "ratio": 1.7777777777777777,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_DREADNOUGHT",
+      "sha256": "338a96fea12a2f8391cf407aa37a6a4cfc5cbcd77118ed6ed5862fbe6d81e403",
+      "width": 2048,
+      "height": 1152,
+      "ratio": 1.7777777777777777,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_AMBUSH_START",
+      "sha256": "a22be7d17023a1c406e0e9580ddda3c8292bfac9e6841f339a0754472e6e2c5d",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_TURN_START",
+      "sha256": "8af3ba9e90f59c9597ea0856265fe13b6d99d1852c327d1cccc97d7e6be7914c",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_LAUNCH_START",
+      "sha256": "880bf243b7b430732a51b8ece1d9cfdbfeb10ab12dfdba9fe6e7c77c92b49dc1",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "REEF_INTACT_START",
+      "sha256": "a8af5bb72ce5c841be63ccc2423899dd9d8bb294bb99403021e5c46f7720d456",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "S_REEF",
+      "sha256": "405f6a402476f0194dc82c5554598432cf1a81e59cd84101b13c0859fbc8bb76",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_CROSSFIRE_START_R2",
+      "sha256": "85aee94f204ab322a489bd189009d8dd4f9ad67380d4639c3164fcaf4dcb3ee8",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_EVAC_START",
+      "sha256": "3787978efb3999115e127a0f5fa67403902c57b9327ff91a36e2530b7f43607c",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_DATA_CASE",
+      "sha256": "0463281a7df45de45e65761e90f42045a448231f8464e61d47290d6d715e153b",
+      "width": 3840,
+      "height": 2160,
+      "ratio": 1.7777777777777777,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_LANDING_START_R2",
+      "sha256": "5bad4c9cfb15dba8ec302ea44c7935951539c8968e770b27dd7e280e8eb35fe7",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_CONSCRIPT",
+      "sha256": "696822f77f8bfd1c26c81b8ac0996f94dfafaaaa50e85e6fdc475ea91cb2a5da",
+      "width": 1536,
+      "height": 2048,
+      "ratio": 0.75,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_IMPERIAL_WARRIOR",
+      "sha256": "0329f0c068e456c2487e9bf03074d8f44c22a9a99a8a029aa3f33a3f3c2c3783",
+      "width": 1536,
+      "height": 2048,
+      "ratio": 0.75,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_LAB_ENTRY",
+      "sha256": "70d056fc63378d47e49ce09b6e4aa962530072368fcc66928fd8a5f915d852cb",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_GLOVE_DETAIL",
+      "sha256": "6cbda770363c5ea52eede60b69d7b02bf3533e25eff90ebb89ea0481b15b67ec",
+      "width": 2560,
+      "height": 1440,
+      "ratio": 1.7777777777777777,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_PLATFORM_START",
+      "sha256": "693a689bd5d61fb7fc6aa06bd571cb9b4e508f830a7611c5d235fbb76337ef19",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_FUTURE_TANK",
+      "sha256": "372edc1b379034fb5637db318a9cfd91ef9803cf6ea64a486d21f5e22dfa3239",
+      "width": 2560,
+      "height": 1440,
+      "ratio": 1.7777777777777777,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_ENGINEER",
+      "sha256": "8120da7db8030004642b85f5a74cf7be8d888896638e8deac4a5f68129589f0e",
+      "width": 1536,
+      "height": 2048,
+      "ratio": 0.75,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_HAND_START",
+      "sha256": "9e4fd87fedcd42071bac5405fbe2f24e4d7a76d9747495e2f001e5cff639d4b9",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "D23_TEST_SUBJECT",
+      "sha256": "20b0a164237c2efd0252282e282e2b6be9841fe9fa815af626669957aa8ab0e7",
+      "width": 1536,
+      "height": 2048,
+      "ratio": 0.75,
+      "compliant": true
+    },
+    {
+      "asset_id": "E_PROFIT_V3",
+      "sha256": "44d2a5a3b4731f7df7b0dff0a5a11b1fe0496959842caa203817d91563c27244",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "X_HAMMER_COMMAND_START",
+      "sha256": "612ffd9c2725cdec85a4fc75ffffa3cf7def8ea4300681b9911b81bdea9c95a9",
+      "width": 2048,
+      "height": 1152,
+      "ratio": 1.7777777777777777,
+      "compliant": true
+    },
+    {
+      "asset_id": "C_HAMMER",
+      "sha256": "112c3aed33d79a051878ca28ba47085d27cf90cf85b889dd912c9ae6693bac11",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "X_BASTION_COMMAND_START",
+      "sha256": "45a14edcf89c48cef8c43f8012495936d7dce98c70c28469920742794591d804",
+      "width": 2560,
+      "height": 1440,
+      "ratio": 1.7777777777777777,
+      "compliant": true
+    },
+    {
+      "asset_id": "C_BASTION",
+      "sha256": "0a1ff0d0b550fba829a58df456e4abdee0cd3fd61459372c82e4fe675a7052ed",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    },
+    {
+      "asset_id": "X_GHOST_COMMAND_START",
+      "sha256": "4d9436fc7d8001e59edbbed47b764c7b973e199e10622dd311a8cc48ddf8e5a4",
+      "width": 2560,
+      "height": 1440,
+      "ratio": 1.7777777777777777,
+      "compliant": true
+    },
+    {
+      "asset_id": "C_GHOST",
+      "sha256": "4e4fe175c5997613a386d8a5e6f946ded33cccbd922443b7581fef795ffe560f",
+      "width": 1672,
+      "height": 941,
+      "ratio": 1.7768331562167907,
+      "compliant": true
+    }
+  ]
+}

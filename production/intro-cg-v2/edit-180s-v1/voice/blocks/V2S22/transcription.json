@@ -1,0 +1,82 @@
+{
+  "text": " They evacuated only some experimental material and data.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.44,
+      "text": " They evacuated only some experimental material and data.",
+      "tokens": [
+        50364,
+        814,
+        20245,
+        27275,
+        787,
+        512,
+        17069,
+        2527,
+        293,
+        1412,
+        13,
+        50546
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.32430630463820237,
+      "compression_ratio": 0.9180327868852459,
+      "no_speech_prob": 0.021568937227129936,
+      "words": [
+        {
+          "word": " They",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.6740937232971191
+        },
+        {
+          "word": " evacuated",
+          "start": 0.32,
+          "end": 0.96,
+          "probability": 0.9953559637069702
+        },
+        {
+          "word": " only",
+          "start": 0.96,
+          "end": 1.4,
+          "probability": 0.9971253275871277
+        },
+        {
+          "word": " some",
+          "start": 1.4,
+          "end": 1.8,
+          "probability": 0.9898862838745117
+        },
+        {
+          "word": " experimental",
+          "start": 1.8,
+          "end": 2.34,
+          "probability": 0.9929326772689819
+        },
+        {
+          "word": " material",
+          "start": 2.34,
+          "end": 2.92,
+          "probability": 0.9918224215507507
+        },
+        {
+          "word": " and",
+          "start": 2.92,
+          "end": 3.18,
+          "probability": 0.9960458874702454
+        },
+        {
+          "word": " data.",
+          "start": 3.18,
+          "end": 3.44,
+          "probability": 0.9993927478790283
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "2abd06f73f502f65dd245e0636164bee3ca379eeec79fd455b08d0f66b4634e5"
+}

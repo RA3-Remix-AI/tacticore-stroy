@@ -1,0 +1,495 @@
+{
+  "shot_id": "V2S10",
+  "title": "海军：展开的超级要塞",
+  "input_fingerprint": "c8b3f92527edbe7ca71dfa27126100b6c239288dc89d619ed2cc5132c568c85f",
+  "status": "succeeded",
+  "created_at": "2026-10-30T09:51:42.368800+00:00",
+  "automatic_paid_retries": false,
+  "attempt_number": 2,
+  "prior_attempt_archive": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/attempts/V2S10/attempt-001-failed.json",
+  "prior_attempt_sha256": "b8ac0a1906814714d8462d1605d07dc939ffc5fd0a0ee9b52fc18267afa80952",
+  "manual_repair_reason": "Explicit one-time technical canvas repair after confirmed aspect-ratio failure",
+  "references": [
+    {
+      "order": 1,
+      "asset_id": "D23_NAVAL_START",
+      "sha256": "dcfdcf9fbc46d267cb0681ec06fc1b272cc5c0d4c579e851a909ce6ff274572e",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-naval-start.png",
+      "uri": "hogi://image/mvusbwdw_fbe06fd6d3ad46e9.png",
+      "role": "唯一完整场景、光照和动作起态",
+      "uploaded_sha256": "dcfdcf9fbc46d267cb0681ec06fc1b272cc5c0d4c579e851a909ce6ff274572e",
+      "uploaded_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-naval-start.png"
+    },
+    {
+      "order": 2,
+      "asset_id": "U_GIGA_SEA",
+      "sha256": "b349f7bfd2b821191c9d75495e0a041922e00a06a86367e9e53c20cae6824585",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+      "uri": "hogi://image/mvtp8tji_ca9bd0b970b11e12.png",
+      "role": "仅超级要塞海形中央塔楼及多向舷体",
+      "uploaded_sha256": "b349f7bfd2b821191c9d75495e0a041922e00a06a86367e9e53c20cae6824585",
+      "uploaded_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png"
+    },
+    {
+      "order": 3,
+      "asset_id": "U_CRIMSON",
+      "sha256": "d788aa7cd9e1d068cec96874bdb37ba4d38223f31611c6b2eabb71a9178c7629",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+      "uri": "hogi://image/mvtp8n99_0ff9760901bce9d4.png",
+      "role": "仅已确认赤鳍前身外观",
+      "uploaded_sha256": "d788aa7cd9e1d068cec96874bdb37ba4d38223f31611c6b2eabb71a9178c7629",
+      "uploaded_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png"
+    },
+    {
+      "order": 4,
+      "asset_id": "R_RAZOR",
+      "sha256": "b5939e1a328408915fa8264258324350f1ab62500224dc779fc01928893d88a4",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/razor-cruiser.png",
+      "uri": "hogi://image/mvusm0l6_ca4f85b2139c831c.png",
+      "role": "仅参考巡洋舰轮廓",
+      "uploaded_sha256": "b55da66e92c55558511f019cc27e57fb3d66264a5e6efe33aeeb5cd8fce6fe2e",
+      "uploaded_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/input-adapters/R_RAZOR-canvas.png",
+      "technical_input_adapter": {
+        "asset_id": "R_RAZOR",
+        "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/razor-cruiser.png",
+        "original_sha256": "b5939e1a328408915fa8264258324350f1ab62500224dc779fc01928893d88a4",
+        "original_dimensions": [
+          1983,
+          793
+        ],
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/input-adapters/R_RAZOR-canvas.png",
+        "sha256": "b55da66e92c55558511f019cc27e57fb3d66264a5e6efe33aeeb5cd8fce6fe2e",
+        "dimensions": [
+          1983,
+          794
+        ],
+        "padding": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 1,
+          "color": "0x97a7ba"
+        },
+        "operation": "lossless RGB canvas padding only; no scaling or crop",
+        "original_region_rgb_sha256": "88332939063e1fc03f54ccffb299398bfaed84c3623c89ab0c7640db165185ea",
+        "pixel_preservation_verified": true,
+        "used_by_shots": [
+          "V2S10"
+        ]
+      },
+      "adapter_mapping_sha256": "f3eb64b03d707d349594a9f3cd67b0d69691c5cd99a9ce6511b2b371d0fd5b3b"
+    },
+    {
+      "order": 5,
+      "asset_id": "R_SEAWING",
+      "sha256": "4a477c4d9cb8bb907c9bffbddbb751bdc8e92bd98df78d689e2d1616d3b9ac2f",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/sea-wing-submerged.png",
+      "uri": "hogi://image/mvusm47d_c12f0ec84943b985.png",
+      "role": "仅海翼水中形态",
+      "uploaded_sha256": "b78e6f8aa65f3386d31b91dde6c457fec2715226400e2b053902412d6aea5fef",
+      "uploaded_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/input-adapters/R_SEAWING-canvas.png",
+      "technical_input_adapter": {
+        "asset_id": "R_SEAWING",
+        "original_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/sea-wing-submerged.png",
+        "original_sha256": "4a477c4d9cb8bb907c9bffbddbb751bdc8e92bd98df78d689e2d1616d3b9ac2f",
+        "original_dimensions": [
+          2168,
+          725
+        ],
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/input-adapters/R_SEAWING-canvas.png",
+        "sha256": "b78e6f8aa65f3386d31b91dde6c457fec2715226400e2b053902412d6aea5fef",
+        "dimensions": [
+          2168,
+          868
+        ],
+        "padding": {
+          "left": 0,
+          "top": 71,
+          "right": 0,
+          "bottom": 72,
+          "color": "0x22628b"
+        },
+        "operation": "lossless RGB canvas padding only; no scaling or crop",
+        "original_region_rgb_sha256": "395c812c87f98645e3d6275a75e62d4c1a686043efdf1dd069543e7bfedeb83c",
+        "pixel_preservation_verified": true,
+        "used_by_shots": [
+          "V2S10"
+        ]
+      },
+      "adapter_mapping_sha256": "f3eb64b03d707d349594a9f3cd67b0d69691c5cd99a9ce6511b2b371d0fd5b3b"
+    }
+  ],
+  "generation_args": [
+    "video",
+    "generate",
+    "--model-id",
+    "52",
+    "--mode",
+    "omni2Video",
+    "--task-type",
+    "reference",
+    "--duration",
+    "7",
+    "--aspect-ratio",
+    "16:9",
+    "--resolution",
+    "720p",
+    "--prompt",
+    "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景、光照和动作起态；第2张：仅超级要塞海形中央塔楼及多向舷体；第3张：仅已确认赤鳍前身外观；第4张：仅参考巡洋舰轮廓；第5张：仅海翼水中形态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：海军对侧的水线低斜角，海形超级要塞中央塔楼与四向舷体完整可读；前景赤鳍舰首朝左、尾流在右。\n动作：主海形超级要塞沿本机位建立的左前方向低速巡航，前景小艇保持分离航路。\n镜头：在海军对侧低斜角保持主舰完整轮廓，沿左前方向缓慢平行跟随，不绕行或翻转舰首。\n落幅：海形要塞低速推进，前景赤鳍沿左前方向离开近处，独立舰列与海面纵深仍在。\n保持：只用海形中央塔楼与多向舷体，不在镜内变为空形鬼头；从本机位的左前方向继续巡航，不倒退、翻转或强改向右；前景赤鳍沿独立航路保持水翼接水；海翼保持水中形态，不与要塞船体融合；舰艇不开火，不增加武器、船体或相互穿插\n声音：低速动力、连续排浪与远舰汽笛。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+    "--image",
+    "hogi://image/mvusbwdw_fbe06fd6d3ad46e9.png",
+    "hogi://image/mvtp8tji_ca9bd0b970b11e12.png",
+    "hogi://image/mvtp8n99_0ff9760901bce9d4.png",
+    "hogi://image/mvusm0l6_ca4f85b2139c831c.png",
+    "hogi://image/mvusm47d_c12f0ec84943b985.png"
+  ],
+  "dry_run": {
+    "at": "2026-10-30T09:51:52.691382+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景、光照和动作起态；第2张：仅超级要塞海形中央塔楼及多向舷体；第3张：仅已确认赤鳍前身外观；第4张：仅参考巡洋舰轮廓；第5张：仅海翼水中形态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：海军对侧的水线低斜角，海形超级要塞中央塔楼与四向舷体完整可读；前景赤鳍舰首朝左、尾流在右。\n动作：主海形超级要塞沿本机位建立的左前方向低速巡航，前景小艇保持分离航路。\n镜头：在海军对侧低斜角保持主舰完整轮廓，沿左前方向缓慢平行跟随，不绕行或翻转舰首。\n落幅：海形要塞低速推进，前景赤鳍沿左前方向离开近处，独立舰列与海面纵深仍在。\n保持：只用海形中央塔楼与多向舷体，不在镜内变为空形鬼头；从本机位的左前方向继续巡航，不倒退、翻转或强改向右；前景赤鳍沿独立航路保持水翼接水；海翼保持水中形态，不与要塞船体融合；舰艇不开火，不增加武器、船体或相互穿插\n声音：低速动力、连续排浪与远舰汽笛。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "imageUrl": [
+              "hogi://image/mvusbwdw_fbe06fd6d3ad46e9.png",
+              "hogi://image/mvtp8tji_ca9bd0b970b11e12.png",
+              "hogi://image/mvtp8n99_0ff9760901bce9d4.png",
+              "hogi://image/mvusm0l6_ca4f85b2139c831c.png",
+              "hogi://image/mvusm47d_c12f0ec84943b985.png"
+            ],
+            "generateMode": "omni2Video",
+            "omni_reference_task_type": "reference",
+            "resolution": "720p",
+            "duration": 7,
+            "aspectRatio": "16:9"
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": true,
+                "video": true,
+                "audio": true,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [
+                "16:9",
+                "9:16",
+                "4:3",
+                "3:4",
+                "1:1",
+                "21:9",
+                "adaptive"
+              ],
+              "durations": [
+                "15",
+                "4-30"
+              ],
+              "sizes": [
+                "480p",
+                "720p",
+                "1080p"
+              ]
+            }
+          },
+          "media_type": "video",
+          "mcp_method_name": "generate_video_seedance25",
+          "model_id": 52,
+          "variant": null,
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvusbwdw_fbe06fd6d3ad46e9.png"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp8tji_ca9bd0b970b11e12.png"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvtp8n99_0ff9760901bce9d4.png"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvusm0l6_ca4f85b2139c831c.png"
+            },
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvusm47d_c12f0ec84943b985.png"
+            }
+          ],
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 154
+        },
+        "warnings": []
+      }
+    }
+  },
+  "prepared_request_fingerprint": "1640cc0a0de1230da927aa90f01628cac5256c4a0c81de0239570932f7fb994e",
+  "updated_at": "2026-10-30T09:56:21.607286+00:00",
+  "submission_started_at": "2026-10-30T09:53:05.644147+00:00",
+  "submission": {
+    "at": "2026-10-30T09:53:07.098202+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_video_b6f6c2c6148fe67a445778bd91fd29bf",
+        "local_task_id": "task_44fe819f0fdabcd3",
+        "tool": "generate_video_seedance25",
+        "model": {
+          "key": "seedance25",
+          "model_id": 52,
+          "name": "Seedance 2.5"
+        },
+        "generation_mode": "omni2Video",
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "references": {
+          "images": [
+            "hogi://image/mvusbwdw_fbe06fd6d3ad46e9.png",
+            "hogi://image/mvtp8tji_ca9bd0b970b11e12.png",
+            "hogi://image/mvtp8n99_0ff9760901bce9d4.png",
+            "hogi://image/mvusm0l6_ca4f85b2139c831c.png",
+            "hogi://image/mvusm47d_c12f0ec84943b985.png"
+          ],
+          "videos": [],
+          "audios": [],
+          "assets": []
+        },
+        "artifacts": [],
+        "request": {
+          "duration_seconds": 7,
+          "aspect_ratio": "16:9",
+          "resolution": "720p"
+        }
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_video_b6f6c2c6148fe67a445778bd91fd29bf --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_video_b6f6c2c6148fe67a445778bd91fd29bf",
+  "local_task_id": "task_44fe819f0fdabcd3",
+  "latest_poll": {
+    "at": "2026-10-30T09:56:17.074917+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_44fe819f0fdabcd3",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii video generate --image hogi://image/mvusbwdw_fbe06fd6d3ad46e9.png --image hogi://image/mvtp8tji_ca9bd0b970b11e12.png --image hogi://image/mvtp8n99_0ff9760901bce9d4.png --image hogi://image/mvusm0l6_ca4f85b2139c831c.png --image hogi://image/mvusm47d_c12f0ec84943b985.png --prompt \"红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景、光照和动作起态；第2张：仅超级要塞海形中央塔楼及多向舷体；第3张：仅已确认赤鳍前身外观；第4张：仅参考巡洋舰轮廓；第5张：仅海翼水中形态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：海军对侧的水线低斜角，海形超级要塞中央塔楼与四向舷体完整可读；前景赤鳍舰首朝左、尾流在右。\n动作：主海形超级要塞沿本机位建立的左前方向低速巡航，前景小艇保持分离航路。\n镜头：在海军对侧低斜角保持主舰完整轮廓，沿左前方向缓慢平行跟随，不绕行或翻转舰首。\n落幅：海形要塞低速推进，前景赤鳍沿左前方向离开近处，独立舰列与海面纵深仍在。\n保持：只用海形中央塔楼与多向舷体，不在镜内变为空形鬼头；从本机位的左前方向继续巡航，不倒退、翻转或强改向右；前景赤鳍沿独立航路保持水翼接水；海翼保持水中形态，不与要塞船体融合；舰艇不开火，不增加武器、船体或相互穿插\n声音：低速动力、连续排浪与远舰汽笛。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。\" --model-id 52 --duration 7 --aspect-ratio 16:9 --resolution 720p --mode omni2Video",
+          "toolName": "generate_video_seedance25",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景、光照和动作起态；第2张：仅超级要塞海形中央塔楼及多向舷体；第3张：仅已确认赤鳍前身外观；第4张：仅参考巡洋舰轮廓；第5张：仅海翼水中形态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：海军对侧的水线低斜角，海形超级要塞中央塔楼与四向舷体完整可读；前景赤鳍舰首朝左、尾流在右。\n动作：主海形超级要塞沿本机位建立的左前方向低速巡航，前景小艇保持分离航路。\n镜头：在海军对侧低斜角保持主舰完整轮廓，沿左前方向缓慢平行跟随，不绕行或翻转舰首。\n落幅：海形要塞低速推进，前景赤鳍沿左前方向离开近处，独立舰列与海面纵深仍在。\n保持：只用海形中央塔楼与多向舷体，不在镜内变为空形鬼头；从本机位的左前方向继续巡航，不倒退、翻转或强改向右；前景赤鳍沿独立航路保持水翼接水；海翼保持水中形态，不与要塞船体融合；舰艇不开火，不增加武器、船体或相互穿插\n声音：低速动力、连续排浪与远舰汽笛。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "model": "seedance25",
+            "modelId": 52,
+            "sourceImage": "hogi://image/mvusbwdw_fbe06fd6d3ad46e9.png",
+            "sourceImages": [
+              "hogi://image/mvusbwdw_fbe06fd6d3ad46e9.png",
+              "hogi://image/mvtp8tji_ca9bd0b970b11e12.png",
+              "hogi://image/mvtp8n99_0ff9760901bce9d4.png",
+              "hogi://image/mvusm0l6_ca4f85b2139c831c.png",
+              "hogi://image/mvusm47d_c12f0ec84943b985.png"
+            ],
+            "sourceVideos": [],
+            "sourceAudios": [],
+            "generateMode": "omni2Video",
+            "mcpMethodName": "generate_video_seedance25",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "duration": 7,
+            "toolArgs": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景、光照和动作起态；第2张：仅超级要塞海形中央塔楼及多向舷体；第3张：仅已确认赤鳍前身外观；第4张：仅参考巡洋舰轮廓；第5张：仅海翼水中形态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：海军对侧的水线低斜角，海形超级要塞中央塔楼与四向舷体完整可读；前景赤鳍舰首朝左、尾流在右。\n动作：主海形超级要塞沿本机位建立的左前方向低速巡航，前景小艇保持分离航路。\n镜头：在海军对侧低斜角保持主舰完整轮廓，沿左前方向缓慢平行跟随，不绕行或翻转舰首。\n落幅：海形要塞低速推进，前景赤鳍沿左前方向离开近处，独立舰列与海面纵深仍在。\n保持：只用海形中央塔楼与多向舷体，不在镜内变为空形鬼头；从本机位的左前方向继续巡航，不倒退、翻转或强改向右；前景赤鳍沿独立航路保持水翼接水；海翼保持水中形态，不与要塞船体融合；舰艇不开火，不增加武器、船体或相互穿插\n声音：低速动力、连续排浪与远舰汽笛。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "imageUrl": [
+                "hogi://image/mvusbwdw_fbe06fd6d3ad46e9.png",
+                "hogi://image/mvtp8tji_ca9bd0b970b11e12.png",
+                "hogi://image/mvtp8n99_0ff9760901bce9d4.png",
+                "hogi://image/mvusm0l6_ca4f85b2139c831c.png",
+                "hogi://image/mvusm47d_c12f0ec84943b985.png"
+              ],
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 7,
+              "aspectRatio": "16:9",
+              "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034"
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "video",
+            "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景、光照和动作起态；第2张：仅超级要塞海形中央塔楼及多向舷体；第3张：仅已确认赤鳍前身外观；第4张：仅参考巡洋舰轮廓；第5张：仅海翼水中形态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：海军对侧的水线低斜角，海形超级要塞中央塔楼与四向舷体完整可读；前景赤鳍舰首朝左、尾流在右。\n动作：主海形超级要塞沿本机位建立的左前方向低速巡航，前景小艇保持分离航路。\n镜头：在海军对侧低斜角保持主舰完整轮廓，沿左前方向缓慢平行跟随，不绕行或翻转舰首。\n落幅：海形要塞低速推进，前景赤鳍沿左前方向离开近处，独立舰列与海面纵深仍在。\n保持：只用海形中央塔楼与多向舷体，不在镜内变为空形鬼头；从本机位的左前方向继续巡航，不倒退、翻转或强改向右；前景赤鳍沿独立航路保持水翼接水；海翼保持水中形态，不与要塞船体融合；舰艇不开火，不增加武器、船体或相互穿插\n声音：低速动力、连续排浪与远舰汽笛。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "input": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头；实体机械有重量，前中后景清楚。\n第1张：唯一完整场景、光照和动作起态；第2张：仅超级要塞海形中央塔楼及多向舷体；第3张：仅已确认赤鳍前身外观；第4张：仅参考巡洋舰轮廓；第5张：仅海翼水中形态。第一张提供唯一空间；其余只锁指定外观，不复制背景。\n起态：海军对侧的水线低斜角，海形超级要塞中央塔楼与四向舷体完整可读；前景赤鳍舰首朝左、尾流在右。\n动作：主海形超级要塞沿本机位建立的左前方向低速巡航，前景小艇保持分离航路。\n镜头：在海军对侧低斜角保持主舰完整轮廓，沿左前方向缓慢平行跟随，不绕行或翻转舰首。\n落幅：海形要塞低速推进，前景赤鳍沿左前方向离开近处，独立舰列与海面纵深仍在。\n保持：只用海形中央塔楼与多向舷体，不在镜内变为空形鬼头；从本机位的左前方向继续巡航，不倒退、翻转或强改向右；前景赤鳍沿独立航路保持水翼接水；海翼保持水中形态，不与要塞船体融合；舰艇不开火，不增加武器、船体或相互穿插\n声音：低速动力、连续排浪与远舰汽笛。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "generateMode": "omni2Video",
+              "omni_reference_task_type": "reference",
+              "resolution": "720p",
+              "duration": 7,
+              "aspectRatio": "16:9"
+            },
+            "references": [
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvusbwdw_fbe06fd6d3ad46e9.png"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvtp8tji_ca9bd0b970b11e12.png"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvtp8n99_0ff9760901bce9d4.png"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvusm0l6_ca4f85b2139c831c.png"
+              },
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvusm47d_c12f0ec84943b985.png"
+              }
+            ]
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "video",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://video/87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289.mp4"
+          ],
+          "createdAt": "2026-10-30T09:53:06.409Z",
+          "updatedAt": "2026-10-30T09:56:16.940Z",
+          "backendTaskId": "async_video_b6f6c2c6148fe67a445778bd91fd29bf",
+          "backendAssetId": "a15bcf38-b2dc-4ee9-a7cc-58e1ac43945c",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T09:56:16.937Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://video/87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289.mp4"
+  ],
+  "downloads": {
+    "hogi://video/87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289.mp4": {
+      "response": {
+        "at": "2026-10-30T09:56:20.727514+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S10.mp4",
+            "bytes": 9507620,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S10.mp4",
+      "bytes": 9507620,
+      "sha256": "87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "7.071995"
+        }
+      }
+    }
+  },
+  "costs": {
+    "hogi://video/87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289.mp4": {
+      "at": "2026-10-30T09:56:21.607212+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://video/87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289.mp4",
+              "status": "charged",
+              "chargedAmount": -154,
+              "chargedAt": "2026-10-30T09:53:07.604669+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T09:56:03.8856+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 154,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 7,
+                "duration": 7,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 7s，分辨率 720p = 154 盒饭",
+              "consumed_points": 154
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    }
+  }
+}

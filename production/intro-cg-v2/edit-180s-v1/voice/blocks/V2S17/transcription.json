@@ -1,0 +1,83 @@
+{
+  "text": " At sea, Iron Fortress had no air defenses.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.46,
+      "text": " At sea, Iron Fortress had no air defenses.",
+      "tokens": [
+        50364,
+        1711,
+        4158,
+        11,
+        13720,
+        11002,
+        735,
+        632,
+        572,
+        1988,
+        35989,
+        13,
+        50548
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.20893902438027517,
+      "compression_ratio": 0.84,
+      "no_speech_prob": 0.043990232050418854,
+      "words": [
+        {
+          "word": " At",
+          "start": 0.0,
+          "end": 0.4,
+          "probability": 0.915141224861145
+        },
+        {
+          "word": " sea,",
+          "start": 0.4,
+          "end": 0.8,
+          "probability": 0.991206705570221
+        },
+        {
+          "word": " Iron",
+          "start": 1.56,
+          "end": 1.74,
+          "probability": 0.9631463885307312
+        },
+        {
+          "word": " Fortress",
+          "start": 1.74,
+          "end": 2.22,
+          "probability": 0.9861336052417755
+        },
+        {
+          "word": " had",
+          "start": 2.22,
+          "end": 2.5,
+          "probability": 0.991230845451355
+        },
+        {
+          "word": " no",
+          "start": 2.5,
+          "end": 2.82,
+          "probability": 0.9951069355010986
+        },
+        {
+          "word": " air",
+          "start": 2.82,
+          "end": 3.08,
+          "probability": 0.9944072961807251
+        },
+        {
+          "word": " defenses.",
+          "start": 3.08,
+          "end": 3.46,
+          "probability": 0.939927875995636
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "02b43a55be307c8de15e95e9c32fed1ea147456a3433c46914be1335fc0fe7e6"
+}

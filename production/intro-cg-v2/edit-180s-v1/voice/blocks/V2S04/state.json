@@ -1,0 +1,256 @@
+{
+  "id": "V2S04",
+  "input_fingerprint": "38c3d6dd9e68061d8c21f0dd2a8737faad8ef6b143e0617a0d5064d758b0dfb1",
+  "status": "succeeded",
+  "created_at": "2026-10-30T15:41:59.766543+00:00",
+  "target_start": 16.0,
+  "target_end": 22.0,
+  "speaker_id": "IRHApOXLvnW57QJPQH2P",
+  "automatic_paid_retries": false,
+  "generation_args": [
+    "audio",
+    "elevenlabs",
+    "--model-id",
+    "68",
+    "--speaker-id",
+    "IRHApOXLvnW57QJPQH2P",
+    "--speaker-language",
+    "en",
+    "--speaker-accent",
+    "american",
+    "--stability",
+    "0.65",
+    "--prompt",
+    "[serious] Gamma-proton power drove vast Allied computing clusters hidden in the deep."
+  ],
+  "dry_run": {
+    "at": "2026-10-30T15:42:00.650909+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "[serious] Gamma-proton power drove vast Allied computing clusters hidden in the deep.",
+            "version": "v4",
+            "speaker": {
+              "id": "IRHApOXLvnW57QJPQH2P",
+              "languages": [
+                "en"
+              ],
+              "accent": "american"
+            },
+            "stability": 0.65
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": false,
+                "video": false,
+                "audio": false,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [],
+              "durations": [],
+              "sizes": []
+            }
+          },
+          "media_type": "audio",
+          "mcp_method_name": "generate_music_elevenlabs",
+          "model_id": 68,
+          "variant": "elevenlabs-tts-v4",
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 0.2
+        },
+        "warnings": []
+      }
+    }
+  },
+  "submission_started_at": "2026-10-30T15:44:24.435347+00:00",
+  "script_review_sha256": "d66a0e52d24dc04ca9d2d3d96162cce19f2b041aeb90f31a75d4dff57651b547",
+  "submission": {
+    "at": "2026-10-30T15:44:25.900166+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_audio_4755bde590f68e5951ff22b12d2455e5",
+        "local_task_id": "task_f43edbafc98bee65",
+        "tool": "generate_music_elevenlabs",
+        "model": {
+          "key": "elevenlabs",
+          "model_id": 68,
+          "name": "ElevenLabs V4",
+          "variant": "elevenlabs-tts-v4"
+        },
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "artifacts": []
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_audio_4755bde590f68e5951ff22b12d2455e5 --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_audio_4755bde590f68e5951ff22b12d2455e5",
+  "local_task_id": "task_f43edbafc98bee65",
+  "latest_poll": {
+    "at": "2026-10-30T15:46:09.929038+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_f43edbafc98bee65",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii audio elevenlabs --prompt \"[serious] Gamma-proton power drove vast Allied computing clusters hidden in the deep.\" --model-id 68",
+          "toolName": "generate_music_elevenlabs",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "[serious] Gamma-proton power drove vast Allied computing clusters hidden in the deep.",
+            "model": "elevenlabs",
+            "modelId": 68,
+            "variant": "elevenlabs-tts-v4",
+            "mcpMethodName": "generate_music_elevenlabs",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "mode": "text",
+            "referenceAudioCount": 0,
+            "referenceImageCount": 0,
+            "toolArgs": {
+              "custom": false,
+              "instrumental": false
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "audio",
+            "prompt": "[serious] Gamma-proton power drove vast Allied computing clusters hidden in the deep.",
+            "model": "elevenlabs-tts-v4",
+            "input": {
+              "prompt": "[serious] Gamma-proton power drove vast Allied computing clusters hidden in the deep.",
+              "version": "v4",
+              "speaker": {
+                "id": "IRHApOXLvnW57QJPQH2P",
+                "languages": [
+                  "en"
+                ],
+                "accent": "american"
+              },
+              "stability": 0.65
+            },
+            "references": []
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "audio",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://audio/dac74bf3e77d80579210388467805101c7a4314b721461f0ebcac93e4d67f57e.mp3"
+          ],
+          "createdAt": "2026-10-30T15:44:25.146Z",
+          "updatedAt": "2026-10-30T15:46:09.790Z",
+          "backendTaskId": "async_audio_4755bde590f68e5951ff22b12d2455e5",
+          "backendAssetId": "3344f405-4853-4810-a3d6-ae4587636983",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T15:46:09.788Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://audio/dac74bf3e77d80579210388467805101c7a4314b721461f0ebcac93e4d67f57e.mp3"
+  ],
+  "download": {
+    "response": {
+      "at": "2026-10-30T15:46:11.064124+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "record_open",
+        "data": {
+          "uri": "hogi://audio/dac74bf3e77d80579210388467805101c7a4314b721461f0ebcac93e4d67f57e.mp3",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S04/raw.mp3",
+          "bytes": 96436,
+          "mime_type": "audio/mpeg",
+          "opened": false
+        }
+      }
+    },
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S04/raw.mp3",
+    "sha256": "dac74bf3e77d80579210388467805101c7a4314b721461f0ebcac93e4d67f57e",
+    "uri": "hogi://audio/dac74bf3e77d80579210388467805101c7a4314b721461f0ebcac93e4d67f57e.mp3"
+  },
+  "normalized": {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-180s-v1/voice/blocks/V2S04/normalized.wav",
+    "sha256": "666f76c3719ac300e115aa6fb999937c941cd309b4e8fee46896825218a08142",
+    "duration": 5.943938,
+    "minimum_required_speed": 1.016057777777778,
+    "fits_window_within_1_08": true,
+    "audio_processing": "48k stereo24bit PCM,highpass65Hz,loudnorm-18LUFS; no time stretch"
+  },
+  "cost": {
+    "at": "2026-10-30T15:46:12.113594+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "points_cost",
+      "data": {
+        "entries": [
+          {
+            "uri": "hogi://audio/dac74bf3e77d80579210388467805101c7a4314b721461f0ebcac93e4d67f57e.mp3",
+            "status": "charged",
+            "chargedAmount": -1,
+            "chargedAt": "2026-10-30T15:44:36.582021+00:00",
+            "generation": {
+              "mcpMethodName": "generate_music_elevenlabs",
+              "model": "v4",
+              "type": "3",
+              "success": true,
+              "createdAt": "2026-10-30T15:44:36.127182+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 1,
+              "pricingId": 68,
+              "pricingName": "ElevenLabs V4",
+              "pricingNameAliases": [],
+              "reason": "AI生音乐服务",
+              "tier": "member",
+              "unitPrice": 0.2,
+              "isVideoGeneration": false,
+              "audioPricingMode": "per_second",
+              "usesAudioDurationPricing": true,
+              "billedDuration": 5.955,
+              "duration": 5.955,
+              "referenceVideoDuration": 0,
+              "model": "v4",
+              "mcpMethodName": "generate_music_elevenlabs"
+            },
+            "pricingExplanation": "ElevenLabs V4：会员单价 0.2 盒饭/秒 × 实际音频时长 5.955s = 1 盒饭",
+            "consumed_points": 1
+          }
+        ],
+        "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+      }
+    }
+  }
+}

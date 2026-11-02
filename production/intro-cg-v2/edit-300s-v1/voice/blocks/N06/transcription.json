@@ -1,0 +1,186 @@
+{
+  "text": " Production surged. New weapons narrowed old weaknesses. Under growing pressure at home, all three powers chose to widen the war.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.1,
+      "text": " Production surged. New weapons narrowed old weaknesses.",
+      "tokens": [
+        50364,
+        30088,
+        1022,
+        3004,
+        13,
+        1873,
+        7278,
+        9432,
+        292,
+        1331,
+        24381,
+        13,
+        50568
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2039876599465647,
+      "compression_ratio": 1.2307692307692308,
+      "no_speech_prob": 0.008220929652452469,
+      "words": [
+        {
+          "word": " Production",
+          "start": 0.0,
+          "end": 0.66,
+          "probability": 0.7714054584503174
+        },
+        {
+          "word": " surged.",
+          "start": 0.66,
+          "end": 1.66,
+          "probability": 0.9969132840633392
+        },
+        {
+          "word": " New",
+          "start": 1.86,
+          "end": 2.12,
+          "probability": 0.9974330067634583
+        },
+        {
+          "word": " weapons",
+          "start": 2.12,
+          "end": 2.6,
+          "probability": 0.9886866807937622
+        },
+        {
+          "word": " narrowed",
+          "start": 2.6,
+          "end": 3.32,
+          "probability": 0.998822420835495
+        },
+        {
+          "word": " old",
+          "start": 3.32,
+          "end": 3.56,
+          "probability": 0.9951044321060181
+        },
+        {
+          "word": " weaknesses.",
+          "start": 3.56,
+          "end": 4.1,
+          "probability": 0.987810492515564
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.94,
+      "end": 9.28,
+      "text": " Under growing pressure at home, all three powers chose to widen the war.",
+      "tokens": [
+        50600,
+        6974,
+        4194,
+        3321,
+        412,
+        1280,
+        11,
+        439,
+        1045,
+        8674,
+        5111,
+        281,
+        32552,
+        264,
+        1516,
+        13,
+        50828
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2039876599465647,
+      "compression_ratio": 1.2307692307692308,
+      "no_speech_prob": 0.008220929652452469,
+      "words": [
+        {
+          "word": " Under",
+          "start": 4.94,
+          "end": 5.16,
+          "probability": 0.9960749745368958
+        },
+        {
+          "word": " growing",
+          "start": 5.16,
+          "end": 5.5,
+          "probability": 0.9974712133407593
+        },
+        {
+          "word": " pressure",
+          "start": 5.5,
+          "end": 5.9,
+          "probability": 0.9990505576133728
+        },
+        {
+          "word": " at",
+          "start": 5.9,
+          "end": 6.18,
+          "probability": 0.9990379810333252
+        },
+        {
+          "word": " home,",
+          "start": 6.18,
+          "end": 6.44,
+          "probability": 0.9979357719421387
+        },
+        {
+          "word": " all",
+          "start": 7.0,
+          "end": 7.2,
+          "probability": 0.9905943870544434
+        },
+        {
+          "word": " three",
+          "start": 7.2,
+          "end": 7.46,
+          "probability": 0.9604151844978333
+        },
+        {
+          "word": " powers",
+          "start": 7.46,
+          "end": 7.86,
+          "probability": 0.9805488586425781
+        },
+        {
+          "word": " chose",
+          "start": 7.86,
+          "end": 8.2,
+          "probability": 0.9940337538719177
+        },
+        {
+          "word": " to",
+          "start": 8.2,
+          "end": 8.54,
+          "probability": 0.9993762373924255
+        },
+        {
+          "word": " widen",
+          "start": 8.54,
+          "end": 8.78,
+          "probability": 0.9964904189109802
+        },
+        {
+          "word": " the",
+          "start": 8.78,
+          "end": 9.08,
+          "probability": 0.9969411492347717
+        },
+        {
+          "word": " war.",
+          "start": 9.08,
+          "end": 9.28,
+          "probability": 0.9820654988288879
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

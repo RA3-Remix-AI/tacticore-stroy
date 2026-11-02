@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "shot_id": "V2S21",
+  "reviewer": "/root/video_qa independent reviewer; not V21 revision author",
+  "created_at": "2026-10-30T17:58:34.278248+08:00",
+  "revision_sha256": "0a327e2c87015c1a0341861f06bd5f371373470fb993d5935ef693a81ff2d17d",
+  "runtime_prompt_sha256": "e5f5b94262d2db64a826a0189dd6f21eec6796082e9cdc35257763c734015fe4",
+  "correction_input_sha256": "20b4fa80cbd5813869bfeb7e9d15d19a7c30af6bc668a042629e97d6e1e0a532",
+  "prepared_state_sha256": "90de0493b0b5f832fb5db974f80bb7e5369ebcba562a22734c1895e27670b29c",
+  "script_sha256": "0021ed1815f502df194cf301b9a1568cc67f76ed0aec36b23d907185cfc959e5",
+  "checks": {
+    "original_prompt_and_video_hash_bound": true,
+    "minimal_addition_only": true,
+    "sound_post_audio_tail_byte_exact": true,
+    "same_five_reference_order_and_uris": true,
+    "formal_reference_hashes_match": true,
+    "model_mode_resolution_duration_match": true,
+    "dry_run_valid": true,
+    "no_submission_yet": true,
+    "original_success_state_retained": true,
+    "manual_single_correction_no_automatic_retry": true
+  },
+  "evidence": [
+    "实际查看首图，靠近舰桥的一枚V4已朝左上，另两枚朝右上，新增约束与既定起态一致。",
+    "仅在声音段前增加固定两架、单枚离架及错开独立攻击约束；原剧情、分镜、声音后期段和五图顺序均未改。",
+    "检查repair runner只有显式submit且需精确revision/prompt哈希gate，写单独correction runtime并保留原成功首稿。",
+    "修订state仅新增uploaded_path/sha元数据，与各原路径及SHA相同，未换图。"
+  ],
+  "scope": "Only approves this exact prepared correction request for one manual generation. Does not approve future video motion; new downloaded video requires subsequent independent actual review."
+}

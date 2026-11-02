@@ -1,0 +1,29 @@
+{
+  "status": "pass",
+  "shot_id": "V2S21",
+  "revision_key": "V2S21-r2",
+  "reviewer": "/root/verifier",
+  "completed_at": "2026-10-30T18:07:51.725322+08:00",
+  "revision_sha256": "22464fb8700b115fcd7f697de37b1ddc81e1d5753156e272b477cfc5ba26e7d2",
+  "runtime_prompt_sha256": "8c9d3126e4a2a2cb548d0b137568b0a31759ea5b11b3c9e0f282be770876a4fb",
+  "mode": "firstframe2Video",
+  "reference_ids": [
+    "D23_CROSSFIRE_START_R2"
+  ],
+  "runner_sha256": "23b0d95bc200c9d9172360f9476487a4e472a42f055276400f70c9001ab98446",
+  "checks": {
+    "complete_single_scene_actual_view_contains_all_required_units_and_opening_states": true,
+    "formal_reference_semantics_complete_firstframe_exception_applies": true,
+    "one_exact_original_main_scene_image_sha_and_uri": true,
+    "positive_single_selected_v4_departure_and_other_two_fixed": true,
+    "original_sound_post_tail_byte_exact": true,
+    "dryrun_model52_firstframe_6s720p16_9_valid": true,
+    "no_omni_task_type_flag_or_field": true,
+    "original_and_first_quality_failed_videos_hash_bound_and_preserved": true,
+    "r2_directory_and_input_fingerprint_isolated": true,
+    "explicit_independent_gate_and_no_auto_retry": true,
+    "formal14_files_unchanged": true
+  },
+  "scope": "Approve one explicitly authorized V21 second quality correction submission; actual corrected output remains pending motion review.",
+  "evidence": "Single full-scene source personally viewed in this audit: left Allied ship, central Soviet ship with one missile already angled upper-left and two upper-right, distant right ghost-head, and one exposed near-right reef wall all present."
+}

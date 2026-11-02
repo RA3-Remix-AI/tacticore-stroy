@@ -1,0 +1,2030 @@
+{
+  "version": "2.0-draft",
+  "createdAt": "2026-10-29",
+  "storyBaselineVersion": "0.9",
+  "purpose": "180秒32镜CG逐镜场景/主体身份参考与生成缺口",
+  "generationThisRound": {
+    "uploads": 0,
+    "videoSubmissions": 0,
+    "videoOutputs": 0,
+    "actualVideoPoints": 0,
+    "note": "本轮仅编排制作资产与提示词，未上传或提交视频。"
+  },
+  "imageGenerationTruth": "native ImageGen曾429；现在只按实际非空文件刷新exists。尚未落盘的项目仍planned_not_generated；提示词不是产物。",
+  "referenceRules": [
+    "普通多图用第一张/第二张明确场景与身份分工，默认omni2Video；不使用未经CLI确认的@图片别名。",
+    "每个非档案镜优先第一张完整场景，后接最关键主体身份，通常2–4张，最多5张；同身份多图不能挤掉空间场景。",
+    "人物只用单人source.png/必要时portrait，禁止三视图和多人面板。",
+    "firstframe2Video仅适用于一张已合成完整空间与全部主体的准确首帧，不能把单人/机甲海报等同复杂战场首帧。",
+    "缺场景即blocked_missing_scene，不用单位海报假充战场。",
+    "已有图是视觉草案，不等于canon或视频动作验证。"
+  ],
+  "assets": [
+    {
+      "id": "U_IRON_LAND",
+      "category": "unit_identity",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-land-v1.png",
+      "exists": true,
+      "status": "existing_visual_reference",
+      "role": "苏联钢铁堡垒陆形身份",
+      "identity_lock": "六足节肢底盘、三联长炮、暗红重甲；不变履带、人形或给对空火力。",
+      "source": "existing",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S13"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "U_IRON_SEA",
+      "category": "unit_identity",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+      "exists": true,
+      "status": "existing_visual_reference",
+      "role": "苏联钢铁堡垒海形身份",
+      "identity_lock": "低伏六足横展潜航构型、短前口；不站立海面、不发明防空或额外鱼雷发射。",
+      "source": "existing",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S16",
+        "V2S17"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "U_GIGA_AIR",
+      "category": "unit_identity",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+      "exists": true,
+      "status": "existing_visual_reference",
+      "role": "升阳超级要塞空形身份",
+      "identity_lock": "完整机械鬼头、口部能量区、头冠与侧鳍；无躯干四肢；远处岛基座在海面。",
+      "source": "existing",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S07",
+        "V2S11",
+        "V2S15",
+        "V2S17"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "U_GIGA_SEA",
+      "category": "unit_identity",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+      "exists": true,
+      "status": "existing_visual_reference",
+      "role": "升阳超级要塞海形身份",
+      "identity_lock": "海面低伏多向舷体、中央塔楼、真实吃水与尾流；不嫁接空形鬼头。",
+      "source": "existing",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S07",
+        "V2S10"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "U_ZEUS",
+      "category": "unit_identity",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png",
+      "exists": true,
+      "status": "existing_visual_reference",
+      "role": "盟军宙斯空舰身份",
+      "identity_lock": "银蓝扁长舰体、双叉舰首、圆形蓝核心和向下喷流；不是水面舰。",
+      "source": "existing",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S14",
+        "V2S16"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "U_CAST",
+      "category": "unit_identity",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cast-anchor-v1.png",
+      "exists": true,
+      "status": "existing_visual_reference",
+      "role": "原创铸锚回收车身份",
+      "identity_lock": "低矮履带、U形回收门架、绞盘钢缆；不改成坦克大炮，回收须物理牵引。",
+      "source": "existing",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S13"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "U_COLD",
+      "category": "unit_identity",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cold-prism-v1.png",
+      "exists": true,
+      "status": "existing_visual_reference",
+      "role": "原创寒棱护航艇身份",
+      "identity_lock": "贴海宽楔船艏、银蓝低甲板、左右近防塔；不是宙斯或能无限抗打的护盾舰。",
+      "source": "existing",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S14"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "U_CRIMSON",
+      "category": "unit_identity",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+      "exists": true,
+      "status": "existing_visual_reference",
+      "role": "原创赤鳍突击艇身份",
+      "identity_lock": "白红黑单尖纺锤艇体、侧舱鱼雷、水翼、喷水尾流；不飞行、不瞬移。",
+      "source": "existing",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S10",
+        "V2S12"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "S_REEF",
+      "category": "scene_reuse",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+      "exists": true,
+      "status": "existing_visual_reference",
+      "role": "浮礁露钢壁场景；只作为具体揭露镜参考",
+      "identity_lock": "岩层被击开露出钢铁外壁，不直接炸透整个地下基地。",
+      "source": "existing",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S20",
+        "V2S21",
+        "V2S23"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "S_LAB",
+      "category": "scene_reuse",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/lab-discovery-v1.png",
+      "exists": true,
+      "status": "existing_visual_reference",
+      "role": "地下实验基地发现；入口/走廊空间参考",
+      "identity_lock": "不把所有实验对象画成儿童，不从静帧确定精确设施关系或科研人员责任。",
+      "source": "existing",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S22",
+        "V2S24",
+        "V2S25"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "C_HAMMER",
+      "category": "commander_identity",
+      "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/source.png",
+      "exists": true,
+      "status": "existing_visual_reference",
+      "role": "hammer单人身份、面貌、制服",
+      "identity_lock": "只用单人原图作为人物身份；禁止三视图、多人面板、口型对白、换脸或把三人定为2035具体下令者。",
+      "source": "existing",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S29"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "C_BASTION",
+      "category": "commander_identity",
+      "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+      "exists": true,
+      "status": "existing_visual_reference",
+      "role": "bastion单人身份、面貌、制服",
+      "identity_lock": "只用单人原图作为人物身份；禁止三视图、多人面板、口型对白、换脸或把三人定为2035具体下令者。",
+      "source": "existing",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S30"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "C_GHOST",
+      "category": "commander_identity",
+      "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png",
+      "exists": true,
+      "status": "existing_visual_reference",
+      "role": "ghost单人身份、面貌、制服",
+      "identity_lock": "只用单人原图作为人物身份；禁止三视图、多人面板、口型对白、换脸或把三人定为2035具体下令者。",
+      "source": "existing",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S31"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "BG_ORBIT",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-orbit-v2.png",
+      "exists": true,
+      "status": "existing_visual_reference",
+      "role": "苏联轨道计算设施。近处单颗卫星与远处有序星群；地球弧线为背景。",
+      "identity_lock": "蓝色太阳能板与深色辐射散热翼分离；日照、热控、轨道尺度，禁止数据激光线与冰雪冷却。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S03"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_note": "无已命名角色或现成单位身份；本资产自身需生成完整具体工业/试验场景，人物用匿名成年人，不能借用三位主角作为失败试验耗材。"
+    },
+    {
+      "id": "BG_DEEPSEA",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-deepsea-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "盟军深海计算设施。前景维护ROV，中景密封计算舱与实体电缆，远景供能和热交换。",
+      "identity_lock": "不是120km秘密人体实验基地；不画外露服务器泡水、核爆、魔法能量球。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S04"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_note": "无已命名角色或现成单位身份；本资产自身需生成完整具体工业/试验场景，人物用匿名成年人，不能借用三位主角作为失败试验耗材。"
+    },
+    {
+      "id": "BG_NANOFAB",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-nanofab-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "升阳芯片制程突破。近景晶圆与机械手，中景白红制程设备，远景洁净厂房。",
+      "identity_lock": "原子/纳米制程以真实设备和晶圆表达，不画城市微缩或液态万能纳米；无具名主角。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S05"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_note": "无已命名角色或现成单位身份；本资产自身需生成完整具体工业/试验场景，人物用匿名成年人，不能借用三位主角作为失败试验耗材。"
+    },
+    {
+      "id": "P_MASTER",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-master-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "浮岛2.0海陆空总览。海上实体浮岛、舰阵、甲板行军、上方空中要塞，纵深清楚。",
+      "identity_lock": "岛不飞；不是一排相同巨型鬼头；图中编组属视觉提案，不确立单位数目。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+          "role": "海面主尺度身份",
+          "exists": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "上空鬼头身份",
+          "exists": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+          "role": "甲板鬼王身份",
+          "exists": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+          "role": "步兵弓旗身份",
+          "exists": true
+        }
+      ],
+      "used_by_shots": [
+        "V2S07",
+        "V2S15"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "P_LAND",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "升阳甲板重装方阵。履带海啸、拳臂鬼王、持刀浪人及铳鬼分不同队列。",
+      "identity_lock": "四种轮廓有分别；原图不清的背部不补特写；不擅新增T4等级。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+          "role": "鬼王拳臂",
+          "exists": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+          "role": "浪人长刀",
+          "exists": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/centurion-2019.jpg",
+          "role": "铳鬼加特林",
+          "exists": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+          "role": "海啸两栖",
+          "exists": true
+        }
+      ],
+      "used_by_shots": [
+        "V2S08"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "P_INFANTRY",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-infantry-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "升阳甲板步兵方阵。弓箭少女的弓和背旗近景，普通步兵队列延伸，远方重机甲作尺度。",
+      "identity_lock": "保留人类步兵，不能全部改成机甲；无新增实验儿童或主角带队。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+          "role": "主近景弓与背旗",
+          "exists": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/imperial-warrior-2018.jpg",
+          "role": "远中景武士比例",
+          "exists": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tank-buster-2018.jpg",
+          "role": "远中景反装甲步兵比例",
+          "exists": true
+        }
+      ],
+      "used_by_shots": [
+        "V2S09"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "P_AIR",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-air-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "升阳空军阅兵高层。超级要塞空形为主，原CG可见未命名旋翼小机作远景陪衬，海岛在下方。",
+      "identity_lock": "不是漂浮城市；海翼潜航图不变飞机，不未经图证命名VX/喷气天狗。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "上空主主体鬼头",
+          "exists": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg",
+          "role": "远景原CG旋翼flyer，不命名VX",
+          "exists": true
+        }
+      ],
+      "used_by_shots": [
+        "V2S11"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "P_NAVAL",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-naval-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "升阳海军阅兵低层。超级要塞海形和旧版剃刀舰队，海翼潜航剪影与分列尾流。",
+      "identity_lock": "海空形态不混合；旧称剃刀不擅重命名薙刀或将军；不同队列不穿模。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+          "role": "海形要塞",
+          "exists": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+          "role": "旧版剃刀舰体",
+          "exists": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/sea-wing-submerged-2018.jpg",
+          "role": "海翼仅潜航态",
+          "exists": true
+        }
+      ],
+      "used_by_shots": [
+        "V2S10",
+        "V2S12"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "B_APPROACH",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-approach-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "苏盟联合舰队接近伏击区。苏联重装与盟军水面舰队接近同一海域，海雾中的阵线逐渐显出。",
+      "identity_lock": "海形钢铁堡垒保持潜航姿态；盟军水面舰队不把宙斯空舰画入水里。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+          "role": "苏联潜航构型",
+          "exists": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png",
+          "role": "只可位于高空的盟军空舰",
+          "exists": true
+        }
+      ],
+      "used_by_shots": [
+        "V2S16",
+        "V2S18",
+        "V2S19"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "B_AMBUSH",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-ambush-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "升阳远距离伏击与苏军受创。升阳要塞位于远景威胁源，近景苏军舰队受击，海上尺度明确。",
+      "identity_lock": "钢铁堡垒海形不对空还击；不定义射程/伤害或描绘未知超武机制。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+          "role": "苏军受击背景主体",
+          "exists": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "远景超远打击形象，不改变形态",
+          "exists": true
+        }
+      ],
+      "used_by_shots": [
+        "V2S17",
+        "V2S21"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "B_RETREAT",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-retreat-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "盟军奉命避战。盟军舰艇偏离交战轴线，苏军受击区留在背景，隐藏设施不立即全露。",
+      "identity_lock": "避战不等于已确认预谋陷害；匿名命令声音后期另配，不归三位主角。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png",
+          "role": "若出现空舰则只用天空，水面匿名舰艇依本场景设计",
+          "exists": true
+        }
+      ],
+      "used_by_shots": [
+        "V2S18",
+        "V2S21",
+        "V2S22"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "B_BREAK",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-break-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "苏军向盟军开火、表面合作破裂。可见苏联炮火转向盟军方向，双方舰体与之前航向连续。",
+      "identity_lock": "不画苏升长期结盟、盟军阴谋证据，海形堡垒不擅发明鱼雷/防空武器。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+          "role": "受击背景身份；不依据它发明水中武器",
+          "exists": true
+        }
+      ],
+      "used_by_shots": [
+        "V2S19",
+        "V2S21"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "B_LANDING",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-landing-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "苏升分据岛礁登陆。一方登陆队进入同一具体岛礁入口，另一方远处不同岛礁，场面空间清楚。",
+      "identity_lock": "不造互通隧道、水深、三主角带队；东区样本+数据归苏，西区数据归升。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+          "role": "同一海礁钢铁外壁外部连续性",
+          "exists": true
+        },
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/lab-discovery-v1.png",
+          "role": "地下设施材质/发现语汇，非直接连通图",
+          "exists": true
+        }
+      ],
+      "used_by_shots": [
+        "V2S23"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "E_MACHINE_RETREAT",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-machine-retreat-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "机器AI回避战争。可见机械载具偏离交战路线，远方有限局部战斗，试验观察环境是后景。",
+      "identity_lock": "不将回避原因定为恐惧/儿童记忆；2035—38局部战争，不新增全球全面战争。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S26"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_note": "无已命名角色或现成单位身份；本资产自身需生成完整具体工业/试验场景，人物用匿名成年人，不能借用三位主角作为失败试验耗材。"
+    },
+    {
+      "id": "E_HUMAN_CONSTRAINT",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-human-constraint-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "人体寄宿演进与意志约束。普通成年士兵受试的封闭设备/失败痕迹，稳定阶段指挥界面由人控制。",
+      "identity_lock": "不表现儿童变成三主角，不暴露伤害细节，不全人格复制/多人格定论，不将试验全锁2038后。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [],
+      "used_by_shots": [
+        "V2S27"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_note": "无已命名角色或现成单位身份；本资产自身需生成完整具体工业/试验场景，人物用匿名成年人，不能借用三位主角作为失败试验耗材。"
+    },
+    {
+      "id": "E_PROFIT",
+      "category": "scene_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-profit-v2.png",
+      "exists": false,
+      "status": "planned_not_generated",
+      "role": "军工财政与社会代价。宏大军工生产、封闭拨款/订单交易空间与远方普通工人形成利益对比。",
+      "identity_lock": "不使用实际政党/政治人物或发明具体刺杀；战争没有赢家与产业获利同时成立。",
+      "source": "native_imagegen_planned_429_unresolved",
+      "image_generation_input_references": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cast-anchor-v1.png",
+          "role": "军工量产背景，单位为原创视觉草案",
+          "exists": true
+        }
+      ],
+      "used_by_shots": [
+        "V2S28"
+      ],
+      "not_final_canon": true
+    },
+    {
+      "id": "R_KING",
+      "category": "original_unit_reference",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+      "role": "鬼王原始造型参考",
+      "identity_lock": "宽肩厚躯、短角、粗壮拳臂与双足；与持刀机甲轮廓不同。 不是超级要塞悬浮鬼头，不增配长刀或巨炮。",
+      "source": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "used_by_shots": [
+        "V2S07",
+        "V2S08"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_references": [],
+      "exists": true,
+      "status": "existing_visual_reference"
+    },
+    {
+      "id": "R_RONIN",
+      "category": "original_unit_reference",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+      "role": "钢铁浪人原始造型参考",
+      "identity_lock": "细长双角头冠、武士肩甲、长直刀、双足；比鬼王瘦长。 不等同刀魁；不自行增加跳跃技能或改成空中鬼头。",
+      "source": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "used_by_shots": [
+        "V2S08"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_references": [],
+      "exists": true,
+      "status": "existing_visual_reference"
+    },
+    {
+      "id": "R_CENTURION",
+      "category": "original_unit_reference",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/centurion-2019.jpg",
+      "role": "铳鬼原始造型参考",
+      "identity_lock": "白红层叠武士甲、金色弯角、鬼面胸甲、巨型竖持加特林、人形双足。 概念画不是037完整多角度原模；不把火箭和加特林任意同时堆满。",
+      "source": "2019-12-06 knight-vvv cv4105031整身概念图＋037肖像",
+      "used_by_shots": [
+        "V2S08"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_references": [],
+      "exists": true,
+      "status": "existing_visual_reference"
+    },
+    {
+      "id": "R_TSUNAMI",
+      "category": "original_unit_reference",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+      "role": "海啸坦克原始造型参考",
+      "identity_lock": "低矮窄车体、单炮、宽侧履带/浮箱，原图是水上俯视与尾流。 只核图中形态，不发明完整陆海变形动画；截图蓝色可能为玩家色。",
+      "source": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "used_by_shots": [
+        "V2S08"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_references": [],
+      "exists": true,
+      "status": "existing_visual_reference"
+    },
+    {
+      "id": "R_ARCHER",
+      "category": "original_unit_reference",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+      "role": "弓箭少女原始造型参考",
+      "identity_lock": "大型黑红弓、长背旗、分节装甲和细长头饰；人类体型。 037防空/对地定位不同于当前AI专职防空；不改成无人机甲或擅定真实年龄。",
+      "source": "037原模离线渲染＋身份肖像",
+      "used_by_shots": [
+        "V2S07",
+        "V2S09"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_references": [],
+      "exists": true,
+      "status": "existing_visual_reference"
+    },
+    {
+      "id": "R_WARRIOR",
+      "category": "original_unit_reference",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/imperial-warrior-2018.jpg",
+      "role": "帝国武士原始造型参考",
+      "identity_lock": "小型人类步兵，头盔、手持武器可辨，画中比例很小。 不能从此小图发明近景完整甲片、背部和武器机械结构。",
+      "source": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "used_by_shots": [
+        "V2S09"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_references": [],
+      "exists": true,
+      "status": "existing_visual_reference"
+    },
+    {
+      "id": "R_TANKBUSTER",
+      "category": "original_unit_reference",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tank-buster-2018.jpg",
+      "role": "坦克杀手原始造型参考",
+      "identity_lock": "小型宽帽轮廓持重型武器步兵，细结构因比例不清。 只用于远中景，不据此锁定2035具体战绩。",
+      "source": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "used_by_shots": [
+        "V2S09"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_references": [],
+      "exists": true,
+      "status": "existing_visual_reference"
+    },
+    {
+      "id": "R_RAZOR",
+      "category": "original_unit_reference",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+      "role": "剃刀巡洋舰（旧文原称）原始造型参考",
+      "identity_lock": "窄长中体、前伸舰艏、侧面外展短舷体与低矮多层舰桥、贴水尾流。 旧图注称剃刀，不未经版本核对就等同后版薙刀；更不能当将军战列舰。",
+      "source": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "used_by_shots": [
+        "V2S10"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_references": [],
+      "exists": true,
+      "status": "existing_visual_reference"
+    },
+    {
+      "id": "R_SEAWING",
+      "category": "original_unit_reference",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/sea-wing-submerged-2018.jpg",
+      "role": "海翼潜艇（水中态）原始造型参考",
+      "identity_lock": "低伏蓝色蝠翼式潜航轮廓，中部艇身、左右宽翼与水迹。 仅核水中态；绝不由潜航图反推完整空形和变形过程。",
+      "source": "2018-12-25 knight-vvv原文cv1759680实机；未核与037全部版本对应",
+      "used_by_shots": [
+        "V2S10"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_references": [],
+      "exists": true,
+      "status": "existing_visual_reference"
+    },
+    {
+      "id": "R_ROTOR",
+      "category": "original_unit_reference",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg",
+      "role": "原RA3阅兵旋翼flyer（暂不命名）原始造型参考",
+      "identity_lock": "完整单旋翼、狭长下垂机身与细长侧下支架/腿状结构；37秒帧左上。 不凭记忆命名VX或天狗；此帧主体是机甲仰视，不是飞行Giga；旋翼单位只参考左上完整小机体。 32秒图有运动模糊，33/34秒小旋翼机是补充视角，不作精确英雄模型依据。",
+      "source": "原RA3 CG合集37.0秒实截帧，本轮已实际看图",
+      "used_by_shots": [
+        "V2S11",
+        "V2S15"
+      ],
+      "not_final_canon": true,
+      "image_generation_input_references": [],
+      "exists": true,
+      "status": "existing_visual_reference"
+    },
+    {
+      "id": "O_SOVIET_EMBER_BARGE",
+      "category": "new_original_unit_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/units/ember-barge-v2.png",
+      "role": "砧火模块火箭驳船：沿岸/舰队纵深火力支援，便于船坞批量制造、替换整组火箭弹箱。",
+      "identity_lock": "低宽矩形浅吃水驳船；钝楔船首；甲板中线前后两座箱式火箭弹模块，每座清晰的两排三列发射口；短方形后置控制舱；尾部双推进出口。 速度、转向、抗空袭和弹药储量有限，换装与再装填需船坞或补给，不承担全域防空和精确实时统军。",
+      "source": "native_imagegen_planned",
+      "used_by_shots": [],
+      "not_final_canon": true,
+      "image_generation_input_references": [],
+      "exists": false,
+      "status": "planned_not_generated"
+    },
+    {
+      "id": "O_ALLIED_PRISM_FALCON",
+      "category": "new_original_unit_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/units/prism-falcon-v2.png",
+      "role": "棱隼垂直起降无人截击机：舰队/基地近程制空拦截与护航；短距起降和有限拦截弹药。",
+      "identity_lock": "单尖中央窄机身、短菱形整体翼；左右翼根各一座内嵌涵道升力风扇；机后成对细长推进喷口；无透明座舱；下方两个紧凑武器舱。 升力风扇和精密传感器易受损，悬停耗能、任务半径与弹药有限；高饱和来袭仍需其他平台协同。",
+      "source": "native_imagegen_planned",
+      "used_by_shots": [],
+      "not_final_canon": true,
+      "image_generation_input_references": [],
+      "exists": false,
+      "status": "planned_not_generated"
+    },
+    {
+      "id": "O_EMPIRE_TIDE_SPINE",
+      "category": "new_original_unit_planned",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/units/tide-spine-v2.png",
+      "role": "潮脊四足两栖导弹支援机：岛链/登陆岸线的移动导弹支援，随海军机动在浅岸与码头建立有限火力窗口。",
+      "identity_lock": "低矮长甲壳躯体，四条短粗关节腿；每腿末端为宽桨鞋；左右密封浮力侧体；背部左右两组低矮折叠导弹箱；中央窄红色脊线与小型传感器。 导弹再装填、海况、浮力与四足关节维护限制持续作战；部署发射需要稳定姿态，不可在水中高速站立奔驰或靠纳米技术任意变形。",
+      "source": "native_imagegen_planned",
+      "used_by_shots": [],
+      "not_final_canon": true,
+      "image_generation_input_references": [],
+      "exists": false,
+      "status": "planned_not_generated"
+    }
+  ],
+  "sceneCount": 16,
+  "existingUnitIdentityCount": 8,
+  "existingSceneReuseCount": 2,
+  "commanderIdentityCount": 3,
+  "shots": [
+    {
+      "shot_id": "V2S01",
+      "type": "archive_reuse",
+      "asset_ids": [
+        "ARCHIVE_SOVIET_ARMOR"
+      ],
+      "references": [],
+      "missing_asset_ids": [],
+      "cut_seconds": 5,
+      "generated_seconds": 0
+    },
+    {
+      "shot_id": "V2S02",
+      "type": "archive_reuse",
+      "asset_ids": [
+        "ARCHIVE_EMPIRE_ARMADA"
+      ],
+      "references": [],
+      "missing_asset_ids": [],
+      "cut_seconds": 5,
+      "generated_seconds": 0
+    },
+    {
+      "shot_id": "V2S03",
+      "title": "苏联：把工厂的头脑送上轨道",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "BG_ORBIT"
+      ],
+      "asset_ids": [
+        "BG_ORBIT"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "BG_ORBIT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-orbit-v2.png",
+          "role": "完整轨道场景＋卫星实体构型",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "BG_ORBIT",
+      "missing_asset_ids": [],
+      "cut_seconds": 6,
+      "generated_seconds": 6,
+      "estimated_points": 132,
+      "opening_state_note": "BG_ORBIT需核当前图是否已完全展开；如已展开，这张只是造型/环境参考，不能firstframe硬锁同时要求重新展开。"
+    },
+    {
+      "shot_id": "V2S04",
+      "title": "盟军：深海的计算城市",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "BG_DEEPSEA"
+      ],
+      "asset_ids": [
+        "BG_DEEPSEA"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "BG_DEEPSEA",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-deepsea-v2.png",
+          "role": "完整深海计算场景＋换热舱结构",
+          "exists": false,
+          "status": "planned_not_generated"
+        }
+      ],
+      "scene_reference": "BG_DEEPSEA",
+      "missing_asset_ids": [
+        "BG_DEEPSEA"
+      ],
+      "cut_seconds": 6,
+      "generated_seconds": 6,
+      "estimated_points": 132,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S05",
+      "title": "升阳：更小的芯片",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "BG_NANOFAB"
+      ],
+      "asset_ids": [
+        "BG_NANOFAB"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "BG_NANOFAB",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-nanofab-v2.png",
+          "role": "完整洁净制造空间＋机械夹爪/芯片载座",
+          "exists": false,
+          "status": "planned_not_generated"
+        }
+      ],
+      "scene_reference": "BG_NANOFAB",
+      "missing_asset_ids": [
+        "BG_NANOFAB"
+      ],
+      "cut_seconds": 5,
+      "generated_seconds": 5,
+      "estimated_points": 110,
+      "opening_state_note": "工艺原图若缺芯片载座起态，使用同景局部构图调整；不得把一整片晶圆变成一枚封装芯片。"
+    },
+    {
+      "shot_id": "V2S06",
+      "type": "archive_reuse",
+      "asset_ids": [
+        "ARCHIVE_EMPIRE_ARMOR"
+      ],
+      "references": [],
+      "missing_asset_ids": [],
+      "cut_seconds": 5,
+      "generated_seconds": 0
+    },
+    {
+      "shot_id": "V2S07",
+      "title": "浮岛2.0：海上城市醒来",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "P_MASTER"
+      ],
+      "asset_ids": [
+        "P_MASTER",
+        "U_GIGA_SEA",
+        "U_GIGA_AIR",
+        "R_KING",
+        "R_ARCHER"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "P_MASTER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-master-v2.png",
+          "role": "首要海陆空完整场景、空间比例与A轴",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_GIGA_SEA",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+          "role": "仅海形要塞身份，不搬入其旧场景",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "U_GIGA_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "仅上空鬼头身份，保持空海分层",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 4,
+          "asset_id": "R_KING",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+          "role": "甲板鬼王身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 5,
+          "asset_id": "R_ARCHER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+          "role": "甲板弓与背旗身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "P_MASTER",
+      "missing_asset_ids": [
+        "P_MASTER"
+      ],
+      "cut_seconds": 7,
+      "generated_seconds": 7,
+      "estimated_points": 154,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S08",
+      "title": "陆上重装：地面承重",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "P_LAND"
+      ],
+      "asset_ids": [
+        "P_LAND",
+        "R_KING",
+        "R_RONIN",
+        "R_CENTURION",
+        "R_TSUNAMI"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "P_LAND",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-land-v2.png",
+          "role": "首要完整甲板纵队与行进空间",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "R_KING",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/king-oni-2018.jpg",
+          "role": "主近景鬼王拳臂/足部身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "R_RONIN",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/steel-ronin-2018.jpg",
+          "role": "次列持刀浪人",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 4,
+          "asset_id": "R_CENTURION",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/centurion-2019.jpg",
+          "role": "次列加特林铳鬼",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 5,
+          "asset_id": "R_TSUNAMI",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tsunami-2018.jpg",
+          "role": "后排低矮履带海啸",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "P_LAND",
+      "missing_asset_ids": [
+        "P_LAND"
+      ],
+      "cut_seconds": 6,
+      "generated_seconds": 6,
+      "estimated_points": 132,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S09",
+      "title": "步兵：整齐的人与机器",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "P_INFANTRY"
+      ],
+      "asset_ids": [
+        "P_INFANTRY",
+        "R_ARCHER",
+        "R_WARRIOR",
+        "R_TANKBUSTER"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "P_INFANTRY",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-infantry-v2.png",
+          "role": "首要完整步兵甲板场景",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "R_ARCHER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/archer-maiden-mesh037.png",
+          "role": "近景弓箭少女完整原模",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "R_WARRIOR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/imperial-warrior-2018.jpg",
+          "role": "远中景武士比例；不放大猜细节",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 4,
+          "asset_id": "R_TANKBUSTER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/tank-buster-2018.jpg",
+          "role": "远中景坦克杀手比例；不放大猜细节",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "P_INFANTRY",
+      "missing_asset_ids": [
+        "P_INFANTRY"
+      ],
+      "cut_seconds": 6,
+      "generated_seconds": 6,
+      "estimated_points": 132,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S10",
+      "title": "海军：展开的超级要塞",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "P_NAVAL",
+        "UNIT_GIGA_SEA",
+        "UNIT_CRIMSON_PRECURSOR"
+      ],
+      "asset_ids": [
+        "P_NAVAL",
+        "U_GIGA_SEA",
+        "U_CRIMSON",
+        "R_RAZOR",
+        "R_SEAWING"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "P_NAVAL",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-naval-v2.png",
+          "role": "首要海军完整航道与光线",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_GIGA_SEA",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+          "role": "中央完整海形身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "U_CRIMSON",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+          "role": "近景赤鳍前身身份，鱼雷固定",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 4,
+          "asset_id": "R_RAZOR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/razor-cruiser-2018.jpg",
+          "role": "旧版剃刀中层舰体",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 5,
+          "asset_id": "R_SEAWING",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/sea-wing-submerged-2018.jpg",
+          "role": "海翼仅低层潜航剪影",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "P_NAVAL",
+      "missing_asset_ids": [
+        "P_NAVAL"
+      ],
+      "cut_seconds": 7,
+      "generated_seconds": 7,
+      "estimated_points": 154,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S11",
+      "title": "空军：从海面到天空",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "P_AIR"
+      ],
+      "asset_ids": [
+        "P_AIR",
+        "U_GIGA_AIR",
+        "R_ROTOR"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "P_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-air-v2.png",
+          "role": "首要完整升阳航空空间与海上地平线",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_GIGA_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "上层慢速鬼头要塞，不能当普通飞机",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "R_ROTOR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg",
+          "role": "前景较快旋翼小编队；只依37秒帧左上完整机体，不命名VX",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "P_AIR",
+      "missing_asset_ids": [
+        "P_AIR"
+      ],
+      "cut_seconds": 6,
+      "generated_seconds": 6,
+      "estimated_points": 132,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S12",
+      "title": "自动化前身：赤鳍穿过阅兵航线",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "P_NAVAL",
+        "UNIT_CRIMSON_PRECURSOR"
+      ],
+      "asset_ids": [
+        "P_NAVAL",
+        "U_CRIMSON"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "P_NAVAL",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-naval-v2.png",
+          "role": "首要海面场景与连续航道",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_CRIMSON",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/crimson-fin-v1.png",
+          "role": "赤鳍主艇完整身份与已打开近侧舱盖",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "P_NAVAL",
+      "missing_asset_ids": [
+        "P_NAVAL"
+      ],
+      "cut_seconds": 6,
+      "generated_seconds": 6,
+      "estimated_points": 132,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S13",
+      "title": "同期：红场的答案",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "UNIT_IRON_LAND",
+        "UNIT_CAST_PRECURSOR"
+      ],
+      "asset_ids": [
+        "U_IRON_LAND",
+        "U_CAST"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "U_IRON_LAND",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-land-v1.png",
+          "role": "完整湿硬路面场景＋钢铁堡垒身份；是军备近景不是红场全景",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_CAST",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cast-anchor-v1.png",
+          "role": "后景铸锚身份，忽略其泥地天气",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "U_IRON_LAND",
+      "missing_asset_ids": [],
+      "cut_seconds": 3,
+      "generated_seconds": 4,
+      "estimated_points": 88,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S14",
+      "title": "同期：盟军的答案",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "UNIT_ZEUS_AIR",
+        "UNIT_COLD_PRECURSOR"
+      ],
+      "asset_ids": [
+        "U_ZEUS",
+        "U_COLD"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "U_ZEUS",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png",
+          "role": "完整高空场景＋主空舰身份；暖光与朝向主导",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_COLD",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/cold-prism-v1.png",
+          "role": "若镜头能见海面仅作远下方艇体身份，绝不飞到天空",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "U_ZEUS",
+      "missing_asset_ids": [],
+      "cut_seconds": 3,
+      "generated_seconds": 4,
+      "estimated_points": 88,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S15",
+      "title": "浮岛大阅兵的顶点",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "P_FINALE",
+        "P_MASTER",
+        "UNIT_GIGA_AIR"
+      ],
+      "asset_ids": [
+        "P_MASTER",
+        "U_GIGA_AIR",
+        "R_ROTOR"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "P_MASTER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/p-master-v2.png",
+          "role": "首要同一港外海陆空完整空间，P_FINALE只是此景延展",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_GIGA_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "上层鬼头身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "R_ROTOR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/units/empire/ra3-parade-air-37s.jpg",
+          "role": "前景掠过旋翼小机，不猜新机型",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "P_MASTER",
+      "missing_asset_ids": [
+        "P_MASTER"
+      ],
+      "cut_seconds": 8,
+      "generated_seconds": 8,
+      "estimated_points": 176,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S16",
+      "title": "距离：一百二十公里外",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "B_APPROACH",
+        "UNIT_IRON_SEA",
+        "UNIT_ZEUS_AIR"
+      ],
+      "asset_ids": [
+        "B_APPROACH",
+        "U_IRON_SEA",
+        "U_ZEUS"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "B_APPROACH",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-approach-v2.png",
+          "role": "首要120km外战场B轴与双航路",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_IRON_SEA",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+          "role": "水下低伏海形，不能出水行走",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "U_ZEUS",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/zeus-air-v1.png",
+          "role": "只有高空可出现的盟军空舰",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "B_APPROACH",
+      "missing_asset_ids": [
+        "B_APPROACH"
+      ],
+      "cut_seconds": 6,
+      "generated_seconds": 6,
+      "estimated_points": 132,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S17",
+      "title": "海形钢铁堡垒的缺口",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "B_AMBUSH",
+        "UNIT_GIGA_AIR",
+        "UNIT_IRON_SEA"
+      ],
+      "asset_ids": [
+        "B_AMBUSH",
+        "U_GIGA_AIR",
+        "U_IRON_SEA"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "B_AMBUSH",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-ambush-v2.png",
+          "role": "首要半水线战场与一次远程命中",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "U_GIGA_AIR",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png",
+          "role": "右远方微小空形威胁源；本次形态为导演提案",
+          "exists": true,
+          "status": "existing_visual_reference"
+        },
+        {
+          "order": 3,
+          "asset_id": "U_IRON_SEA",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-sea-v1.png",
+          "role": "近水下受创海形身份，无对空还击",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "B_AMBUSH",
+      "missing_asset_ids": [
+        "B_AMBUSH"
+      ],
+      "cut_seconds": 6,
+      "generated_seconds": 6,
+      "estimated_points": 132,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S18",
+      "title": "盟军不能打",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "B_RETREAT",
+        "B_APPROACH"
+      ],
+      "asset_ids": [
+        "B_RETREAT",
+        "B_APPROACH"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "B_RETREAT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-retreat-v2.png",
+          "role": "首要盟舰退却完整空间与主舰身份",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "B_APPROACH",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-approach-v2.png",
+          "role": "只供B轴原航路和阵营间距，不复制两套场景",
+          "exists": false,
+          "status": "planned_not_generated"
+        }
+      ],
+      "scene_reference": "B_RETREAT",
+      "missing_asset_ids": [
+        "B_RETREAT",
+        "B_APPROACH"
+      ],
+      "cut_seconds": 5,
+      "generated_seconds": 5,
+      "estimated_points": 110,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S19",
+      "title": "苏联把退却当成背叛",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "B_BREAK",
+        "B_APPROACH"
+      ],
+      "asset_ids": [
+        "B_BREAK",
+        "B_APPROACH"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "B_BREAK",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-break-v2.png",
+          "role": "首要苏军匿名水面舰与炮位姿态，唯一可开火主体",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "B_APPROACH",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-approach-v2.png",
+          "role": "仅初始左右阵营位置；不让海形Iron承担未知武器",
+          "exists": false,
+          "status": "planned_not_generated"
+        }
+      ],
+      "scene_reference": "B_BREAK",
+      "missing_asset_ids": [
+        "B_BREAK",
+        "B_APPROACH"
+      ],
+      "cut_seconds": 5,
+      "generated_seconds": 5,
+      "estimated_points": 110,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S20",
+      "title": "礁石露出钢壁",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "B_REEF"
+      ],
+      "asset_ids": [
+        "S_REEF"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "S_REEF",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+          "role": "场景外观与揭露后落幅终态，不是准确首帧",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "S_REEF",
+      "missing_asset_ids": [],
+      "cut_seconds": 5,
+      "generated_seconds": 5,
+      "estimated_points": 110,
+      "opening_state_note": "S_REEF是已露钢壁终态，只用omni外观/落幅参考，不称准确首帧。"
+    },
+    {
+      "shot_id": "V2S21",
+      "title": "默契，不是新同盟",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "B_BREAK",
+        "B_AMBUSH",
+        "B_RETREAT",
+        "B_REEF"
+      ],
+      "asset_ids": [
+        "B_BREAK",
+        "B_AMBUSH",
+        "B_RETREAT",
+        "S_REEF"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "B_BREAK",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-break-v2.png",
+          "role": "首要同一战区总体位置与苏军炮位",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "B_AMBUSH",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-ambush-v2.png",
+          "role": "只作右远方升阳火力/要塞外形",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 3,
+          "asset_id": "B_RETREAT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-retreat-v2.png",
+          "role": "只作左侧盟舰撤离航路与舰体",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 4,
+          "asset_id": "S_REEF",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+          "role": "只作已暴露钢壁的近礁外观，不能复制四处战场",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "B_BREAK",
+      "missing_asset_ids": [
+        "B_BREAK",
+        "B_AMBUSH",
+        "B_RETREAT"
+      ],
+      "cut_seconds": 6,
+      "generated_seconds": 6,
+      "estimated_points": 132,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S22",
+      "title": "盟军带走一部分",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "B_RETREAT",
+        "LAB_EXISTING"
+      ],
+      "asset_ids": [
+        "B_RETREAT",
+        "S_LAB"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "B_RETREAT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-retreat-v2.png",
+          "role": "首要撤离舰尾/船舱门与外海方向",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "S_LAB",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/lab-discovery-v1.png",
+          "role": "仅科研封存物件/材质，不把地下实验室搬进船舱",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "B_RETREAT",
+      "missing_asset_ids": [
+        "B_RETREAT"
+      ],
+      "cut_seconds": 7,
+      "generated_seconds": 7,
+      "estimated_points": 154,
+      "opening_state_note": "B_RETREAT全景不是既成船舱首帧，S_LAB也只是道具材质参考；同舰局部重构未生成。"
+    },
+    {
+      "shot_id": "V2S23",
+      "title": "两处岛礁，两份残卷",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "B_LANDING",
+        "B_REEF"
+      ],
+      "asset_ids": [
+        "B_LANDING",
+        "S_REEF"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "B_LANDING",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/b-landing-v2.png",
+          "role": "首要两处分离岸线及登陆艇",
+          "exists": false,
+          "status": "planned_not_generated"
+        },
+        {
+          "order": 2,
+          "asset_id": "S_REEF",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+          "role": "仅入口钢壁材质；不能两队共用一扇正门",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "B_LANDING",
+      "missing_asset_ids": [
+        "B_LANDING"
+      ],
+      "cut_seconds": 6,
+      "generated_seconds": 6,
+      "estimated_points": 132,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S24",
+      "title": "未来科技的地下生意",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "LAB_EXISTING"
+      ],
+      "asset_ids": [
+        "S_LAB"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "S_LAB",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/lab-discovery-v1.png",
+          "role": "实验设施完整外观与匿名士兵；不是准确闭门起态",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "S_LAB",
+      "missing_asset_ids": [],
+      "cut_seconds": 5,
+      "generated_seconds": 5,
+      "estimated_points": 110,
+      "opening_state_note": "S_LAB原图已是开放实验室视角，隔离门动作起态需同景局部重构，不倒放事实。"
+    },
+    {
+      "shot_id": "V2S25",
+      "title": "蜂巢没有建成",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "LAB_EXISTING"
+      ],
+      "asset_ids": [
+        "S_LAB"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "S_LAB",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/lab-discovery-v1.png",
+          "role": "仅同设施物证桌/器材材质与光线，镜头重构成桌面近景",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "S_LAB",
+      "missing_asset_ids": [],
+      "cut_seconds": 5,
+      "generated_seconds": 5,
+      "estimated_points": 110,
+      "opening_state_note": "原lab图未有烧损页或蜂巢图，物件是导演提案；文字后期。"
+    },
+    {
+      "shot_id": "V2S26",
+      "title": "机器学会避战",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "E_MACHINE_RETREAT"
+      ],
+      "asset_ids": [
+        "E_MACHINE_RETREAT"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "E_MACHINE_RETREAT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-machine-retreat-v2.png",
+          "role": "完整局部战线＋匿名机械试验平台身份",
+          "exists": false,
+          "status": "planned_not_generated"
+        }
+      ],
+      "scene_reference": "E_MACHINE_RETREAT",
+      "missing_asset_ids": [
+        "E_MACHINE_RETREAT"
+      ],
+      "cut_seconds": 5,
+      "generated_seconds": 5,
+      "estimated_points": 110,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S27",
+      "title": "人的意志成为约束",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "E_HUMAN_CONSTRAINT"
+      ],
+      "asset_ids": [
+        "E_HUMAN_CONSTRAINT"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "E_HUMAN_CONSTRAINT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-human-constraint-v2.png",
+          "role": "完整试验位＋匿名成年士兵身份；不得换三主角",
+          "exists": false,
+          "status": "planned_not_generated"
+        }
+      ],
+      "scene_reference": "E_HUMAN_CONSTRAINT",
+      "missing_asset_ids": [
+        "E_HUMAN_CONSTRAINT"
+      ],
+      "cut_seconds": 5,
+      "generated_seconds": 5,
+      "estimated_points": 110,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S28",
+      "title": "没有输的宣传，更多的拨款",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "E_PROFIT"
+      ],
+      "asset_ids": [
+        "E_PROFIT"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "E_PROFIT",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/e-profit-v2.png",
+          "role": "完整空白合同桌面＋印章手部场景",
+          "exists": false,
+          "status": "planned_not_generated"
+        }
+      ],
+      "scene_reference": "E_PROFIT",
+      "missing_asset_ids": [
+        "E_PROFIT"
+      ],
+      "cut_seconds": 3,
+      "generated_seconds": 4,
+      "estimated_points": 88,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S29",
+      "title": "2038：铁锤",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "CMD_H"
+      ],
+      "asset_ids": [
+        "C_HAMMER"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "C_HAMMER",
+          "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/source.png",
+          "role": "完整原图指挥环境＋单一人物面貌/制服身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "C_HAMMER",
+      "missing_asset_ids": [],
+      "cut_seconds": 8,
+      "generated_seconds": 8,
+      "estimated_points": 176,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S30",
+      "title": "堡垒：守住下一步",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "CMD_B"
+      ],
+      "asset_ids": [
+        "C_BASTION"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "C_BASTION",
+          "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+          "role": "完整原图指挥环境＋单一人物面貌/制服身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "C_BASTION",
+      "missing_asset_ids": [],
+      "cut_seconds": 8,
+      "generated_seconds": 8,
+      "estimated_points": 176,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S31",
+      "title": "幽灵：始终有退路",
+      "type": "generate_video",
+      "storyboard_asset_ids": [
+        "CMD_G"
+      ],
+      "asset_ids": [
+        "C_GHOST"
+      ],
+      "references": [
+        {
+          "order": 1,
+          "asset_id": "C_GHOST",
+          "path": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png",
+          "role": "完整原图海上观察环境＋单一人物面貌/制服身份",
+          "exists": true,
+          "status": "existing_visual_reference"
+        }
+      ],
+      "scene_reference": "C_GHOST",
+      "missing_asset_ids": [],
+      "cut_seconds": 8,
+      "generated_seconds": 8,
+      "estimated_points": 176,
+      "opening_state_note": "待新场景图落盘后核起始姿态、光线、镜位与主体朝向；不把外观参考自动等同精确第0帧。"
+    },
+    {
+      "shot_id": "V2S32",
+      "type": "postproduction_only",
+      "asset_ids": [
+        "TITLE"
+      ],
+      "references": [],
+      "missing_asset_ids": [],
+      "cut_seconds": 3,
+      "generated_seconds": 0
+    }
+  ],
+  "storyboardStatus": "32_shots_bound_pending_independent_review",
+  "counts": {
+    "totalAssets": 42,
+    "existing": 24,
+    "missing": 18,
+    "newSceneAssets": 16,
+    "newOriginalUnitDesigns": 3,
+    "boundShotCount": 32,
+    "videoGenerationShots": 28,
+    "referenceFilesMaximumPerShot": 5
+  },
+  "videoTarget": {
+    "modelId": 52,
+    "modelKey": "seedance25",
+    "variant": null,
+    "resolution": "720p",
+    "catalogStatus": "live_confirmed_by_independent_verifier"
+  },
+  "storyboardPath": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/storyboard.json",
+  "storyboardSha256": "03acd0f419b6683e5eaba2c3ff81f9e9c280f700f85cd5732f8853505c8c2d27",
+  "assetAliases": {
+    "P_FINALE": "P_MASTER",
+    "B_REEF": "S_REEF",
+    "LAB_EXISTING": "S_LAB",
+    "UNIT_IRON_LAND": "U_IRON_LAND",
+    "UNIT_IRON_SEA": "U_IRON_SEA",
+    "UNIT_ZEUS_AIR": "U_ZEUS",
+    "UNIT_GIGA_AIR": "U_GIGA_AIR",
+    "UNIT_GIGA_SEA": "U_GIGA_SEA",
+    "UNIT_CAST_PRECURSOR": "U_CAST",
+    "UNIT_COLD_PRECURSOR": "U_COLD",
+    "UNIT_CRIMSON_PRECURSOR": "U_CRIMSON",
+    "CMD_H": "C_HAMMER",
+    "CMD_B": "C_BASTION",
+    "CMD_G": "C_GHOST"
+  },
+  "pricing": {
+    "modelId": 52,
+    "modelKey": "seedance25",
+    "variant": null,
+    "resolution": "720p",
+    "estimatedPointsPerGeneratedSecond": 22,
+    "source": "独立verifier本轮实时目录/points quote：5秒720p=110，8秒=176；具体记录文件待其回传。",
+    "quoteStatus": "live_quote_confirmed_by_independent_verifier",
+    "estimateOnly": true,
+    "hardBudget": false,
+    "includesRetries": false,
+    "includesImageCost": false,
+    "includesReferenceVideoSurcharge": false,
+    "generatedSeconds": 165,
+    "estimatedPoints": 3630,
+    "generatedShotCount": 28,
+    "formula": "165 generated seconds × 22 points/second = 3630 (for current 32-shot draft)",
+    "actualPoints": 0,
+    "notThePrice": "不使用2.0 Pro17旧价14或目录base20。"
+  }
+}

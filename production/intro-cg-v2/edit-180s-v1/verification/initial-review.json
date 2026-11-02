@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "reviewer": "/root/verify180",
+  "checks": [
+    "32shot order and exact start/end/duration independently compared",
+    "28selectedAI+3archive+1title",
+    "allshots source_in0 and1x; noholds",
+    "code finite8640000sample padding and180s hardlimits",
+    "TV BT709 yuv420p uniformconversion",
+    "native dialogue muted exceptpriorapproved9SFX cues"
+  ],
+  "limitations": [
+    "Finalaudio andsubtitlespending",
+    "Source semanticmotion previouslyreviewed; not exhaustivereviewhere"
+  ]
+}

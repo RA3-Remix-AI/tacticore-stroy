@@ -1,0 +1,190 @@
+{
+  "method": "Whisper medium deterministic English word timestamps; known entity vocabulary only, not whole expected script",
+  "entries": [
+    {
+      "id": "N01",
+      "expected": "For decades, three powers fought a war none could finish. Each ruled its strongest battlefield. Beyond it, every advance became another cost.",
+      "recognized": " For decades, three powers fought a war none could finish. Each ruled its strongest battlefield. Beyond it, every advance became another cost.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "86f4989a2f42f980b042cd440dcde80bafa68de2b98f5ec8e4b6ac64fd1d71b0"
+    },
+    {
+      "id": "N02",
+      "expected": "In twenty twenty-three, the Allies deployed their first reasoning AI. Espionage soon carried the technology to their rivals.",
+      "recognized": " In 2023, the Allies deployed their first reasoning AI. Espionage soon carried the technology to their rivals.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "9f2a033573dc1822d804b9176840843e82ae525bf1588a4c2c49259adf135ca5"
+    },
+    {
+      "id": "N03",
+      "expected": "The Soviets moved their computing power into orbit: sunlight for energy, radiators to carry the heat away.",
+      "recognized": " The Soviets moved their computing power into orbit. Sunlight for energy, radiators to carry the heat away.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "330bd21cba253eade871cb361c0699b7bc647d235a3777a626e5dbb9e50ea5ee"
+    },
+    {
+      "id": "N04",
+      "expected": "The Allies built vast clusters beneath the ocean, powered by FutureTech's gamma-proton technology, cooled by deep water.",
+      "recognized": " The Allies built vast clusters beneath the ocean, powered by FutureTech's gamma-proton technology, cooled by deep water.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "e7df69f6e8600d5d69d24f76fa4d9c53f0f8c1f45466b77470f710a90f5488ad"
+    },
+    {
+      "id": "N05",
+      "expected": "A breakthrough in nanoscale fabrication by Kanzaki Rin's family let the Empire overtake them, multiplying computation without multiplying the cost.",
+      "recognized": " A breakthrough in nanoscale fabrication by Kanzaki Rin's family let the Empire overtake them, multiplying computation without multiplying the cost.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "16d4eee1f959f6cd02dd60b24a8849dc8e77402753023b2fd152b0aabf2bb7a0"
+    },
+    {
+      "id": "N06",
+      "expected": "Production surged. New weapons narrowed old weaknesses. Under growing pressure at home, all three powers chose to widen the war.",
+      "recognized": " Production surged. New weapons narrowed old weaknesses. Under growing pressure at home, all three powers chose to widen the war.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "190bcb9321e9e9b13c6fbc8731c8ac3a69c9ce21bd60f276ee941ba38ecdd174"
+    },
+    {
+      "id": "N07",
+      "expected": "Twenty thirty-five. The Empire assembled its forces at the floating island. The parade was a formation for departure. These troops were bound for the front.",
+      "recognized": " 2035. The Empire assembled its forces at the floating island. The parade was a formation for departure. These troops were bound for the front.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "5feed2bca0c8b7025510d0b883e043a20833544f660daf56f116ee0ff31645f4"
+    },
+    {
+      "id": "N08",
+      "expected": "Every machine was an answer to an old weakness. Every government believed it was ready for another war.",
+      "recognized": " Every machine was an answer to an old weakness. Every government believed it was ready for another war.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "46489fd40d1bba0bb80da523325c1ea302e70a52ade66d0e404661a9da927e98"
+    },
+    {
+      "id": "N09",
+      "expected": "In their own harbors, Soviet crews prepared to sail. Their new sea power promised to close a dangerous gap.",
+      "recognized": " In their own harbors, Soviet crews prepared to sail. Their new sea power promised to close a dangerous gap.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "21817dd78870fec9d048bbed5ee0120f77f979dbc9ef051d5f67ba6b1006a186"
+    },
+    {
+      "id": "N10",
+      "expected": "The Allied fleet departed as well. Zeus was ready. Across the sea, preparations hardened into a decision: no retreat.",
+      "recognized": " The allied fleet departed as well. Zeus was ready. Across the sea, preparations hardened into a decision. No retreat.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "c4092f8b268e2d1652534bcfcaea1455e4891ce8e0c8c92c309974c9e755fec3"
+    },
+    {
+      "id": "N11",
+      "expected": "Their cooperation was only a surface agreement. One hundred and twenty kilometers from the island, the fleets entered waters already chosen for an ambush.",
+      "recognized": " Their cooperation was only a surface agreement. 120 kilometers from the island, the fleets entered waters already chosen for an ambush.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "b9388dadd17e0e93e9d640799ab09e2c7460111b08c7ba40e226667b9f8d3792"
+    },
+    {
+      "id": "N12",
+      "expected": "The Empire struck from long range. In its sea configuration, Iron Fortress had no air defense. Soviet losses mounted.",
+      "recognized": " The Empire struck from long range. In its sea configuration, Iron Fortress had no air defense. Soviet losses mounted.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "0e674a6af90016a928a4ede88edd9869401cb88d9df5c52f14a52d33a3cea5cd"
+    },
+    {
+      "id": "N13",
+      "expected": "Then the Allies received an order: do not engage.",
+      "recognized": " Then the Allies received an order. Do not engage.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "e584918ae83f6ad2300d0c72e0314c3cb0d24e709ed468f2e6db3254bc5bc41e"
+    },
+    {
+      "id": "N14",
+      "expected": "To the Soviets, withdrawal looked like betrayal. They opened fire.",
+      "recognized": " To the Soviets, withdrawal looked like betrayal. They opened fire.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "3f62b6edbee0a762e913781a1441c5a68c361a29fb7f40c820f7b1ca8c131e24"
+    },
+    {
+      "id": "N15",
+      "expected": "An Imperial rocket stripped the rock from a reef. Beneath it stood steel. Now Soviet and Imperial crews understood what the Allies had been protecting.",
+      "recognized": " An Imperial rocket stripped the rock from a reef. Beneath it stood steel. Now Soviet and Imperial crews understood what the Allies had been protecting.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "f085b20d6396e8992287ef5b63cc09776acca45de5a3598c4b86772eb974074f"
+    },
+    {
+      "id": "N16",
+      "expected": "They turned against the withdrawing fleet, without becoming allies. The evacuation saved only part of the experimental material and data.",
+      "recognized": " They turned against the withdrawing fleet, without becoming allies. The evacuation saved only part of the experimental material and data.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "9758e4b1198129f353bfe12e6c4e5e3efd780c7ae8fa3b43d6924f2a610c7532"
+    },
+    {
+      "id": "N17",
+      "expected": "Soviet troops seized eastern samples and records. The Empire took western data. Both captured researchers. Extraction technology passed to all three powers, but no one held a complete record.",
+      "recognized": " Soviet troops seized eastern samples and records. The Empire took western data. Both captured researchers. Extraction technology passed to all three powers, but no one held a complete record.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "a816b7c51cabc5af71ad9b798854eb8e85275f6cd17aeebdd4a9bf079965572c"
+    },
+    {
+      "id": "N18",
+      "expected": "The laboratories belonged to FutureTech's biotechnology subsidiary. Children's consciousness had been used to train AI. Many had died.",
+      "recognized": " The laboratories belonged to FutureTech's biotechnology subsidiary. Children's consciousness had been used to train AI. Many had died.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "5c3787dc09b6cfe0b4a878302bf29c1a7b5014854831cfa35388c14f49db4880"
+    },
+    {
+      "id": "N19",
+      "expected": "The chief scientist was killed in an explosion. The surviving fragments could not complete the intended hive command system.",
+      "recognized": " The chief scientist was killed in an explosion. The surviving fragments could not complete the intended Hive Command System.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "6c2cd4985720b1d4dfd433aef184aee0910a7bd8ff710cbdf088a3da1499d310"
+    },
+    {
+      "id": "N20",
+      "expected": "Jamming drove the search for autonomy. Autonomous machines began to avoid battle. Ordinary soldiers paid for failed human trials. Human will became the restraint on AI.",
+      "recognized": " Jamming drove the search for autonomy. Autonomous machines began to avoid battle. Ordinary soldiers paid for failed human trials. Human will became the restraint on AI.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "6f59a4bcdf57583cfe6a220e44e1572efe6fa82e6c22c3a218361441bca34143"
+    },
+    {
+      "id": "N21",
+      "expected": "No nation had won. The military industries secured more funding. The experiments continued.",
+      "recognized": " No nation had won. The military industry secured more funding. The experiments continued.",
+      "normalized_similarity": 0.9230769230769231,
+      "audio_sha256": "471aad7410e6b9e2b63ec944b75f2489a91931e54900db9777406de5763f435c"
+    },
+    {
+      "id": "N22",
+      "expected": "By twenty thirty-eight, AI computation answered to human will. The first stable commanders carried both into battle.",
+      "recognized": " By 2038, AI computation answered to human will. The first stable commanders carried both into battle.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "7b4909956dfe1ddfcee2ea176e3575cfe3dfcc20860fd6c8181ecf408aa260e6"
+    },
+    {
+      "id": "N23",
+      "expected": "Hammer. Bastion. Ghost. Three professional soldiers who had fought at the floating island. Three different answers to the same war.",
+      "recognized": " Hammer. Bastion. Ghost. Three professional soldiers who had fought at the floating island. Three different answers to the same war.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "acf9c3643844fec8c7953386e068e274d8008b18b9e4abca41c215d8acb534b2",
+      "recheck": "No-prompt retranscription recovered initial three names; original context-prompt result and no-prompt result retained."
+    },
+    {
+      "id": "N24",
+      "expected": "The war had not ended. It had moved inside the people commanding it.",
+      "recognized": " The war had not ended. It had moved inside the people commanding it.",
+      "normalized_similarity": 1.0,
+      "audio_sha256": "c3c0bf620613a1cb4f129b891d7d8c92077b844edc7889c8e473669885745d2d"
+    }
+  ],
+  "status": "content_checked_for_first_edit",
+  "reviewer": "/root",
+  "semantic_variants": [
+    {
+      "id": "N21",
+      "expected": "military industries",
+      "asr": "military industry",
+      "assessment": "Collective singular/plural variant does not change story meaning; reviewed English subtitle retained."
+    }
+  ],
+  "checks": {
+    "24_blocks_present": true,
+    "no_missing_sentences_after_n23_recheck": true,
+    "canonical_names_years_and_faction_facts_checked": true
+  },
+  "scope": "Automated ASR plus independent textual comparison, not a subjective listening or timbre approval."
+}

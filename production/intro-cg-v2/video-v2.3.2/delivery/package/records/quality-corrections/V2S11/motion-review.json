@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "shot_id": "V2S11",
+  "video_sha256": "c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4",
+  "video_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S11/outputs/V2S11.mp4",
+  "reviewer": "/root/verifier",
+  "completed_at": "2026-10-30T18:03:28.698226+08:00",
+  "candidate_task_id": "async_video_540f7353238df47220c346006696e0bb",
+  "method": "Independently viewed actual corrected video decoded at3fps (18 temporal samples over6s) plus full1280x720 midframe.",
+  "evidence": [
+    {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S11/motion-review-dense.jpg",
+      "sha256": "06505b1573875a404240270f16fbbffb8f86ac1567bcad353c5779b1eca0169d"
+    },
+    {
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S11/motion-review-3s.png",
+      "sha256": "b25bea2c9e9ce4b95486e38e1adb7375502652179458b16333344e92b982ed74"
+    }
+  ],
+  "findings": [
+    "Ghost-head remains a separate far-right background object at roughly15–18% of frame width across the sequence. It never dissolves into a foreground giant close-up.",
+    "Port skyline, sea horizon and sunset remain one continuous composition; no cut/dissolve or reference-background takeover observed.",
+    "Foreground rotor formation moves continuously left-to-right/near-camera, with one top central rotating rotor per readable craft; bodies remain independent and exit near frame right.",
+    "No visible readable text, watermark or new humanoid body/limbs on Ghost-head."
+  ],
+  "technical": {
+    "width": 1280,
+    "height": 720,
+    "fps": "24/1",
+    "video_duration": "6.041667",
+    "audio_streams": 1
+  },
+  "limitations": [
+    "Sampled motion review cannot exclude defects between decoded samples.",
+    "Audio content has not been listened to/approved.",
+    "24fps generated source still requires conform to the30fps final edit."
+  ],
+  "original_failed_video_preserved": true
+}

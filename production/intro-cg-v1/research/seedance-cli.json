@@ -1,0 +1,402 @@
+{
+  "checked_at": "2026-10-29T05:45:29.584907+00:00",
+  "cli_path": "/Users/kelovp/.local/bin/oiioii",
+  "cli_version": "0.1.12",
+  "credential_secrets_included": false,
+  "generation_submitted": false,
+  "credits_spent": 0,
+  "auth_status": true,
+  "balance": {
+    "points": 6771,
+    "tier": "plus",
+    "description": "当前用户是 plus 会员，可以使用所有模型。",
+    "disabledModels": []
+  },
+  "model_catalog": [
+    {
+      "id": 17,
+      "name": "Seedance2.0 pro",
+      "key": "seedance20",
+      "domain": "video",
+      "variant": "pro",
+      "selector": {
+        "model_id": 17,
+        "cli_args": [
+          "--model-id",
+          "17"
+        ]
+      },
+      "input_capabilities": [
+        "text"
+      ],
+      "input_capabilities_known": true,
+      "reference_image_count_min": 0,
+      "reference_image_count_max": 20,
+      "generation_input_contract": {
+        "media": {
+          "text": true,
+          "image": true,
+          "video": true,
+          "audio": true,
+          "file": false
+        },
+        "prompt_only_supported": true
+      },
+      "points_cost": 14,
+      "sizes": [
+        "480p",
+        "720p",
+        "1080p",
+        "4k"
+      ],
+      "aspect_ratios": [
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4",
+        "1:1",
+        "21:9"
+      ],
+      "durations": [
+        "10",
+        "4-15"
+      ],
+      "description": {
+        "en": "Enhanced 4K quality. Better results.",
+        "es": "Potente actualización para generar en 4K",
+        "ja": "強力モデル・4K高画質生成",
+        "zh": "强大模型升级4K生成体验",
+        "zh_tw": "強大模型升級4K生成體驗"
+      },
+      "tags": [],
+      "members_only": true
+    },
+    {
+      "id": 35,
+      "name": "Seedance2.0 mini",
+      "key": "seedance20",
+      "domain": "video",
+      "variant": "mini",
+      "selector": {
+        "model_id": 35,
+        "cli_args": [
+          "--model-id",
+          "35"
+        ]
+      },
+      "input_capabilities": [
+        "text"
+      ],
+      "input_capabilities_known": true,
+      "reference_image_count_min": 0,
+      "reference_image_count_max": 20,
+      "generation_input_contract": {
+        "media": {
+          "text": true,
+          "image": true,
+          "video": true,
+          "audio": true,
+          "file": false
+        },
+        "prompt_only_supported": true
+      },
+      "points_cost": 8,
+      "sizes": [
+        "480p",
+        "720p"
+      ],
+      "aspect_ratios": [
+        "16:9",
+        "9:16",
+        "1:1",
+        "4:3",
+        "3:4",
+        "21:9"
+      ],
+      "durations": [
+        "10",
+        "4-15"
+      ],
+      "description": {
+        "en": "Fast. Affordable. Premium. ",
+        "es": "Rápido. Accesible. Premium. ",
+        "ja": "低コスト・高品質、量産に最適",
+        "zh": "又快又省，画面质感接近 Pro",
+        "zh_tw": "快又省，畫面質感接近 Pro"
+      },
+      "tags": [],
+      "members_only": true
+    },
+    {
+      "id": 18,
+      "name": "Seedance2.0 fast",
+      "key": "seedance20",
+      "domain": "video",
+      "variant": "fast",
+      "selector": {
+        "model_id": 18,
+        "cli_args": [
+          "--model-id",
+          "18"
+        ]
+      },
+      "input_capabilities": [
+        "text"
+      ],
+      "input_capabilities_known": true,
+      "reference_image_count_min": 0,
+      "reference_image_count_max": 20,
+      "generation_input_contract": {
+        "media": {
+          "text": true,
+          "image": true,
+          "video": true,
+          "audio": true,
+          "file": false
+        },
+        "prompt_only_supported": true
+      },
+      "points_cost": 11,
+      "sizes": [
+        "480p",
+        "720p"
+      ],
+      "aspect_ratios": [
+        "16:9",
+        "9:16",
+        "1:1",
+        "4:3",
+        "3:4",
+        "21:9"
+      ],
+      "durations": [
+        "10",
+        "4-15"
+      ],
+      "description": {
+        "en": "Near-Pro quality, best value",
+        "es": "Calidad casi Pro, gran valor",
+        "ja": "Proクラスの性能を高コスパで",
+        "zh": "趋近 Pro，性价比优选",
+        "zh_tw": "趨近 Pro，性價比優選"
+      },
+      "tags": [],
+      "members_only": true
+    }
+  ],
+  "quotes": [
+    {
+      "request": {
+        "model_id": 17,
+        "duration": 8,
+        "resolution": "1080p"
+      },
+      "response": {
+        "ok": true,
+        "type": "points_quote",
+        "data": {
+          "estimate": true,
+          "estimated_points": 280,
+          "unit_points": 35,
+          "tier": "member",
+          "billing_unit": "second",
+          "billed_duration": 8,
+          "promo_applied": false,
+          "model_id": 17,
+          "model_name": "Seedance2.0 pro",
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative.",
+          "model": {
+            "key": "seedance20",
+            "model_id": 17,
+            "name": "Seedance2.0 pro",
+            "variant": "pro"
+          },
+          "available_points": 6771,
+          "sufficient": true
+        }
+      }
+    },
+    {
+      "request": {
+        "model_id": 17,
+        "duration": 8,
+        "resolution": "4k"
+      },
+      "response": {
+        "ok": true,
+        "type": "points_quote",
+        "data": {
+          "estimate": true,
+          "estimated_points": 576,
+          "unit_points": 72,
+          "tier": "member",
+          "billing_unit": "second",
+          "billed_duration": 8,
+          "promo_applied": false,
+          "model_id": 17,
+          "model_name": "Seedance2.0 pro",
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative.",
+          "model": {
+            "key": "seedance20",
+            "model_id": 17,
+            "name": "Seedance2.0 pro",
+            "variant": "pro"
+          },
+          "available_points": 6771,
+          "sufficient": true
+        }
+      }
+    },
+    {
+      "request": {
+        "model_id": 17,
+        "duration": 5,
+        "resolution": "1080p"
+      },
+      "response": {
+        "ok": true,
+        "type": "points_quote",
+        "data": {
+          "estimate": true,
+          "estimated_points": 175,
+          "unit_points": 35,
+          "tier": "member",
+          "billing_unit": "second",
+          "billed_duration": 5,
+          "promo_applied": false,
+          "model_id": 17,
+          "model_name": "Seedance2.0 pro",
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative.",
+          "model": {
+            "key": "seedance20",
+            "model_id": 17,
+            "name": "Seedance2.0 pro",
+            "variant": "pro"
+          },
+          "available_points": 6771,
+          "sufficient": true
+        }
+      }
+    },
+    {
+      "request": {
+        "model_id": 18,
+        "duration": 6,
+        "resolution": "720p"
+      },
+      "response": {
+        "ok": true,
+        "type": "points_quote",
+        "data": {
+          "estimate": true,
+          "estimated_points": 66,
+          "unit_points": 11,
+          "tier": "member",
+          "billing_unit": "second",
+          "billed_duration": 6,
+          "promo_applied": false,
+          "model_id": 18,
+          "model_name": "Seedance2.0 fast",
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative.",
+          "model": {
+            "key": "seedance20",
+            "model_id": 18,
+            "name": "Seedance2.0 fast",
+            "variant": "fast"
+          },
+          "available_points": 6771,
+          "sufficient": true
+        }
+      }
+    },
+    {
+      "request": {
+        "model_id": 17,
+        "duration": 8,
+        "resolution": "720p"
+      },
+      "response": {
+        "ok": true,
+        "type": "points_quote",
+        "data": {
+          "estimate": true,
+          "estimated_points": 112,
+          "unit_points": 14,
+          "tier": "member",
+          "billing_unit": "second",
+          "billed_duration": 8,
+          "promo_applied": false,
+          "model_id": 17,
+          "model_name": "Seedance2.0 pro",
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative.",
+          "model": {
+            "key": "seedance20",
+            "model_id": 17,
+            "name": "Seedance2.0 pro",
+            "variant": "pro"
+          },
+          "available_points": 6771,
+          "sufficient": true
+        }
+      },
+      "checked_at": "2026-10-29T05:48:57.022728+00:00"
+    },
+    {
+      "request": {
+        "model_id": 17,
+        "duration": 5,
+        "resolution": "720p"
+      },
+      "response": {
+        "ok": true,
+        "type": "points_quote",
+        "data": {
+          "estimate": true,
+          "estimated_points": 70,
+          "unit_points": 14,
+          "tier": "member",
+          "billing_unit": "second",
+          "billed_duration": 5,
+          "promo_applied": false,
+          "model_id": 17,
+          "model_name": "Seedance2.0 pro",
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative.",
+          "model": {
+            "key": "seedance20",
+            "model_id": 17,
+            "name": "Seedance2.0 pro",
+            "variant": "pro"
+          },
+          "available_points": 6771,
+          "sufficient": true
+        }
+      },
+      "checked_at": "2026-10-29T05:48:57.993371+00:00"
+    }
+  ],
+  "dry_run_verified": {
+    "model_id": 17,
+    "variant": "pro",
+    "mode": "omni2Video",
+    "reference_images": 2,
+    "duration": 8,
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "valid": true,
+    "warnings": []
+  },
+  "documentation": "/Users/kelovp/.local/share/oiioii-cli/npm/lib/node_modules/@oiioii/cli/README.md",
+  "limitations": {
+    "native_audio_output_switch": "Not exposed by video generate in CLI 0.1.12; audio input references are supported. Output audio not yet tested.",
+    "hard_disable_subtitles": "Not exposed; prompt-only instruction, not a guarantee.",
+    "image_aliases": "No documented @Image1 syntax in this CLI; use ordered references or role/scene/item asset bindings."
+  },
+  "current_production_defaults": {
+    "model_id": 17,
+    "variant": "pro",
+    "resolution": "720p",
+    "duration": 8,
+    "aspect_ratio": "16:9"
+  },
+  "production_status": "User requested assets and prompts first; no video uploads or submissions this round. Eight static concepts reviewed; video actions untested."
+}

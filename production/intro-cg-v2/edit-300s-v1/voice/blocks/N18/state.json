@@ -1,0 +1,256 @@
+{
+  "id": "N18",
+  "input_fingerprint": "4ca808c41d233851fb7ea7860762cac2343f0770beefe9e91a621af68e621ad4",
+  "status": "succeeded",
+  "created_at": "2026-10-30T10:42:10.763757+00:00",
+  "target_start": 230.3,
+  "target_end": 240.4,
+  "speaker_id": "IRHApOXLvnW57QJPQH2P",
+  "automatic_paid_retries": false,
+  "generation_args": [
+    "audio",
+    "elevenlabs",
+    "--model-id",
+    "68",
+    "--speaker-id",
+    "IRHApOXLvnW57QJPQH2P",
+    "--speaker-language",
+    "en",
+    "--speaker-accent",
+    "american",
+    "--stability",
+    "0.65",
+    "--prompt",
+    "[serious] The laboratories belonged to FutureTech's biotechnology subsidiary. Children's consciousness had been used to train AI. Many had died."
+  ],
+  "dry_run": {
+    "at": "2026-10-30T10:42:11.768685+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "[serious] The laboratories belonged to FutureTech's biotechnology subsidiary. Children's consciousness had been used to train AI. Many had died.",
+            "version": "v4",
+            "speaker": {
+              "id": "IRHApOXLvnW57QJPQH2P",
+              "languages": [
+                "en"
+              ],
+              "accent": "american"
+            },
+            "stability": 0.65
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": false,
+                "video": false,
+                "audio": false,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [],
+              "durations": [],
+              "sizes": []
+            }
+          },
+          "media_type": "audio",
+          "mcp_method_name": "generate_music_elevenlabs",
+          "model_id": 68,
+          "variant": "elevenlabs-tts-v4",
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 0.2
+        },
+        "warnings": []
+      }
+    }
+  },
+  "submission_started_at": "2026-10-30T10:43:55.447094+00:00",
+  "script_review_sha256": "1460ba3636ecfab84f193355a7e97da4bb7db005c30c88bb71e0c2277d24ebb2",
+  "submission": {
+    "at": "2026-10-30T10:43:56.869987+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_audio_3a14abe7ea6547709e5133f4e00beee4",
+        "local_task_id": "task_0ab037ad04dbcc5b",
+        "tool": "generate_music_elevenlabs",
+        "model": {
+          "key": "elevenlabs",
+          "model_id": 68,
+          "name": "ElevenLabs V4",
+          "variant": "elevenlabs-tts-v4"
+        },
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "artifacts": []
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_audio_3a14abe7ea6547709e5133f4e00beee4 --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_audio_3a14abe7ea6547709e5133f4e00beee4",
+  "local_task_id": "task_0ab037ad04dbcc5b",
+  "latest_poll": {
+    "at": "2026-10-30T10:45:22.698678+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_0ab037ad04dbcc5b",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii audio elevenlabs --prompt \"[serious] The laboratories belonged to FutureTech's biotechnology subsidiary. Children's consciousness had been used to train AI. Many had died.\" --model-id 68",
+          "toolName": "generate_music_elevenlabs",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "[serious] The laboratories belonged to FutureTech's biotechnology subsidiary. Children's consciousness had been used to train AI. Many had died.",
+            "model": "elevenlabs",
+            "modelId": 68,
+            "variant": "elevenlabs-tts-v4",
+            "mcpMethodName": "generate_music_elevenlabs",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "mode": "text",
+            "referenceAudioCount": 0,
+            "referenceImageCount": 0,
+            "toolArgs": {
+              "custom": false,
+              "instrumental": false
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "audio",
+            "prompt": "[serious] The laboratories belonged to FutureTech's biotechnology subsidiary. Children's consciousness had been used to train AI. Many had died.",
+            "model": "elevenlabs-tts-v4",
+            "input": {
+              "prompt": "[serious] The laboratories belonged to FutureTech's biotechnology subsidiary. Children's consciousness had been used to train AI. Many had died.",
+              "version": "v4",
+              "speaker": {
+                "id": "IRHApOXLvnW57QJPQH2P",
+                "languages": [
+                  "en"
+                ],
+                "accent": "american"
+              },
+              "stability": 0.65
+            },
+            "references": []
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "audio",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://audio/f9778d6e4f23544d9baa4a4b03a6a676b97cf1caca6ec9ab7d722f0f7deec389.mp3"
+          ],
+          "createdAt": "2026-10-30T10:43:56.226Z",
+          "updatedAt": "2026-10-30T10:45:22.571Z",
+          "backendTaskId": "async_audio_3a14abe7ea6547709e5133f4e00beee4",
+          "backendAssetId": "e4c0ebb5-7bff-40a7-930d-0ef09a7a159d",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T10:45:22.570Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://audio/f9778d6e4f23544d9baa4a4b03a6a676b97cf1caca6ec9ab7d722f0f7deec389.mp3"
+  ],
+  "download": {
+    "response": {
+      "at": "2026-10-30T10:45:23.855867+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "record_open",
+        "data": {
+          "uri": "hogi://audio/f9778d6e4f23544d9baa4a4b03a6a676b97cf1caca6ec9ab7d722f0f7deec389.mp3",
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/voice/blocks/N18/raw.mp3",
+          "bytes": 156622,
+          "mime_type": "audio/mpeg",
+          "opened": false
+        }
+      }
+    },
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/voice/blocks/N18/raw.mp3",
+    "sha256": "f9778d6e4f23544d9baa4a4b03a6a676b97cf1caca6ec9ab7d722f0f7deec389",
+    "uri": "hogi://audio/f9778d6e4f23544d9baa4a4b03a6a676b97cf1caca6ec9ab7d722f0f7deec389.mp3"
+  },
+  "normalized": {
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/edit-300s-v1/voice/blocks/N18/normalized.wav",
+    "sha256": "5c3787dc09b6cfe0b4a878302bf29c1a7b5014854831cfa35388c14f49db4880",
+    "duration": 9.705563,
+    "minimum_required_speed": 1,
+    "fits_window_within_1_08": true,
+    "audio_processing": "48k stereo24bit PCM,highpass65Hz,loudnorm-18LUFS; no time stretch"
+  },
+  "cost": {
+    "at": "2026-10-30T10:45:24.890706+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "points_cost",
+      "data": {
+        "entries": [
+          {
+            "uri": "hogi://audio/f9778d6e4f23544d9baa4a4b03a6a676b97cf1caca6ec9ab7d722f0f7deec389.mp3",
+            "status": "charged",
+            "chargedAmount": -1,
+            "chargedAt": "2026-10-30T10:44:06.311649+00:00",
+            "generation": {
+              "mcpMethodName": "generate_music_elevenlabs",
+              "model": "v4",
+              "type": "3",
+              "success": true,
+              "createdAt": "2026-10-30T10:44:05.952824+00:00"
+            },
+            "pricingBreakdown": {
+              "amount": 1,
+              "pricingId": 68,
+              "pricingName": "ElevenLabs V4",
+              "pricingNameAliases": [],
+              "reason": "AI生音乐服务",
+              "tier": "member",
+              "unitPrice": 0.2,
+              "isVideoGeneration": false,
+              "audioPricingMode": "per_second",
+              "usesAudioDurationPricing": true,
+              "billedDuration": 9.717,
+              "duration": 9.717,
+              "referenceVideoDuration": 0,
+              "model": "v4",
+              "mcpMethodName": "generate_music_elevenlabs"
+            },
+            "pricingExplanation": "ElevenLabs V4：会员单价 0.2 盒饭/秒 × 实际音频时长 9.717s = 1 盒饭",
+            "consumed_points": 1
+          }
+        ],
+        "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+      }
+    }
+  }
+}

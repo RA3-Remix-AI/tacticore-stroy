@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:44:35.524884+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvuscp31_4d9b34b7d9fb66bd.png",
+      "file_uri": "hogi://image/mvuscp31_4d9b34b7d9fb66bd.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "d23-fleet-start.png",
+      "size": 2989895,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvuscp31_4d9b34b7d9fb66bd.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

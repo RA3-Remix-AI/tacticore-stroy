@@ -1,0 +1,12 @@
+{
+  "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/social-covers-v1/cover-fleet-3x4.png",
+  "width": 1086,
+  "height": 1448,
+  "ratio": "3:4",
+  "sha256": "9a81aef622c948f70becce8cf98f4ba445ea07cbcf03225fbaefc579a38f9594",
+  "bytes": 3156497,
+  "method": "built-in image_gen",
+  "prompt_file": "fleet-prompt.txt",
+  "source_output": "/Users/kelovp/.codex/generated_images/01a18da5-bc9d-77b3-9af5-3c12358a3047/exec-598e82b9-a606-4a90-a763-0e1ebe15352c.png",
+  "author_review": "Title and subtitle exact, floating-island/sea-fortress design recognizable, no human faces; root independent review pending"
+}

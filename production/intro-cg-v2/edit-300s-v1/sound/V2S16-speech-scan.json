@@ -1,0 +1,28 @@
+{
+  "id": "V2S16",
+  "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S16.mp4",
+  "sha256": "2b490a0a6f50f373713c7ce35319714c4fdee980c3bd7a2534b515bdc6c90da5",
+  "text": " Thanks for watching!",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Thanks for watching!",
+      "tokens": [
+        50364,
+        2561,
+        337,
+        1976,
+        0,
+        50664
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.890723637172154,
+      "compression_ratio": 0.7142857142857143,
+      "no_speech_prob": 0.8628576397895813
+    }
+  ],
+  "scope": "Automated English speech detection only; not an audio-content or music-free approval"
+}

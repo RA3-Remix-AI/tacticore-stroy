@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "type": "generation_submitted",
+  "data": {
+    "task_id": "async_audio_97ac70f7e583d06178f580bb31db4601",
+    "local_task_id": "task_48897f5624ec9ebc",
+    "tool": "generate_music_elevenlabs",
+    "model": {
+      "key": "elevenlabs",
+      "model_id": 68,
+      "name": "ElevenLabs V4",
+      "variant": "elevenlabs-tts-v4"
+    },
+    "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+    "status": "queued",
+    "artifacts": []
+  },
+  "next": [
+    {
+      "command": "oiioii task status async_audio_97ac70f7e583d06178f580bb31db4601 --json",
+      "description": "Check task status"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "text": " 2023. Reasoning AI arrived. Its secrets reached all three powers.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.06,
+      "text": " 2023. Reasoning AI arrived. Its secrets reached all three powers.",
+      "tokens": [
+        50364,
+        44377,
+        13,
+        39693,
+        278,
+        7318,
+        6678,
+        13,
+        6953,
+        14093,
+        6488,
+        439,
+        1045,
+        8674,
+        13,
+        50732
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3402243221507353,
+      "compression_ratio": 0.9154929577464789,
+      "no_speech_prob": 0.13063502311706543,
+      "words": [
+        {
+          "word": " 2023.",
+          "start": 0.0,
+          "end": 1.22,
+          "probability": 0.7365560531616211
+        },
+        {
+          "word": " Reasoning",
+          "start": 2.42,
+          "end": 2.92,
+          "probability": 0.9257989227771759
+        },
+        {
+          "word": " AI",
+          "start": 2.92,
+          "end": 3.34,
+          "probability": 0.7248985767364502
+        },
+        {
+          "word": " arrived.",
+          "start": 3.34,
+          "end": 3.94,
+          "probability": 0.9357982873916626
+        },
+        {
+          "word": " Its",
+          "start": 4.72,
+          "end": 4.92,
+          "probability": 0.8719478249549866
+        },
+        {
+          "word": " secrets",
+          "start": 4.92,
+          "end": 5.38,
+          "probability": 0.9898237586021423
+        },
+        {
+          "word": " reached",
+          "start": 5.38,
+          "end": 5.82,
+          "probability": 0.9941897392272949
+        },
+        {
+          "word": " all",
+          "start": 5.82,
+          "end": 6.3,
+          "probability": 0.9964298605918884
+        },
+        {
+          "word": " three",
+          "start": 6.3,
+          "end": 6.64,
+          "probability": 0.9283278584480286
+        },
+        {
+          "word": " powers.",
+          "start": 6.64,
+          "end": 7.06,
+          "probability": 0.9894790053367615
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "713db77e7afa3e0d2505b6991fa600cc6a49e2b29d15041f8f0e96c3accd5d97"
+}

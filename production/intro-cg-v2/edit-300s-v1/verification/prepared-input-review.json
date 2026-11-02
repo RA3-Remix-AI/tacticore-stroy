@@ -1,0 +1,168 @@
+{
+  "status": "prepared_inputs_pass_pending_actual_export_verification",
+  "reviewer": "/root/verifier",
+  "completed_at": "2026-10-30T18:59:07.422290+08:00",
+  "checks": {
+    "24_blocks_457_words_76_bilingual_units_and_exact_english_recombination": true,
+    "independent_editorial_read_against_story_bible_v09": true,
+    "all24_raw_and_normalized_audio_hashes_match": true,
+    "tts_exact_model68_stock_speaker_stability_and_script_review": true,
+    "post_voice_no_overlap_no_clipping_and_speed_at_most_1_08": true,
+    "actual_ASR_all24_content_matches_with_documented_N21_singular_variant": true,
+    "N23_no_prompt_recognition_recovers_all_three_names": true,
+    "76_actual_word_aligned_subtitle_units_152_ass_events_and_same_post_vo_tempo": true,
+    "50_segments_300seconds_9000frames_no_gaps_all28_approved_source_hashes_once": true,
+    "derived_tail_frame_ancestry_exact_and_archive_native_audio_muted": true,
+    "nine_explicit_SFX_sources_hash_bound_commander_dialogue_and_archive_excluded": true,
+    "music_author_not_self_approved_root_exact_hash_review_used": true,
+    "formal14_files_unchanged": true
+  },
+  "evidence": {
+    "story_review": "Read all24 EN/ZH blocks against v0.9: 2023 diffusion, orbital thermal radiation/deepsea gamma-proton/nanofabrication,2035 departure/120km ambush/sea-only AA flaw, Allied no-engage, subjective betrayal, Imperial rocket reef exposure, local cooperation without alliance, east samples+data/west data only, incomplete extraction, child experiment deaths, scientist killed, failed human trials,2038 stable human-will commanders all preserve canon; no new scientist/command-author identity or perfected hive claim.",
+    "max_actual_speed": 1.0754082730923675,
+    "last_voice_audio_end": 297.673729,
+    "segment_type_counts": {
+      "archive": 7,
+      "title": 3,
+      "shot": 28,
+      "still": 12
+    }
+  },
+  "asr_content_checks": [
+    {
+      "id": "N01",
+      "recognized": " For decades, three powers fought a war none could finish. Each ruled its strongest battlefield. Beyond it, every advance became another cost.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N02",
+      "recognized": " In 2023, the Allies deployed their first reasoning AI. Espionage soon carried the technology to their rivals.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N03",
+      "recognized": " The Soviets moved their computing power into orbit. Sunlight for energy, radiators to carry the heat away.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N04",
+      "recognized": " The Allies built vast clusters beneath the ocean, powered by FutureTech's gamma-proton technology, cooled by deep water.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N05",
+      "recognized": " A breakthrough in nanoscale fabrication by Kanzaki Rin's family let the Empire overtake them, multiplying computation without multiplying the cost.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N06",
+      "recognized": " Production surged. New weapons narrowed old weaknesses. Under growing pressure at home, all three powers chose to widen the war.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N07",
+      "recognized": " 2035. The Empire assembled its forces at the floating island. The parade was a formation for departure. These troops were bound for the front.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N08",
+      "recognized": " Every machine was an answer to an old weakness. Every government believed it was ready for another war.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N09",
+      "recognized": " In their own harbors, Soviet crews prepared to sail. Their new sea power promised to close a dangerous gap.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N10",
+      "recognized": " The allied fleet departed as well. Zeus was ready. Across the sea, preparations hardened into a decision. No retreat.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N11",
+      "recognized": " Their cooperation was only a surface agreement. 120 kilometers from the island, the fleets entered waters already chosen for an ambush.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N12",
+      "recognized": " The Empire struck from long range. In its sea configuration, Iron Fortress had no air defense. Soviet losses mounted.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N13",
+      "recognized": " Then the Allies received an order. Do not engage.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N14",
+      "recognized": " To the Soviets, withdrawal looked like betrayal. They opened fire.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N15",
+      "recognized": " An Imperial rocket stripped the rock from a reef. Beneath it stood steel. Now Soviet and Imperial crews understood what the Allies had been protecting.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N16",
+      "recognized": " They turned against the withdrawing fleet, without becoming allies. The evacuation saved only part of the experimental material and data.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N17",
+      "recognized": " Soviet troops seized eastern samples and records. The Empire took western data. Both captured researchers. Extraction technology passed to all three powers, but no one held a complete record.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N18",
+      "recognized": " The laboratories belonged to FutureTech's biotechnology subsidiary. Children's consciousness had been used to train AI. Many had died.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N19",
+      "recognized": " The chief scientist was killed in an explosion. The surviving fragments could not complete the intended Hive Command System.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N20",
+      "recognized": " Jamming drove the search for autonomy. Autonomous machines began to avoid battle. Ordinary soldiers paid for failed human trials. Human will became the restraint on AI.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N21",
+      "recognized": " No nation had won. The military industry secured more funding. The experiments continued.",
+      "semantic_variant": true
+    },
+    {
+      "id": "N22",
+      "recognized": " By 2038, AI computation answered to human will. The first stable commanders carried both into battle.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N23",
+      "recognized": " Hammer. Bastion. Ghost. Three professional soldiers who had fought at the floating island. Three different answers to the same war.",
+      "semantic_variant": false
+    },
+    {
+      "id": "N24",
+      "recognized": " The war had not ended. It had moved inside the people commanding it.",
+      "semantic_variant": false
+    }
+  ],
+  "input_sha256": {
+    "script/narration-bilingual.json": "b6ff4546e444139ef1af3328af50c5109a4dc7eae7eb190ea261e2cae468b8ba",
+    "script/narration-review.json": "1460ba3636ecfab84f193355a7e97da4bb7db005c30c88bb71e0c2277d24ebb2",
+    "prepared-timeline.json": "18115663f8a6ca21dc0f77d80173053eb5a4df3f11cb617fc6b31ae857c6e2c0",
+    "voice/voiceover-manifest-post.json": "ff6715b9a5ee56281646fc663e44d69144b619d810244f67dc599ff413f167ad",
+    "voice/subtitle-alignment.json": "6750246a98771790be7b7ef8e71ad5102f6d4912333f1ccae8c059b4e3d5dd1f",
+    "music/music-plan.json": "a802479bb54ab1d32203b1c850db499adb3bff16fb5bd50402c4ffd7765a8f8d",
+    "music/music-plan-review.json": "c5d75a9b098335cf3c644c48362608d9e77bdadd1545bc9171af5c326b7023d5",
+    "sound/sfx-plan.json": "05c84752e841705ab99dd928e49de927fb3d8f65072fa98387b6a4d8f7aaebe6"
+  },
+  "limitations": [
+    "No auditory input is available; English content is checked from actual ASR and exact source/mix parameters, not a claimed listening review.",
+    "Music choices were authored by this lane and independently reviewed by root; this report validates source/hash/review linkage only.",
+    "Final300s duration/samplecounts/fonts/subtitle geometry/cutpoints/audio measurements remain pending actual export."
+  ]
+}

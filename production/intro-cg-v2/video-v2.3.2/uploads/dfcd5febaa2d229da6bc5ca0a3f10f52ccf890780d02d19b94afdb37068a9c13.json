@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-30T09:42:06.431563+00:00",
+  "exit_code": 0,
+  "response": {
+    "ok": true,
+    "type": "upload_resource",
+    "data": {
+      "uri": "hogi://image/mvus9kbr_cc44e11ba6ea36d4.png",
+      "file_uri": "hogi://image/mvus9kbr_cc44e11ba6ea36d4.png",
+      "domain": "image",
+      "file_type": "png",
+      "file_name": "v09-warrior-reference.png",
+      "size": 2008447,
+      "upload_mode": "direct"
+    },
+    "next": [
+      {
+        "command": "oiioii record open hogi://image/mvus9kbr_cc44e11ba6ea36d4.png --json",
+        "description": "Download uploaded resource"
+      }
+    ]
+  }
+}

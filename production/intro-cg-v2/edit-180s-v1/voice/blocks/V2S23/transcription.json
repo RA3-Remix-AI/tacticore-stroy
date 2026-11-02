@@ -1,0 +1,102 @@
+{
+  "text": " Eastern Samples and Data, Soviet. Western Data, Imperial.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.74,
+      "text": " Eastern Samples and Data, Soviet.",
+      "tokens": [
+        50364,
+        12901,
+        4832,
+        2622,
+        293,
+        11888,
+        11,
+        11348,
+        13,
+        50530
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.44446934594048393,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.08337198197841644,
+      "words": [
+        {
+          "word": " Eastern",
+          "start": 0.0,
+          "end": 0.54,
+          "probability": 0.86473548412323
+        },
+        {
+          "word": " Samples",
+          "start": 0.54,
+          "end": 1.06,
+          "probability": 0.8152807652950287
+        },
+        {
+          "word": " and",
+          "start": 1.06,
+          "end": 1.36,
+          "probability": 0.849530816078186
+        },
+        {
+          "word": " Data,",
+          "start": 1.36,
+          "end": 1.66,
+          "probability": 0.9745954275131226
+        },
+        {
+          "word": " Soviet.",
+          "start": 2.32,
+          "end": 2.74,
+          "probability": 0.9311032295227051
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.5,
+      "end": 5.28,
+      "text": " Western Data, Imperial.",
+      "tokens": [
+        50530,
+        8724,
+        11888,
+        11,
+        21395,
+        13,
+        50642
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.44446934594048393,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.08337198197841644,
+      "words": [
+        {
+          "word": " Western",
+          "start": 3.5,
+          "end": 3.88,
+          "probability": 0.9941942095756531
+        },
+        {
+          "word": " Data,",
+          "start": 3.88,
+          "end": 4.24,
+          "probability": 0.9648750424385071
+        },
+        {
+          "word": " Imperial.",
+          "start": 4.94,
+          "end": 5.28,
+          "probability": 0.9327772855758667
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "da0ebb107d543ef3a9d1b6689bf19759eddedec70f49d673a5f88d1a5d825b45"
+}

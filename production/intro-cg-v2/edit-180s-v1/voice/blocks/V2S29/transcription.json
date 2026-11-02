@@ -1,0 +1,90 @@
+{
+  "text": " 2038. Human will took hold of machine computing power.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.96,
+      "text": " 2038. Human will took hold of machine computing power.",
+      "tokens": [
+        50364,
+        945,
+        12625,
+        13,
+        10294,
+        486,
+        1890,
+        1797,
+        295,
+        3479,
+        15866,
+        1347,
+        13,
+        50612
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3211230278015137,
+      "compression_ratio": 0.8709677419354839,
+      "no_speech_prob": 0.23435701429843903,
+      "words": [
+        {
+          "word": " 2038.",
+          "start": 0.0,
+          "end": 1.3,
+          "probability": 0.9757304489612579
+        },
+        {
+          "word": " Human",
+          "start": 2.1,
+          "end": 2.44,
+          "probability": 0.9252604246139526
+        },
+        {
+          "word": " will",
+          "start": 2.44,
+          "end": 2.84,
+          "probability": 0.7450125813484192
+        },
+        {
+          "word": " took",
+          "start": 2.84,
+          "end": 3.12,
+          "probability": 0.9951006770133972
+        },
+        {
+          "word": " hold",
+          "start": 3.12,
+          "end": 3.4,
+          "probability": 0.9960551261901855
+        },
+        {
+          "word": " of",
+          "start": 3.4,
+          "end": 3.7,
+          "probability": 0.9979457259178162
+        },
+        {
+          "word": " machine",
+          "start": 3.7,
+          "end": 4.08,
+          "probability": 0.9089382886886597
+        },
+        {
+          "word": " computing",
+          "start": 4.08,
+          "end": 4.58,
+          "probability": 0.9836120009422302
+        },
+        {
+          "word": " power.",
+          "start": 4.58,
+          "end": 4.96,
+          "probability": 0.9980955719947815
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "33ddb1dfa2bf22d24759c599c63c70218c4ceb048633bcdb3ae65644b4f4768e"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "reviewer": "/root",
+  "music_plan_sha256": "2879e9728e8f56e221ef6194917ab93625253686d6560ae5b676f0e3fdfb15f9",
+  "checks": [
+    "Same previously verified two-album source files hashmatched",
+    "32/84/130/153 act transitions with2sec fades",
+    "176\u2013180sec endingfade",
+    "rawsourcegain calibrated from prior measurements, VOducking and finalmaster normalization",
+    "sourceintervals are subsets of prior reviewed300s intervals"
+  ],
+  "limitations": "No subjective listening claim; finalmixed loudness/ASR checked separately."
+}

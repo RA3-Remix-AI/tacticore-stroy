@@ -1,0 +1,21 @@
+{
+  "version": "2.3",
+  "status": "local_static_assets_and_prompts_complete_video_not_generated",
+  "shots": 32,
+  "edit_seconds": 180,
+  "generated_shots_planned": 28,
+  "generation_seconds_planned": 165,
+  "v23_total_asset_specs": 28,
+  "current_reference_assets": 56,
+  "current_reference_missing": 0,
+  "current_reference_new_pending_review": 0,
+  "v23_cli_actual_charged_points": 154,
+  "native_image_cost": "not_reported_by_builtin_tool",
+  "video_uploaded": false,
+  "video_submitted": false,
+  "video_generated": false,
+  "oii_project_touched_this_stage": false,
+  "remote_oii_version": "2.2 historical delivery remains unchanged",
+  "storyboard_sha256": "c7e5585f6c213a8fb5d3efbb656445375990bc87ed19a08b3339b1885bbdca2f",
+  "next": "Separate video production stage: recheck live model/price, generate shots, review motion and continuity, then edit/audio/export 180 seconds."
+}

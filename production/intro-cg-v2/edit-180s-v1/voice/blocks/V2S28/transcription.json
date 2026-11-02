@@ -1,0 +1,73 @@
+{
+  "text": " None won. Armsmakers profited.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.16,
+      "text": " None won.",
+      "tokens": [
+        50364,
+        14492,
+        1582,
+        13,
+        50414
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.6721858244675857,
+      "compression_ratio": 0.7894736842105263,
+      "no_speech_prob": 0.09679964184761047,
+      "words": [
+        {
+          "word": " None",
+          "start": 0.0,
+          "end": 0.58,
+          "probability": 0.7558252215385437
+        },
+        {
+          "word": " won.",
+          "start": 0.58,
+          "end": 1.16,
+          "probability": 0.9645105004310608
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.76,
+      "end": 2.94,
+      "text": " Armsmakers profited.",
+      "tokens": [
+        50442,
+        42561,
+        15870,
+        1740,
+        1226,
+        13,
+        50514
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.6721858244675857,
+      "compression_ratio": 0.7894736842105263,
+      "no_speech_prob": 0.09679964184761047,
+      "words": [
+        {
+          "word": " Armsmakers",
+          "start": 1.76,
+          "end": 2.32,
+          "probability": 0.6755314767360687
+        },
+        {
+          "word": " profited.",
+          "start": 2.32,
+          "end": 2.94,
+          "probability": 0.9813863039016724
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "75e493173bfebb01370bda87bdaaaf072c6b7b9018caa6f2acb665343d19174d"
+}

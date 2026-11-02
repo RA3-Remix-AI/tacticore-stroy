@@ -1,0 +1,1325 @@
+{
+  "version": "0.1.0",
+  "title": "REMIX-AI｜浮岛之后",
+  "durationSeconds": 180,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "storyBaselineVersion": "0.9",
+  "status": "preliminary_narrative_draft_requires_seedance_asset_mapping",
+  "voiceoverChineseCharacterCount": 750,
+  "chapters": [
+    {
+      "id": "C1",
+      "title": "谁也没有赢得世界",
+      "start": 0,
+      "duration": 28,
+      "shotIds": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "新的胜算",
+      "start": 28,
+      "duration": 13,
+      "shotIds": [
+        "S05",
+        "S06"
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "浮岛2.0",
+      "start": 41,
+      "duration": 92,
+      "shotIds": [
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20"
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "没有输的人，真正获利的人",
+      "start": 133,
+      "duration": 26,
+      "shotIds": [
+        "S21",
+        "S22",
+        "S23",
+        "S24"
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "2038·指挥官登场",
+      "start": 159,
+      "duration": 21,
+      "shotIds": [
+        "S25",
+        "S26",
+        "S27"
+      ]
+    }
+  ],
+  "sourceTypeEnum": [
+    "original_ra3_archive",
+    "existing_commander",
+    "tactical_reconstruction",
+    "original_cg_needed"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "duration": 7,
+      "voiceover": "战争停过，和平却没有到来。苏联、盟军、升阳，谁也没有统一这个世界。",
+      "caption": "战争停过，和平却没有到来。苏联、盟军、升阳，谁也没有统一这个世界。",
+      "visual_assertion": "浮岛大型基地的原作航拍建立军事世界与未统一的战争背景，以三阵营文字渐次进入；此镜不借用官方胜利结局。",
+      "source_type": "original_ra3_archive",
+      "source_asset": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_in": 184,
+      "source_out": 191,
+      "missing_asset": [],
+      "status": "source_window_verified",
+      "overlays": [
+        "红色警戒3·背景档案"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。",
+      "forbidden_misreadings": [
+        "不得把三个互斥战役结局拼为一条正史；原作人物生死与新时间线无映射。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "source_candidates": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-uprising-official-trailer.mp4"
+      ],
+      "source_note": "素材研究代理已目视确认该源窗；主代理2026-10-29转述：14–22步兵、23–29装甲、31–44海空集群、74–84海空侵略、131–138苏军红旗重坦、184–198浮岛航拍。该窗用于档案背景或阅兵场景引用，非原创2.0事件实拍。",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 0.12,
+          "end": 1.132,
+          "text": "战争停过，"
+        },
+        {
+          "start": 1.132,
+          "end": 2.752,
+          "text": "和平却没有到来。"
+        },
+        {
+          "start": 2.752,
+          "end": 4.573,
+          "text": "苏联、盟军、升阳，"
+        },
+        {
+          "start": 4.573,
+          "end": 6.8,
+          "text": "谁也没有统一这个世界。"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 7,
+      "duration": 7,
+      "voiceover": "苏联守着两条战线；盟军拥有空中优势，却背负沉重的战争开支。",
+      "caption": "苏联守着两条战线；盟军拥有空中优势，却背负沉重的战争开支。",
+      "visual_assertion": "苏军红旗与重坦原CG交代重型战争机器；盟军空中优势先由旁白提出，待Steam纯CG盟军补片后可在本镜后半替换。",
+      "source_type": "original_ra3_archive",
+      "source_asset": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_in": 131,
+      "source_out": 138,
+      "missing_asset": [],
+      "status": "source_window_verified",
+      "overlays": [],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。",
+      "forbidden_misreadings": [
+        "原作画面只提供军种与战争质感，不证明原创具体战役、精确边界或年代。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "source_candidates": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-uprising-official-trailer.mp4"
+      ],
+      "source_note": "素材研究代理已目视确认该源窗；主代理2026-10-29转述：14–22步兵、23–29装甲、31–44海空集群、74–84海空侵略、131–138苏军红旗重坦、184–198浮岛航拍。该窗用于档案背景或阅兵场景引用，非原创2.0事件实拍。",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 7.12,
+          "end": 9.193,
+          "text": "苏联守着两条战线；"
+        },
+        {
+          "start": 9.193,
+          "end": 11.266,
+          "text": "盟军拥有空中优势，"
+        },
+        {
+          "start": 11.266,
+          "end": 13.8,
+          "text": "却背负沉重的战争开支。"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 14,
+      "duration": 7,
+      "voiceover": "升阳掌控太平洋。海上的胜利，却无法替它占领大陆。",
+      "caption": "升阳掌控太平洋。海上的胜利，却无法替它占领大陆。",
+      "visual_assertion": "升阳舰队／海上设施原CG大景形成压迫感，硬切到停滞的陆上部队。",
+      "source_type": "original_ra3_archive",
+      "source_asset": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_in": 74,
+      "source_out": 81,
+      "missing_asset": [],
+      "status": "source_window_verified",
+      "overlays": [],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。",
+      "forbidden_misreadings": [
+        "不新定殖民地或海岸归属；海权优势不等于陆军不存在。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "source_candidates": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-uprising-official-trailer.mp4"
+      ],
+      "source_note": "素材研究代理已目视确认该源窗；主代理2026-10-29转述：14–22步兵、23–29装甲、31–44海空集群、74–84海空侵略、131–138苏军红旗重坦、184–198浮岛航拍。该窗用于档案背景或阅兵场景引用，非原创2.0事件实拍。",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 14.12,
+          "end": 16.347,
+          "text": "升阳掌控太平洋。"
+        },
+        {
+          "start": 16.347,
+          "end": 18.017,
+          "text": "海上的胜利，"
+        },
+        {
+          "start": 18.017,
+          "end": 20.8,
+          "text": "却无法替它占领大陆。"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 21,
+      "duration": 7,
+      "voiceover": "离开擅长的战场，胜利就变成消耗。几十年，谁也奈何不了谁。",
+      "caption": "离开擅长的战场，胜利就变成消耗。几十年，谁也奈何不了谁。",
+      "visual_assertion": "优先补盟军航空／战争调度纯CG，与苏联和升阳的原作军力建立三方失衡；以重复动员和无前进的阵线感觉收束。",
+      "source_type": "original_ra3_archive",
+      "source_asset": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [],
+      "status": "source_pending_review",
+      "overlays": [
+        "几十年对峙"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。",
+      "forbidden_misreadings": [
+        "不展示仍持续发生的时间改写或额外时间机器启动；已结束的时间乱流不需再解释。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "source_candidates": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-uprising-official-trailer.mp4"
+      ],
+      "source_note": "待素材研究补盟军纯CG与战争耗损窗。起义预告28–32盟军飞机属游戏画面，不以过场CG名义使用。",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 21.12,
+          "end": 23.029,
+          "text": "离开擅长的战场，"
+        },
+        {
+          "start": 23.029,
+          "end": 24.937,
+          "text": "胜利就变成消耗。"
+        },
+        {
+          "start": 24.937,
+          "end": 25.891,
+          "text": "几十年，"
+        },
+        {
+          "start": 25.891,
+          "end": 27.8,
+          "text": "谁也奈何不了谁。"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "start": 28,
+      "duration": 6,
+      "voiceover": "二〇二三年，盟军的推理模型经间谍活动流向另外两方。算力成了新的军备。",
+      "caption": "二〇二三年，盟军的推理模型经间谍活动流向另外两方。算力成了新的军备。",
+      "visual_assertion": "一份标记2023的AI研究档案分为三个阵营持有副本，使用实体档案与扫描线动效。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R05"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "2023·初代推理AI"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。",
+      "forbidden_misreadings": [
+        "不是曳取技术传播；此时不是自主意识AI，不画儿童或人体芯片。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 28.12,
+          "end": 29.122,
+          "text": "二〇二三年，"
+        },
+        {
+          "start": 29.122,
+          "end": 32.296,
+          "text": "盟军的推理模型经间谍活动流向另外两方。"
+        },
+        {
+          "start": 32.296,
+          "end": 33.8,
+          "text": "算力成了新的军备。"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "start": 34,
+      "duration": 7,
+      "voiceover": "卫星、深海、纳米芯片支撑云端指挥。通信干扰，让前线难以依赖远端算力。",
+      "caption": "卫星、深海、纳米芯片支撑云端指挥。通信干扰，让前线难以依赖远端算力。",
+      "visual_assertion": "三种算力路线各以实体档案短切，集群向前线传输的信号受干扰中断，旁置新军备封存档案；不做任意服务器气氛插图。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R06"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "苏联·轨道算力",
+        "盟军·深海算力",
+        "升阳·纳米制程",
+        "通信干扰→便携／自主AI需求"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。",
+      "forbidden_misreadings": [
+        "算力路线不直接证明单位外形；不把宙斯或超级要塞定成T4；不发明协议机制。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 34.12,
+          "end": 37.46,
+          "text": "卫星、深海、纳米芯片支撑云端指挥。"
+        },
+        {
+          "start": 37.46,
+          "end": 38.442,
+          "text": "通信干扰，"
+        },
+        {
+          "start": 38.442,
+          "end": 40.8,
+          "text": "让前线难以依赖远端算力。"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "start": 41,
+      "duration": 6,
+      "voiceover": "二〇三五年，新军备和国内压力把三方推向战争。升阳重启浮岛阅兵。",
+      "caption": "二〇三五年，新军备和国内压力把三方推向战争。升阳重启浮岛阅兵。",
+      "visual_assertion": "以原作浮岛阅兵CG作场景引用，拉入原创2035年时间标题，切换2.0篇章。",
+      "source_type": "original_ra3_archive",
+      "source_asset": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4",
+      "source_in": 31,
+      "source_out": 37,
+      "missing_asset": [],
+      "status": "source_window_verified",
+      "overlays": [
+        "原创分歧时间线·2035",
+        "浮岛2.0·场景引用"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 海浪、低频舰体震动、远炮与电台底噪；镜头切换靠声音桥，不用持续预告片轰鸣。",
+      "forbidden_misreadings": [
+        "原作阅兵素材是场景转译，不是2035原创事件已有实拍；2.0不解释为曳取版本。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "source_candidates": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-empire-floating-island-parade-720p.mp4",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/public/archive/ra3-cg-compilation-720p.mp4"
+      ],
+      "source_note": "素材研究代理已目视确认该源窗；主代理2026-10-29转述：14–22步兵、23–29装甲、31–44海空集群、74–84海空侵略、131–138苏军红旗重坦、184–198浮岛航拍。该窗用于档案背景或阅兵场景引用，非原创2.0事件实拍。",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 41.12,
+          "end": 42.219,
+          "text": "二〇三五年，"
+        },
+        {
+          "start": 42.219,
+          "end": 45.151,
+          "text": "新军备和国内压力把三方推向战争。"
+        },
+        {
+          "start": 45.151,
+          "end": 46.8,
+          "text": "升阳重启浮岛阅兵。"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "start": 47,
+      "duration": 6,
+      "voiceover": "苏联与盟军表面联合。一个原本就不信任盟友的舰队，驶向升阳的伏击。",
+      "caption": "苏联与盟军表面联合。一个原本就不信任盟友的舰队，驶向升阳的伏击。",
+      "visual_assertion": "海图上苏联红线与盟军蓝线短暂并行，驶向升阳琥珀色隐蔽区域。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R08"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "表面合作"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 海浪、低频舰体震动、远炮与电台底噪；镜头切换靠声音桥，不用持续预告片轰鸣。",
+      "forbidden_misreadings": [
+        "不画长期同盟条约；单向苏联不信任，不指定三位主角下达开战命令。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 47.12,
+          "end": 48.895,
+          "text": "苏联与盟军表面联合。"
+        },
+        {
+          "start": 48.895,
+          "end": 51.38,
+          "text": "一个原本就不信任盟友的舰队，"
+        },
+        {
+          "start": 51.38,
+          "end": 52.8,
+          "text": "驶向升阳的伏击。"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "start": 53,
+      "duration": 7,
+      "voiceover": "距浮岛一百二十公里，盟军的深海基地附近，升阳海军已经根据情报设伏。",
+      "caption": "距浮岛一百二十公里，盟军的深海基地附近，升阳海军已经根据情报设伏。",
+      "visual_assertion": "海图以浮岛为相对原点，仅标注120km距离关系和基地所在海域，伏击圈在舰队到达前出现。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R09"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "距浮岛120km",
+        "战术重建"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 海浪、低频舰体震动、远炮与电台底噪；镜头切换靠声音桥，不用持续预告片轰鸣。",
+      "forbidden_misreadings": [
+        "示意图不提供真实方向、海岸、水深、兵力数量；伏击为争主动权，非已知曳取而夺宝。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 53.12,
+          "end": 55.144,
+          "text": "距浮岛一百二十公里，"
+        },
+        {
+          "start": 55.144,
+          "end": 57.168,
+          "text": "盟军的深海基地附近，"
+        },
+        {
+          "start": 57.168,
+          "end": 59.8,
+          "text": "升阳海军已经根据情报设伏。"
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "start": 60,
+      "duration": 7,
+      "voiceover": "超级要塞从超远距离开火。苏联舰队，承受着这场突袭。",
+      "caption": "超级要塞从超远距离开火。苏联舰队，承受着这场突袭。",
+      "visual_assertion": "超远威胁由画外来袭线与苏军舰队受击关系表达；不展示未经确认的超级要塞具体形态。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R10"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "超远距离打击"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 海浪、低频舰体震动、远炮与电台底噪；镜头切换靠声音桥，不用持续预告片轰鸣。",
+      "forbidden_misreadings": [
+        "不发明具体射程、武装或超级要塞等级；不是某段官方战役的真实战果。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 60.12,
+          "end": 63.326,
+          "text": "超级要塞从超远距离开火。"
+        },
+        {
+          "start": 63.326,
+          "end": 64.662,
+          "text": "苏联舰队，"
+        },
+        {
+          "start": 64.662,
+          "end": 66.8,
+          "text": "承受着这场突袭。"
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "start": 67,
+      "duration": 7,
+      "voiceover": "钢铁堡垒在海中没有防空能力。足以扭转战局的巨物，暴露了致命的短板。",
+      "caption": "钢铁堡垒在海中没有防空能力。足以扭转战局的巨物，暴露了致命的短板。",
+      "visual_assertion": "钢铁堡垒只以标注单位的重型舰影／战术符号呈现，海上状态防空扇区缺口与来袭线交会。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R11"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "钢铁堡垒·海上状态",
+        "防空缺口"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 海浪、低频舰体震动、远炮与电台底噪；镜头切换靠声音桥，不用持续预告片轰鸣。",
+      "forbidden_misreadings": [
+        "不设计未确认单位全身外观；仅海中模式无防空，不推及全部形态或苏军。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 67.12,
+          "end": 69.954,
+          "text": "钢铁堡垒在海中没有防空能力。"
+        },
+        {
+          "start": 69.954,
+          "end": 71.978,
+          "text": "足以扭转战局的巨物，"
+        },
+        {
+          "start": 71.978,
+          "end": 73.8,
+          "text": "暴露了致命的短板。"
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "start": 74,
+      "duration": 7,
+      "voiceover": "损失不断增加，盟军却在退缩。因为实验基地就在这里，他们接到了不能打的命令。",
+      "caption": "损失不断增加，盟军却在退缩。因为实验基地就在这里，他们接到了不能打的命令。",
+      "visual_assertion": "盟军航迹避开交火区域，匿名电文显出“不能打”；基地标识短暂对观众显示。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R12"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "匿名命令：不能打"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 海浪、低频舰体震动、远炮与电台底噪；镜头切换靠声音桥，不用持续预告片轰鸣。 可选匿名无线电“保护设施，禁止交火”，属剧本化台词提案，首版可不配角色对白。",
+      "forbidden_misreadings": [
+        "观众可知基地动机，苏军此刻尚未知内幕；无线电文案为剧本化提案，不指认下令者。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 74.12,
+          "end": 75.384,
+          "text": "损失不断增加，"
+        },
+        {
+          "start": 75.384,
+          "end": 76.648,
+          "text": "盟军却在退缩。"
+        },
+        {
+          "start": 76.648,
+          "end": 78.634,
+          "text": "因为实验基地就在这里，"
+        },
+        {
+          "start": 78.634,
+          "end": 80.8,
+          "text": "他们接到了不能打的命令。"
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "start": 81,
+      "duration": 7,
+      "voiceover": "苏联指挥官看见的，是盟友的不战而退。怀疑变成炮火，苏军向盟军开火。",
+      "caption": "苏联指挥官看见的，是盟友的不战而退。怀疑变成炮火，苏军向盟军开火。",
+      "visual_assertion": "红色苏军航迹的攻击方向由升阳改指盟军，蓝线同时处于两方火力之间。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R13"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "合作破裂"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 海浪、低频舰体震动、远炮与电台底噪；镜头切换靠声音桥，不用持续预告片轰鸣。",
+      "forbidden_misreadings": [
+        "不让铁锤扮演这名未定身份的指挥官；不把盟军确有预谋陷害作为事实。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 81.12,
+          "end": 82.942,
+          "text": "苏联指挥官看见的，"
+        },
+        {
+          "start": 82.942,
+          "end": 84.764,
+          "text": "是盟友的不战而退。"
+        },
+        {
+          "start": 84.764,
+          "end": 86.181,
+          "text": "怀疑变成炮火，"
+        },
+        {
+          "start": 86.181,
+          "end": 87.8,
+          "text": "苏军向盟军开火。"
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "start": 88,
+      "duration": 6,
+      "voiceover": "混战中，升阳的火箭炮击中一处浮礁。岩层之下，露出了钢铁外壁。",
+      "caption": "混战中，升阳的火箭炮击中一处浮礁。岩层之下，露出了钢铁外壁。",
+      "visual_assertion": "火箭弹掀开浮礁表层，冷硬钢板在尘雾里显露；这一个细节触发发现。",
+      "source_type": "original_cg_needed",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "G14"
+      ],
+      "status": "needs_original_cg",
+      "overlays": [
+        "浮礁下的钢铁"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 海浪、低频舰体震动、远炮与电台底噪；镜头切换靠声音桥，不用持续预告片轰鸣。 前0.8秒收音乐，火箭击礁后只留碎石、金属刮擦与海浪。",
+      "forbidden_misreadings": [
+        "必须看得出浮礁到钢板的揭露关系；不做无关海战爆炸替代，不展示穿透全基地。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "animatic_fallback": "用动态重建：浮礁岩层遮罩被火箭轨迹击开，露出具有高光与接缝的钢板；全屏海雾、冲击和视差构图。它是审阅重建，不冒称新3D实拍CG。",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 88.12,
+          "end": 88.877,
+          "text": "混战中，"
+        },
+        {
+          "start": 88.877,
+          "end": 91.339,
+          "text": "升阳的火箭炮击中一处浮礁。"
+        },
+        {
+          "start": 91.339,
+          "end": 92.285,
+          "text": "岩层之下，"
+        },
+        {
+          "start": 92.285,
+          "end": 93.8,
+          "text": "露出了钢铁外壁。"
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "start": 94,
+      "duration": 6,
+      "voiceover": "苏联和升阳终于明白，盟军刚才在保护什么。",
+      "caption": "苏联和升阳终于明白，盟军刚才在保护什么。",
+      "visual_assertion": "同一钢壁反光对应两方侦察视角，战术图中未知区域切换为被发现的基地。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R15"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "基地暴露"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 海浪、低频舰体震动、远炮与电台底噪；镜头切换靠声音桥，不用持续预告片轰鸣。",
+      "forbidden_misreadings": [
+        "不在此刻显示苏升早已掌握儿童意识或完整曳取技术；只理解避战与隐藏设施有关。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 94.12,
+          "end": 96.96,
+          "text": "苏联和升阳终于明白，"
+        },
+        {
+          "start": 96.96,
+          "end": 99.8,
+          "text": "盟军刚才在保护什么。"
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "start": 100,
+      "duration": 7,
+      "voiceover": "没有条约，只有默契。两方火力转向盟军，临时的盟友成了共同的目标。",
+      "caption": "没有条约，只有默契。两方火力转向盟军，临时的盟友成了共同的目标。",
+      "visual_assertion": "两方不同颜色攻击线共同指向蓝色盟军区域，绝不合并阵营图标。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R16"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "局部默契·共同目标"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 海浪、低频舰体震动、远炮与电台底噪；镜头切换靠声音桥，不用持续预告片轰鸣。",
+      "forbidden_misreadings": [
+        "不是正式苏升同盟；不画统一指挥链，局部合作不代表技术共享。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 100.12,
+          "end": 101.164,
+          "text": "没有条约，"
+        },
+        {
+          "start": 101.164,
+          "end": 102.208,
+          "text": "只有默契。"
+        },
+        {
+          "start": 102.208,
+          "end": 104.086,
+          "text": "两方火力转向盟军，"
+        },
+        {
+          "start": 104.086,
+          "end": 106.8,
+          "text": "临时的盟友成了共同的目标。"
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "start": 107,
+      "duration": 7,
+      "voiceover": "盟军舰队很快败退，仓皇撤离。它们带走的，只剩一部分实验品和数据。",
+      "caption": "盟军舰队很快败退，仓皇撤离。它们带走的，只剩一部分实验品和数据。",
+      "visual_assertion": "蓝色舰队航迹退出战区，运离物品用封闭箱与数据载体剪影表达，另一部分档案留在暗处。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R17"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "盟军撤离·部分实验品与数据"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 海浪、低频舰体震动、远炮与电台底噪；镜头切换靠声音桥，不用持续预告片轰鸣。",
+      "forbidden_misreadings": [
+        "不规定撤离人数、样本年龄或毁灭比例；不说盟军丢失所有技术。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 107.12,
+          "end": 108.999,
+          "text": "盟军舰队很快败退，"
+        },
+        {
+          "start": 108.999,
+          "end": 110.043,
+          "text": "仓皇撤离。"
+        },
+        {
+          "start": 110.043,
+          "end": 111.295,
+          "text": "它们带走的，"
+        },
+        {
+          "start": 111.295,
+          "end": 113.8,
+          "text": "只剩一部分实验品和数据。"
+        }
+      ]
+    },
+    {
+      "id": "S18",
+      "start": 114,
+      "duration": 7,
+      "voiceover": "苏联登陆一处岛礁，进入地下基地。东区的实验样本、数据和科研人员落入他们手中。",
+      "caption": "苏联登陆一处岛礁，进入地下基地。东区的实验样本、数据和科研人员落入他们手中。",
+      "visual_assertion": "苏联东区登陆路线与发现的封闭样本／数据箱、被控制的科研人员档案合成取证画面。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R18"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "东区：苏联",
+        "实验样本＋数据·科研人员被俘"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 海浪、低频舰体震动、远炮与电台底噪；镜头切换靠声音桥，不用持续预告片轰鸣。",
+      "forbidden_misreadings": [
+        "不指认铁锤带队；不指定俘虏有罪程度，不画互联隧道、水深或实验对象细节。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 114.12,
+          "end": 115.702,
+          "text": "苏联登陆一处岛礁，"
+        },
+        {
+          "start": 115.702,
+          "end": 116.933,
+          "text": "进入地下基地。"
+        },
+        {
+          "start": 116.933,
+          "end": 120.097,
+          "text": "东区的实验样本、数据和科研人员落入他"
+        },
+        {
+          "start": 120.097,
+          "end": 120.8,
+          "text": "们手中。"
+        }
+      ]
+    },
+    {
+      "id": "S19",
+      "start": 121,
+      "duration": 6,
+      "voiceover": "升阳进入另一处岛礁，拿到西区数据，同样抓获了科研人员。曳取技术落入三方。",
+      "caption": "升阳进入另一处岛礁，拿到西区数据，同样抓获了科研人员。曳取技术落入三方。",
+      "visual_assertion": "升阳西区资料转移与盟军残缺留存并列，三方各持不同缺页档案。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R19"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "西区：升阳",
+        "数据·科研人员被俘"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 海浪、低频舰体震动、远炮与电台底噪；镜头切换靠声音桥，不用持续预告片轰鸣。",
+      "forbidden_misreadings": [
+        "不增加升阳实物样本；三方均残缺，不是共享一套完整副本。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 121.12,
+          "end": 122.698,
+          "text": "升阳进入另一处岛礁，"
+        },
+        {
+          "start": 122.698,
+          "end": 123.802,
+          "text": "拿到西区数据，"
+        },
+        {
+          "start": 123.802,
+          "end": 125.38,
+          "text": "同样抓获了科研人员。"
+        },
+        {
+          "start": 125.38,
+          "end": 126.8,
+          "text": "曳取技术落入三方。"
+        }
+      ]
+    },
+    {
+      "id": "S20",
+      "start": 127,
+      "duration": 6,
+      "voiceover": "总科学家在爆炸中身亡。残缺的资料，让原定的完美方案在当时无法完成。",
+      "caption": "总科学家在爆炸中身亡。残缺的资料，让原定的完美方案在当时无法完成。",
+      "visual_assertion": "匿名科学家档案转为已死亡状态，缺页的技术计划在爆炸余波声中熄暗。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R20"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "总科学家：冲突爆炸中身亡",
+        "原定方案未完成"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 海浪、低频舰体震动、远炮与电台底噪；镜头切换靠声音桥，不用持续预告片轰鸣。 不复用同一爆炸声暗示S14就是科学家死因；改以失真中断表现资料丢失。",
+      "forbidden_misreadings": [
+        "不展示凶手或暗杀，不连接到某次已指定攻击；“无法”限当时方案与残缺资料。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 127.12,
+          "end": 129.013,
+          "text": "总科学家在爆炸中身亡。"
+        },
+        {
+          "start": 129.013,
+          "end": 130.046,
+          "text": "残缺的资料，"
+        },
+        {
+          "start": 130.046,
+          "end": 132.8,
+          "text": "让原定的完美方案在当时无法完成。"
+        }
+      ]
+    },
+    {
+      "id": "S21",
+      "start": 133,
+      "duration": 6,
+      "voiceover": "各家都说自己没有输，却没有一家公开实验真相。没有赢家的战争，让军工赚得更多。",
+      "caption": "各家都说自己没有输，却没有一家公开实验真相。没有赢家的战争，让军工赚得更多。",
+      "visual_assertion": "三阵营宣传画面都显示“没有输”，前景财政拨款／军工订单继续堆叠。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R21"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "对外：激烈对抗",
+        "内宣：没有输"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。",
+      "forbidden_misreadings": [
+        "不改成三方决定性大胜；不画公众已经知晓技术或三方联合研发。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 133.12,
+          "end": 134.615,
+          "text": "各家都说自己没有输，"
+        },
+        {
+          "start": 134.615,
+          "end": 136.408,
+          "text": "却没有一家公开实验真相。"
+        },
+        {
+          "start": 136.408,
+          "end": 137.604,
+          "text": "没有赢家的战争，"
+        },
+        {
+          "start": 137.604,
+          "end": 138.8,
+          "text": "让军工赚得更多。"
+        }
+      ]
+    },
+    {
+      "id": "S22",
+      "start": 139,
+      "duration": 7,
+      "voiceover": "曳取原想整合多个自由意识，指挥数十万规模的机械军团。各方却只能改造残缺的研究。",
+      "caption": "曳取原想整合多个自由意识，指挥数十万规模的机械军团。各方却只能改造残缺的研究。",
+      "visual_assertion": "保密原方案用一个未完成中枢向子端派令的暗色工程草图，随即切断；三份残缺研究分离。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R22"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "完美自由意识曳取：未实现目标",
+        "三方残缺资料·分别改造"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。",
+      "forbidden_misreadings": [
+        "原目标不是现役能力，蜂巢是类比不正式项目名；不将三主角画成多人格。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 139.12,
+          "end": 141.347,
+          "text": "曳取原想整合多个自由意识，"
+        },
+        {
+          "start": 141.347,
+          "end": 143.573,
+          "text": "指挥数十万规模的机械军团。"
+        },
+        {
+          "start": 143.573,
+          "end": 145.8,
+          "text": "各方却只能改造残缺的研究。"
+        }
+      ]
+    },
+    {
+      "id": "S23",
+      "start": 146,
+      "duration": 7,
+      "voiceover": "儿童意识被用于训练；机器出现回避战争的行为。人体寄宿多次失败，普通士兵成为耗材。",
+      "caption": "儿童意识被用于训练；机器出现回避战争的行为。人体寄宿多次失败，普通士兵成为耗材。",
+      "visual_assertion": "封存的儿童训练档案淡出，机器行军航迹退出，随后切到无身份士兵试验床与失败记录。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R23"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "儿童意识训练≠军人寄宿",
+        "2035—2038·人体试验多次失败"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。",
+      "forbidden_misreadings": [
+        "不展示虐待伤害细节；不把儿童→三主角相连，不说AI避战源于儿童记忆，三段时间只作既定演进非精确串行年份。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 146.12,
+          "end": 147.79,
+          "text": "儿童意识被用于训练；"
+        },
+        {
+          "start": 147.79,
+          "end": 149.794,
+          "text": "机器出现回避战争的行为。"
+        },
+        {
+          "start": 149.794,
+          "end": 151.297,
+          "text": "人体寄宿多次失败，"
+        },
+        {
+          "start": 151.297,
+          "end": 152.8,
+          "text": "普通士兵成为耗材。"
+        }
+      ]
+    },
+    {
+      "id": "S24",
+      "start": 153,
+      "duration": 6,
+      "voiceover": "三年局部战争之后，昂贵的意识与芯片终于交给一线指挥官。以人的意志，约束人工智能。",
+      "caption": "三年局部战争之后，昂贵的意识与芯片终于交给一线指挥官。以人的意志，约束人工智能。",
+      "visual_assertion": "局部战区的有限信号消退，芯片封装与人类指挥官身份档案结合，年份切为2038。",
+      "source_type": "tactical_reconstruction",
+      "source_asset": null,
+      "source_in": null,
+      "source_out": null,
+      "missing_asset": [
+        "R24"
+      ],
+      "status": "needs_reconstruction",
+      "overlays": [
+        "2038·主线开始",
+        "人类意志约束AI·AI辅助判断"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。",
+      "forbidden_misreadings": [
+        "不把2038当全部试验起点；不是纯AI、不是全知控制；不新增三人家世或确认全人格复制。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 153.12,
+          "end": 154.398,
+          "text": "三年局部战争之后，"
+        },
+        {
+          "start": 154.398,
+          "end": 156.954,
+          "text": "昂贵的意识与芯片终于交给一线指挥官。"
+        },
+        {
+          "start": 156.954,
+          "end": 157.806,
+          "text": "以人的意志，"
+        },
+        {
+          "start": 157.806,
+          "end": 158.8,
+          "text": "约束人工智能。"
+        }
+      ]
+    },
+    {
+      "id": "S25",
+      "start": 159,
+      "duration": 7,
+      "voiceover": "维克托·莫罗佐夫。代号铁锤。看清战线，再集中突破。",
+      "caption": "维克托·莫罗佐夫。代号铁锤。看清战线，再集中突破。",
+      "visual_assertion": "铁锤现有motion完整播放，左侧暗区叠姓名、代号、阵营及性格，保持人物原貌。",
+      "source_type": "existing_commander",
+      "source_asset": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/motion.mp4",
+      "source_in": 0,
+      "source_out": 6.583333,
+      "missing_asset": [],
+      "status": "existing_asset_ready",
+      "overlays": [
+        "维克托·莫罗佐夫 / Viktor Morozov",
+        "铁锤 HAMMER · 苏联",
+        "主动侦察·集中突破"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 仅旁白说姓名，无角色口型、独白或战役命令。",
+      "forbidden_misreadings": [
+        "2038人物引介，不反切成2035某名具体下令者；视觉装备不确立游戏技能。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "edit_note": "完整0–6.583333s静音motion，末尾保持尾帧0.416667s至7s；交叉溶解在镜头内部，不改变总时长。身份使用现有概念图，未绑定三视图人生阶段。",
+      "commander_id": "hammer",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 159.12,
+          "end": 161.525,
+          "text": "维克托·莫罗佐夫。"
+        },
+        {
+          "start": 161.525,
+          "end": 162.861,
+          "text": "代号铁锤。"
+        },
+        {
+          "start": 162.861,
+          "end": 164.197,
+          "text": "看清战线，"
+        },
+        {
+          "start": 164.197,
+          "end": 165.8,
+          "text": "再集中突破。"
+        }
+      ]
+    },
+    {
+      "id": "S26",
+      "start": 166,
+      "duration": 7,
+      "voiceover": "伊芙琳·卡特。代号堡垒。稳住后方，才有下一步。",
+      "caption": "伊芙琳·卡特。代号堡垒。稳住后方，才有下一步。",
+      "visual_assertion": "堡垒现有motion完整播放，左侧暗区叠姓名、代号、阵营及风格。",
+      "source_type": "existing_commander",
+      "source_asset": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/motion.mp4",
+      "source_in": 0,
+      "source_out": 6.583333,
+      "missing_asset": [],
+      "status": "existing_asset_ready",
+      "overlays": [
+        "伊芙琳·卡特 / Evelyn Carter",
+        "堡垒 BASTION · 盟军",
+        "资源经营·纵深防线"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 仅旁白说姓名，无角色口型、独白或战役命令。",
+      "forbidden_misreadings": [
+        "角色不是纯AI，也不是盟军“不能打”命令已确认下达者。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "edit_note": "完整0–6.583333s静音motion，末尾保持尾帧0.416667s至7s；交叉溶解在镜头内部，不改变总时长。身份使用现有概念图，未绑定三视图人生阶段。",
+      "commander_id": "bastion",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 166.12,
+          "end": 168.153,
+          "text": "伊芙琳·卡特。"
+        },
+        {
+          "start": 168.153,
+          "end": 169.605,
+          "text": "代号堡垒。"
+        },
+        {
+          "start": 169.605,
+          "end": 171.057,
+          "text": "稳住后方，"
+        },
+        {
+          "start": 171.057,
+          "end": 172.8,
+          "text": "才有下一步。"
+        }
+      ]
+    },
+    {
+      "id": "S27",
+      "start": 173,
+      "duration": 7,
+      "voiceover": "神崎凛。代号幽灵。绕过锋芒，创造交战窗口。",
+      "caption": "神崎凛。代号幽灵。绕过锋芒，创造交战窗口。",
+      "visual_assertion": "幽灵现有motion完整播放，身份文字后最后1.5秒显REMiX-AI主标题，留人物在场。",
+      "source_type": "existing_commander",
+      "source_asset": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/motion.mp4",
+      "source_in": 0,
+      "source_out": 6.583333,
+      "missing_asset": [],
+      "status": "existing_asset_ready",
+      "overlays": [
+        "神崎凛 / Kanzaki Rin",
+        "幽灵 GHOST · 升阳",
+        "侧翼侦察·机动协同",
+        "REMIX-AI"
+      ],
+      "audio": "冷静、克制的中文旁白；音乐避开人声频段。 仅旁白说姓名，无角色口型、独白或战役命令。",
+      "forbidden_misreadings": [
+        "不暗示家族知晓儿童实验；不赋隐身或幽灵超能力，三人是人类军人融合体。"
+      ],
+      "narrative_basis": "docs/story-bible.md v0.9（已确认基线）；具体镜头语言为制作提案",
+      "edit_note": "完整0–6.583333s静音motion，末尾保持尾帧0.416667s至7s；交叉溶解在镜头内部，不改变总时长。身份使用现有概念图，未绑定三视图人生阶段。",
+      "commander_id": "ghost",
+      "subtitle_timebase": "absolute_seconds",
+      "subtitle_cues": [
+        {
+          "start": 173.12,
+          "end": 174.392,
+          "text": "神崎凛。"
+        },
+        {
+          "start": 174.392,
+          "end": 175.983,
+          "text": "代号幽灵。"
+        },
+        {
+          "start": 175.983,
+          "end": 177.573,
+          "text": "绕过锋芒，"
+        },
+        {
+          "start": 177.573,
+          "end": 179.8,
+          "text": "创造交战窗口。"
+        }
+      ]
+    }
+  ],
+  "pipelineNote": "不使用Remotion；原战术重建占位镜头待ImageGen与Seedance原创大场面替换，未生成视频。"
+}

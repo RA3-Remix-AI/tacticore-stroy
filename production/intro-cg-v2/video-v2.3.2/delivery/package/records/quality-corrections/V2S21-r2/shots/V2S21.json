@@ -1,0 +1,328 @@
+{
+  "shot_id": "V2S21",
+  "title": "默契，不是新同盟",
+  "input_fingerprint": "35c22cff87bd9f58a66b91cb3c0047c59dfb2362cd151aab9cabf24b15771b53",
+  "status": "succeeded",
+  "created_at": "2026-10-30T10:07:10.357553+00:00",
+  "automatic_paid_retries": false,
+  "references": [
+    {
+      "order": 1,
+      "asset_id": "D23_CROSSFIRE_START_R2",
+      "sha256": "85aee94f204ab322a489bd189009d8dd4f9ad67380d4639c3164fcaf4dcb3ee8",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-crossfire-start-r2.png",
+      "uploaded_sha256": "85aee94f204ab322a489bd189009d8dd4f9ad67380d4639c3164fcaf4dcb3ee8",
+      "uploaded_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-crossfire-start-r2.png",
+      "uri": "hogi://image/mvusdc16_7bd9dccba0de36a8.png",
+      "role": "Complete scene used as explicit first frame"
+    }
+  ],
+  "generation_args": [
+    "video",
+    "generate",
+    "--model-id",
+    "52",
+    "--mode",
+    "firstframe2Video",
+    "--duration",
+    "6",
+    "--aspect-ratio",
+    "16:9",
+    "--resolution",
+    "720p",
+    "--prompt",
+    "红警3电影CG，16:9，单个连续镜头。以这张完整场景图作为准确首帧，保持同侧中低斜角轻轻前移。\n盟舰在左近景朝左撤离；中央无畏舰舰首朝右；鬼头留在右远空，唯一露钢壁礁体留在右近景。\n动作依次完成：无畏舰靠近舰桥、已朝左上高抬的那一枚V4立即点火，沿原左上导轨飞出，向盟舰撤离航路前方的海面落去，只有一股火箭尾焰。这个发射位置随即留下清楚的空导轨。另两枚朝右上的红头V4及其导轨维持首帧位置和角度，完整留在舰上。随后右远鬼头另发一次独立短攻击；两次攻击先后在盟舰两侧形成近失水柱。盟舰持续向左撤离，不开火，左侧退路始终畅通。\n舰艇、水线、岩层和鬼头始终处于同一空间，保持各自形态与航向；无畏舰是同型匿名另一舰，不新增舰名或补弹。\n声音：两次错开的独立发射声与近失弹水柱。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+    "--image",
+    "hogi://image/mvusdc16_7bd9dccba0de36a8.png"
+  ],
+  "dry_run": {
+    "at": "2026-10-30T10:07:11.259545+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_dry_run",
+      "data": {
+        "valid": true,
+        "resolved": {
+          "arguments": {
+            "prompt": "红警3电影CG，16:9，单个连续镜头。以这张完整场景图作为准确首帧，保持同侧中低斜角轻轻前移。\n盟舰在左近景朝左撤离；中央无畏舰舰首朝右；鬼头留在右远空，唯一露钢壁礁体留在右近景。\n动作依次完成：无畏舰靠近舰桥、已朝左上高抬的那一枚V4立即点火，沿原左上导轨飞出，向盟舰撤离航路前方的海面落去，只有一股火箭尾焰。这个发射位置随即留下清楚的空导轨。另两枚朝右上的红头V4及其导轨维持首帧位置和角度，完整留在舰上。随后右远鬼头另发一次独立短攻击；两次攻击先后在盟舰两侧形成近失水柱。盟舰持续向左撤离，不开火，左侧退路始终畅通。\n舰艇、水线、岩层和鬼头始终处于同一空间，保持各自形态与航向；无畏舰是同型匿名另一舰，不新增舰名或补弹。\n声音：两次错开的独立发射声与近失弹水柱。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "imageUrl": [
+              "hogi://image/mvusdc16_7bd9dccba0de36a8.png"
+            ],
+            "generateMode": "firstframe2Video",
+            "resolution": "720p",
+            "duration": 6,
+            "aspectRatio": "16:9"
+          },
+          "contract": {
+            "source": "cli_model_catalog_and_command_schema",
+            "input_capabilities": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ],
+            "input_capabilities_scope": "model_input_modalities",
+            "generation_input_contract": {
+              "media": {
+                "text": true,
+                "image": true,
+                "video": true,
+                "audio": true,
+                "file": false
+              },
+              "prompt_only_supported": true
+            },
+            "constraints": {
+              "aspect_ratios": [
+                "16:9",
+                "9:16",
+                "4:3",
+                "3:4",
+                "1:1",
+                "21:9",
+                "adaptive"
+              ],
+              "durations": [
+                "15",
+                "4-30"
+              ],
+              "sizes": [
+                "480p",
+                "720p",
+                "1080p"
+              ]
+            }
+          },
+          "media_type": "video",
+          "mcp_method_name": "generate_video_seedance25",
+          "model_id": 52,
+          "variant": null,
+          "references": [
+            {
+              "kind": "media",
+              "mediaType": "image",
+              "uri": "hogi://image/mvusdc16_7bd9dccba0de36a8.png"
+            }
+          ],
+          "transport": "openapi"
+        },
+        "estimate": {
+          "caveat": "Client-side estimate from the current model catalog; actual charge may differ because backend feature flags, resolved media duration, promotions, and fallback pricing are authoritative. Assumes the API-key member tier; no generation was submitted.",
+          "points": 132
+        },
+        "warnings": []
+      }
+    }
+  },
+  "prepared_request_fingerprint": "a8ab49d1f1222805eff0e26b0e4d3c4763470ee658522e6442cb1a3f94ce4d4a",
+  "updated_at": "2026-10-30T10:17:32.830108+00:00",
+  "submission_started_at": "2026-10-30T10:08:03.313367+00:00",
+  "submission": {
+    "at": "2026-10-30T10:08:04.908358+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "generation_submitted",
+      "data": {
+        "task_id": "async_video_7e160e58d88cfc25e46682179c205beb",
+        "local_task_id": "task_8bc7bb111ca26ce2",
+        "tool": "generate_video_seedance25",
+        "model": {
+          "key": "seedance25",
+          "model_id": 52,
+          "name": "Seedance 2.5"
+        },
+        "generation_mode": "firstframe2Video",
+        "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034",
+        "status": "queued",
+        "references": {
+          "images": [
+            "hogi://image/mvusdc16_7bd9dccba0de36a8.png"
+          ],
+          "videos": [],
+          "audios": [],
+          "assets": []
+        },
+        "artifacts": [],
+        "request": {
+          "duration_seconds": 6,
+          "aspect_ratio": "16:9",
+          "resolution": "720p"
+        }
+      },
+      "next": [
+        {
+          "command": "oiioii task status async_video_7e160e58d88cfc25e46682179c205beb --json",
+          "description": "Check task status"
+        }
+      ]
+    }
+  },
+  "task_id": "async_video_7e160e58d88cfc25e46682179c205beb",
+  "local_task_id": "task_8bc7bb111ca26ce2",
+  "latest_poll": {
+    "at": "2026-10-30T10:17:24.906279+00:00",
+    "exit_code": 0,
+    "response": {
+      "ok": true,
+      "type": "task_status",
+      "data": {
+        "task": {
+          "id": "task_8bc7bb111ca26ce2",
+          "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+          "command": "oiioii video generate --image hogi://image/mvusdc16_7bd9dccba0de36a8.png --prompt \"红警3电影CG，16:9，单个连续镜头。以这张完整场景图作为准确首帧，保持同侧中低斜角轻轻前移。\n盟舰在左近景朝左撤离；中央无畏舰舰首朝右；鬼头留在右远空，唯一露钢壁礁体留在右近景。\n动作依次完成：无畏舰靠近舰桥、已朝左上高抬的那一枚V4立即点火，沿原左上导轨飞出，向盟舰撤离航路前方的海面落去，只有一股火箭尾焰。这个发射位置随即留下清楚的空导轨。另两枚朝右上的红头V4及其导轨维持首帧位置和角度，完整留在舰上。随后右远鬼头另发一次独立短攻击；两次攻击先后在盟舰两侧形成近失水柱。盟舰持续向左撤离，不开火，左侧退路始终畅通。\n舰艇、水线、岩层和鬼头始终处于同一空间，保持各自形态与航向；无畏舰是同型匿名另一舰，不新增舰名或补弹。\n声音：两次错开的独立发射声与近失弹水柱。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。\" --model-id 52 --duration 6 --aspect-ratio 16:9 --resolution 720p --mode firstframe2Video",
+          "toolName": "generate_video_seedance25",
+          "inputArgs": {
+            "provider": "async_generation_openapi",
+            "prompt": "红警3电影CG，16:9，单个连续镜头。以这张完整场景图作为准确首帧，保持同侧中低斜角轻轻前移。\n盟舰在左近景朝左撤离；中央无畏舰舰首朝右；鬼头留在右远空，唯一露钢壁礁体留在右近景。\n动作依次完成：无畏舰靠近舰桥、已朝左上高抬的那一枚V4立即点火，沿原左上导轨飞出，向盟舰撤离航路前方的海面落去，只有一股火箭尾焰。这个发射位置随即留下清楚的空导轨。另两枚朝右上的红头V4及其导轨维持首帧位置和角度，完整留在舰上。随后右远鬼头另发一次独立短攻击；两次攻击先后在盟舰两侧形成近失水柱。盟舰持续向左撤离，不开火，左侧退路始终畅通。\n舰艇、水线、岩层和鬼头始终处于同一空间，保持各自形态与航向；无畏舰是同型匿名另一舰，不新增舰名或补弹。\n声音：两次错开的独立发射声与近失弹水柱。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "model": "seedance25",
+            "modelId": 52,
+            "sourceImage": "hogi://image/mvusdc16_7bd9dccba0de36a8.png",
+            "sourceImages": [
+              "hogi://image/mvusdc16_7bd9dccba0de36a8.png"
+            ],
+            "sourceVideos": [],
+            "sourceAudios": [],
+            "generateMode": "firstframe2Video",
+            "mcpMethodName": "generate_video_seedance25",
+            "workspaceId": "1208b938-26a8-4843-8e39-3f06e320f034",
+            "duration": 6,
+            "toolArgs": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头。以这张完整场景图作为准确首帧，保持同侧中低斜角轻轻前移。\n盟舰在左近景朝左撤离；中央无畏舰舰首朝右；鬼头留在右远空，唯一露钢壁礁体留在右近景。\n动作依次完成：无畏舰靠近舰桥、已朝左上高抬的那一枚V4立即点火，沿原左上导轨飞出，向盟舰撤离航路前方的海面落去，只有一股火箭尾焰。这个发射位置随即留下清楚的空导轨。另两枚朝右上的红头V4及其导轨维持首帧位置和角度，完整留在舰上。随后右远鬼头另发一次独立短攻击；两次攻击先后在盟舰两侧形成近失水柱。盟舰持续向左撤离，不开火，左侧退路始终畅通。\n舰艇、水线、岩层和鬼头始终处于同一空间，保持各自形态与航向；无畏舰是同型匿名另一舰，不新增舰名或补弹。\n声音：两次错开的独立发射声与近失弹水柱。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "imageUrl": [
+                "hogi://image/mvusdc16_7bd9dccba0de36a8.png"
+              ],
+              "generateMode": "firstframe2Video",
+              "resolution": "720p",
+              "duration": 6,
+              "aspectRatio": "16:9",
+              "workspace_id": "1208b938-26a8-4843-8e39-3f06e320f034"
+            }
+          },
+          "pendingSubmission": {
+            "transport": "openapi",
+            "mediaType": "video",
+            "prompt": "红警3电影CG，16:9，单个连续镜头。以这张完整场景图作为准确首帧，保持同侧中低斜角轻轻前移。\n盟舰在左近景朝左撤离；中央无畏舰舰首朝右；鬼头留在右远空，唯一露钢壁礁体留在右近景。\n动作依次完成：无畏舰靠近舰桥、已朝左上高抬的那一枚V4立即点火，沿原左上导轨飞出，向盟舰撤离航路前方的海面落去，只有一股火箭尾焰。这个发射位置随即留下清楚的空导轨。另两枚朝右上的红头V4及其导轨维持首帧位置和角度，完整留在舰上。随后右远鬼头另发一次独立短攻击；两次攻击先后在盟舰两侧形成近失水柱。盟舰持续向左撤离，不开火，左侧退路始终畅通。\n舰艇、水线、岩层和鬼头始终处于同一空间，保持各自形态与航向；无畏舰是同型匿名另一舰，不新增舰名或补弹。\n声音：两次错开的独立发射声与近失弹水柱。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+            "input": {
+              "prompt": "红警3电影CG，16:9，单个连续镜头。以这张完整场景图作为准确首帧，保持同侧中低斜角轻轻前移。\n盟舰在左近景朝左撤离；中央无畏舰舰首朝右；鬼头留在右远空，唯一露钢壁礁体留在右近景。\n动作依次完成：无畏舰靠近舰桥、已朝左上高抬的那一枚V4立即点火，沿原左上导轨飞出，向盟舰撤离航路前方的海面落去，只有一股火箭尾焰。这个发射位置随即留下清楚的空导轨。另两枚朝右上的红头V4及其导轨维持首帧位置和角度，完整留在舰上。随后右远鬼头另发一次独立短攻击；两次攻击先后在盟舰两侧形成近失水柱。盟舰持续向左撤离，不开火，左侧退路始终畅通。\n舰艇、水线、岩层和鬼头始终处于同一空间，保持各自形态与航向；无畏舰是同型匿名另一舰，不新增舰名或补弹。\n声音：两次错开的独立发射声与近失弹水柱。\n无可读文字、UI、水印、对白或配乐；旁白、无线电及音乐后期分轨。",
+              "generateMode": "firstframe2Video",
+              "resolution": "720p",
+              "duration": 6,
+              "aspectRatio": "16:9"
+            },
+            "references": [
+              {
+                "kind": "media",
+                "mediaType": "image",
+                "uri": "hogi://image/mvusdc16_7bd9dccba0de36a8.png"
+              }
+            ]
+          },
+          "backendBaseUrl": "https://api.oiioii.ai",
+          "backendTransport": "openapi",
+          "mediaType": "video",
+          "status": "succeeded",
+          "resourceUris": [
+            "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4"
+          ],
+          "createdAt": "2026-10-30T10:08:04.089Z",
+          "updatedAt": "2026-10-30T10:17:24.744Z",
+          "backendTaskId": "async_video_7e160e58d88cfc25e46682179c205beb",
+          "backendAssetId": "96dbb5fa-4565-4613-a2d8-5aa8989ed5db",
+          "progress": 100,
+          "lastSyncedAt": "2026-10-30T10:17:24.739Z"
+        }
+      }
+    }
+  },
+  "progress": 100,
+  "output_uris": [
+    "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4"
+  ],
+  "downloads": {
+    "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4": {
+      "response": {
+        "at": "2026-10-30T10:17:31.304814+00:00",
+        "exit_code": 0,
+        "response": {
+          "ok": true,
+          "type": "record_open",
+          "data": {
+            "uri": "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4",
+            "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/outputs/V2S21.mp4",
+            "bytes": 12933276,
+            "mime_type": "video/mp4",
+            "opened": false
+          }
+        }
+      },
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/outputs/V2S21.mp4",
+      "bytes": 12933276,
+      "sha256": "e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "6.048000"
+        }
+      }
+    }
+  },
+  "costs": {
+    "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4": {
+      "at": "2026-10-30T10:17:32.830043+00:00",
+      "exit_code": 0,
+      "response": {
+        "ok": true,
+        "type": "points_cost",
+        "data": {
+          "entries": [
+            {
+              "uri": "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4",
+              "status": "charged",
+              "chargedAmount": -132,
+              "chargedAt": "2026-10-30T10:08:05.197847+00:00",
+              "generation": {
+                "mcpMethodName": "generate_video_seedance25",
+                "type": "2",
+                "success": true,
+                "createdAt": "2026-10-30T10:16:53.936324+00:00"
+              },
+              "pricingBreakdown": {
+                "amount": 132,
+                "pricingId": 52,
+                "pricingName": "Seedance 2.5",
+                "pricingNameAliases": [],
+                "reason": "AI生视频服务",
+                "tier": "member",
+                "unitPrice": 22,
+                "isVideoGeneration": true,
+                "audioPricingMode": "fixed",
+                "usesAudioDurationPricing": false,
+                "billedDuration": 6,
+                "duration": 6,
+                "referenceVideoDuration": 0,
+                "resolution": "720p",
+                "mcpMethodName": "generate_video_seedance25"
+              },
+              "pricingExplanation": "Seedance 2.5：会员单价 22 盒饭/秒 × 6s，分辨率 720p = 132 盒饭",
+              "consumed_points": 132
+            }
+          ],
+          "note": "实扣以 chargedAmount 为准；pricingExplanation 按当前价目表重算，仅用于向用户解释，历史调价/固定价路径下两者可能不同。"
+        }
+      }
+    }
+  }
+}

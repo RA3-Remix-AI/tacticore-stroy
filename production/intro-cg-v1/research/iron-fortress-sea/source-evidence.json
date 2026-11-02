@@ -1,0 +1,74 @@
+{
+  "article_id": 3249286,
+  "title": "开发故事：钢铁堡垒",
+  "original_article_url": "https://www.bilibili.com/read/cv3249286",
+  "accessible_opus_url": "https://www.bilibili.com/opus/284115436710867773",
+  "api_source": "https://api.bilibili.com/x/article/view?id=3249286",
+  "author": "knight-vvv",
+  "published_timestamp": 1564989179,
+  "retrieved_date": "2026-10-29",
+  "version_note": "2019年开发文章；图中有旧四足与新六足/概念阶段，需分别记录，不能自动等同037或2035定稿。",
+  "images": [
+    {
+      "figure_index": 1,
+      "source_url": "https://i0.hdslb.com/bfs/article/70f070dd9957c0de58bb77b5c6df52b8253fdf62.jpg",
+      "caption": "潜航形态",
+      "local_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/research/iron-fortress-sea/cv3249286-submerged-old.jpg",
+      "bytes": 24930,
+      "visually_inspected_this_run": true
+    },
+    {
+      "figure_index": 11,
+      "source_url": "https://i0.hdslb.com/bfs/article/42bd5de6935494d00e47982a02aa6bfd708a25ac.jpg",
+      "caption": "钢铁堡垒新模型（版本1）",
+      "local_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/research/iron-fortress-sea/cv3249286-new-model-v1.jpg",
+      "bytes": 23404,
+      "visually_inspected_this_run": true
+    },
+    {
+      "figure_index": 13,
+      "source_url": "https://i0.hdslb.com/bfs/article/276106d2f49545e98bd28867886a5292ec0e1990.jpg",
+      "caption": "地面形态、部署形态、水中形态",
+      "local_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/research/iron-fortress-sea/cv3249286-three-forms.jpg",
+      "bytes": 14706,
+      "visually_inspected_this_run": true
+    },
+    {
+      "figure_index": 14,
+      "source_url": "https://i0.hdslb.com/bfs/article/6125305bd873959e4191bb2ff1eaea2681b25c75.jpg",
+      "caption": "水中形态概念画",
+      "local_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/research/iron-fortress-sea/cv3249286-water-concept.jpg",
+      "bytes": 9546,
+      "visually_inspected_this_run": true
+    },
+    {
+      "figure_index": 15,
+      "source_url": "https://i0.hdslb.com/bfs/article/3cdb6c552ee34f42a6d74be53fd03b5d7e329fdf.png",
+      "caption": "水中形态正面",
+      "local_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/research/iron-fortress-sea/cv3249286-water-front.png",
+      "bytes": 63476,
+      "visually_inspected_this_run": true
+    },
+    {
+      "figure_index": 16,
+      "source_url": "https://i0.hdslb.com/bfs/article/efa12391151d7aed0db6f84a6879fbde5be6f752.jpg",
+      "caption": "水中形态俯视",
+      "local_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/research/iron-fortress-sea/cv3249286-water-top.jpg",
+      "bytes": 16046,
+      "visually_inspected_this_run": true
+    }
+  ],
+  "findings": {
+    "water_geometry": "2019新模型水中正面/俯视与三形态图显示低伏的六足节肢体，腿部向两侧横展、弯折，保持甲壳状身体；水中正面不是陆地长三炮前伸的轮廓，前部可见短圆口。未从静帧认定炮管缩入动画或武器机制。",
+    "primary_geometry_images": [
+      "cv3249286-three-forms.jpg",
+      "cv3249286-water-front.png",
+      "cv3249286-water-top.jpg"
+    ],
+    "secondary_images": "submerged-old为较早水中实机，water-concept为作者注明的概念画（原文致谢白鲲），不得混成同一版最终模型。",
+    "version_limit": "原文为2019开发阶段，可证明确切水中构型方向，尚不能证明此几何已原样用于037或本故事2035。",
+    "canon_limit": "蓝本海里无防空保持；画面可见部件不能反向证明其功能。",
+    "local_4k_attempt": "原4K路径存在，但ffmpeg读取输入阻塞约2分钟，无完成扫描；终止本次读取，不声称已排除全片海形。",
+    "other_articles": "本地记录cv8692120是平定者、cv8806780是米格31；现有对应截图分别为陆上双管载具和飞机，不是钢铁堡垒海形。"
+  }
+}

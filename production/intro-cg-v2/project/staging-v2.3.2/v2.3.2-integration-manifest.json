@@ -1,0 +1,185 @@
+{
+  "version": "2.3.2",
+  "status": "staged_for_independent_review",
+  "created_at": "2026-10-30T17:19:17.629857+08:00",
+  "baseline": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/project/versions/v2.3.1-before-v2s09-reference-regeneration-v2.3.2-20261030T132303+0800",
+  "baseline_files_sha256": {
+    "storyboard.json": "67606dea149d7d84e9ca127da5428f567dccdc5d9cc485fb9339184c0a77396f",
+    "seedance-shot-prompts.json": "ca1643c4a41c73f4f282aa744d9783e828c361a6255a0ccb132b4d681c17d528",
+    "asset-breakdown.json": "c243735366eb74a5cf5bcd33167053641cf77caa9e4fdeb7d987e4070d047665",
+    "asset-provenance-v2.3.json": "c46cdadccd089eb8587709eea959bf3bb772263ef35fe1618e651581f56914a5",
+    "production-notes-v2.3.json": "8f64f061cd44bbe187eeee78cbafc09b5631ef912e634c7560510e5f79b68f25",
+    "asset-detail-plan-v2.3.json": "407941e78746543247c3f9b3d6dd7acec124b4089e1f4fb34b68eaa4e8001d58",
+    "integration-strategy-v2.3.json": "ed0b124efdac1c792bafea5fff33ab3330ae41303710f4722853d1db61ad850e",
+    "voiceover-v2.3-snapshot.json": "9ec9fc6e3d06c2ee03251ce5b65aa914fbeea900cc03ba2db4002f75a99bf93a",
+    "production-progress-v2.3.json": "fa64b785f4ee17cd36c5e0d0f3abaa85e6bd642a18e731d9dbcdbc4475ef3b49",
+    "seedance-shot-prompts.md": "5510a6678a5f32e73ad8bc735a85ede5820ff2f9280e9e34b73a56fce36d0f09",
+    "director-script.md": "3a8d6784c5a41e9b19ce4d407029e3f4ffeb255e21dadde08b1a80a9ae458c81",
+    "asset-breakdown.md": "9a4ada33543e66d479446b5952a976eb55ed5b6ec16a90b8733847c33bd8a302",
+    "voiceover-v2.3-snapshot.txt": "f5eace514aa24b521273415a5456140c1db76fc161dc1c49fb6bf1de2a2b25c6",
+    "production-progress.md": "edd51e42262028ca51accf1c3feac3f3c60e3f1f4d6f853862442d95213fa5f6"
+  },
+  "mapping": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/v2s09-reference-mapping.json",
+  "mapping_sha256": "01a000bbccac220fc886ab679e68e71330604d0cb516610a8e26e2dbf2fbf929",
+  "storyboard_sha256": "524c1c2c8ac881891724cf891fa59be28099c812ccd6279ae40308b55bc2b000",
+  "files": {
+    "storyboard.json": "524c1c2c8ac881891724cf891fa59be28099c812ccd6279ae40308b55bc2b000",
+    "seedance-shot-prompts.json": "8676b6bbbce9ac50818f57d05574e998d1b9d6c362cb5e81c78cfb699e113d0b",
+    "asset-breakdown.json": "2c6d5168fb00eeedc4a5ddcfcd73e8f9cfeafe6f53bebc01a6c779c86817ac3c",
+    "asset-provenance-v2.3.json": "8b3fbcd2df30d0f6b41d3056952e9bd0df396f39295b5fae4c3abe4fb1763dd8",
+    "production-notes-v2.3.json": "8674319a3d3f582cfc7ade9ad7a647e3fe1a6ef7daea6733833449dbdd4503ef",
+    "asset-detail-plan-v2.3.json": "2e65fc8708157704325ac2c65b1dcdb738db9758c8c9b6aa7162eaf8a9187660",
+    "integration-strategy-v2.3.json": "39968f11b5e189cc0ea2c89bad7e9e76573340259a680e6344c81b058b5489e7",
+    "voiceover-v2.3-snapshot.json": "9ec9fc6e3d06c2ee03251ce5b65aa914fbeea900cc03ba2db4002f75a99bf93a",
+    "production-progress-v2.3.json": "f72ca6c6190146027cb5169e84b122fc4f74a10d7c69e5f95289903040106506",
+    "seedance-shot-prompts.md": "0978a3c6f2cb7f7c6ca878c862729ed2035ab70e14398e6d9d860026541d3b51",
+    "director-script.md": "2e75148061de92b015e0e5b492943aac91ff632383c93fc75b32cc9feb3abf12",
+    "asset-breakdown.md": "4576bd7789378fb28617f4265f7f56f53343fcaab7210f616c4da8a3eee8359f",
+    "voiceover-v2.3-snapshot.txt": "f5eace514aa24b521273415a5456140c1db76fc161dc1c49fb6bf1de2a2b25c6",
+    "production-progress.md": "94e164adce7bc24e5ead882f2d008d55d5913126a78174d64a853571a1d47193"
+  },
+  "assets": [
+    {
+      "previous_asset_id": "D23_INFANTRY_START_R2",
+      "asset_id": "V09_INFANTRY_START",
+      "order": 1,
+      "role": "唯一完整场景、光照和动作起态",
+      "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-infantry-start-r2.png",
+      "previous_sha256": "f57264f0c41dd116bf40ae7ad6af551f170171b2bef1a9ef017ff9b9f2b3449a",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/v2s09-v2.3.2/v09-infantry-start.png",
+      "sha256": "c0693782953e64a1b3d1e5ae218aa0495e304588fbb6e8475ac50a9647d465e1",
+      "real_dimensions_and_format": {
+        "width": 1672,
+        "height": 941,
+        "format": "PNG"
+      },
+      "source_class": "ra3_structure_based_story_prop",
+      "review": {
+        "id": "V09_INFANTRY_START",
+        "status": "pass",
+        "reviewer": "/root/v09_verify (independent visual and document verifier)",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/v2s09-v2.3.2/v09-infantry-start.png",
+        "sha256": "c0693782953e64a1b3d1e5ae218aa0495e304588fbb6e8475ac50a9647d465e1",
+        "actual_view_completed": true,
+        "evidence": [
+          "Actual view of exact 1672x940 image at original resolution completed. Four principal foreground figures (three Imperial Warriors and one archer maiden) are full body; their feet, helmet silhouettes, full bow and complete archer back banner/pole are inside the frame with visible space from edges.",
+          "All readable foreground and middle-rank figures face and march screen right. Principal figures show a compatible extended marching step, low resting weapons, sheathed swords, and unblocked paths for one-step continuation. Static reference supports the existing equal-speed lateral camera and repeating-rank action; actual motion is not yet validated.",
+          "The archer preserves twin ivory helmet horns, ponytail, red/black/ivory segmented armor over khaki cloth, one angular undrawn bow and one tall back sunburst banner. Warriors preserve exposed faces, ivory segmented helmets/neck guards, white chest armor with red circles and black center grilles, olive straps, loose khaki uniforms, pale shin wraps, one low carbine and sheathed katana per readable soldier. Identities and weapons do not fuse or swap.",
+          "Foreground warriors and archer belong to visually distinct recurring lines; repeated middle and rear ranks provide continuity and parallax rather than a visible queue end. Peripheral background soldiers may leave the frame; complete foreground identity/equipment silhouettes remain intact.",
+          "Carrier-island parade space is coherent with source deck, catwalks, aircraft and tower structures. Crisp foreground costume/weapon edges, warm deck practicals and wet reflections, middle-rank repetition, and receding island towers establish cinematic near/middle/far depth. Gray identity-reference background does not contaminate the scene.",
+          "Flagpole top and foreground soles have roughly 6% outer margin, narrower than the prompt target but visibly complete. No visible cropping of foreground flag, horns, bow tips, weapon muzzles or feet."
+        ],
+        "use_constraints": [
+          "Use as V2S09 sole complete environment, lighting and marching opening-state reference. Auxiliary gray identity references lock costume and weapons only.",
+          "Keep all readable ranks moving screen right along existing A-axis with a shared marching step; maintain equal-speed lateral camera, repeating ranks and no queue endpoint. Static pass is not a video-motion validation.",
+          "Preserve separate archer and Imperial Warrior identities, weapons and ranks. Bow stays undrawn and low, carbine stays low, katana stays in scabbard; no added Tankbusters or unsupported unit designs.",
+          "No further crop or zoom that cuts foreground flag finial/banner, helmet horns, full bow, rifle muzzle, sword scabbard or boots. Preserve actual visible frame margin.",
+          "Retain exposed Warrior faces, white chest armor, khaki clothing and wrapped shins; no closed white suit or archer/Warrior equipment exchange. Do not describe this AI cinematic reconstruction as recovered original RA3 footage/art."
+        ],
+        "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/visual-review.json",
+        "record_sha256": "451b9cb7f6a27060301b30e5603f3e65b16174a62c7ec457527d16f9f701253e"
+      },
+      "generation_record": {
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/scene-generation.json",
+        "sha256": "c88b8690ed457307376a38db2afa53711ddcdba603d8c9a12a86d2f46318b960"
+      }
+    },
+    {
+      "previous_asset_id": "R_ARCHER",
+      "asset_id": "V09_ARCHER_REFERENCE",
+      "order": 2,
+      "role": "仅弓箭少女外观",
+      "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/unit-references-v2.3.1/archer-maiden.png",
+      "previous_sha256": "41e9397cac3169626facb23955e91682236fee336018800a96e9d04264691a95",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/v2s09-v2.3.2/v09-archer-reference.png",
+      "sha256": "8db8ad8425e79cd95c54abc5c39d5d07abbf8b5ba61a14aa48f8664264251e1e",
+      "real_dimensions_and_format": {
+        "width": 1086,
+        "height": 1448,
+        "format": "PNG"
+      },
+      "source_class": "user_approved_remix",
+      "review": {
+        "id": "V09_ARCHER_REFERENCE",
+        "status": "pass",
+        "reviewer": "/root/v09_verify (independent visual and document verifier)",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/v2s09-v2.3.2/v09-archer-reference.png",
+        "sha256": "8db8ad8425e79cd95c54abc5c39d5d07abbf8b5ba61a14aa48f8664264251e1e",
+        "actual_view_completed": true,
+        "evidence": [
+          "Actual view of exact 1086x1448 image completed; full adult female, both boots, twin ivory helmet horns, one back banner/pole and exactly one complete undrawn bow are inside frame, with visible gray margin on all edges.",
+          "Black/red/ivory segmented samurai armor, khaki fabric, ponytail, narrow back sunburst banner and angular red/black bow remain recognizable against accepted cinematic source and Remix mesh037 design source.",
+          "Neutral gray studio ground/background has no parade scenery or other units; crisp facial, armor, cloth, flag and bow details. Three-quarter pose and gaze face image right.",
+          "Flagpole top has about 6% gray margin and boot soles about 8%; below prompt 12% target but no crop or contact with edge. 12% was a framing target, not a user hard threshold."
+        ],
+        "use_constraints": [
+          "Use only for V2S09 archer identity; parade environment, composition, light and action must come from V09_INFANTRY_START.",
+          "Preserve exact complete silhouette; no further crop or zoom that cuts flag finial, banner, helmet horns, bow tips or boots. Maintain visible margin around all equipment.",
+          "Do not add bows, flags or other equipment; preserve one undrawn bow and one back banner per archer. Do not treat AI reconstruction as recovered original game art."
+        ],
+        "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/visual-review.json",
+        "record_sha256": "451b9cb7f6a27060301b30e5603f3e65b16174a62c7ec457527d16f9f701253e"
+      },
+      "generation_record": {
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/subject-generation.json",
+        "sha256": "528f5d6315e0ef569ae46617d5a3ed087be60f28079fa9bde2d9eed155e76a03"
+      }
+    },
+    {
+      "previous_asset_id": "D23_IMPERIAL_WARRIOR",
+      "asset_id": "V09_WARRIOR_REFERENCE",
+      "order": 3,
+      "role": "仅帝国武士露面头盔、胸甲、卡其布衣及裹腿",
+      "previous_path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-imperial-warrior.jpg",
+      "previous_sha256": "0329f0c068e456c2487e9bf03074d8f44c22a9a99a8a029aa3f33a3f3c2c3783",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/v2s09-v2.3.2/v09-warrior-reference.png",
+      "sha256": "dfcd5febaa2d229da6bc5ca0a3f10f52ccf890780d02d19b94afdb37068a9c13",
+      "real_dimensions_and_format": {
+        "width": 1086,
+        "height": 1448,
+        "format": "PNG"
+      },
+      "source_class": "ra3_original",
+      "review": {
+        "id": "V09_WARRIOR_REFERENCE",
+        "status": "pass",
+        "reviewer": "/root/v09_verify (independent visual and document verifier)",
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/v2s09-v2.3.2/v09-warrior-reference.png",
+        "sha256": "dfcd5febaa2d229da6bc5ca0a3f10f52ccf890780d02d19b94afdb37068a9c13",
+        "actual_view_completed": true,
+        "evidence": [
+          "Actual view of exact 1086x1448 image completed; one complete male soldier, helmet, hands, feet, exactly one complete white/black carbine with downward barrel and one fully visible sheathed katana are inside frame.",
+          "Exposed face, ivory segmented helmet and neck guard, white chest armor with red circular emblems and black center grille, olive diagonal strap, khaki loose shirt/trousers, pale wrapped shins and split-toe footwear match RA3 Imperial Warrior source anchors.",
+          "Gray seamless studio background and ground contain no parade environment or mixed units; cloth, face, metal and weapons are crisp and readable. Three-quarter pose and gaze face image right.",
+          "About 6% top/bottom margin is narrower than prompt 12% target but complete silhouette remains visibly separated from all frame edges."
+        ],
+        "use_constraints": [
+          "Use only for V2S09 Imperial Warrior identity; retain V2S23 old D23_IMPERIAL_WARRIOR binding and records.",
+          "Keep face exposed, ivory segmented armor, khaki cloth, pale shin wraps and exactly one carbine; katana stays fully in scabbard.",
+          "No further crop or zoom that cuts helmet, feet, muzzle or scabbard. Preserve visible margin. Do not treat AI reconstruction as recovered original game art."
+        ],
+        "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/visual-review.json",
+        "record_sha256": "451b9cb7f6a27060301b30e5603f3e65b16174a62c7ec457527d16f9f701253e"
+      },
+      "generation_record": {
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/subject-generation.json",
+        "sha256": "528f5d6315e0ef569ae46617d5a3ed087be60f28079fa9bde2d9eed155e76a03"
+      }
+    }
+  ],
+  "invariants": {
+    "other_31_shots_exact_match": true,
+    "v09_execution_semantics_exact_match": true,
+    "v23_warrior_unchanged": true,
+    "shots": 32,
+    "edit_seconds": 180,
+    "generated_shots": 28,
+    "generation_seconds": 165,
+    "voiceover_unchanged": true,
+    "radio_unchanged": true,
+    "reference_order_role_unchanged": true,
+    "video_generated": false,
+    "oii_project_touched": false,
+    "paid_cli_calls": 0
+  }
+}

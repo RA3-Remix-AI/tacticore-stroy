@@ -1,0 +1,99 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: English,Helvetica,28,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,2,0.6,2,65,65,90,1
+Style: Chinese,Heiti SC,24,&H00E6E6E6,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,2,0.6,2,65,65,36,1
+
+Style: Label,Helvetica,24,&H00E9E8DA,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,1.5,0.4,7,44,44,40,1
+Style: LabelZH,Heiti SC,21,&H00E9E8DA,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,1.5,0.4,7,44,44,73,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:02.74,English,,0,0,0,,The last generation's war never ended.
+Dialogue: 0,0:00:00.07,0:00:02.74,Chinese,,0,0,0,,上一代挑起的争端，从未结束。
+Dialogue: 0,0:00:05.07,0:00:09.52,English,,0,0,0,,Twenty twenty-three. Reasoning AI reached all three powers.
+Dialogue: 0,0:00:05.07,0:00:09.52,Chinese,,0,0,0,,2023，推理AI上线，秘密传遍三方。
+Dialogue: 0,0:00:10.07,0:00:12.36,English,,0,0,0,,Soviet computing went orbital:
+Dialogue: 0,0:00:10.07,0:00:12.36,Chinese,,0,0,0,,苏联把算力送上轨道，
+Dialogue: 0,0:00:12.85,0:00:15.58,English,,0,0,0,,powered by sunlight, cooled by radiation.
+Dialogue: 0,0:00:12.85,0:00:15.58,Chinese,,0,0,0,,用太阳供能，用辐射散热。
+Dialogue: 0,0:00:16.07,0:00:19.88,English,,0,0,0,,Gamma-proton power drove vast Allied computing clusters
+Dialogue: 0,0:00:16.07,0:00:19.88,Chinese,,0,0,0,,盟军以伽马质子供能，把庞大集群
+Dialogue: 0,0:00:20.61,0:00:21.66,English,,0,0,0,,hidden in the deep.
+Dialogue: 0,0:00:20.61,0:00:21.66,Chinese,,0,0,0,,藏进深海。
+Dialogue: 0,0:00:22.07,0:00:25.84,English,,0,0,0,,Kanzaki Rin's family nanofabrication put the Empire ahead.
+Dialogue: 0,0:00:22.07,0:00:25.84,Chinese,,0,0,0,,神崎凛家族的纳米制程，让升阳反超。
+Dialogue: 0,0:00:27.07,0:00:28.77,English,,0,0,0,,Arsenals closed gaps.
+Dialogue: 0,0:00:27.07,0:00:28.77,Chinese,,0,0,0,,军备补齐短板，
+Dialogue: 0,0:00:29.07,0:00:31.75,English,,0,0,0,,Social pressures drove all three back to war.
+Dialogue: 0,0:00:29.07,0:00:31.75,Chinese,,0,0,0,,社会压力又把三方推向战争。
+Dialogue: 0,0:00:32.07,0:00:37.52,English,,0,0,0,,2035. The Empire paraded, assembling for war.
+Dialogue: 0,0:00:32.07,0:00:37.52,Chinese,,0,0,0,,2035，升阳阅兵，为出征列阵。
+Dialogue: 0,0:00:45.07,0:00:47.82,English,,0,0,0,,These parading troops would soon reach the front.
+Dialogue: 0,0:00:45.07,0:00:47.82,Chinese,,0,0,0,,这些受阅的部队，即将奔赴前线。
+Dialogue: 0,0:01:04.07,0:01:06.94,English,,0,0,0,,Each power believed its weaknesses were gone.
+Dialogue: 0,0:01:04.07,0:01:06.94,Chinese,,0,0,0,,每一方，都以为自己补齐了短板。
+Dialogue: 0,0:01:10.07,0:01:11.72,English,,0,0,0,,The Soviet fleet sailed.
+Dialogue: 0,0:01:10.07,0:01:11.72,Chinese,,0,0,0,,苏联舰队，整备出港。
+Dialogue: 0,0:01:13.07,0:01:14.70,English,,0,0,0,,The Allies sailed too.
+Dialogue: 0,0:01:13.07,0:01:14.70,Chinese,,0,0,0,,盟军舰队，也已启程。
+Dialogue: 0,0:01:16.07,0:01:17.54,English,,0,0,0,,No one would yield.
+Dialogue: 0,0:01:16.07,0:01:17.54,Chinese,,0,0,0,,没人准备退让。
+Dialogue: 0,0:01:24.07,0:01:29.06,English,,0,0,0,,The joint fleet entered an ambush, 120 kilometers from the floating island.
+Dialogue: 0,0:01:24.07,0:01:29.06,Chinese,,0,0,0,,联合舰队，在浮岛一百二十公里外进入伏击海域。
+Dialogue: 0,0:01:30.07,0:01:33.60,English,,0,0,0,,At sea, Iron Fortress had no air defenses.
+Dialogue: 0,0:01:30.07,0:01:33.60,Chinese,,0,0,0,,海中的钢铁堡垒，没有防空。
+Dialogue: 0,0:01:36.07,0:01:38.42,English,,0,0,0,,But Allied orders forbade engagement.
+Dialogue: 0,0:01:36.07,0:01:38.42,Chinese,,0,0,0,,盟军却接到命令：不能打。
+Dialogue: 0,0:01:41.07,0:01:43.62,English,,0,0,0,,The Soviets saw retreat as betrayal.
+Dialogue: 0,0:01:41.07,0:01:43.62,Chinese,,0,0,0,,苏联把退却当成背叛。
+Dialogue: 0,0:01:46.07,0:01:47.98,English,,0,0,0,,A rocket tore open the reef.
+Dialogue: 0,0:01:46.07,0:01:47.98,Chinese,,0,0,0,,一枚火箭，撕开了礁石的外壳。
+Dialogue: 0,0:01:51.07,0:01:55.38,English,,0,0,0,,Beneath steel walls lay the reason the Allies dared not fight.
+Dialogue: 0,0:01:51.07,0:01:55.38,Chinese,,0,0,0,,钢墙之下，是盟军不敢交火的理由。
+Dialogue: 0,0:01:57.07,0:02:00.58,English,,0,0,0,,They evacuated only some experimental material and data.
+Dialogue: 0,0:01:57.07,0:02:00.58,Chinese,,0,0,0,,他们撤走的，只有部分实验品和数据。
+Dialogue: 0,0:02:04.07,0:02:06.88,English,,0,0,0,,Eastern samples and data: Soviet.
+Dialogue: 0,0:02:04.07,0:02:06.88,Chinese,,0,0,0,,东区样本和数据归苏联，
+Dialogue: 0,0:02:07.57,0:02:09.42,English,,0,0,0,,Western data: Imperial.
+Dialogue: 0,0:02:07.57,0:02:09.42,Chinese,,0,0,0,,西区数据归升阳。
+Dialogue: 0,0:02:10.07,0:02:14.61,English,,0,0,0,,FutureTech's biotech subsidiary trained AI on children's consciousness.
+Dialogue: 0,0:02:10.07,0:02:14.61,Chinese,,0,0,0,,未来科技的生物子公司，以儿童意识训练AI。
+Dialogue: 0,0:02:15.07,0:02:17.18,English,,0,0,0,,The blast killed the chief scientist.
+Dialogue: 0,0:02:15.07,0:02:17.18,Chinese,,0,0,0,,总科学家死于爆炸。
+Dialogue: 0,0:02:17.54,0:02:19.74,English,,0,0,0,,Three fractured archives. No hive.
+Dialogue: 0,0:02:17.54,0:02:19.74,Chinese,,0,0,0,,三方残卷，拼不出蜂巢。
+Dialogue: 0,0:02:20.07,0:02:24.30,English,,0,0,0,,Remote command faltered. Machines began avoiding battle.
+Dialogue: 0,0:02:20.07,0:02:24.30,Chinese,,0,0,0,,远程指挥受阻，机器又开始避战。
+Dialogue: 0,0:02:25.07,0:02:29.64,English,,0,0,0,,Soldiers bore the failures. Human will restrained AI.
+Dialogue: 0,0:02:25.07,0:02:29.64,Chinese,,0,0,0,,士兵承担失败，人的意志被用来约束AI。
+Dialogue: 0,0:02:30.00,0:02:32.83,English,,0,0,0,,None won. Arms makers profited.
+Dialogue: 0,0:02:30.00,0:02:32.83,Chinese,,0,0,0,,战争无赢家，军工仍获利。
+Dialogue: 0,0:02:33.07,0:02:38.10,English,,0,0,0,,2038. Human will took hold of machine computing power.
+Dialogue: 0,0:02:33.07,0:02:38.10,Chinese,,0,0,0,,2038。人的意志，接住了机器的算力。
+Dialogue: 0,0:02:41.07,0:02:44.64,English,,0,0,0,,Three commanders. Three answers to war.
+Dialogue: 0,0:02:41.07,0:02:44.64,Chinese,,0,0,0,,三个指挥官，三种战争的答案。
+Dialogue: 1,0:00:00.00,0:00:02.50,Label,,0,0,0,,{\fad(180,220)}AN ALTERNATE TIMELINE
+Dialogue: 1,0:00:00.00,0:00:02.50,LabelZH,,0,0,0,,{\fad(180,220)}原创分歧时间线
+Dialogue: 1,0:00:05.00,0:00:10.00,Label,,0,0,0,,{\fad(180,220)}2023
+Dialogue: 1,0:00:32.00,0:00:36.00,Label,,0,0,0,,{\fad(180,220)}2035 / THE FLOATING ISLAND
+Dialogue: 1,0:00:32.00,0:00:36.00,LabelZH,,0,0,0,,{\fad(180,220)}2035 / 浮岛
+Dialogue: 1,0:01:10.00,0:01:13.00,Label,,0,0,0,,{\fad(180,220)}SOVIET NAVAL PORT
+Dialogue: 1,0:01:10.00,0:01:13.00,LabelZH,,0,0,0,,{\fad(180,220)}同期 / 苏联军港
+Dialogue: 1,0:01:13.00,0:01:16.00,Label,,0,0,0,,{\fad(180,220)}ALLIED NAVAL PORT
+Dialogue: 1,0:01:13.00,0:01:16.00,LabelZH,,0,0,0,,{\fad(180,220)}同期 / 盟军军港
+Dialogue: 1,0:01:24.00,0:01:28.00,Label,,0,0,0,,{\fad(180,220)}120 KM FROM THE FLOATING ISLAND
+Dialogue: 1,0:01:24.00,0:01:28.00,LabelZH,,0,0,0,,{\fad(180,220)}距浮岛120千米 / 另一海域
+Dialogue: 1,0:02:20.00,0:02:24.00,Label,,0,0,0,,{\fad(180,220)}2035–2038 / FIELD TRIALS
+Dialogue: 1,0:02:20.00,0:02:24.00,LabelZH,,0,0,0,,{\fad(180,220)}2035—2038 / 局部战争与试验
+Dialogue: 1,0:02:33.00,0:02:40.00,Label,,0,0,0,,{\fad(180,220)}2038 / HAMMER · VIKTOR MOROZOV
+Dialogue: 1,0:02:33.00,0:02:40.00,LabelZH,,0,0,0,,{\fad(180,220)}铁锤 / 维克托·莫罗佐夫
+Dialogue: 1,0:02:41.00,0:02:48.00,Label,,0,0,0,,{\fad(180,220)}BASTION · EVELYN CARTER
+Dialogue: 1,0:02:41.00,0:02:48.00,LabelZH,,0,0,0,,{\fad(180,220)}堡垒 / 伊芙琳·卡特
+Dialogue: 1,0:02:49.00,0:02:56.00,Label,,0,0,0,,{\fad(180,220)}GHOST · KANZAKI RIN
+Dialogue: 1,0:02:49.00,0:02:56.00,LabelZH,,0,0,0,,{\fad(180,220)}幽灵 / 神崎凛

@@ -1,0 +1,125 @@
+{
+  "version": "0.2.0",
+  "title": "REMIX-AI｜浮岛之后",
+  "createdAt": "2026-10-29",
+  "storyBaselineVersion": "0.9",
+  "status": "asset_preproduction_video_paused",
+  "audience": "熟悉《红色警戒3》的玩家",
+  "objective": "以前史战争蒙太奇进入浮岛2.0，并以残缺曳取研究的后果引出2038三位人类AI融合体指挥官。",
+  "durationSeconds": 180,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "language": "zh-CN",
+  "narration": {
+    "default": "克制、低沉、档案叙事感的中文单人旁白；声音性别待用户偏好回复",
+    "chineseCharacterCount": 750,
+    "pace": "约650–850汉字/180s；每镜按实际合成时长回听，可在镜内留1–2秒声场",
+    "voiceoverFile": "voiceover.txt",
+    "subtitleRule": "每镜caption与voiceover同文；渲染时优先使用subtitle_cues逐条显示（绝对时间，每条最长19字），不得整段caption满屏；身份与年代单独overlays。"
+  },
+  "visualDirection": {
+    "style": "工业军事CG：钢铁、海雾、舰体尺度、冷战档案；保留RA3辨识度。",
+    "palette": "苏联暗红、盟军冷蓝、升阳琥珀；海战以石墨与海灰统一，角色沿用现有灯光。",
+    "camera": "参考原RA3预渲染CG的大规模舰队、低机位重型单位与海空层次；生成镜头必须有真实动作及环境互动。",
+    "typography": "中文无衬线，字幕下方安全区，画面不做密集解释板。",
+    "notThis": "不是浅色扁平科技科普片，不以整段蓝本配字幕朗读，不用原CG冒充2.0新战斗。"
+  },
+  "chapters": [
+    {
+      "id": "C1",
+      "title": "谁也没有赢得世界",
+      "start": 0,
+      "duration": 28,
+      "shotIds": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "新的胜算",
+      "start": 28,
+      "duration": 13,
+      "shotIds": [
+        "S05",
+        "S06"
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "浮岛2.0",
+      "start": 41,
+      "duration": 92,
+      "shotIds": [
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20"
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "没有输的人，真正获利的人",
+      "start": 133,
+      "duration": 26,
+      "shotIds": [
+        "S21",
+        "S22",
+        "S23",
+        "S24"
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "2038·指挥官登场",
+      "start": 159,
+      "duration": 21,
+      "shotIds": [
+        "S25",
+        "S26",
+        "S27"
+      ]
+    }
+  ],
+  "deliverableStage": "先交付ImageGen单位资产与Seedance2.0镜头提示词、720p逐镜成本。用户要求控制成本，本阶段不提交视频。",
+  "archiveUse": "原RA3过场只作背景档案与阅兵场景引用，不采官方互斥结局作为原创已确认历史。",
+  "pendingPreferences": [
+    "用户确认时长与声音偏好后可修订；当前按180秒单旁白默认推进。"
+  ],
+  "pendingNarrativeDetails": [
+    "三位2035具体职务与下令身份",
+    "匿名无线电台词是否采用，台词属剧本化提案",
+    "总科学家死因、爆炸位置与时刻",
+    "诺曼底北美盟军支援含义不明，本片不展开",
+    "钢铁堡垒海形已找到2019开发模型并制作CG草案；与037最终实装及完整转换动画关系尚未核定，不据静帧断言收炮机制。"
+  ],
+  "constraints": [
+    "只以v0.9已确认事实写旁白；镜头调度和配音台词为制作提案",
+    "2035转折与2038主线分开；2035–2038只表现局部战争",
+    "三位是人类职业军人接受AI芯片改造，人的意志约束AI",
+    "未实现的完美多意识中枢不是现役三人能力",
+    "不展示儿童伤害细节，不把实验儿童与三主角对应",
+    "原作源窗只使用素材研究代理已目视确认范围；其余in/out保持null，等待看片。"
+  ],
+  "productionPipeline": {
+    "image": "built-in ImageGen",
+    "video": "oiioii CLI / Seedance2.0 Pro 17",
+    "videoResolution": "720p",
+    "videoSubmissionStatus": "paused_for_asset_preproduction",
+    "remotion": false,
+    "videoSpentPoints": 0
+  }
+}

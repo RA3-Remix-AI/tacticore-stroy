@@ -1,0 +1,103 @@
+{
+  "text": " Beneath steel walls lay the reason the Allies dared not fight.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.24,
+      "text": " Beneath steel walls lay the reason the Allies dared not fight.",
+      "tokens": [
+        50364,
+        27702,
+        998,
+        8269,
+        7920,
+        2360,
+        264,
+        1778,
+        264,
+        44949,
+        44564,
+        406,
+        2092,
+        13,
+        50584
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.23137257993221283,
+      "compression_ratio": 0.96875,
+      "no_speech_prob": 0.042890336364507675,
+      "words": [
+        {
+          "word": " Beneath",
+          "start": 0.0,
+          "end": 0.64,
+          "probability": 0.8364183604717255
+        },
+        {
+          "word": " steel",
+          "start": 0.64,
+          "end": 1.0,
+          "probability": 0.9922388195991516
+        },
+        {
+          "word": " walls",
+          "start": 1.0,
+          "end": 1.56,
+          "probability": 0.9981347322463989
+        },
+        {
+          "word": " lay",
+          "start": 1.56,
+          "end": 1.88,
+          "probability": 0.8940056562423706
+        },
+        {
+          "word": " the",
+          "start": 1.88,
+          "end": 2.2,
+          "probability": 0.9957104921340942
+        },
+        {
+          "word": " reason",
+          "start": 2.2,
+          "end": 2.52,
+          "probability": 0.9979519248008728
+        },
+        {
+          "word": " the",
+          "start": 2.52,
+          "end": 2.9,
+          "probability": 0.9849476218223572
+        },
+        {
+          "word": " Allies",
+          "start": 2.9,
+          "end": 3.16,
+          "probability": 0.8361189961433411
+        },
+        {
+          "word": " dared",
+          "start": 3.16,
+          "end": 3.58,
+          "probability": 0.9795220494270325
+        },
+        {
+          "word": " not",
+          "start": 3.58,
+          "end": 3.94,
+          "probability": 0.9981505274772644
+        },
+        {
+          "word": " fight.",
+          "start": 3.94,
+          "end": 4.24,
+          "probability": 0.9869093298912048
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "source_sha256": "62b4c94d59fa43328d0f5d948a6ceac4acb6e534168b76fdbe01a6a2d02207ee"
+}

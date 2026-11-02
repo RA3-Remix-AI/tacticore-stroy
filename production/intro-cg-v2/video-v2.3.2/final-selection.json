@@ -1,0 +1,73 @@
+{
+  "version": "2.3.2",
+  "status": "all_three_quality_corrections_independently_approved",
+  "updated_at": "2026-10-30T18:19:28.305262+08:00",
+  "selection_author": "/root/verifier",
+  "selections": {
+    "V2S10": {
+      "status": "approved",
+      "excluded_original": {
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S10.mp4",
+        "sha256": "87afcd7fdc6fb1359a538e069953826e03c6054c4b9323473608bf069884f289",
+        "task_id": "async_video_b6f6c2c6148fe67a445778bd91fd29bf"
+      },
+      "reason": "Independent reviewer /root/video_qa approved corrected same-side continuous naval shot.",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S10/outputs/V2S10.mp4",
+      "sha256": "a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12",
+      "uri": "hogi://video/a22ede9b2886f5645db41dbbe3df2778a21e14a2dd5749571768f0f77b10ec12.mp4",
+      "task_id": "async_video_08978762be14d23d4b00fb34769714a6",
+      "motion_review": {
+        "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S10/motion-review.json",
+        "sha256": "cf010b6b150b2a6c7b91eecd9b9e36b848c30d369053f26c2eb5c7c2ced40091"
+      }
+    },
+    "V2S11": {
+      "status": "approved",
+      "excluded_original": {
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S11.mp4",
+        "sha256": "3f22b3189b6f4ad2f4bd682483bdacdc264fbcb322d5a68182d0ed67234f916b",
+        "task_id": "async_video_734653d16af931670dd79b42a0e624fc"
+      },
+      "reason": "Independent actual sampled motion review passed corrected far-layer continuity.",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S11/outputs/V2S11.mp4",
+      "sha256": "c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4",
+      "uri": "hogi://video/c2dcd71c3dde47f7e713a5f4298fc1daac1766d346500cc86ff923870e27cfe4.mp4",
+      "task_id": "async_video_540f7353238df47220c346006696e0bb",
+      "motion_review": {
+        "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S11/motion-review.json",
+        "sha256": "23c50cb3dbcb31772e5783143c1562664597126650de05106bb50d5d844e9afb"
+      }
+    },
+    "V2S21": {
+      "status": "approved",
+      "excluded_original": {
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/outputs/V2S21.mp4",
+        "sha256": "eae19630d0efb699475ea9d63ec5a24edb45cb47d6100597933c5590afc1d642",
+        "task_id": "async_video_f461dcc5a858d04ba0aad338e9dbfbff"
+      },
+      "reason": "Independent actual4fps sampled motion review passed one V4 departure, two retained missiles and later distinct ghost-head attack.",
+      "excluded_corrections": [
+        {
+          "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21/outputs/V2S21.mp4",
+          "sha256": "6da1267ff1db45b4e950a97f7e34ddac3c80c9735e98f272a7fce209f0464d6c",
+          "task_id": "async_video_1718161426eeccc2fb57fcc6a1250e51",
+          "motion_review": {
+            "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21/motion-review.json",
+            "sha256": "1200aad80a0ff2b2e771e9546c59218cabad336bf2d8b72e121a423010f481e5"
+          },
+          "reason": "First quality correction omitted required V4 missile launch."
+        }
+      ],
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/outputs/V2S21.mp4",
+      "sha256": "e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617",
+      "uri": "hogi://video/e8e2eeed34418609d55787c6140b0a3ed705da0f4fdd642ff3fbd53a0080b617.mp4",
+      "task_id": "async_video_7e160e58d88cfc25e46682179c205beb",
+      "revision_key": "V2S21-r2",
+      "motion_review": {
+        "record": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/video-v2.3.2/quality-corrections/V2S21-r2/motion-review.json",
+        "sha256": "5f76ce0a0b4e0338f5e6b9e0bd8f0b5032548f01db6c2b7b5464286853b76bc3"
+      }
+    }
+  },
+  "policy": "Only exact independently approved correction bytes may be packaged. Retain originals and failed corrections in production history; exclude their video bytes from delivery ZIP."
+}

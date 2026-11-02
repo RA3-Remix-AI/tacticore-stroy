@@ -1,0 +1,11 @@
+{
+  "method": "built-in image_gen",
+  "source": "/Users/kelovp/.codex/generated_images/01a18da5-4eb7-76b3-a130-06afc03eb431/exec-a525e556-723f-43ee-876e-5df5e9554bc8.png",
+  "output": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/social-covers-v1/cover-portrait-9x16.png",
+  "references": [
+    "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png",
+    "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/cinematic-v2.3/d23-parade-master.png"
+  ],
+  "status": "generated_pending_independent_review",
+  "visual_notes": "Ghost identity/costume preserved, three requested text elements legible, cinematic foreground portrait with distant floating island. Tool-native portrait dimensions; no post-generation resampling."
+}

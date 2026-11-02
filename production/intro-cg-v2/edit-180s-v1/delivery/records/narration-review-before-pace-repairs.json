@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "reviewer": "/root",
+  "narration_sha256": "6d6510243788a560e4b39dd6ca70d7cbddc03c3a3fae5cb1ad4e3d295189c50b",
+  "checks": [
+    "27 original Chinese narrations verbatim",
+    "fixed180s shot windows preserved",
+    "English faithfully conveys original facts with concise cinematic wording",
+    "V25 explosion/death/threefractured/nohive andV28 warprofit concise tofit",
+    "no newcanon or addedradio"
+  ],
+  "limitations": "Actual audio duration and ASR require postgeneration review."
+}
