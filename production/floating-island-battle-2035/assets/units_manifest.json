@@ -1,0 +1,236 @@
+{
+  "version": "1.3-remix037-27units-tech-protocols",
+  "zero_original_units": true,
+  "scale_bible": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/project/scale-and-asset-bible.md",
+  "scale_chart_4k": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/_review/scale_hierarchy_chart_4k.png",
+  "units": {
+    "soviet": [
+      {
+        "id": "SOV-01",
+        "name": "T4 钢铁堡垒·海面风暴态",
+        "tier": "S",
+        "meters": 155,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/sov_t4_iron_fortress_sea_storm.png"
+      },
+      {
+        "id": "SOV-01b",
+        "name": "T4 钢铁堡垒·水下潜航态",
+        "tier": "S",
+        "meters": 155,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/sov_t4_iron_fortress_underwater.png"
+      },
+      {
+        "id": "SOV-04",
+        "name": "无畏级战列舰",
+        "tier": "A",
+        "meters": 115,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/sov_dreadnought.png"
+      },
+      {
+        "id": "SOV-06",
+        "name": "阿库拉潜艇",
+        "tier": "B",
+        "meters": 62,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/sov_akula_sub.png"
+      },
+      {
+        "id": "SOV-02",
+        "name": "开拓者运输机+吊运天启坦克(11m)",
+        "tier": "C",
+        "meters": 32,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/sov_pioneer_apocalypse_airfire.png"
+      },
+      {
+        "id": "SOV-03",
+        "name": "双刃直升机+吊运天启坦克(11m)",
+        "tier": "C",
+        "meters": 22,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/sov_twinblade_apocalypse_airfire.png"
+      },
+      {
+        "id": "SOV-05",
+        "name": "米格-31 战斗机",
+        "tier": "C",
+        "meters": 19,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/sov_mig31_squadron.png"
+      },
+      {
+        "id": "HERO-S",
+        "name": "娜塔莎·沃尔科娃",
+        "tier": "D",
+        "meters": 1.75,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/hero_sov_natasha.png"
+      },
+      {
+        "id": "SOV-07",
+        "name": "袋狸轰炸机 (Desolater Bomber)",
+        "tier": "C",
+        "meters": 28,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/proto_sov_toxic_flame_airstrike.png"
+      }
+    ],
+    "allied": [
+      {
+        "id": "ALL-01",
+        "name": "T4 宙斯战舰 (Kodiak)",
+        "tier": "S",
+        "meters": 195,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_t4_zeus_warship.png"
+      },
+      {
+        "id": "ALL-02",
+        "name": "航空母舰",
+        "tier": "A",
+        "meters": 138,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_aircraft_carrier.png"
+      },
+      {
+        "id": "ALL-03",
+        "name": "突击驱逐舰",
+        "tier": "B",
+        "meters": 65,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_assault_destroyer.png"
+      },
+      {
+        "id": "ALL-08",
+        "name": "先锋武装战艇机 (Harbinger)",
+        "tier": "B",
+        "meters": 46,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_harbinger_gunship.png"
+      },
+      {
+        "id": "ALL-06",
+        "name": "水翼船",
+        "tier": "C",
+        "meters": 26,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_hydrofoil.png"
+      },
+      {
+        "id": "ALL-04",
+        "name": "帕拉丁反导机 (037)",
+        "tier": "C",
+        "meters": 24,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_paladin_antimissile.png"
+      },
+      {
+        "id": "ALL-07",
+        "name": "冰冻直升机",
+        "tier": "C",
+        "meters": 21,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_cryocopter.png"
+      },
+      {
+        "id": "ALL-05",
+        "name": "飓风战机 (037)",
+        "tier": "C",
+        "meters": 16,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_hurricane_recon.png"
+      },
+      {
+        "id": "ALL-09",
+        "name": "武装海豚突击群",
+        "tier": "D",
+        "meters": 3.0,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_dolphin_pod.png"
+      },
+      {
+        "id": "HERO-A",
+        "name": "谭雅·亚当斯",
+        "tier": "D",
+        "meters": 1.74,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/hero_allied_tanya.png"
+      },
+      {
+        "id": "ALL-10",
+        "name": "冰冻军团 (Cryo Legionnaire)",
+        "tier": "D",
+        "meters": 2.15,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_cryo_legionnaire.png"
+      }
+    ],
+    "empire": [
+      {
+        "id": "EMP-01",
+        "name": "T4 超级要塞·海面展开态",
+        "tier": "S",
+        "meters": 240,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/emp_t4_giga_fortress_sea.png"
+      },
+      {
+        "id": "EMP-02",
+        "name": "T4 超级要塞·空中鬼头态",
+        "tier": "S",
+        "meters": 110,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/emp_t4_giga_fortress_air.png"
+      },
+      {
+        "id": "EMP-03",
+        "name": "将军战列舰",
+        "tier": "A",
+        "meters": 125,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/emp_shogun_battleship.png"
+      },
+      {
+        "id": "EMP-04",
+        "name": "薙刀巡洋舰",
+        "tier": "B",
+        "meters": 76,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/emp_naginata_cruiser.png"
+      },
+      {
+        "id": "EMP-07",
+        "name": "打击者-VX 直升机",
+        "tier": "C",
+        "meters": 16,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/emp_chopper_vx.png"
+      },
+      {
+        "id": "EMP-05",
+        "name": "海翼 / 天翼",
+        "tier": "C",
+        "meters": 15,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/emp_seawing_skywing.png"
+      },
+      {
+        "id": "EMP-06",
+        "name": "天狗机器人 / 喷气天狗",
+        "tier": "C",
+        "meters": 12,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/emp_tengu_jet_mecha.png"
+      },
+      {
+        "id": "HERO-E",
+        "name": "欧米伽百合子",
+        "tier": "D",
+        "meters": 1.62,
+        "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/hero_emp_yuriko.png"
+      }
+    ]
+  },
+  "tech_protocols": [
+    {
+      "id": "PROTO-ALL",
+      "faction": "盟军",
+      "name": "冰冻打击 (Allied_CryoSatellite_Rank3)",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/proto_allied_cryo_strike.png"
+    },
+    {
+      "id": "PROTO-SOV-1",
+      "faction": "苏联",
+      "name": "毁灭空袭 + 火上浇油 (DesolatorBomb + Flame_Fuel)",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/proto_sov_toxic_flame_airstrike.png"
+    },
+    {
+      "id": "PROTO-SOV-2",
+      "faction": "苏联",
+      "name": "磁力卫星 + 轨道垃圾雨 (MagneticSat + OrbitalRefuse)",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/proto_sov_orbital_satellite.png"
+    },
+    {
+      "id": "PROTO-EMP",
+      "faction": "升阳",
+      "name": "纳米风暴 + 纳米防御 (Nano_Storm + PointDefenseDrones)",
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/proto_emp_nano_storm.png"
+    }
+  ]
+}

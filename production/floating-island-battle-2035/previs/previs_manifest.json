@@ -1,0 +1,27 @@
+{
+  "version": "2.0-director-epic-12scenes",
+  "engine": "WebGL2 1:1 Meter Whitebox + Animated Storm Ocean + Multi-Fleet Choreography",
+  "resolution": "1920x1080",
+  "fps": 24,
+  "master_reel": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/previs/previs_master_reel_12scenes.mp4",
+  "blender_master_script": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/previs/previs_all_12_blender.py",
+  "review_sheets": [
+    "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/previs/previs_review_part1_PV01_04.jpg",
+    "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/previs/previs_review_part2_PV05_08.jpg",
+    "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/previs/previs_review_part3_PV09_12.jpg"
+  ],
+  "scenes": [
+    {"id": "PV-01", "act": 1, "clips": ["M02", "M03"], "file": "pv01_dual_lane_armada.mp4", "entities": 22},
+    {"id": "PV-02", "act": 1, "clips": ["M14", "M15", "M16"], "file": "pv02_giga_ambush_salvo.mp4", "entities": 18},
+    {"id": "PV-03", "act": 2, "clips": ["M19", "M20"], "file": "pv03_iron_fortress_assault.mp4", "entities": 16},
+    {"id": "PV-04", "act": 2, "clips": ["M23", "M24", "M26"], "file": "pv04_mig31_midway_dive.mp4", "entities": 28},
+    {"id": "PV-05", "act": 2, "clips": ["M32", "M33", "M34", "M35"], "file": "pv05_pioneer_apoc_epic.mp4", "entities": 18},
+    {"id": "PV-06", "act": 2, "clips": ["M41", "M42"], "file": "pv06_iron_capsize_zeus.mp4", "entities": 12},
+    {"id": "PV-07", "act": 3, "clips": ["M48", "M49", "M50"], "file": "pv07_missouri_drift.mp4", "entities": 14},
+    {"id": "PV-08", "act": 3, "clips": ["M55", "M56", "M57"], "file": "pv08_v4_missile_pov.mp4", "entities": 14},
+    {"id": "PV-09", "act": 3, "clips": ["M60", "M61", "M62"], "file": "pv09_soviet_orbital_drop.mp4", "entities": 15},
+    {"id": "PV-10", "act": 4, "clips": ["M68", "M69", "M70"], "file": "pv10_reef_shatter_steel.mp4", "entities": 18},
+    {"id": "PV-11", "act": 4, "clips": ["M78", "M80", "M81"], "file": "pv11_cryo_harbinger_zeus.mp4", "entities": 16},
+    {"id": "PV-12", "act": 4, "clips": ["M86", "M87", "M88"], "file": "pv12_cryo_tanya_reef_gate.mp4", "entities": 14}
+  ]
+}

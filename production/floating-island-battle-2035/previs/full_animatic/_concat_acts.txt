@@ -1,0 +1,6 @@
+file '/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/previs/full_animatic/acts/Act1_Animatic.mp4'
+file '/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/previs/full_animatic/acts/Act2_Animatic.mp4'
+file '/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/previs/full_animatic/acts/Act3_Animatic.mp4'
+file '/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/previs/full_animatic/acts/Act4_Animatic.mp4'
+file '/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/previs/full_animatic/acts/Act5_Animatic.mp4'
+file '/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/previs/full_animatic/acts/Act6_Animatic.mp4'
