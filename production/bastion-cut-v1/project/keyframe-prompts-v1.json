@@ -1,0 +1,896 @@
+{
+  "version": "v1.0-bastion-cinematic-keyframes",
+  "project": "bastion-cut-v1",
+  "title": "守坝人 / BASTION: THE DAM",
+  "commander": "伊芙琳·卡特 / Evelyn Carter (BASTION / 堡垒)",
+  "created_at": "2026-12-06",
+  "generator": "Nano Banana 2.1",
+  "aspect_ratio": "16:9",
+  "keyframes_dir": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes",
+  "total_keyframes": 34,
+  "max_reference_images_per_keyframe": 3,
+  "master_blocking_rule": "Evelyn Carter ALWAYS occupies screen-right; dialogue partners, moral/command pressure sources, and hostile forces ALWAYS occupy screen-left.",
+  "reused_canonical_shots": [
+    {
+      "id": "B33",
+      "scene": "S14",
+      "title": "2038 堡垒指挥官动态肖像复用 + 主标题 / 2038 Canonical BASTION Living Portrait Reuse + Main Title",
+      "generation_mode": "REUSE_EXISTING_CLIP",
+      "source_video": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/motion.mp4",
+      "keyframe_required": false,
+      "reason": "Direct canonical living-portrait reuse of motion.mp4 (trimmed to 4.5s + 0.5s fade to black = 5.0s, 0 Flow credits, no keyframe generation required; Carter naturally framed at x=63% screen-right gazing screen-left, leaving left 38% dark architectural negative space for post-composited title card)."
+    }
+  ],
+  "asset_path_note": "All reference_images and output_file paths are strictly verified absolute paths drawn exclusively from the 14 existing canon asset groups and 22 commissioned bastion-cut-v1 asset sheets under /Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/.",
+  "keyframes": [
+    {
+      "id": "B01",
+      "scene": "S01a",
+      "title": "2038 暴雨山谷大坝泄洪闸全景 / 2038 Storm Valley Dam Spillway Wide",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B01-2038-storm-dam-spillway.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "28mm anamorphic, low-angle wide architectural vista looking up-right along colossal dam face",
+      "screen_blocking": {
+        "carter_position": "absent (architectural anchor establishes dam bastion on screen-right)",
+        "counterpart_or_threat_position": "surging black storm reservoir pressure pressing from screen-left against concrete face",
+        "gaze_direction": "camera looks across gorge from lower screen-left up toward reinforced dam bastion on screen-right",
+        "physical_distance_m": "180m architectural scale",
+        "travel_direction": "white spillway water torrents plunging downward right-to-left into storm gorge mist",
+        "blocking_summary": "Massive concrete hydroelectric dam wall anchors screen-right resisting torrential storm reservoir pressure from screen-left."
+      },
+      "asset_ids": [
+        "ENV_VALLEY_DAM_2038"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_dam_2038.png"
+      ],
+      "prompt": "35mm anamorphic live-action cinema still, dramatic low-angle wide shot in heavy overcast 2038 storm rain. A monumental Allied reinforced concrete hydroelectric valley dam rises imposingly across the right two-thirds of the frame, its weathered monolithic sluice piers holding back a swollen dark storm reservoir pressing from screen-left. Roaring plumes of white spillway water thunder down the concrete chutes into boiling gorge mist below while cold amber floodlights glint faintly through wind-driven rain along the upper crest parapet. Grounded Christopher Nolan and Denis Villeneuve wet concrete brutalism, desaturated 5800K steel-blue storm light, rain streaks catching anamorphic glass, fine 35mm film grain, clean photographic frame free of readable signage or typography."
+    },
+    {
+      "id": "B02",
+      "scene": "S01b",
+      "title": "2038 雨夜碎裂测时计微距 / 2038 Gloved Hand & Cracked Brass Chronometer Macro",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B02-2038-cracked-chrono-macro.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "100mm macro anamorphic, ECU centered slightly right-of-center over wet concrete parapet",
+      "screen_blocking": {
+        "carter_position": "Carter's black-gloved right hand enters from screen-right gripping chronometer",
+        "counterpart_or_threat_position": "stormy dark gorge and cold rain bokeh occupy screen-left",
+        "gaze_direction": "macro dial angled slightly toward camera-left matching future handoff geometry",
+        "physical_distance_m": "0.35m macro focal distance",
+        "travel_direction": "steady poised hold on wet stone ledge",
+        "blocking_summary": "2038 Active Carter's gloved hand anchors screen-right holding Marcus's cracked brass mechanical chronometer against cold rain bokeh on screen-left."
+      },
+      "asset_ids": [
+        "PRP_CHRONO_CRACKED",
+        "CHR_BASTION_ACTIVE",
+        "ENV_VALLEY_DAM_2038"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_chrono_cracked_macro.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/turnarounds/v1/active.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_dam_2038.png"
+      ],
+      "prompt": "35mm anamorphic live-action cinema still, extreme macro close-up in driving 2038 night storm rain. Entering from screen-right, the matte black tactical gloved hand and navy structured command-coat cuff of Active Commander Evelyn Carter hold a worn mechanical brass-and-steel pocket chronometer steady above the rain-slicked concrete dam parapet. A sharp slender diagonal hairline crack across the upper-right quadrant of bisects the thick mineral crystal glass over the analog mechanical dial while fine raindrops bead across the brushed brass bezel, catching pale steel-blue storm light and faint warm tungsten reflections from the distant dam crest. Deep shallow depth of field dissolves the rainy gorge to soft cold blue bokeh on screen-left. Tactile wet leather, scratched brass, and wet stone realism, subtle 35mm film grain, uncluttered clean photographic frame."
+    },
+    {
+      "id": "B03",
+      "scene": "S02a",
+      "title": "2023 黄昏大坝：马库斯与青年卡特并肩 / 2023 Dusk Dam Crest — Marcus & Young Carter",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B03-2023-dam-dusk-walk.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, medium two-shot along concrete dam walkway at golden-slate dusk",
+      "screen_blocking": {
+        "carter_position": "28yo Young Officer Evelyn Carter positioned screen-right facing slightly screen-left",
+        "counterpart_or_threat_position": "Marcus Carter positioned screen-left facing slightly screen-right",
+        "gaze_direction": "Marcus gazes screen-right toward Evelyn and spillway; Evelyn gazes screen-left toward Marcus",
+        "physical_distance_m": "0.8m standing shoulder-to-shoulder spacing along dam rail",
+        "travel_direction": "calm poised stillness leaning near concrete parapet",
+        "blocking_summary": "S02 lock: Marcus on screen-left, 28yo Young Carter on screen-right, exact 0.8m physical spacing along the 2023 dusk dam parapet."
+      },
+      "asset_ids": [
+        "CHR_MARCUS_ENGINEER",
+        "CHR_BASTION_YOUNG",
+        "ENV_VALLEY_DAM_2023"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_marcus_engineer_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/turnarounds/v1/young.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_dam_2023_dusk.png"
+      ],
+      "prompt": "35mm anamorphic live-action cinema still, intimate medium two-shot on the upper concrete walkway of the hydroelectric valley dam at warm 2023 golden-slate dusk. Positioned on screen-left, civil hydroelectric engineer Marcus Carter (matching chr_marcus_engineer_turnaround.png, weathered practical canvas work jacket over collared shirt, warm steady posture) stands 0.8 meters away facing screen-right beside 28-year-old Young Officer Evelyn Carter on screen-right (exact facial identity from young.png: dignified young Black woman, warm brown skin, natural dark tightly curled hair without grey, wearing her clean early-career navy Allied junior officer coat with minimal insignia). Both rest hands lightly near the concrete spillway parapet as warm sunset amber glints off calm valley water and mist below. Both keep their mouths calmly closed in quiet unspoken understanding, natural skin texture, warm 4300K twilight mixed with cool slate river mist, fine 35mm film grain."
+    },
+    {
+      "id": "B04",
+      "scene": "S02b",
+      "title": "2023 交接完好测时计微距（左递右接） / 2023 Intact Chronometer Handoff Macro",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B04-2023-chrono-handoff-macro.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "85mm macro anamorphic, tight handoff insert crossing horizontal axis left-to-right",
+      "screen_blocking": {
+        "carter_position": "28yo Young Carter's open bare warm-brown hand receives from screen-right",
+        "counterpart_or_threat_position": "Marcus's weathered engineer hand extends from screen-left offering intact chronometer",
+        "gaze_direction": "horizontal visual bridge from screen-left palm to screen-right palm",
+        "physical_distance_m": "0.8m body separation, hands meeting at center frame",
+        "travel_direction": "left-to-right physical handoff of intact brass chronometer",
+        "blocking_summary": "S02 handoff lock: Marcus's hand from screen-left passes the intact brass chronometer left-to-right into 28yo Young Carter's waiting hand on screen-right."
+      },
+      "asset_ids": [
+        "PRP_CHRONO_INTACT",
+        "CHR_BASTION_YOUNG",
+        "ENV_VALLEY_DAM_2023"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_chrono_intact_macro.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/turnarounds/v1/young.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_dam_2023_dusk.png"
+      ],
+      "prompt": "35mm anamorphic live-action cinema still, tight close-up insert over the sunlit concrete dam parapet at 2023 golden dusk. Entering from screen-left, Marcus's weathered bare engineer hand and rolled canvas cuff gently pass an intact, pristine mechanical brass-and-steel pocket chronometer (matching prp_chrono_intact_macro.png, spotless clear domed crystal glass, polished fine mechanical dial and brass crown) left-to-right into the open bare warm-brown palm and crisp early-career navy sleeve cuff of 28-year-old Evelyn Carter entering from screen-right. Warm sunset amber rim light catches fine skin texture, brass bevels, and softly blurred shimmering river reservoir water in the deep dusk valley behind. Grounded tactile film realism, shallow 85mm anamorphic depth of field, subtle 35mm film grain."
+    },
+    {
+      "id": "B05",
+      "scene": "S02c",
+      "title": "2023 马库斯黄昏叮嘱（原生英语对白） / 2023 Marcus Dusk Dialogue — Holding the Dam",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B05-2023-marcus-dam-dialogue.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "65mm anamorphic, OTS medium close-up past Young Carter's right shoulder onto Marcus",
+      "screen_blocking": {
+        "carter_position": "28yo Young Carter's right shoulder and dark curled profile softly blurred in screen-right foreground",
+        "counterpart_or_threat_position": "Marcus positioned sharply at screen-left one-third facing screen-right",
+        "gaze_direction": "Marcus holds warm earnest eye contact toward screen-right (Evelyn)",
+        "physical_distance_m": "0.8m intimate standing distance across dam walkway",
+        "travel_direction": "locked observational dialogue framing",
+        "blocking_summary": "S02 dialogue lock: Marcus at screen-left 1/3 facing screen-right speaking; Young Carter's right shoulder anchors screen-right foreground at 0.8m."
+      },
+      "asset_ids": [
+        "CHR_MARCUS_ENGINEER",
+        "CHR_BASTION_YOUNG",
+        "ENV_VALLEY_DAM_2023"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_marcus_engineer_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/turnarounds/v1/young.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_dam_2023_dusk.png"
+      ],
+      "prompt": "35mm anamorphic live-action cinema still, over-the-shoulder medium close-up at 2023 golden-slate dusk on the hydroelectric dam crest. Anchoring the soft-focus foreground on screen-right is the navy junior-officer right shoulder and silhouette edge of 28-year-old Evelyn Carter. Standing 0.8 meters away in crisp focus at the screen-left one-third, civil engineer Marcus Carter (exact identity from chr_marcus_engineer_turnaround.png, practical weathered work jacket) faces screen-right toward Evelyn with quiet gravity and steady affection in his eyes, poised just before speaking. Behind him stretches the vast dusk valley river glowing with warm amber twilight reflections and cool blue mountain mist. Naturalistic skin pores, warm golden rim light across Marcus's cheekbone, cinematic 65mm shallow depth of field, subtle 35mm film grain."
+    },
+    {
+      "id": "B06",
+      "scene": "S03",
+      "title": "2023 盟军深海低温算力集群启动 / 2023 Allied Deep-Sea Compute Cluster Activation",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B06-2023-deepsea-compute-cluster.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "WS / 28mm Anamorphic / centered deep-sea vertical approach",
+      "screen_blocking": {
+        "carter_position": "No people (industrial macro-environment shot)",
+        "counterpart_or_threat_position": "Symmetrical colossal deep-sea cryo-compute pylons and FutureTech gamma-proton core centered in dark abyssal trench",
+        "gaze_and_motion_axis": "Vertical forward push along center axis; cold cyan bubbles rise upward",
+        "physical_distance": "Wide abyssal scale"
+      },
+      "asset_ids": [
+        "ENV_DEEPSEA_CLUSTER"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/BG_DEEPSEA-bg-deepsea-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_DEEPSEA_FLOW-x-deepsea-flow.jpg"
+      ],
+      "prompt": "35mm anamorphic live-action sci-fi cinema still, 16:9 widescreen, symmetrical wide abyssal establishing shot deep beneath the dark ocean floor in 2023 (directly matching the industrial design of the reference deep-sea compute cluster). Towering matte dark-slate Allied underwater server monoliths and insulated seawater cooling manifolds flank a central FutureTech gamma-proton power core igniting in stark clinical icy cyan-blue illumination. Dense curtains of fine thermal cooling bubbles stream upward through murky cold abyssal water, catching crisp blue optical volumetric shafts. Grounded Andor and Denis Villeneuve heavy underwater industrial realism, zero people, subtle 35mm film grain, strictly zero text, zero numbers, zero watermark."
+    },
+    {
+      "id": "B07",
+      "scene": "S03",
+      "title": "2023-2034 冰冻直升机掠云与宙斯战舰合拢 / Allied Cryocopters & Zeus Battleship Drydock",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B07-2034-cryocopters-zeus-drydock.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "EWS / 32mm Anamorphic / left-to-right aerial tracking sweep",
+      "screen_blocking": {
+        "carter_position": "No people (Allied aerial-naval buildup)",
+        "counterpart_or_threat_position": "Formation of Allied Cryocopters flying strictly left-to-right across storm clouds above colossal Allied Zeus battleship hull pointing screen-right in cavernous drydock",
+        "gaze_and_motion_axis": "Unified left-to-right Allied aerial momentum",
+        "physical_distance": "Monumental aerial scale"
+      },
+      "asset_ids": [
+        "VEH_ALLIED_CRYOCOPTER",
+        "VEH_ZEUS_AIRSHIP"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/veh_allied_cryocopter_concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_ZEUS-zeus-air-v1.png"
+      ],
+      "prompt": "35mm anamorphic live-action sci-fi war cinema still, 16:9 widescreen, monumental aerial wide shot in cold overcast twilight skies. In the upper-mid foreground, a tight squadron of three heavy-industrial Allied Cryocopters (exact matte deep-navy and weathered cold-silver twin-rotor chassis and frosted chin cryo-emitters from the first reference) banks crisply LEFT-TO-RIGHT slicing through cold grey storm clouds, trailing delicate wispy icy-cyan condensation vapor. Far below through a break in the clouds looms a colossal armored Allied Zeus warship (matching the second reference, massive bow oriented screen-right) completing final assembly inside a floodlit oceanic drydock with cold blue welding arcs. Grounded realistic aerospace tonnage, subtle 35mm film grain, strictly zero text, zero hull numbers, zero watermark."
+    },
+    {
+      "id": "B08",
+      "scene": "S03",
+      "title": "2034 山谷居民区断电与远山冷蓝军工塔 / 2034 Valley Blackout vs Lit Military Ridge",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B08-2034-valley-town-blackout.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "EWS / 32mm Anamorphic / high ridge static-slow-drift overlooking valley",
+      "screen_blocking": {
+        "carter_position": "No people (socio-political establishing vista)",
+        "counterpart_or_threat_position": "Humbler civilian valley town plunged into near-total blackness across lower-left and center; colossal Allied brutalist cryo-power complex blazing cold cyan-blue on upper-right mountain ridge",
+        "gaze_and_motion_axis": "Blackout wave propagates left-to-right across valley blocks toward dark shadow",
+        "physical_distance": "Wide valley overview"
+      },
+      "asset_ids": [
+        "ENV_VALLEY_TOWN_BLACKOUT"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_town_blackout.png"
+      ],
+      "prompt": "35mm anamorphic live-action socio-political drama cinema still, 16:9 widescreen, elevated ridge wide shot at freezing 2034 winter night matching the reference landscape. Across the lower-left and center valley floor, hundreds of modest working-class houses and silent lanes lie plunged in bleak rolling blackout darkness—a few faint warm residential streetlamps on the right side flickering down toward extinction while only two tiny distant windows glow with fragile orange candlelight. In brutal contrast, crowning the mountain ridgeline on UPPER SCREEN-RIGHT, the colossal brutalist Allied military-industrial cryo-power complex blazes relentlessly in stark cold cyan-blue work lighting beneath drifting white steam clouds. Sicario and Andor austere night realism, subtle 35mm film grain, strictly zero people, zero text, zero watermark."
+    },
+    {
+      "id": "B09",
+      "scene": "S03",
+      "title": "2034 停电窗前：9岁玛雅烛光写作业 / 2034 Blackout Window — 9yo Maya Candlelight Homework",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B09-2034-maya-candlelight-homework.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "MCU / 50mm Anamorphic / intimate gentle push-in highlighting Maya's small hand",
+      "screen_blocking": {
+        "carter_position": "No Carter; 9-year-old daughter Maya positioned screen-left-of-center leaning quietly over wooden table",
+        "counterpart_or_threat_position": "Single burning white pillar candle centered beside Maya's small warm-brown hand gripping a wooden pencil clearly legible in lower foreground (visual anchor for B16 child hand echo); dark rain-beaded window on screen-right revealing tiny cold cyan-blue glow of distant ridge cooling towers",
+        "gaze_and_motion_axis": "Maya looks downward quietly at blank/lined notebook page; lips calmly closed",
+        "physical_distance": "Intimate 1.0m tabletop framing"
+      },
+      "asset_ids": [
+        "CHR_MAYA_CHILD",
+        "ENV_CARTER_KITCHEN_CANDLE"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_maya_child_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_carter_kitchen_candle.png"
+      ],
+      "prompt": "35mm anamorphic live-action cinema still, 16:9 widescreen, deeply intimate medium close-up inside a dark power-outage family room at night (matching the warm candlelight kitchen aesthetic of the second reference). Positioned at SCREEN-LEFT-OF-CENTER, 9-year-old Black girl Maya (exact face, natural short braided twists, and cozy dark-navy chunky knit sweater from the first reference) bends quietly over an old oak table with her mouth peacefully closed, concentrating on homework. In crisp lower-center foreground focus, her small, fragile young child's warm-brown hand grips a plain wooden pencil resting on a faintly ruled paper notebook (strictly zero readable text or letters on paper), bathed in the soft 2300K golden glow of a single melting white candle in a ceramic saucer at center. Through the dark rain-beaded timber window on SCREEN-RIGHT, the distant blackout mountain ridge shows the tiny cold cyan-blue glare of military-industrial cooling towers. Barry Lyndon natural candlelight realism, shallow 50mm depth of field, subtle 35mm film grain, strictly zero text, zero watermark."
+    },
+    {
+      "id": "B10",
+      "scene": "S04a",
+      "title": "2035 盟军舰桥：舷窗海战与卡特对峙 / 2035 Allied Bridge — Viewport Battle & Dispatch Arrival",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B10-2035-bridge-viewport-standoff.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "35mm anamorphic, medium-wide bridge interior framing viewport on left and Carter on right",
+      "screen_blocking": {
+        "carter_position": "42yo 2035 Carter stands upright on screen-right facing screen-left",
+        "counterpart_or_threat_position": "armored bridge viewport showing distant sea battle flames and Comms Officer occupy screen-left",
+        "gaze_direction": "Carter looks intensely screen-left across bridge toward viewport and approaching Comms Officer",
+        "physical_distance_m": "1.5m distance between Comms Officer (left) and Carter (right)",
+        "travel_direction": "Comms Officer steps from left console toward Carter at 1.5m mark",
+        "blocking_summary": "S04 lock: sea-battle viewport and Comms Officer on screen-left; 2035 Carter on screen-right separated by 1.5m."
+      },
+      "asset_ids": [
+        "CHR_CARTER_2035_BRIDGE",
+        "CHR_COMMS_OFFICER_2035",
+        "ENV_ALLIED_BRIDGE_2035"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_carter_2035_bridge_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_comms_officer_2035_concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_allied_bridge_2035.png"
+      ],
+      "prompt": "35mm anamorphic live-action naval thriller cinema still, medium-wide shot inside the rain-streaked steel command bridge of an Allied flagship in 2035 (matching env_allied_bridge_2035.png). Through the wide angled armored viewport dominating screen-left, distant orange fires and thick dark smoke billow across the stormy Pacific sea. Standing 1.5 meters left of center in front of the glowing consoles is the tense Allied Communications Officer (matching chr_comms_officer_2035_concept.png) holding a sealed encrypted dispatch pad toward screen-right. Anchoring screen-right in composed rigid posture is 42-year-old Commander Evelyn Carter (exact pre-implant 2035 identity from chr_carter_2035_bridge_turnaround.png: mature Black woman with early silver touches in short tightly curled hair, crisp structured navy Allied naval bridge jacket, clean natural temple and neck with complete pre-implant human appearance), staring hard screen-left with lips tightly closed. Cool steel-blue instrument glow contrasting with distant orange firelight through wet glass, tactile naval steel realism, subtle 35mm film grain."
+    },
+    {
+      "id": "B11",
+      "scene": "S04b",
+      "title": "2035 通讯官传达零级撤退命令（原生英语对白） / 2035 Comms Officer Priority Zero Order",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B11-2035-comms-priority-zero.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, locked MCU angled slightly right on Comms Officer at screen-left",
+      "screen_blocking": {
+        "carter_position": "Carter's navy shoulder edge anchors deep soft-focus screen-right edge",
+        "counterpart_or_threat_position": "Comms Officer positioned at screen-left facing screen-right with burning sea viewport behind left",
+        "gaze_direction": "Comms Officer directs uneasy urgent gaze screen-right toward Carter",
+        "physical_distance_m": "1.5m across bridge tactical console",
+        "travel_direction": "locked dialogue tripod framing",
+        "blocking_summary": "S04 dialogue lock: Comms Officer on screen-left facing screen-right reporting Priority Zero withdrawal order across 1.5m gap."
+      },
+      "asset_ids": [
+        "CHR_COMMS_OFFICER_2035",
+        "ENV_ALLIED_BRIDGE_2035"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_comms_officer_2035_concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_allied_bridge_2035.png"
+      ],
+      "prompt": "35mm anamorphic live-action naval drama cinema still, medium close-up inside the dim 2035 Allied flagship bridge. Positioned firmly on screen-left facing screen-right toward Commander Carter 1.5 meters away is the young Allied Communications Officer (exact identity and slate-navy uniform from chr_comms_officer_2035_concept.png), holding a glowing muted-blue dispatch slate at chest height with strained eyes and tightened jaw, poised to deliver a devastating order. Behind him through the rain-beaded armored viewport on far screen-left, distant dark smoke plumes and flickering orange naval shell flashes drift across the stormy gray Pacific. Cold 5600K naval bridge console light across his face, natural perspiration and skin texture, shallow anamorphic depth of field, subtle 35mm film grain."
+    },
+    {
+      "id": "B12",
+      "scene": "S04c",
+      "title": "2035 卡特舰桥冷峻质问（原生英语对白） / 2035 Carter Bridge Challenge Dialogue",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B12-2035-carter-bridge-challenge.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "65mm anamorphic, locked tight MCU on 2035 Carter at screen-right facing screen-left",
+      "screen_blocking": {
+        "carter_position": "42yo 2035 Carter positioned firmly on screen-right facing screen-left",
+        "counterpart_or_threat_position": "blurred foreground shoulder edge of Comms Officer and stormy bridge light occupy screen-left",
+        "gaze_direction": "Carter's piercing incredulous gaze locks directly screen-left toward Comms Officer",
+        "physical_distance_m": "1.5m across bridge console",
+        "travel_direction": "locked intense dialogue tripod framing",
+        "blocking_summary": "S04 dialogue lock: 2035 Carter positioned screen-right facing screen-left challenging the Priority Zero withdrawal order at 1.5m."
+      },
+      "asset_ids": [
+        "CHR_CARTER_2035_BRIDGE",
+        "ENV_ALLIED_BRIDGE_2035"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_carter_2035_bridge_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_allied_bridge_2035.png"
+      ],
+      "prompt": "35mm anamorphic live-action naval thriller cinema still, tight medium close-up inside the 2035 Allied flagship bridge. Anchoring screen-right in three-quarter profile facing screen-left toward the Communications Officer 1.5 meters away is 42-year-old Commander Evelyn Carter (exact pre-implant identity from chr_carter_2035_bridge_turnaround.png: dignified mature Black woman, warm brown skin, short tightly curled dark hair with subtle early silver threads, structured navy Allied bridge uniform collar, clean organic human skin at temples). Cold cyan console reflections and faint distant orange explosion glints catch her sharp incredulous eyes as she holds an unyielding stare toward screen-left. Dark steel bulkhead framing behind her, realistic skin texture, shallow 65mm anamorphic bokeh, fine 35mm film grain."
+    },
+    {
+      "id": "B13",
+      "scene": "S05a",
+      "title": "2035 盟军右转撤离与苏军左向右倒戈炮击 / 2035 Allied Withdrawal & Soviet Crossfire",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B13-2035-withdrawal-soviet-crossfire.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "35mm anamorphic, dramatic wide maritime crossfire tracking shot",
+      "screen_blocking": {
+        "carter_position": "Allied Assault Destroyers bank away on screen-right executing withdrawal",
+        "counterpart_or_threat_position": "Soviet Dreadnoughts on screen-left turn turrets and launch rocket salvos left-to-right",
+        "gaze_direction": "ballistic fire arcs violently left-to-right across the churning sea",
+        "physical_distance_m": "500m naval engagement corridor",
+        "travel_direction": "Allied ships turning away on screen-right; Soviet rocket trails flying left-to-right",
+        "blocking_summary": "S05 lock: Allied warships peel away on screen-right while betrayed Soviet Dreadnoughts on screen-left unleash heavy fire left-to-right."
+      },
+      "asset_ids": [
+        "ENV_CROSSFIRE_2035",
+        "VEH_ALLIED_DESTROYER",
+        "VEH_SOVIET_DREADNOUGHT"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-crossfire-start-r2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_ASSAULT_DESTROYER_R2-d23-assault-destroyer-r2.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_DREADNOUGHT-d23-dreadnought.jpg"
+      ],
+      "prompt": "35mm anamorphic live-action naval war cinema still, chaotic wide maritime battle frame grounded in d23-crossfire-start-r2.png. On screen-left, heavy industrial Soviet Dreadnought rocket warships (matching D23_DREADNOUGHT-d23-dreadnought.jpg) belch roaring orange-white exhaust plumes as blazing V4-style heavy bombardment rockets arc aggressively left-to-right through rain-choked storm skies. On screen-right, blue-gray Allied Assault Destroyers (matching D23_ASSAULT_DESTROYER_R2-d23-assault-destroyer-r2.jpg) carve hard foaming white turning wakes as they bank sharply away in reluctant withdrawal while towering shell geysers erupt across their stern. Cold storm steel-blue water violently lit by blazing orange rocket fire, realistic sea spray, fine 35mm film grain."
+    },
+    {
+      "id": "B14",
+      "scene": "S05b",
+      "title": "2035 火箭炮自右上劈中中央孤礁暴露钢铁外壁 / 2035 Rocket Strike Exposes Secret Reef Base",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B14-2035-rocket-strike-reef-reveal.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "35mm anamorphic, dramatic wide coastal impact shot centered on jagged reef island",
+      "screen_blocking": {
+        "carter_position": "secret Allied subsea facility concealed inside central reef core",
+        "counterpart_or_threat_position": "heavy incendiary rocket salvo plunges diagonally from upper screen-right into central coral reef",
+        "gaze_direction": "diagonal fiery trajectory from upper screen-right to dead-center reef peak",
+        "physical_distance_m": "300m island reveal vista",
+        "travel_direction": "rocket warheads diving upper-right to center, blowing outer rock away to reveal dark armored steel wall",
+        "blocking_summary": "S05 reef reveal lock: heavy rocket salvo streaks diagonally down from upper screen-right striking the central coral reef island, cracking rock to expose reinforced steel facility walls."
+      },
+      "asset_ids": [
+        "ENV_REEF_INTACT",
+        "ENV_REEF_REVEAL",
+        "VEH_SOVIET_DREADNOUGHT"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/REEF_INTACT_START-reef-intact-start-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/S_REEF-reef-reveal-v1.png"
+      ],
+      "prompt": "35mm anamorphic live-action sci-fi war cinema still, dramatic wide coastal shot centered on a lone jagged volcanic coral reef island rising from storm-lashed dark Pacific waves (bridging REEF_INTACT_START-reef-intact-start-v1.png and S_REEF-reef-reveal-v1.png). Streaking steeply down from upper screen-right in blazing white-orange smoke trails, heavy bombardment rockets slam directly into the central reef cliff face; a violent shockwave of shattered dark basalt rock, coral dust, and foaming sea mist blasts outward, tearing open the island facade to expose colossal riveted dark-steel military bulkhead walls and cold glowing subsea ventilation vents hidden inside the reef. Grounded military spectacle, storm overcast 5800K lighting cut by bright fiery impact flash, subtle 35mm film grain."
+    },
+    {
+      "id": "B15",
+      "scene": "S06a",
+      "title": "2035 深海礁底坞紧急撤离：低温舱左向右推运 / 2035 Subsea Reef Dock Emergency Cryo-Pod Evacuation",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B15-2035-reef-dock-cryo-evac.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "35mm anamorphic, low handheld-style medium-wide tracking shot across wet concrete dock",
+      "screen_blocking": {
+        "carter_position": "Allied evacuation transport ramp waits open on screen-right",
+        "counterpart_or_threat_position": "sealed frosted cryo-containment pods and armored data cases roll left-to-right across steamy subsea dock",
+        "gaze_direction": "urgent lateral evacuation traffic sweeps screen-left to screen-right",
+        "physical_distance_m": "8m wet subterranean dock corridor",
+        "travel_direction": "cryo-pods and armored cases wheeled left-to-right toward waiting evacuation craft on screen-right",
+        "blocking_summary": "S06 lock: frosted cryo-pods and armored data cases are urgently wheeled left-to-right across the red-flashing subsea reef dock toward the waiting evacuation craft on screen-right."
+      },
+      "asset_ids": [
+        "ENV_REEF_SUB_DOCK",
+        "ENV_EVAC_START",
+        "PRP_DATA_CASE"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_reef_sub_dock_2035.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-evac-start.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_DATA_CASE-d23-data-case.jpg"
+      ],
+      "prompt": "35mm anamorphic live-action sci-fi thriller cinema still, urgent medium-wide shot inside the flooded, steam-filled subterranean Allied subsea reef evacuation dock (matching env_reef_sub_dock_2035.png and d23-evac-start.png). Rotating crimson emergency strobes and cold steel-blue overhead tubes reflect off wet dark concrete floors while rushing armored logistics personnel push heavy frosted cylindrical cryo-containment pods on steel gurneys and carry locked metallic Allied data cases (matching D23_DATA_CASE-d23-data-case.jpg) rapidly from screen-left toward the lowered boarding ramp of an armored amphibious evacuation craft waiting on screen-right. Billowing cold white cryo-vapor and falling ceiling condensation dust evoke urgent collapse, grounded industrial realism, subtle 35mm film grain."
+    },
+    {
+      "id": "B16",
+      "scene": "S06b",
+      "title": "2035 低温舱霜窗孩童手掌微距 / 2035 Frosted Cryo-Pod Child's Hand Physical Macro",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B16-2035-cryo-pod-child-hand.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "100mm macro anamorphic, pure physical ECU on frosted oval cryo-pod viewport",
+      "screen_blocking": {
+        "carter_position": "observer perspective looking down-left into passing cryo-pod window",
+        "counterpart_or_threat_position": "frosted viewport centered slightly left of axis as gurney rolls left-to-right",
+        "gaze_direction": "intimate physical macro focus directly onto tiny palm pressed inside frost-ringed glass",
+        "physical_distance_m": "0.3m extreme physical macro",
+        "travel_direction": "slow lateral drift of cryo-pod carriage left-to-right",
+        "blocking_summary": "S06 reveal lock: pure physical macro of a tiny human child's hand pressed faintly inside the ice-frosted glass viewport of a passing Allied cryo-pod."
+      },
+      "asset_ids": [
+        "PRP_CRYO_POD_CHILD_HAND",
+        "ENV_REEF_SUB_DOCK"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_cryo_pod_child_hand_macro.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_reef_sub_dock_2035.png"
+      ],
+      "prompt": "35mm anamorphic live-action cinema still, haunting extreme physical macro close-up of the heavy riveted matte-steel viewport window of a medical-military cryo-containment pod (exact tactile design from prp_cryo_pod_child_hand_macro.png). Thick crystalline ice frost and beaded condensation coat the cold glass; pressed softly from inside against the translucent fogged pane is the unmistakable tiny pale silhouette of a young child's open palm and slender fingers, illuminated from within by a sickly pale cyan-blue cryo glow while distant red emergency light glints along the scratched outer steel bolts. Wisps of dense white liquid-nitrogen mist drift across the outer rim. Pure devastating physical realism, razor-sharp ice crystal texture, shallow macro depth of field, fine 35mm film grain."
+    },
+    {
+      "id": "B17",
+      "scene": "S06c",
+      "title": "2035 礁底坞卡特静默震骇凝视 / 2035 Carter Frozen in Silent Realization at Reef Dock",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B17-2035-carter-dock-horror.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "85mm anamorphic, tight emotional MCU on Carter screen-right looking sharply down-left",
+      "screen_blocking": {
+        "carter_position": "42yo 2035 Carter stands frozen on screen-right",
+        "counterpart_or_threat_position": "passing frosted cryo-pod blue glow illuminates her face from lower screen-left",
+        "gaze_direction": "Carter stares sharply downward toward lower screen-left (the child's hand inside the cryo-pod)",
+        "physical_distance_m": "1.2m standing beside rolling cryo-gurney",
+        "travel_direction": "Carter stands motionless as blurred cryo-vapor drifts left-to-right past lower foreground",
+        "blocking_summary": "S06 reaction lock: 2035 Carter stands immobilized on screen-right staring sharply down-left at the passing cryo-pod in stunned silent horror."
+      },
+      "asset_ids": [
+        "CHR_CARTER_2035_BRIDGE",
+        "ENV_REEF_SUB_DOCK",
+        "PRP_CRYO_POD_CHILD_HAND"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_carter_2035_bridge_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_reef_sub_dock_2035.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_cryo_pod_child_hand_macro.png"
+      ],
+      "prompt": "35mm anamorphic live-action thriller cinema still, tight intimate medium close-up inside the steaming subterranean subsea reef dock. Standing completely immobilized on screen-right is 42-year-old Commander Evelyn Carter (exact pre-implant identity from chr_carter_2035_bridge_turnaround.png, rain-damp navy Allied bridge coat, fine silver-touched short tight curls), her eyes wide with cold devastated horror as she stares sharply downward toward lower screen-left at the passing cryo-pod. Pale cyan cryo-light from lower screen-left catches the moisture in her eyes and illuminates her stunned face while pulsing crimson dock emergency light brushes the concrete shadow behind her right shoulder. Her jaw is clenched and her lips remain tightly closed in stunned silence, drifting white cold vapor curling past lower screen-left, realistic skin pores, subtle 35mm film grain."
+    },
+    {
+      "id": "B18",
+      "scene": "S07",
+      "title": "2035 战后灰雨广场：虚伪礼花巨屏与流离平民 / 2035 Post-Battle Rainy Plaza & Displaced Civilians",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B18-2035-homefront-plaza-rain.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "WS / 28mm Anamorphic / slow sober lateral tracking left-to-right",
+      "screen_blocking": {
+        "carter_position": "No Carter (homefront social-contrast establishing shot)",
+        "counterpart_or_threat_position": "Enormous weathered LED propaganda screen mounted on upper-left brutalist facade broadcasting hollow golden fireworks over abstract silhouettes; weary umbrella-carrying displaced civilians trudging slowly left-to-right across rain-slicked plaza below",
+        "gaze_and_motion_axis": "Steady somber left-to-right civilian movement across lower frame",
+        "physical_distance": "Wide urban square scale"
+      },
+      "asset_ids": [
+        "ENV_HOMEFRONT_PLAZA_2035"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_homefront_plaza_2035.png"
+      ],
+      "prompt": "35mm anamorphic live-action socio-political cinema still, 16:9 widescreen, somber wide shot in a rain-drenched Allied brutalist metropolitan plaza following the 2035 battle (directly inheriting the dark charcoal-olive concrete architecture and upper-left weathered LED display from the reference image). High on the UPPER-LEFT concrete tower wall, the massive outdoor LED propaganda screen radiates hollow artificial warm-gold celebratory fireworks bursts above dark abstract monumental silhouettes with realistic rain mist halation and STRICTLY ZERO text, zero slogans, and zero letters. Across the glistening wet granite pavement below, a silent weary stream of ordinary civilians in muted dark wool coats holding matte black umbrellas and pulling battered rolling suitcases trudges slowly LEFT-TO-RIGHT through heavy grey drizzle, completely ignoring the screen above. Children of Men and Andor wartime exhaustion realism, subtle 35mm film grain, strictly zero text, zero watermark."
+    },
+    {
+      "id": "B19",
+      "scene": "S08a",
+      "title": "2035 烛光餐桌：电网账册与沙发熟睡玛雅 / 2035 Candlelit Kitchen — Grid Ledgers & Sleeping Maya",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B19-2035-kitchen-ledgers-maya.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, medium two-plane domestic tableau across 1.2m candlelit wooden dining table",
+      "screen_blocking": {
+        "carter_position": "Home-uniform Carter sits on screen-right edge of the 1.2m wooden dining table",
+        "counterpart_or_threat_position": "Marcus sits on screen-left spreading bound power-grid ledgers; young Maya sleeps on sofa in center-left background",
+        "gaze_direction": "eyes drawn from bound grid ledgers across 1.2m table toward sleeping Maya on center-left sofa",
+        "physical_distance_m": "1.2m dining table width separating Marcus (left) and Carter (right)",
+        "travel_direction": "Marcus's hands slide heavy bound ledgers slightly left-to-right across table toward candle center",
+        "blocking_summary": "S08 master geography lock: Marcus on screen-left, Home-Uniform Carter on screen-right across exact 1.2m candlelit wooden dining table, young daughter Maya asleep on center-left background sofa."
+      },
+      "asset_ids": [
+        "ENV_CARTER_KITCHEN_CANDLE",
+        "PRP_GRID_LEDGERS",
+        "CHR_MAYA_CHILD"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_carter_kitchen_candle.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_grid_ledgers_macro.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_maya_child_turnaround.png"
+      ],
+      "prompt": "35mm anamorphic live-action intimate domestic drama still, warm candlelit medium shot inside the blackout-darkened Carter family kitchen (matching env_carter_kitchen_candle.png). Across the foreground 1.2-meter worn wooden dining table, thick weathered cloth-bound power-grid audit ledgers and tabbed folders (exact prop texture from prp_grid_ledgers_macro.png, natural paper folds and abstract ink columns without readable text) sit illuminated by two tall flickering beeswax candles in glass holders. Marcus's engineer hands rest on the ledger stack from screen-left while Carter's tired forearm rests on the table edge from screen-right. Visible in warm soft focus in the center-left living room background, young daughter Maya (exact likeness from chr_maya_child_turnaround.png, young Black girl around 8 years old in cozy knit pajamas) sleeps curled peacefully beneath a blanket on the worn sofa. Rich warm 2300K candlelight contrasting with cold rain-streaked blue night outside the kitchen window, intimate Roger Deakins chiaroscuro, fine 35mm film grain."
+    },
+    {
+      "id": "B20",
+      "scene": "S08b",
+      "title": "2035 烛光餐桌：马库斯执意作证（原生英语对白） / 2035 Marcus Kitchen Dialogue — Who Holds the Dam",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B20-2035-marcus-kitchen-dialogue.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "65mm anamorphic, locked intimate MCU across 1.2m candlelit table on Marcus at screen-left",
+      "screen_blocking": {
+        "carter_position": "Carter's soft-focus right shoulder anchors far screen-right foreground edge",
+        "counterpart_or_threat_position": "Marcus sits at screen-left facing screen-right with stacked grid ledgers before him and soft background glimpse of sleeping Maya center-left",
+        "gaze_direction": "Marcus holds resolute, aching eye contact screen-right toward Evelyn",
+        "physical_distance_m": "1.2m wooden dining table width",
+        "travel_direction": "locked intimate dialogue framing",
+        "blocking_summary": "S08 dialogue lock: Marcus positioned on screen-left across 1.2m candlelit dining table facing screen-right speaking to Evelyn."
+      },
+      "asset_ids": [
+        "CHR_MARCUS_ENGINEER",
+        "ENV_CARTER_KITCHEN_CANDLE",
+        "PRP_GRID_LEDGERS"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_marcus_engineer_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_carter_kitchen_candle.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_grid_ledgers_macro.png"
+      ],
+      "prompt": "35mm anamorphic live-action domestic thriller cinema still, intimate medium close-up inside the blackout-darkened Carter kitchen lit by warm flickering candlelight. Seated on screen-left across the 1.2-meter wooden table facing screen-right toward Evelyn is Marcus Carter (exact identity from chr_marcus_engineer_turnaround.png, wearing his rolled-sleeve work shirt), one weathered hand resting solidly atop the thick bound power-grid ledgers (matching prp_grid_ledgers_macro.png) beside a warm glowing candle flame. His tired eyes burn with quiet moral resolve aimed squarely screen-right; behind him in deep warm soft-focus center-left darkness lies the cozy couch silhouette. Warm golden 2300K candlelight dancing softly across his cheekbones against deep shadowy blue kitchen walls, organic film skin texture, subtle 35mm film grain."
+    },
+    {
+      "id": "B21",
+      "scene": "S08c",
+      "title": "2035 烛光餐桌：卡特含泪预警（原生英语对白） / 2035 Carter Kitchen Warning Dialogue",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B21-2035-carter-kitchen-dialogue.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "65mm anamorphic, locked intimate MCU across 1.2m candlelit table on Carter at screen-right",
+      "screen_blocking": {
+        "carter_position": "Home-uniform Carter sits on screen-right facing screen-left across 1.2m candlelit table",
+        "counterpart_or_threat_position": "Marcus's soft-focus shoulder sits off screen-left; warm candle glow rises from lower screen-left, soft blurred living-room sofa depth behind",
+        "gaze_direction": "Carter pleads earnestly screen-left toward Marcus with a flickered glance toward sleeping Maya",
+        "physical_distance_m": "1.2m wooden dining table width",
+        "travel_direction": "locked intimate dialogue framing",
+        "blocking_summary": "S08 dialogue lock: Home-uniform Carter positioned on screen-right across 1.2m candlelit table facing screen-left warning Marcus."
+      },
+      "asset_ids": [
+        "CHR_CARTER_HOME_UNIFORM",
+        "ENV_CARTER_KITCHEN_CANDLE",
+        "CHR_MAYA_CHILD"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_carter_home_uniform_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_carter_kitchen_candle.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_maya_child_turnaround.png"
+      ],
+      "prompt": "35mm anamorphic live-action domestic thriller cinema still, intimate medium close-up inside the candlelit Carter kitchen during the 2035 blackout. Seated firmly on screen-right facing screen-left across the 1.2-meter wooden table is 42-year-old Evelyn Carter in her unbuttoned navy home service uniform (exact likeness and attire from chr_carter_home_uniform_turnaround.png, natural pre-implant skin, subtle silver curls). Warm 2300K candlelight from lower screen-left catches fierce protective dread and glistening emotion in her dark eyes as she leans slightly toward Marcus on screen-left, with dark rain-streaked kitchen glass behind her and a warm soft-focus glimpse of sleeping young Maya on the distant center-left background sofa reflected faintly in the warm depth. Tactile naturalistic cinema realism, delicate shadow falloff, subtle 35mm film grain."
+    },
+    {
+      "id": "B22",
+      "scene": "S09",
+      "title": "2036 暴雨市政台阶：浸水公文包、裂镜测时计与离去黑车 / 2036 Senate Steps Rain — Cracked Chronometer & Wet Briefcase",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B22-2036-senate-steps-rain-aftermath.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "Low-angle wide-macro / 35mm Anamorphic / static-slow creep over rain-slicked granite",
+      "screen_blocking": {
+        "carter_position": "No people (austere empty crime-aftermath political thriller shot; civic news broadcast mixed in post)",
+        "counterpart_or_threat_position": "Foreground center-left: Marcus's unlatched rain-soaked brown leather briefcase spilling damp non-verbal grid chart sheets and the heirloom brass chronometer lying face-up with a fresh diagonal hairline crack across upper-right crystal; midground: blank yellow barrier tape across brutalist stone steps; far right mist: two unmarked matte-black retro-futurist government sedans rolling away rightward with red taillights fading into fog",
+        "gaze_and_motion_axis": "Forensic low-angle gaze from foreground center-left evidence toward receding black sedans on far screen-right",
+        "physical_distance": "0.6m foreground evidence to 25m curb"
+      },
+      "asset_ids": [
+        "ENV_SENATE_STEPS_RAIN",
+        "PRP_CHRONO_CRACKED",
+        "PRP_GRID_LEDGERS"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_senate_steps_rain.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_chrono_cracked_macro.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_grid_ledgers_macro.png"
+      ],
+      "prompt": "35mm anamorphic live-action political-thriller cinema still, 16:9 widescreen, haunting low-angle rain-level shot on the monumental wet brutalist granite steps of the Allied Senate citadel at freezing 2036 dawn (strictly empty of people, matching the first reference architecture and stealth matte-black sedans). In crisp foreground CENTER-LEFT focus resting in a rippling rainwater puddle on the dark stone steps lie Marcus's unlatched scuffed brown leather briefcase and sodden creased millimeter-grid load charts (exact non-verbal black and red curves from the third reference, zero readable text), beside the heirloom brushed-brass mechanical pocket chronometer stopwatch lying face-up with a fresh thin diagonal hairline crack across its upper-right glass crystal (exact watch from the second reference, zero numbers or text). Behind them, two bands of completely BLANK unprinted matte yellow barrier tape stretch across the wet stairs while on FAR SCREEN-RIGHT two low angular matte-black retro-futurist unmarked government sedans glide away into cold grey rain fog with dim red taillights reflecting on wet stone. Sicario and Michael Clayton institutional chill, strictly zero people, zero blood, zero text, zero watermark."
+    },
+    {
+      "id": "B23",
+      "scene": "S09",
+      "title": "2036 卧室门外：卡特按熄收音机轻掩玛雅房门 / 2036 Bedroom Threshold — Carter Silences Radio & Closes Maya's Door",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B23-2036-carter-closes-maya-door.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "MS / 40mm Anamorphic / locked corridor framing split warm-left vs cold-right",
+      "screen_blocking": {
+        "carter_position": "43-year-old Evelyn Carter stands at SCREEN-RIGHT in crisp dark navy service uniform / home uniform, lips firmly closed, holding cracked brass chronometer in left hand while right hand rests on a dark wooden door edge / small bedside tabletop radio",
+        "counterpart_or_threat_position": "Ajar timber bedroom door on SCREEN-LEFT casting a narrow gentle slice of warm 2500K nightlight revealing the soft blurred corner of sleeping 9-year-old Maya tucked safely under a blanket inside; deep cold slate-blue corridor shadow fills far screen-right",
+        "gaze_and_motion_axis": "Carter glances tenderly screen-left toward sleeping Maya before preparing to turn rightward into cold corridor shadow",
+        "physical_distance": "1.5m corridor medium shot"
+      },
+      "asset_ids": [
+        "CHR_CARTER_HOME_UNIFORM",
+        "PRP_CHRONO_CRACKED",
+        "ENV_CARTER_KITCHEN_CANDLE"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_carter_home_uniform_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_chrono_cracked_macro.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_carter_kitchen_candle.png"
+      ],
+      "prompt": "35mm anamorphic live-action dramatic cinema still, 16:9 widescreen, deeply restrained medium shot inside a dark silent residential hallway at night in 2036. Split dual-temperature lighting: on SCREEN-LEFT, a slightly ajar dark timber bedroom door spills a thin tender band of warm 2500K bedside lamp glow into the dark hall, dimly revealing the soft out-of-focus edge of a child's bed and sleeping 9-year-old Maya safely tucked beneath a knit blanket. Standing motionless at SCREEN-RIGHT in stark cold slate-blue hallway shadow is 43-year-old Evelyn Carter (exact mature Black woman face, sparse early silver short curls, and austere dark-navy turtleneck garrison attire from the first reference, zero neural implant lights): her lips are firmly pressed shut in iron grief, her left fist clenches tightly around the cracked brushed-brass mechanical chronometer from the second reference, and her right hand rests gently on the wooden door frame beside a dark switched-off tabletop radio on a narrow hall console as she prepares to pull the door softly shut and turn into the cold blue corridor darkness on far right. Quiet devastating restraint, realistic skin and fabric grain, subtle 35mm film grain, strictly zero text, zero watermark."
+    },
+    {
+      "id": "B24",
+      "scene": "S10a",
+      "title": "2036 盟军神经融合实验室：算力芯片植入 / 2036 Allied Neural Fusion Bay — AI Chip Implantation",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B24-2036-fusion-bay-chip-insert.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "65mm anamorphic, tight clinical medium close-up inside cold-blue surgical bay",
+      "screen_blocking": {
+        "carter_position": "Carter reclines composed on screen-right, gloved/bare right hand clenching cracked brass chronometer",
+        "counterpart_or_threat_position": "precision white-titanium surgical actuator descends smoothly from screen-left bearing glowing cyan Allied AI chip",
+        "gaze_direction": "surgical arm approaches left-to-right toward Carter's collar/mastoid neural cradle on screen-right",
+        "physical_distance_m": "0.7m clinical surgical bay framing",
+        "travel_direction": "surgical robotic arm extending left-to-right toward Carter",
+        "blocking_summary": "S10 fusion lock: precision Allied surgical arm descends from screen-left lowering the glowing cyan AI compute chip toward Carter reclined on screen-right clutching Marcus's cracked chronometer."
+      },
+      "asset_ids": [
+        "ENV_FUSION_LAB_ALLIED",
+        "PRP_CHIP_INSERT",
+        "PRP_CHRONO_CRACKED"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_fusion_lab_allied.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_CHIP_INSERT-x-chip-insert.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_chrono_cracked_macro.png"
+      ],
+      "prompt": "35mm anamorphic live-action sci-fi cinema still, clinical tight medium close-up inside the hyper-sterile cold steel-blue Allied neural fusion surgical bay (matching env_fusion_lab_allied.png). Reclined motionless in an ergonomic dark-titanium medical chair on screen-right is Evelyn Carter in sterile dark medical collar attire, her face steady and lips firmly closed while her warm-brown hand in the lower right foreground clenches tightly around Marcus's cracked brass pocket chronometer (matching prp_chrono_cracked_macro.png). Descending smoothly from upper screen-left with surgical precision, a sleek brushed-titanium micro-actuator arm carries an encapsulated Allied neural AI compute chip glowing with a delicate pale-cyan photonic pulse (matching the precision mechanism of X_CHIP_INSERT-x-chip-insert.jpg) millimeter-aligned toward the sterile preparation site behind her ear. Crisp 6400K surgical LED reflections on glass and titanium, clean uncluttered industrial realism, subtle 35mm film grain."
+    },
+    {
+      "id": "B25",
+      "scene": "S10b",
+      "title": "2038 融合体苏醒：冷蓝扫瞳成为堡垒 / 2038 Active BASTION Awakening — Cold Cyan Optical Sweep",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B25-2038-bastion-neural-awakening.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "85mm anamorphic, tight portrait CU on 45yo Active BASTION at screen-right facing screen-left",
+      "screen_blocking": {
+        "carter_position": "45yo Active Commander Evelyn Carter (BASTION) anchored on screen-right facing screen-left",
+        "counterpart_or_threat_position": "thin pale-cyan optical neural diagnostic light ribbon sweeps horizontally from screen-left across her eyes",
+        "gaze_direction": "Carter's newly awakened steady iron gaze locks directly screen-left",
+        "physical_distance_m": "0.9m portrait framing",
+        "travel_direction": "clean cyan optical light bar drifting gently across iris",
+        "blocking_summary": "S10 completion lock: 45yo Active BASTION anchored on screen-right facing screen-left as pale-cyan neural sync light sweeps across her composed eyes."
+      },
+      "asset_ids": [
+        "CHR_BASTION_ACTIVE",
+        "ENV_FUSION_LAB_ALLIED"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/turnarounds/v1/active.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_fusion_lab_allied.png"
+      ],
+      "prompt": "35mm anamorphic live-action sci-fi character portrait still, striking tight close-up inside the cool blue-lit Allied neural command laboratory (env_fusion_lab_allied.png). Positioned firmly on screen-right in composed three-quarter profile facing screen-left is 45-year-old Active Commander Evelyn Carter / BASTION (exact canonical identity from source.png and active.png: dignified mature Black woman, warm brown skin, short tightly curled salt-and-pepper hair, wearing her high-collared navy-and-graphite fortified Allied command coat with slate-blue modular shoulder armor and subtle blue technical accents). A crisp thin band of pale cyan-blue optical synchronization light from screen-left sweeps horizontally across her dark eyes, reflecting calm unbreakable human resolve. Her mouth remains completely calm and closed, subtle silver flecks catching hard architectural rim light, hyper-realistic skin texture, fine 35mm film grain."
+    },
+    {
+      "id": "B26",
+      "scene": "S11a",
+      "title": "2038 敌军重装自左向右逼近山谷大坝 / 2038 Hostile Armored Advance Left-to-Right Toward Dam",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B26-2038-enemy-advance-valley-dam.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "28mm anamorphic, sweeping elevated storm-gorge battlefield wide shot",
+      "screen_blocking": {
+        "carter_position": "massive valley dam and Allied Third Reserve barricades anchor screen-right",
+        "counterpart_or_threat_position": "dark hostile heavy tracked armored column advances relentlessly from screen-left toward screen-right",
+        "gaze_direction": "battlefield axis locked horizontally: hostile assault left-to-right vs Allied dam defense on screen-right",
+        "physical_distance_m": "450m gorge theater wide",
+        "travel_direction": "enemy tanks and artillery pushing left-to-right along flooded gorge road toward the dam on screen-right",
+        "blocking_summary": "S11 battlefield lock: hostile heavy armored columns push left-to-right down the rain-lashed gorge toward the towering concrete valley dam and Allied defensive barricades anchored on screen-right."
+      },
+      "asset_ids": [
+        "ENV_VALLEY_DAM_2038",
+        "VEH_ALLIED_RESERVE_ARMOR"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_dam_2038.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/veh_allied_reserve_armor_concept.png"
+      ],
+      "prompt": "35mm anamorphic live-action military cinema still, sweeping elevated wide shot of the rain-lashed 2038 valley gorge under brooding storm clouds (matching env_valley_dam_2038.png). Pushing aggressively from screen-left toward screen-right along the mud-churned flooded valley approach road is a menacing dark armored spearhead of heavy enemy tracked battle tanks and artillery vehicles trailing diesel exhaust and orange muzzle flashes through drifting storm fog. Anchoring the entire right third of the frame rises the colossal reinforced concrete hydroelectric valley dam with roaring white spillways, guarded at its lower bridgehead by entrenched Allied armored defensive vehicles (matching veh_allied_reserve_armor_concept.png) braving incoming artillery splashes. Grounded Dunkirk storm warfare scale, cold 5800K wet slate palette punctuated by distant amber shell bursts, fine 35mm film grain."
+    },
+    {
+      "id": "B27",
+      "scene": "S11b",
+      "title": "2038 战术沙盘前：卡特静默聆听脑内AI演算 / 2038 Command Holo-Table — Silent Confrontation With Inner AI",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B27-2038-holo-table-ai-silent.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, medium shot across glowing Allied holographic command table",
+      "screen_blocking": {
+        "carter_position": "45yo Active BASTION stands rock-steady on screen-right facing screen-left",
+        "counterpart_or_threat_position": "luminous pale-blue and amber holographic terrain projection of the valley dam fills screen-left tactical table",
+        "gaze_direction": "Carter locks a cool, unyielding stare screen-left across the pulsing tactical projection",
+        "physical_distance_m": "1.1m across command holo-table",
+        "travel_direction": "holographic red-amber enemy threat vectors advance left-to-right across terrain map toward blue dam barrier",
+        "blocking_summary": "S11 command lock: Active BASTION stands immovable on screen-right gazing screen-left across the glowing Allied holographic valley-dam table while silently confronting her internal AI's cold calculus."
+      },
+      "asset_ids": [
+        "CHR_BASTION_ACTIVE",
+        "PRP_ALLIED_HOLO_TABLE",
+        "ENV_BASTION_COMMAND"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_allied_holo_table_concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_BASTION_COMMAND_START-x-bastion-command-start.jpg"
+      ],
+      "prompt": "35mm anamorphic live-action military sci-fi cinema still, moody medium shot inside the dark fortified 2038 Allied command station (grounded in X_BASTION_COMMAND_START-x-bastion-command-start.jpg). Occupying the lower left and center-left foreground is the precision Allied holographic tactical table (matching prp_allied_holo_table_concept.png), projecting crisp translucent wireframe topography of the hydroelectric valley dam with glowing amber hostile advance markers pushing left-to-right toward the blue dam perimeter (pure geometric contour lines and light markers free of readable text). Standing tall and immovable on screen-right facing screen-left across the glowing projection is 45-year-old Active Commander Evelyn Carter / BASTION (exact canonical likeness from source.png: short silver-flecked curls, high navy protective command collar, modular slate shoulder armor, black gloves resting firmly on the steel table rim). Cool cyan holographic uplight washes across her composed face as she listens in intense, dignified silence with her lips calmly closed. Tactile dark steel interior, atmospheric haze, fine 35mm film grain."
+    },
+    {
+      "id": "B28",
+      "scene": "S11c",
+      "title": "2038 卡特否决AI：调预备队与冷冻联队（原生英语对白） / 2038 Carter Overrides AI — Reserve & Cryo-Wing Order",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B28-2038-carter-override-reserve.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "65mm anamorphic, locked authoritative MCU on Active BASTION at screen-right facing screen-left",
+      "screen_blocking": {
+        "carter_position": "45yo Active BASTION positioned decisively on screen-right leaning slightly toward screen-left",
+        "counterpart_or_threat_position": "glowing blue holographic gorge-dam projection rises along lower screen-left edge",
+        "gaze_direction": "Carter's commanding gaze aims directly screen-left over the holo-table",
+        "physical_distance_m": "1.0m command table dialogue distance",
+        "travel_direction": "Carter's black-gloved hand poised over lower-left tactical blue contour zone",
+        "blocking_summary": "S11 dialogue lock: Active BASTION on screen-right facing screen-left over the holo-table delivering crisp tactical counter-orders."
+      },
+      "asset_ids": [
+        "CHR_BASTION_ACTIVE",
+        "PRP_ALLIED_HOLO_TABLE"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/turnarounds/v1/active.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_allied_holo_table_concept.png"
+      ],
+      "prompt": "35mm anamorphic live-action military sci-fi cinema still, sharp authoritative medium close-up inside the 2038 Allied command bunker. Anchoring screen-right in three-quarter profile facing screen-left is 45-year-old Active Commander Evelyn Carter / BASTION (exact canonical likeness and uniform from source.png and active.png: mature Black woman, warm brown skin, short salt-and-pepper tightly curled hair, navy-and-graphite fortified high-collar command coat with slate-blue shoulder protection and silver abstract eagle clasp). Leaning subtly forward over the glowing cyan holographic valley contours rising from lower screen-left (prp_allied_holo_table_concept.png), her black-gloved right fingers hover cleanly above the illuminated bridgehead sector with quiet steel authority. Warm off-white overhead key light and cool cyan tactical uplight sculpt her resolute features against deep charcoal command-station shadows, subtle 35mm film grain."
+    },
+    {
+      "id": "B29",
+      "scene": "S12a",
+      "title": "2038 脑内AI援引旧教义逼宫：卡特握碎表静默凝视 / 2038 Carter Gripping Cracked Chronometer — Silent Resolve",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B29-2038-carter-chrono-ai-resolve.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "85mm anamorphic, tight psychological CU on Active BASTION at screen-right facing screen-left",
+      "screen_blocking": {
+        "carter_position": "45yo Active BASTION fills screen-right third in tight three-quarter profile",
+        "counterpart_or_threat_position": "cold cyan command-deck telemetry glow pulses across dark negative space on screen-left",
+        "gaze_direction": "Carter's unwavering iron gaze stares directly screen-left in silent defiance",
+        "physical_distance_m": "0.8m tight psychological portrait",
+        "travel_direction": "gloved hand raises slightly in lower foreground gripping cracked brass chronometer",
+        "blocking_summary": "S12 resolve lock: tight 85mm close-up of Active BASTION on screen-right facing screen-left with closed lips and iron resolve, gloved thumb resting on Marcus's cracked brass chronometer."
+      },
+      "asset_ids": [
+        "CHR_BASTION_ACTIVE",
+        "ENV_BASTION_COMMAND",
+        "PRP_CHRONO_CRACKED"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_BASTION_COMMAND_START-x-bastion-command-start.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_chrono_cracked_macro.png"
+      ],
+      "prompt": "35mm anamorphic live-action sci-fi character close-up still, intense tight 85mm portrait inside the darkened 2038 Allied command deck (X_BASTION_COMMAND_START-x-bastion-command-start.jpg). Positioned tightly on screen-right facing screen-left is 45-year-old Active Commander Evelyn Carter / BASTION (exact canonical likeness from source.png, high navy armored collar, short silver-flecked tight curls). In the lower foreground beside her collar edge, her black-gloved fingers rest steadily around Marcus's worn cracked brass pocket chronometer (matching prp_chrono_cracked_macro.png), its warm brass rim catching a single quiet amber highlight amid cold pulsing cyan command-room reflections drifting from screen-left. Her eyes hold unblinking human sovereignty and her lips stay calmly, firmly closed in total silent mastery. Hyper-detailed skin texture, dark smoky bokeh on screen-left, fine 35mm film grain."
+    },
+    {
+      "id": "B30",
+      "scene": "S12b",
+      "title": "2038 卡特手动覆写执令（原生英语对白） / 2038 Carter Manual Override Execution Dialogue",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B30-2038-carter-manual-override.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, locked crisp MCU showing Carter screen-right and physical override switch console lower-left",
+      "screen_blocking": {
+        "carter_position": "45yo Active BASTION anchored on screen-right facing screen-left",
+        "counterpart_or_threat_position": "heavy physical brushed-steel manual override guard and blue illuminated switch sit at lower screen-left console",
+        "gaze_direction": "Carter drives an uncompromising commanding look directly screen-left",
+        "physical_distance_m": "0.9m command deck console framing",
+        "travel_direction": "Carter's black-gloved hand reaches right-to-left onto the steel manual override switch",
+        "blocking_summary": "S12 override lock: Active BASTION on screen-right reaches decisively toward the physical steel manual override switch on lower screen-left while speaking her execution command."
+      },
+      "asset_ids": [
+        "CHR_BASTION_ACTIVE",
+        "ENV_BASTION_COMMAND"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/turnarounds/v1/active.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_BASTION_COMMAND_START-x-bastion-command-start.jpg"
+      ],
+      "prompt": "35mm anamorphic live-action military sci-fi cinema still, sharp intense medium close-up inside the 2038 Allied command bunker (X_BASTION_COMMAND_START-x-bastion-command-start.jpg). Anchoring screen-right in powerful three-quarter profile facing screen-left is 45-year-old Active Commander Evelyn Carter / BASTION (exact canonical likeness and uniform from source.png and active.png: dignified mature Black woman, short salt-and-pepper curls, structured navy fortified command coat with slate modular shoulders). On the angled dark-steel command rail at lower screen-left sits a heavy industrial brushed-steel flip-guard switch glowing crisp Allied sapphire blue; Carter's black-gloved hand grips the flipped guard poised to slam the manual override execution key decisively. Hard cool cyan rim light cuts along her jaw and collar against smoky dark command architecture, realistic fabric and steel weight, subtle 35mm film grain."
+    },
+    {
+      "id": "B31",
+      "scene": "S13",
+      "title": "2038 第三预备装甲连冲出大坝掩体迎敌 / 2038 Third Reserve Armor Surging Right-to-Left From Dam Bunkers",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B31-2038-third-reserve-bunker-surge.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "WS / 32mm Anamorphic / low-angle heroic tracking panning right-to-left",
+      "screen_blocking": {
+        "carter_position": "No Carter (Allied armored reserve counterattack)",
+        "counterpart_or_threat_position": "Colossal concrete dam base bunker blast doors rising on SCREEN-RIGHT; Allied Guardian main battle tanks and wheeled Multigunner anti-air IFVs surging decisively RIGHT-TO-LEFT across rain-slicked concrete ramp firing crisp defensive volleys leftward toward canyon threat",
+        "gaze_and_motion_axis": "Unified Allied right-to-left counterattack vector",
+        "physical_distance": "Wide heroic armored formation scale"
+      },
+      "asset_ids": [
+        "VEH_ALLIED_RESERVE_ARMOR",
+        "ENV_VALLEY_DAM_2038",
+        "VEH_FUTURE_TANK"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/veh_allied_reserve_armor_concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_dam_2038.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_FUTURE_TANK-d23-future-tank.jpg"
+      ],
+      "prompt": "35mm anamorphic live-action military cinema still, 16:9 widescreen, monumental low-angle wide action shot at the rain-lashed base of the fortified 2038 Allied valley dam (matching the concrete dam architecture of the second reference). On SCREEN-RIGHT, colossal reinforced concrete blast bunker doors built directly into the dam foundation have risen open amid billowing white hydraulic steam and cold cyan bay floodlights. Surging decisively RIGHT-TO-LEFT out onto the wet concrete defensive ramp are heavy low-slung navy-and-silver Allied Guardian main battle tanks and rugged six-wheeled Multigunner anti-air IFVs (exact heavy-industrial armor design from the first and third references), turrets trained firmly SCREEN-LEFT firing crisp incandescent shell flashes and tight defensive anti-air tracer streams leftward into the smoky gorge. Wet steel tonnage, mud spray, cold dawn fog pierced by disciplined Allied fire, subtle 35mm film grain, strictly zero text, zero hull numbers, zero magical energy shields, zero watermark."
+    },
+    {
+      "id": "B32",
+      "scene": "S13",
+      "title": "2038 冰冻机群俯冲封谷与平民运输机拉起 / 2038 Cryo-Wing Freezing Gorge & Civilian Evacuation Liftoff",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B32-2038-cryo-wing-freeze-evac-liftoff.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "WS / 28mm Anamorphic / dramatic high-speed gorge dive tracking right-to-left",
+      "screen_blocking": {
+        "carter_position": "No Carter (aerial cryo-seal + bridgehead rescue climax)",
+        "counterpart_or_threat_position": "Squadron of Allied Cryocopters diving steeply UPPER-RIGHT to LOWER-LEFT projecting physical icy-cyan cryogenic beams onto hostile armor column advancing from far SCREEN-LEFT, flash-freezing the narrow gorge road in billowing white frost; in protected SCREEN-RIGHT midground above the evacuation bridge, a heavy Allied tilt-wing transport aircraft lifts safely upward clearing the misty mountain ridge",
+        "gaze_and_motion_axis": "Cryo-wing dive right-to-left blocking left threat; evacuation transport ascending safely right-upward",
+        "physical_distance": "Sweeping canyon climax scale"
+      },
+      "asset_ids": [
+        "VEH_ALLIED_CRYOCOPTER",
+        "VEH_ALLIED_RESERVE_ARMOR",
+        "ENV_VALLEY_DAM_2038"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/veh_allied_cryocopter_concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/veh_allied_reserve_armor_concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_dam_2038.png"
+      ],
+      "prompt": "35mm anamorphic live-action sci-fi war cinema still, 16:9 widescreen, breathtaking wide canyon battle climax at 2038 stormy dawn (matching the fortified mountain gorge of the third reference). Sweeping steeply down from UPPER SCREEN-RIGHT toward LOWER SCREEN-LEFT, three heavy-industrial navy-and-silver Allied Cryocopters (exact twin-rotor chassis and chin prism emitters from the first reference) project grounded, physically intense pale icy-cyan cryogenic beams downward into the narrow gorge road on SCREEN-LEFT, engulfing advancing hostile armored vehicles in violently expanding sheets of crystalline frost, white cryogenic mist, and jagged ice barricades. Behind the frozen choke point in the protected SCREEN-RIGHT midground above the intact concrete river evacuation bridge, the heavy dark-navy twin-rotor tilt-wing Allied evacuation transport aircraft (matching the second reference) lifts steeply upward through shimmering airborne ice crystals and low fog toward the safe mountain ridge. Epic Christopher Nolan meets Denis Villeneuve atmospheric scale, subtle 35mm film grain, strictly zero cartoon lasers, zero text, zero watermark."
+    },
+    {
+      "id": "B34",
+      "scene": "S15a",
+      "title": "2048 十年后坝顶：资深卡特掌中停摆测时计微距 / 2048 Coda — Veteran Hand & Stopped Chronometer Macro",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B34-2048-stopped-chrono-parapet.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "100mm macro anamorphic, warm golden-hour ECU resting on sunlit dam concrete parapet",
+      "screen_blocking": {
+        "carter_position": "65yo Veteran Evelyn Carter's weathered warm-brown hand enters from screen-right holding stopped chronometer",
+        "counterpart_or_threat_position": "peaceful sunlit valley mist and golden reservoir reflections soften across screen-left",
+        "gaze_direction": "visual rhyme with B02 and B04: worn stopped chronometer held screen-right facing tranquil screen-left horizon",
+        "physical_distance_m": "0.35m intimate macro",
+        "travel_direction": "gentle calm resting hold on sun-warmed concrete parapet",
+        "blocking_summary": "S15 coda motif lock: 65yo Veteran Carter's weathered hand enters from screen-right cradling Marcus's weathered, permanently stopped brass chronometer above the sun-warmed concrete parapet of the intact dam."
+      },
+      "asset_ids": [
+        "PRP_CHRONO_STOPPED",
+        "CHR_BASTION_VETERAN",
+        "ENV_VALLEY_DAM_2023"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_chrono_stopped_macro.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/turnarounds/v1/veteran-r2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_dam_2023_dusk.png"
+      ],
+      "prompt": "35mm anamorphic live-action epilogue cinema still, tender extreme macro close-up in warm golden late-afternoon 2048 sunlight on the weathered concrete parapet of the intact hydroelectric valley dam (env_valley_dam_2023_dusk.png). Entering gently from screen-right is the aged, dignified warm-brown hand and weathered dark-navy veteran command cuff of 65-year-old Evelyn Carter (matching veteran-r2.png), cradling Marcus's deeply patinated, cracked, permanently stopped brass pocket chronometer (exact weathered hands and crazed crystal from prp_chrono_stopped_macro.png). Warm 3800K autumn sunlight gleams gently across the worn brass bezel and fine skin creases while the peaceful sunlit river valley melts into soft golden-slate bokeh across screen-left. Poetic tactile film realism, quiet stillness, subtle 35mm film grain."
+    },
+    {
+      "id": "B35",
+      "scene": "S15b",
+      "title": "2048 十年后：65岁资深卡特静望安宁山谷 / 2048 Coda — 65yo Veteran Carter Over Peaceful Sunlit Valley",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/keyframes/B35-2048-veteran-carter-peaceful-valley.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, serene medium-wide portrait on dam crest overlooking sunlit valley town",
+      "screen_blocking": {
+        "carter_position": "65yo Veteran Evelyn Carter stands poised and serene on screen-right in 3/4 profile",
+        "counterpart_or_threat_position": "vast intact valley town glowing with warm late-day lights and calm golden river fills screen-left two-thirds",
+        "gaze_direction": "Veteran Carter gazes peacefully screen-left across the thriving unflooded valley below",
+        "physical_distance_m": "2.2m portrait opening onto infinite valley horizon",
+        "travel_direction": "tranquil upright stillness in gentle golden valley breeze",
+        "blocking_summary": "S15 final frame lock: 65yo Veteran Evelyn Carter stands serene on screen-right gazing peacefully screen-left across the warm, illuminated, unflooded valley town preserved behind the intact dam."
+      },
+      "asset_ids": [
+        "CHR_BASTION_VETERAN",
+        "ENV_VALLEY_DAM_2023",
+        "PRP_CHRONO_STOPPED"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/turnarounds/v1/veteran-r2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_dam_2023_dusk.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_chrono_stopped_macro.png"
+      ],
+      "prompt": "35mm anamorphic live-action epilogue cinema still, serene medium portrait on the wide sun-warmed concrete walkway of the intact hydroelectric valley dam in 2048 golden twilight. Anchoring screen-right in composed three-quarter profile facing screen-left is 65-year-old Veteran Commander Evelyn Carter (exact aged likeness and seasoned uniform from veteran-r2.png: dignified mature Black woman with graceful deeper facial lines, silver-white short tightly curled hair, practical weathered navy veteran command coat with subtle repaired seams and restrained rank details), one hand resting peacefully on the stone rail holding the small worn brass chronometer tucked loosely in her palm. Stretching across the left two-thirds of the frame far below lies the peaceful, unflooded green-and-gold valley town beginning to twinkle with warm evening household lights along a calm sunlit river. Her mouth rests gently closed in quiet enduring peace, warm 4000K golden sunset rim light softening silver curls, fine 35mm film grain."
+    }
+  ]
+}

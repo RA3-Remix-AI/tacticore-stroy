@@ -1,0 +1,600 @@
+{
+  "version": "v1.0-ghost-cinematic-keyframes",
+  "project": "ghost-cut-v1",
+  "commander": "神崎凛 / Kanzaki Rin (GHOST / 幽灵)",
+  "created_at": "2026-12-06",
+  "generator": "Nano Banana",
+  "aspect_ratio": "16:9",
+  "keyframes_dir": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes",
+  "total_keyframes": 31,
+  "reused_canonical_shots": [
+    {
+      "id": "G30",
+      "scene": "S14",
+      "source_video": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/motion.mp4",
+      "reason": "Direct canonical living-portrait reuse (trimmed to 5.5s + 0.5s fade to black, 0 Flow credits, left 38% negative space reserved for post-composited title card)."
+    }
+  ],
+  "asset_path_note": "All reference_images and output_file paths are verified absolute paths strictly synchronized with asset-generation-prompts.json (11 verified existing canon asset groups + 25 commissioned asset sheets under /Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/).",
+  "keyframes": [
+    {
+      "id": "G01",
+      "scene": "S01a",
+      "title": "神崎宅雨檐悬滴 / Kanzaki Manor Eaves Raindrop Macro",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G01-manor-eaves-raindrop.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "100mm macro anamorphic, ECU centered vertical axis, shallow depth of field",
+      "asset_ids": [
+        "ENV_KANZAKI_MANOR_EAVES"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_kanzaki_manor_eaves.png"
+      ],
+      "prompt": "35mm anamorphic live-action cinema still, extreme macro close-up centered on the dark rain-soaked cedar wood eaves and wet charcoal ceramic roof tiles of a traditional-modern Japanese industrial estate in cold overcast dawn rain. A single heavy crystal-clear rainwater droplet clings symmetrically at the sharp corner of the dark timber eave in the upper-center frame, refracting pale steel-blue storm light, poised on the verge of detaching straight downward. Soft cold blue-gray bokeh of misty pines and falling rain streaks behind. Blade Runner 2049 architectural coldness, tactile wet wood grain, subtle 35mm film grain, 5800K desaturated steel-blue palette. Strictly no readable text, no letters, no numbers, no UI graphics, no watermark."
+    },
+    {
+      "id": "G02",
+      "scene": "S01b",
+      "title": "冷白无尘室机械夹爪落芯片 / Cold Nanofab Robotic Gripper Wafer Placement",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G02-nanofab-gripper-chip.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "100mm macro anamorphic, ECU centered vertical axis matching G01 drop line",
+      "asset_ids": [
+        "ENV_NANOFAB_COLD",
+        "PRP_NANO_CHIP_IMPLANT"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/BG_NANOFAB-bg-nanofab-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_CHIP_INSERT-x-chip-insert.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_nano_chip_implant_macro.png"
+      ],
+      "prompt": "35mm anamorphic live-action sci-fi cinema still, extreme macro close-up inside a hyper-sterile cold blue-white nanometer semiconductor cleanroom. Positioned at exact upper-center frame matching a vertical drop axis, a sleek matte-titanium robotic vacuum gripper hovers millimeters above a precision dark-steel wafer alignment chuck, holding a precision Kanzaki encapsulated nano-compute chip (18mm x 14mm satin ceramic-white casing, matte graphite beveled edges, microscopic amber-gold contacts). Razor-sharp cold 6200K surgical LED reflections on brushed metal and glass, clean atmospheric depth, tactile industrial realism, subtle 35mm film grain. Strictly no readable text, no serial numbers, no letters, no HUD overlays, no watermark."
+    },
+    {
+      "id": "G03",
+      "scene": "S02a",
+      "title": "神崎家玻璃长廊：障子长辈与雾港船坞 / Kanzaki Glass Corridor Elders vs Misty Harbor",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G03-kanzaki-glass-corridor.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "35mm anamorphic, WS symmetrical architectural lateral frame",
+      "asset_ids": [
+        "ENV_KANZAKI_CORRIDOR",
+        "CHR_KANZAKI_ELDERS"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_kanzaki_corridor.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_kanzaki_elders_concept.png"
+      ],
+      "prompt": "35mm anamorphic live-action architectural cinema still, wide shot down a long minimalist wet-stone and dark-cedar glass corridor inside the Kanzaki industrial estate overlooking a coastal bay. On the left wall, dim warm-gray light behind translucent paper shoji screens reveals quiet austere silhouettes of seated Kanzaki family elders leaning over a low table. On the right wall, floor-to-ceiling rain-streaked glass opens onto a vast fog-choked Pacific industrial naval harbor with looming gantry cranes and dark warship hulls moored in slate-gray mist. Stark visual contrast between silent traditional dynasty and cold war-economy machinery, Denis Villeneuve atmospheric minimalism, 5600K overcast cold light, fine 35mm film grain. Strictly no readable text, no signage, no letters, no logos, no watermark."
+    },
+    {
+      "id": "G04",
+      "scene": "S02b",
+      "title": "22岁青年凛独行冷雾长廊 / Young Rin Walking Misty Glass Corridor",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G04-young-rin-corridor.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, MCU three-quarter profile moving left-to-right",
+      "asset_ids": [
+        "CHR_RIN_YOUNG_CIVILIAN",
+        "ENV_KANZAKI_CORRIDOR"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_rin_young_civilian_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_kanzaki_corridor.png"
+      ],
+      "prompt": "35mm anamorphic live-action character portrait still, medium close-up of 22-year-old Kanzaki Rin (exact facial identity and civilian attire from chr_rin_young_civilian_turnaround.png: delicate angular East Asian woman, clear dark eyes, short asymmetrical pure-black bob with small tied-back section, zero temple optical sensor or cybernetics) wearing minimalist aristocratic modern Japanese civilian attire—an architectural dark graphite wool mid-length overcoat with matte black concealed buttons over a fine charcoal-black knit turtleneck, zero military uniform or insignia. Walking quietly along the misty rain-beaded floor-to-ceiling glass corridor, her bare fingertips lightly resting against the cold glass while pale misty shipyard cranes blur outside. Strictly closed mouth, guarded silent contemplative expression, natural realistic skin texture, cold overcast blue-gray daylight, subtle 35mm film grain. Not anime, not cartoon, strictly no readable text, no subtitles, no watermark."
+    },
+    {
+      "id": "G05",
+      "scene": "S03a",
+      "title": "2038闪切钩子：暴雨夜海赤鳍水翼切浪 / 2038 Flash-Forward Crimson-Fin Storm Sea",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G05-2038-crimson-fin-hook.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "35mm anamorphic, WS sea-level tracking diagonal left-to-right",
+      "asset_ids": [
+        "VEH_CRIMSON_FIN",
+        "ENV_STORM_SEA_2038"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_CRIMSON-crimson-fin-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-crimson-start.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_storm_sea_2038.png"
+      ],
+      "prompt": "35mm anamorphic live-action naval war cinema still, dramatic sea-level wide shot at midnight in a violent Pacific storm. Two sleek angular Empire of the Rising Sun Crimson-Fin hydrofoil assault boats—featuring ceramic-white segmented upper hulls, matte dark-charcoal lower hulls, a restrained deep-crimson dorsal spine, and lowered black hydrofoil struts with white hydrofoil blades and small red endplates matching U_CRIMSON-crimson-fin-v1.png—slice aggressively at high speed across towering foaming black ocean swells, throwing razor-sharp curtains of white sea spray through driving rain. Distant cold lightning illuminates bruised slate storm clouds over dark sea. Grounded Dunkirk wet military realism, water droplets on anamorphic lens edge, subtle 35mm film grain. Strictly no readable text, no hull numbers, no letters, no UI graphics, no watermark."
+    },
+    {
+      "id": "G06",
+      "scene": "S03b",
+      "title": "2038闪切钩子：32岁凛太阳穴琥珀微光 / 2038 Flash-Forward Active Rin Temple Glow",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G06-2038-active-rin-temple-glow.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "85mm anamorphic, tight CU three-quarter profile facing camera-left",
+      "asset_ids": [
+        "CHR_RIN_ACTIVE",
+        "ENV_OBS_POST_2038"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/active.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_obs_post_2038_empty.png"
+      ],
+      "prompt": "35mm anamorphic live-action cinema still, tight close-up of 32-year-old active commander Kanzaki Rin (exact facial identity, hair, and outfit from reference source.png and active.png: sharp focused East Asian woman, short dark asymmetrical bob tucked behind one ear, high dark graphite modular collar, discreet matte-black optical sensor clipped above her temple without covering eyes, compact tactical earpiece). Standing inside a dark rain-streaked coastal observation post at night, cool moonlight illuminating her profile while the discreet amber optical sensor at her temple begins to glow softly with focused 589nm warm amber light, casting a faint pinpoint amber catchlight in her dark iris. Strictly closed mouth, absolute composed silence, fine natural skin pores, atmospheric darkness, subtle 35mm film grain. Not anime, no supernatural glow aura, strictly no readable text, no UI HUD, no watermark."
+    },
+    {
+      "id": "G07",
+      "scene": "S04a",
+      "title": "黄光无尘室隔离窗：悠举废晶圆 / Amber Cleanroom Glass Yu Holding Reject Wafer",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G07-amber-cleanroom-yu.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, MCU 15-degree oblique through subtly reflective glass partition",
+      "asset_ids": [
+        "CHR_YU_ENGINEER",
+        "PRP_WAFER_RAW",
+        "ENV_NANOFAB_AMBER"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_yu_engineer_cleanroom_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_wafer_raw_macro.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_nanofab_amber.png"
+      ],
+      "prompt": "35mm anamorphic live-action intimate drama still, medium close-up filmed from slightly outside a thick anti-exposure glass window looking into a warm 589nm sodium-amber photolithography cleanroom. Inside the golden-amber room, young East Asian male semiconductor engineer Yu (mid-20s, matching chr_yu_engineer_cleanroom_turnaround.png: ultra-thin titanium-grey metal-rimmed rounded-rectangular eyeglasses, neat slightly tousled dark hair, matte pale cool-grey anti-static ESD full-body cleanroom coverall with subtle graphite grid weave, soft cleanroom cap exposing forehead, surgical mask lowered cleanly beneath chin, pale-grey nitrile cleanroom gloves) stands at a slight 15-degree angle holding up a small freshly cleaved irregular pentagonal rejected amber silicon wafer fragment (~38mm x 26mm) between gloved thumb and forefinger toward the warm overhead amber light tubes. Subtle warm specular glass reflections float softly across the frame without hiding his gentle eyes; his mouth is closed in a quiet pre-speech half-smile just before speaking. Rich warm amber-gold practical lighting contrasting against dark corridor edges, Hirokazu Kore-eda naturalistic Japanese film warmth, subtle 35mm film grain. Strictly no readable text, no warning labels, no letters, no watermark."
+    },
+    {
+      "id": "G08",
+      "scene": "S04b",
+      "title": "黄光无尘室走廊：青年凛隔窗贴手微笑 / Young Rin Palm on Warm Glass Quiet Smile",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G08-amber-glass-rin-smile.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, reverse MCU outer corridor side, Rin right-of-center looking left",
+      "asset_ids": [
+        "CHR_RIN_YOUNG_CIVILIAN",
+        "ENV_NANOFAB_AMBER"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_rin_young_civilian_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_nanofab_amber.png"
+      ],
+      "prompt": "35mm anamorphic live-action intimate cinema still, reverse medium close-up on the dimmer outer corridor side of the warm amber cleanroom glass window. 22-year-old Kanzaki Rin (exact identity and civilian wardrobe from chr_rin_young_civilian_turnaround.png: short asymmetrical pure-black bob, minimalist dark graphite wool civilian overcoat over charcoal turtleneck, zero military armor, zero temple optical sensor or cybernetics) stands at right-of-center gazing warmly toward camera-left through the glass bathed in golden 589nm amber light spilling onto her face. Her bare right palm is raised just approaching the warm glass pane where an out-of-focus warm silhouette of another hand meets hers from inside. Closed mouth with a rare, genuine, quiet soft smile warming her dark eyes, soft amber bokeh reflections on the glass, natural fine skin texture, subtle 35mm film grain. Not anime, strictly no readable text, no letters, no watermark."
+    },
+    {
+      "id": "G09",
+      "scene": "S05a",
+      "title": "雨后黄昏滨海长堤远眺舰队 / Post-Rain Twilight Seawall & Distant Fleet",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G09-twilight-seawall-wide.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "35mm anamorphic, WS poetic coastal horizon, subjects standing at frame-right",
+      "asset_ids": [
+        "ENV_COASTAL_SEAWALL",
+        "CHR_RIN_YOUNG_CIVILIAN",
+        "CHR_YU_ENGINEER",
+        "VEH_EMPIRE_RECON_BOAT"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_coastal_seawall.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_rin_young_civilian_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_yu_engineer_civilian_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/veh_empire_recon_boat_deck.png"
+      ],
+      "prompt": "35mm anamorphic live-action cinema still, wide atmospheric shot along a rain-slick concrete coastal breakwater seawall at golden twilight just after a storm. A dramatic glowing band of molten amber-gold sunset breaks beneath heavy purple-slate clouds across the calm Pacific bay, reflecting wet gold on the puddled concrete. Far across the misty horizon, small dark silhouettes of Empire naval reconnaissance vessels glide silently across the strait. On the right third of the seawall by a weathered steel railing, young Kanzaki Rin in her minimalist dark graphite wool civilian overcoat (chr_rin_young_civilian_turnaround.png, zero military uniform, zero temple sensor) and Yu in his weathered dark charcoal cotton windproof trench coat (chr_yu_engineer_civilian_turnaround.png) stand quietly side-by-side in three-quarter back view looking out toward the sea. Poetic melancholic Japanese cinema framing, authentic twilight dynamic range, subtle 35mm film grain. Strictly no readable text, no signs, no watermark."
+    },
+    {
+      "id": "G10",
+      "scene": "S05b",
+      "title": "黄昏掌心递交打磨琥珀晶圆护符 / Twilight ECU Placing Smoothed Amber Wafer Charm in Palm",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G10-wafer-charm-palm.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "85mm anamorphic, ECU 30-degree top-down on hands over wet twilight sea bokeh",
+      "asset_ids": [
+        "PRP_WAFER_CHARM",
+        "ENV_COASTAL_SEAWALL",
+        "CHR_RIN_YOUNG_CIVILIAN",
+        "CHR_YU_ENGINEER"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_wafer_charm_macro.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_coastal_seawall.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_rin_young_civilian_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_yu_engineer_civilian_turnaround.png"
+      ],
+      "prompt": "35mm anamorphic live-action cinema still, extreme close-up angled down at two pairs of hands over the softly blurred golden-blue Pacific twilight water. From camera-left, Yu's slender bare fingers gently lower a small hand-smoothed, rounded translucent amber-gold silicon wafer shard threaded cleanly onto a thin matte-black cord into young Rin's open upturned right palm on camera-right. Warm low sunset light catches the polished translucent amber edge of the wafer charm, making it glow softly like a tiny jewel of warm human craft against Rin's minimalist dark graphite wool civilian coat cuff and charcoal knit sleeve (chr_rin_young_civilian_turnaround.png). Natural realistic skin knuckles and fabric weave, delicate shallow depth of field, subtle 35mm film grain. Strictly no readable text, no engraved letters, no watermark."
+    },
+    {
+      "id": "G11",
+      "scene": "S05c",
+      "title": "晚风轻拢耳边短发 / Twilight Seawall Tucking Hair Behind Rin's Ear",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G11-seawall-tuck-hair.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "85mm anamorphic, intimate MCU, Yu on screen-left, Rin on screen-right",
+      "asset_ids": [
+        "CHR_RIN_YOUNG_CIVILIAN",
+        "CHR_YU_ENGINEER",
+        "ENV_COASTAL_SEAWALL"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_rin_young_civilian_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_yu_engineer_civilian_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_coastal_seawall.png"
+      ],
+      "prompt": "35mm anamorphic live-action intimate romance-drama still, medium close-up at twilight on the coastal seawall. On camera-right, 22-year-old Kanzaki Rin (exact identity and civilian attire from chr_rin_young_civilian_turnaround.png: short asymmetrical pure-black bob with loose right cheek strand, minimalist dark graphite wool civilian overcoat over charcoal turtleneck, zero military insignia, zero temple optical sensor or cybernetics) turns her face softly toward camera-left as sea breeze blows fine dark strands across her cheek; from camera-left, young engineer Yu in his signature ultra-thin titanium-grey metal-rimmed rounded-rectangular eyeglasses and weathered dark charcoal cotton trench coat stands close in warm profile, his hand gently raised just beside her cheek to tuck the windblown short hair behind her ear. Soft amber sunset rim light warms both profiles against deep twilight blue bay bokeh. Strictly closed mouths on both characters, serene unspoken tenderness, authentic realistic skin texture, subtle 35mm film grain. Not anime, strictly no readable text, no watermark."
+    },
+    {
+      "id": "G12",
+      "scene": "S06a",
+      "title": "2035雨廊摊牌：画左悠持请愿书过肩镜头 / 2035 Rain Veranda Yu OTS Axis-Locked",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G12-veranda-yu-confrontation.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, OTS MCU locked 180-deg axis: Yu screen-left warm light, Rin blurred shoulder screen-right",
+      "asset_ids": [
+        "CHR_YU_ENGINEER",
+        "CHR_RIN_YOUNG",
+        "PRP_PETITION_DOC",
+        "ENV_MANOR_RAIN_VERANDA"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_yu_engineer_civilian_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/young.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_petition_doc_prop.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_manor_rain_veranda.png"
+      ],
+      "prompt": "35mm anamorphic live-action dramatic cinema still, locked over-the-shoulder medium close-up on the timber rain veranda of the Kanzaki estate on a stormy night in 2035. Strict 180-degree axis: on camera-left stands young engineer Yu (matching chr_yu_engineer_civilian_turnaround.png: ultra-thin titanium-grey metal-rimmed rounded-rectangular eyeglasses, damp weathered dark charcoal cotton windproof trench coat over pale cool-grey collared shirt) backlit by warm 2900K tungsten light glowing through traditional shoji sliding doors behind him, tightly gripping a folded damp sheaf of beige paper with blurred red-ink official wax/stamp marks (zero readable text) at chest level; in the right foreground sits the out-of-focus early-career dark charcoal and ivory reconnaissance officer uniform shoulder (first uniform appearance, zero temple sensor) and back-edge of young Rin's short black hair facing away into the night. Rain streams past the dark courtyard eaves behind. Yu's eyes are aching and earnest, mouth closed in a tense pre-speech inhale ready to speak. Chiaroscuro Japanese dramatic cinema lighting, fine 35mm film grain. Strictly no readable text, no letters, no watermark."
+    },
+    {
+      "id": "G13",
+      "scene": "S06b",
+      "title": "2035雨廊摊牌：画右青年凛不回头3/4侧背 / 2035 Rain Veranda Rin 3/4 Back-Profile",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G13-veranda-rin-turning-away.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, reverse MCU 3/4 back-profile locked 180-deg axis: Rin screen-right facing pouring blue rain",
+      "asset_ids": [
+        "CHR_RIN_YOUNG",
+        "ENV_MANOR_RAIN_VERANDA"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/young.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_manor_rain_veranda.png"
+      ],
+      "prompt": "35mm anamorphic live-action dramatic cinema still, reverse medium close-up honoring strict 180-degree axis along the Kanzaki manor timber rain veranda at night. On camera-right, 22-year-old Kanzaki Rin (exact identity from young.png, short dark asymmetrical bob, crisp dark charcoal Empire naval officer uniform, zero temple optical sensor or cybernetics) is framed in a striking three-quarter back-side profile facing camera-right out into the torrential cold blue-gray midnight rain courtyard, deliberately refusing to look back toward the soft warm amber doorway bokeh on camera-left where Yu's silhouette stands distant and out-of-focus. Fine rain mist beads on her pale jawline and dark shoulder, cold blue rainlight outlining her cheek and lips, mouth closed in steely pre-speech resolve. Masterpiece tragic restraint, fine 35mm film grain. Not anime, strictly no readable text, no watermark."
+    },
+    {
+      "id": "G14",
+      "scene": "S06c",
+      "title": "2035雨廊摊牌：凛步入雨幕背离 / 2035 Rain Veranda Rin Stepping Into Rain",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G14-veranda-departure.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "35mm anamorphic, MS-to-WS locked veranda perspective, warm left / cold blue rain right",
+      "asset_ids": [
+        "CHR_RIN_YOUNG",
+        "CHR_YU_ENGINEER",
+        "PRP_PETITION_DOC",
+        "ENV_MANOR_RAIN_VERANDA"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_manor_rain_veranda.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/young.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_yu_engineer_civilian_turnaround.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_petition_doc_prop.png"
+      ],
+      "prompt": "35mm anamorphic live-action architectural drama still, wide-medium shot looking down the timber veranda of the Kanzaki estate split dramatically in half by color temperature: on camera-left, warm 2900K shoji doorway light illuminates Yu in his dark charcoal civilian trench coat and thin titanium-grey glasses standing frozen under the dry eaves clutching his folded damp papers; on camera-right, torrential cold 6200K midnight rain pours across dark stone stepping paths and wet courtyard pines. At center-right on the timber edge, young Kanzaki Rin in her 2035 early-career Empire reconnaissance officer uniform (zero temple optical sensor) is poised mid-step stepping down off the dry porch directly into the driving dark rain with her back turned to the house. Rain waterfalls off the eaves dividing warm home from cold war, subtle 35mm film grain. Strictly no readable text, no letters, no watermark."
+    },
+    {
+      "id": "G15",
+      "scene": "S07a",
+      "title": "2035浮岛外海120km暴雨三方混战 / 2035 Floating Island 120km Storm Battle",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G15-2035-floating-island-battle.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "28mm anamorphic, EWS epic naval battle panorama",
+      "asset_ids": [
+        "ENV_FLOATING_SEA_2035",
+        "VEH_GIGA_AIR",
+        "VEH_GIGA_SEA",
+        "VEH_SOVIET_FLEET",
+        "VEH_ALLIED_DESTROYER"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-ambush-start.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_GIGA_AIR-giga-air-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_GIGA_SEA-giga-sea-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_DREADNOUGHT-d23-dreadnought.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_IRON_SEA-iron-fortress-sea-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_ASSAULT_DESTROYER_R2-d23-assault-destroyer-r2.jpg"
+      ],
+      "prompt": "35mm anamorphic live-action naval war epic still, immense extreme wide shot of the chaotic 2035 storm battle 120 kilometers off the Floating Island in torrential Pacific rain. High in the towering thunderclouds at distant right looms the colossal dark metallic silhouette of an Empire Giga-Fortress unleashing devastating ultra-long-range heavy naval artillery and precision missile salvos arcing across miles of stormy ocean; in the mid-distance center, heavy dark-steel Soviet warships burn fiercely amid towering white seawater shell geysers and black smoke; on the misty left flank, sleek slate-blue Allied destroyers bank sharply away holding fire to withdraw into fog. Gritty Dunkirk meets Wandering Earth 2 colossal industrial realism, wet rain haze, dramatic orange firelight against cold storm cyan-gray sea, subtle 35mm film grain. Strictly no readable text, no HUD graphics, no watermark."
+    },
+    {
+      "id": "G16",
+      "scene": "S07b",
+      "title": "侦察艇甲板青年凛沉默目睹炼狱 / Young Rin Witnessing Battle on Recon Boat Deck",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G16-young-rin-recon-deck.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, MCU handheld storm deck, Rin gripping rail facing left firelight",
+      "asset_ids": [
+        "CHR_RIN_YOUNG",
+        "VEH_EMPIRE_RECON_BOAT",
+        "ENV_FLOATING_SEA_2035"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/young.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/veh_empire_recon_boat_deck.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-ambush-start.png"
+      ],
+      "prompt": "35mm anamorphic live-action gritty war cinema still, medium close-up on the wet steel open deck of a pitching Empire naval reconnaissance boat in torrential storm rain. 22-year-old Kanzaki Rin (exact identity from young.png, soaked dark asymmetrical bob plastered to her cheeks, drenched dark Empire junior officer coat, zero temple optical sensor or cybernetics) grips the wet steel deck railing tightly with both hands as a passive shocked witness—zero command gesture, no radio in hand. Distant naval explosions off-camera-left cast flickering harsh orange-amber firelight across her pale rain-drenched face and wide haunted dark eyes, with churning black sea spray and distant burning silhouettes blurred behind her. Strictly closed mouth, zero speaking, gritty 1917 raw realism, water droplets on lens, subtle 35mm film grain. Not anime, strictly no readable text, no watermark."
+    },
+    {
+      "id": "G17",
+      "scene": "S07c",
+      "title": "火箭炮击裂浮礁露出冰冷钢铁外壁 / Rocket Barrage Exposing Steel Bulkhead Under Reef",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G17-reef-steel-wall-exposed.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "35mm anamorphic, WS low sea-level looking toward jagged sea-stack reef",
+      "asset_ids": [
+        "ENV_FLOATING_SEA_2035"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/REEF_INTACT_START-reef-intact-start-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/S_REEF-reef-reveal-v1.png"
+      ],
+      "prompt": "35mm anamorphic live-action naval war epic still, wide sea-level shot through driving storm rain toward a massive jagged black volcanic sea-stack reef rising out of violent Pacific swells. Streaks of incandescent naval rocket exhaust arc from camera-right slamming directly into the rock cliffside, blowing away chunks of wet dark basalt stone to reveal a startling expanse of colossal cold-gray riveted steel military bulkhead armor hidden inside the island reef, while vivid orange burning fuel oil spreads in roaring flames across the dark churning waves at its base. High-contrast storm clouds, billowing gray-black smoke, raw practical explosion physics, subtle 35mm film grain. Strictly no readable text, no markings, no letters, no watermark."
+    },
+    {
+      "id": "G18",
+      "scene": "S08a",
+      "title": "本土雨夜巨幕红光与沉默黑伞人潮 / Homefront Rainy Night Propaganda Screen & Umbrellas",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G18-homefront-rain-street.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "35mm anamorphic, WS low-angle street corridor looking up at towering wet screen",
+      "asset_ids": [
+        "ENV_HOMEFRONT_STREET"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_homefront_street.png"
+      ],
+      "prompt": "35mm anamorphic live-action neo-noir theatrical still, wide low-angle shot down a rain-drenched brutalist Tokyo-style metropolitan avenue at night (Shin Godzilla meets Blade Runner 2049 atmosphere). High above wet dark-concrete skyscrapers, a monumental weathered architectural outdoor broadcast screen—showing realistic LED pixel texture and misty rain halation, NOT flat white PowerPoint charts—plays a live high-contrast desaturated newsreel broadcast: a solemn, imposing silhouette of an elderly wartime statesman speaking forcefully behind a dark podium flanked by muted crimson ceremonial drapes and hazy naval parade footage, with zero readable text, zero fake letters, zero graphs, zero icons. Far below on the slick black flooded asphalt, an exhausted anonymous river of commuters under dark charcoal and translucent plastic umbrellas walks silently with heads bowed through pouring rain, as smeared cold-white and muted crimson broadcast reflections shimmer across the wet street. Strictly zero cyberpunk neon, zero bar graphs, zero pie charts, zero text, zero watermark, authentic 35mm film grain."
+    },
+    {
+      "id": "G19",
+      "scene": "S08b",
+      "title": "暴雨盘山公路远景轿车远光灯失控坠崖 / Midnight Coastal Highway Sedan Headlights Skid",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G19-highway-cliff-skid.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, distant cold EWS high-angle cliff overlook",
+      "asset_ids": [
+        "VEH_CIVILIAN_SEDAN",
+        "ENV_COASTAL_HIGHWAY_NIGHT"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/veh_civilian_sedan_concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_coastal_highway_night.png"
+      ],
+      "prompt": "35mm anamorphic live-action noir thriller still, distant high-angle extreme wide shot overlooking a deserted rain-lashed coastal mountain hairpin highway carved into sheer black sea cliffs at midnight. Far below on the flooded narrow asphalt bend, a lone dark civilian sedan hydroplanes sharply sideways, its twin piercing white headlights sweeping wildly across the wet fog and steel guardrail toward the pitch-black foggy ocean abyss beyond. Extreme cold distance, zero gore, zero close-up of passengers, stark monochrome dark slate rain and blinding white headlight beams cutting mist, cold desaturated 6000K moonlight, subtle 35mm film grain. Strictly no readable text, no license plates, no road signs, no watermark."
+    },
+    {
+      "id": "G20",
+      "scene": "S08c",
+      "title": "雨夜积水碎裂眼镜框倒映红尾灯 / Flooded Asphalt Cracked Glasses Reflecting Red Tail-Light",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G20-broken-glasses-puddle.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "85mm anamorphic, ground-level ECU macro on flooded wet asphalt, zero human faces",
+      "asset_ids": [
+        "PRP_GLASSES_BROKEN",
+        "ENV_COASTAL_HIGHWAY_NIGHT"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_glasses_broken_macro.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_coastal_highway_night.png"
+      ],
+      "prompt": "35mm anamorphic live-action noir cinema still, ground-level extreme close-up on flooded black asphalt highway in pouring midnight rain. Half-submerged in a trembling dark rainwater puddle lies a pair of ultra-thin titanium-grey metal-rimmed rounded-rectangular eyeglasses (matching Yu's exact frame) with the left lens spiderweb-shattered and the right temple arm snapped off at the hinge resting on wet tarmac. Concentric raindrop ripples shimmer across the black water, reflecting soft pulsing cold crimson brake tail-lights and faint blurred blue-red emergency beacons from far off-screen. Zero human faces, zero blood, devastating understated grief and emptiness, razor-sharp raindrop detail, subtle 35mm film grain. Strictly no readable text, no letters, no watermark."
+    },
+    {
+      "id": "G21",
+      "scene": "S09a",
+      "title": "湿透军服青年凛隔窗凝望贴封条工位攥紧晶圆 / Drenched Rin Outside Sealed Desk Clenching Wafer",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G21-rin-sealed-workstation.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, MCU-MS outside cold cleanroom glass looking in",
+      "asset_ids": [
+        "CHR_RIN_YOUNG",
+        "PRP_LAB_SEAL",
+        "PRP_WAFER_CHARM",
+        "ENV_NANOFAB_COLD"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/young.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_lab_seal_prop.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_wafer_charm_macro.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/BG_NANOFAB-bg-nanofab-v2.png"
+      ],
+      "prompt": "35mm anamorphic live-action dramatic still, medium close-up outside the cold blue-white observation glass of a sterile semiconductor cleanroom. Rain-drenched 22-year-old Kanzaki Rin (exact identity from young.png, soaked dark hair dripping onto her wet dark naval coat collar, zero temple optical sensor or cybernetics) stands motionless in three-quarter view staring silently inward through the glass; inside the coldly lit cleanroom, Yu's clean desk workstation has been completely emptied and sealed diagonally across the brushed stainless-steel drawer seam and tabletop lip with a crisp 5cm-wide matte thick white paper security seal strip bearing only ultra-thin dark-crimson border lines and one small blurred circular crimson ink stamp (matching prp_lab_seal_prop.png; strictly zero readable text, zero yellow hazard tape). In the lower foreground, Rin's cold pale wet fist clenches white-knuckled around the thin black cord of the small amber wafer charm peeking subtly between her fingers. Strictly closed mouth, hollowed silent grief, cold 6200K fluorescent reflections on glass, subtle 35mm film grain. Not anime, strictly no readable text, no warning text on seal, no yellow police tape, no watermark."
+    },
+    {
+      "id": "G22",
+      "scene": "S09b",
+      "title": "冷白无尘室机械臂一秒未停运转 / Relentless Cold Cleanroom Robotic Arms",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G22-relentless-production-line.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "35mm anamorphic, MS clinical lateral industrial symmetry",
+      "asset_ids": [
+        "ENV_NANOFAB_COLD",
+        "PRP_NANO_CHIP_IMPLANT"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/BG_NANOFAB-bg-nanofab-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_CHIP_INSERT-x-chip-insert.jpg"
+      ],
+      "prompt": "35mm anamorphic live-action industrial sci-fi still, medium symmetrical shot inside the cavernous cold blue-white Kanzaki nanometer semiconductor fabrication line right beside a sealed bay. Endless synchronized rows of sleek white-and-steel robotic wafer-placement arms stand aligned seating ceramic-white and graphite encapsulated nano-compute chips along gleaming silicon fabrication tracks under sterile 6500K surgical LED strips, operating with heartless mechanical perfection without interruption. Cold metallic reflections, razor-sharp repeating geometric perspective symbolizing an unstoppable war-industrial machine, fine 35mm film grain. Strictly no readable text, no machine labels, no numbers, no HUD graphics, no watermark."
+    },
+    {
+      "id": "G23",
+      "scene": "S10a",
+      "title": "冷白融合舱与西区残缺数据光影 / Cold-White Fusion Chamber & Fragmented West Data",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G23-fusion-chamber-overhead.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, symmetrical overhead high-angle CU descending",
+      "asset_ids": [
+        "CHR_RIN_YOUNG",
+        "CHR_RIN_ACTIVE",
+        "PRP_WEST_DATA_TERMINAL",
+        "ENV_FUSION_CHAMBER"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/young.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_west_data_terminal_concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_fusion_chamber.png"
+      ],
+      "prompt": "35mm anamorphic live-action sci-fi thriller still, symmetrical overhead high-angle close-up inside a sterile cold-white titanium neural fusion chamber. Kanzaki Rin (transitioning from young to active identity, short dark asymmetrical bob fanned neatly on a matte dark-gray surgical headrest, dark minimalist medical undersuit, NO active glowing temple sensor yet—strictly pre-insertion) lies completely still looking straight upward without flinching beneath a halo of piercing cold-white surgical ring lights. Flanking curved dark glass data terminals cast fragmented, incomplete luminous cyan and faint amber abstract geometric waveforms and broken topographical node grids across her pale cheekbones (strictly abstract glowing signal lines, zero readable text or letters). Strictly closed mouth, steely unflinching human resolve, realistic fine skin detail, subtle 35mm film grain. Not anime, strictly no readable text, no numbers, no watermark."
+    },
+    {
+      "id": "G24",
+      "scene": "S10b",
+      "title": "纳米AI芯片极微距精准锁入 / Macro Precision Lock-In of Nano AI Compute Chip",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G24-nano-chip-lockin-macro.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "100mm macro anamorphic, ECU surgical precision right temple interface",
+      "asset_ids": [
+        "PRP_NANO_CHIP_IMPLANT",
+        "ENV_FUSION_CHAMBER",
+        "CHR_RIN_ACTIVE"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_nano_chip_implant_macro.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_CHIP_INSERT-x-chip-insert.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_fusion_chamber.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png"
+      ],
+      "prompt": "35mm anamorphic live-action hard sci-fi cinema still, extreme macro close-up inside the cold-white fusion chamber. Precision micro-surgical brushed-titanium articulated pins hover millimeters above the discreet matte-graphite temple neural interface socket on the side of Kanzaki Rin's head (realistic skin texture and dark hair strands visible at edge, zero blood or gore, clean engineered hardware interface), holding a tiny razor-precision Kanzaki ceramic-white and matte-graphite encapsulated nano-compute chip (~18mm x 14mm) with microscopic 589nm amber-gold contacts poised to drop cleanly into lock alignment. Piercing sterile cold-white rim light with a single razor-thin warm 589nm amber micro-circuit glint inside the chip core. Tactile industrial precision, shallow macro depth of field, subtle 35mm film grain. Strictly no readable text, no serial engravings, no watermark."
+    },
+    {
+      "id": "G25",
+      "scene": "S11",
+      "title": "2038夜海赤鳍突击编队高速切浪逼近敌侧翼 / 2038 Storm Sea Crimson-Fin Flank Approach",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G25-2038-crimson-fin-flank.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "35mm anamorphic, low sea-skimming MS-WS tracking diagonal left-to-right",
+      "asset_ids": [
+        "VEH_CRIMSON_FIN",
+        "ENV_STORM_SEA_2038",
+        "VEH_ALLIED_DESTROYER"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_CRIMSON-crimson-fin-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-crimson-start.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_storm_sea_2038.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_ASSAULT_DESTROYER_R2-d23-assault-destroyer-r2.jpg"
+      ],
+      "prompt": "35mm anamorphic live-action naval action cinema still, intense low sea-skimming wide shot in a raging midnight 2038 Pacific storm. A tight echelon of three sleek angular Empire Crimson-Fin hydrofoil assault boats—ceramic-white segmented upper hulls, matte dark-charcoal lower hulls, restrained deep-crimson dorsal spines, and lowered black struts with white hydrofoil blades and small red endplates matching U_CRIMSON-crimson-fin-v1.png—rides high on submerged hydrofoils, slicing razor-fast across foaming black swells through curtains of rain and spray. Far ahead through the misty right horizon, towering dark silhouettes of enemy Allied destroyers steam in formation, oblivious to the flanking approach. Cold blue-gray storm lightning illuminating churning wave crests, realistic salt spray droplets on anamorphic glass, subtle 35mm film grain. Strictly no readable text, no hull numbers, no UI graphics, no watermark."
+    },
+    {
+      "id": "G26",
+      "scene": "S12",
+      "title": "战术海图冷红强攻线与凛手套按压折断重绘琥珀侧翼航线 / Tactical Chart Red-to-Amber Override",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G26-tactical-chart-override.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, high-angle MCU looking down onto dark tactical glass table",
+      "asset_ids": [
+        "PRP_WEST_DATA_TERMINAL",
+        "ENV_OBS_POST_2038",
+        "CHR_RIN_ACTIVE"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_west_data_terminal_concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_obs_post_2038_empty.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png"
+      ],
+      "prompt": "35mm anamorphic live-action military thriller still, high-angle medium close-up looking down at a sleek dark matte-glass naval tactical chart table inside a shadowy coastal observation post at night. Across the dark bathymetric glass surface, clean abstract luminous geometric coastal contours and untexted tactical vectors glow softly: a stark, rigid cold-crimson straight assault vector arrow pushes aggressively head-on toward a dense cluster of cold-blue hostile geometric markers—strictly pure glowing lines, contour rings, and abstract nodes with ZERO readable text, ZERO numbers, ZERO letters, ZERO coordinates. At the bottom-right edge of the table, Commander Rin's weathered dark-gloved hand hovers poised just millimeters above the glass, bathed in a faint warm 589nm amber reflection from her temple sensor off-frame. Crisp reflections on dark glass, subtle 35mm film grain. Strictly no readable text, no typography, no labels, no watermark."
+    },
+    {
+      "id": "G27",
+      "scene": "S13a",
+      "title": "2038观察哨现役凛下达无线电侧翼与退路军令 / 2038 Active Rin Radio Command",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G27-active-rin-radio-order.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "85mm anamorphic, tight MCU right-of-center looking toward camera-left, cool/amber rim split",
+      "asset_ids": [
+        "CHR_RIN_ACTIVE",
+        "ENV_OBS_POST_2038"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/active.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_obs_post_2038_empty.png"
+      ],
+      "prompt": "35mm anamorphic live-action military cinema still, tight medium close-up of 32-year-old active commander Kanzaki Rin (exact facial identity, hair, graphite modular field armor, dark weathered reconnaissance mantle, discreet 589nm warm amber-lit optical temple sensor, and compact tactical communications earpiece from reference source.png and active.png) inside the dark observation post overlooking a stormy sea. Framed right-of-center looking intently toward camera-left; her dark-gloved fingertips rest lightly against her compact tactical earpiece mic. Cool silver-blue moonlight fills her left cheek while a sharp warm amber rim light and temple sensor glow sculpt her right jawline against dark rain-streaked architectural shadows. Mouth closed in composed pre-command focus just before delivering her calm radio order, fine realistic skin texture, subtle 35mm film grain. Not anime, strictly no readable text, no HUD graphics, no watermark."
+    },
+    {
+      "id": "G28",
+      "scene": "S13b",
+      "title": "赤鳍急转齐射实体鱼雷击燃敌舰侧翼 / Crimson-Fin Hard Bank & Physical Torpedo Flank Strike",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G28-crimson-fin-torpedo-strike.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "35mm anamorphic, dynamic low sea-level tracking shot",
+      "asset_ids": [
+        "VEH_CRIMSON_FIN",
+        "VEH_ALLIED_DESTROYER",
+        "ENV_STORM_SEA_2038"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_CRIMSON-crimson-fin-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-crimson-start.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_ASSAULT_DESTROYER_R2-d23-assault-destroyer-r2.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_storm_sea_2038.png"
+      ],
+      "prompt": "35mm anamorphic live-action naval combat cinema still, dynamic low sea-level wide tracking shot in violent midnight rain. In the foreground-left, the lead Empire Crimson-Fin hydrofoil assault boat (ceramic-white segmented upper hull, matte dark-charcoal lower hull, restrained deep-crimson dorsal spine, white hydrofoil blades with small red endplates) banks sharply at a dramatic steep lean across dark foaming swells, throwing a colossal wall of illuminated white spray as two physical heavy naval torpedoes blast cleanly out of its side launch tubes leaving white foaming cavitation wakes streaking straight toward the unguarded midship flank of a massive dark hostile Allied destroyer looming in the mid-right background. Gritty real-world naval munitions physics, storm rain streaks, dramatic cold ocean light, subtle 35mm film grain. Strictly no readable text, no hull numbers, no laser beams, no watermark."
+    },
+    {
+      "id": "G29",
+      "scene": "S13c",
+      "title": "赤鳍编队借太平洋海雾全员抽身 / Crimson-Fin Squadron Withdrawing Into Sea Fog",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G29-squadron-fog-withdrawal.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "35mm anamorphic, elevated wide seascape pulling smoothly back",
+      "asset_ids": [
+        "VEH_CRIMSON_FIN",
+        "VEH_ALLIED_DESTROYER",
+        "ENV_STORM_SEA_2038"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_CRIMSON-crimson-fin-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-crimson-start.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_ASSAULT_DESTROYER_R2-d23-assault-destroyer-r2.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_storm_sea_2038.png"
+      ],
+      "prompt": "35mm anamorphic live-action naval war cinema still, elevated wide aerial seascape over a stormy midnight Pacific Ocean. In the distant upper-left background, a crippled enemy warship burns brightly along its breached flank, sending towering orange-lit smoke plumes into storm clouds. Across the dark lower-center and right expanse of sea, all three completely intact Empire Crimson-Fin hydrofoil assault boats (ceramic-white upper hulls, dark-charcoal lower hulls, restrained crimson dorsal spines) curve gracefully in synchronized sweeping arcs leaving three crisp parallel white foam wakes heading smoothly into a dense wall of rolling silver-blue sea fog on camera-right. Poetic disciplined tactical withdrawal, Dunkirk atmospheric scale, subtle 35mm film grain. Strictly no readable text, no HUD graphics, no watermark."
+    },
+    {
+      "id": "G31",
+      "scene": "S15a",
+      "title": "十年后2048阴雨海边长廊：磨损手套摩挲旧琥珀晶圆 / 2048 Coda Worn Gloved Hands Holding Worn Amber Wafer",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G31-2048-worn-wafer-hands.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "85mm anamorphic, ECU-to-MCU on hands and worn high coat collar",
+      "asset_ids": [
+        "CHR_RIN_VETERAN",
+        "PRP_WAFER_WORN",
+        "ENV_VETERAN_GALLERY_2048"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/veteran-r2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_wafer_worn_macro.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_veteran_gallery_2048.png"
+      ],
+      "prompt": "35mm anamorphic live-action contemplative cinema still, close-up at chest height on a quiet rainy overcast seaside concrete-and-timber gallery ten years later circa 2048. The weathered dark-charcoal tactical gloved hands of 48-year-old veteran Kanzaki Rin (matching worn seasoned uniform seams and fabrics from reference veteran-r2.png) gently cradle a small hand-smoothed rounded amber silicon wafer charm threaded on a slightly frayed black cord—its amber surface softened by ten years of wear and tiny fine scratches, catching a quiet pale warm glint against overcast slate-gray sea light. Softly blurred misty rain and endless gray Pacific horizon behind. Tactile weathered fabric and leather glove grain, serene elegiac mood, subtle 35mm film grain. Strictly no readable text, no letters, no watermark."
+    },
+    {
+      "id": "G32",
+      "scene": "S15b",
+      "title": "十年后2048：48岁银发凛静望无尽太平洋雾海 / 2048 Coda 48yo Silver-Haired Rin Gazing at Misty Pacific",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/keyframes/G32-2048-veteran-rin-pacific.png",
+      "aspect_ratio": "16:9",
+      "camera_spec": "50mm anamorphic, MCU-to-MS quiet side-three-quarter profile facing frame-right endless ocean",
+      "asset_ids": [
+        "CHR_RIN_VETERAN",
+        "ENV_VETERAN_GALLERY_2048"
+      ],
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/veteran-r2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_veteran_gallery_2048.png"
+      ],
+      "prompt": "35mm anamorphic live-action epilogue cinema still, medium close-up to medium shot along a quiet weathered seaside gallery overlooking the endless misty Pacific Ocean in soft overcast drizzle circa 2048. Standing at frame-left in serene three-quarter profile facing camera-right out toward the vast pale-gray sea mist is 48-year-old veteran commander Kanzaki Rin (exact aged facial identity, fine dignified lines, silver-streaked short dark asymmetrical bob hair, worn dark olive-charcoal seasoned uniform coat with subtly repaired seams and draped scout mantle from reference veteran-r2.png). Gentle rain mist floats across the empty ocean horizon filling the right two-thirds of the frame. Strictly closed mouth, calm enduring peace and quiet gravity in her dark eyes, natural fine skin texture, muted slate-gray overcast daylight, subtle 35mm film grain. Not anime, strictly no readable text, no subtitles, no watermark."
+    }
+  ]
+}

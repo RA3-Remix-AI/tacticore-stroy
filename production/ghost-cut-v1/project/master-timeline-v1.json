@@ -1,0 +1,332 @@
+{
+  "total_duration_sec": 163.708,
+  "clean_720p": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/delivery/ghost-cut-v1-clean-720p.mp4",
+  "preview_1080p": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/delivery/ghost-cut-v1-preview-1080p-full.mp4",
+  "ass_path": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/delivery/subtitles/ghost-cut-v1-bilingual.ass",
+  "srt_path": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/delivery/subtitles/ghost-cut-v1-bilingual.srt",
+  "loudness_full": {
+    "I_LUFS": "-14.5",
+    "LRA_LU": "10.7",
+    "Peak_dBFS": "-1.0"
+  },
+  "loudness_no_bgm": {
+    "I_LUFS": "-14.1",
+    "LRA_LU": "16.7",
+    "Peak_dBFS": "-1.0"
+  },
+  "timeline": {
+    "G01": {
+      "start": 0.0,
+      "end": 4.45
+    },
+    "G02": {
+      "start": 4.27,
+      "end": 9.305
+    },
+    "G03": {
+      "start": 8.855,
+      "end": 14.892
+    },
+    "G04": {
+      "start": 14.342,
+      "end": 18.579
+    },
+    "G05": {
+      "start": 18.579,
+      "end": 21.329
+    },
+    "G06": {
+      "start": 21.329,
+      "end": 26.363
+    },
+    "G07": {
+      "start": 26.363,
+      "end": 32.4
+    },
+    "G08": {
+      "start": 32.4,
+      "end": 36.432
+    },
+    "G09": {
+      "start": 36.432,
+      "end": 41.466
+    },
+    "G10": {
+      "start": 41.466,
+      "end": 46.5
+    },
+    "G11": {
+      "start": 46.5,
+      "end": 51.534
+    },
+    "G12": {
+      "start": 51.534,
+      "end": 57.571
+    },
+    "G13": {
+      "start": 57.571,
+      "end": 63.608
+    },
+    "G14": {
+      "start": 63.608,
+      "end": 68.642
+    },
+    "G15": {
+      "start": 68.642,
+      "end": 73.676
+    },
+    "G16": {
+      "start": 73.676,
+      "end": 78.71
+    },
+    "G17": {
+      "start": 78.71,
+      "end": 82.742
+    },
+    "G18": {
+      "start": 82.742,
+      "end": 86.774
+    },
+    "G19": {
+      "start": 86.774,
+      "end": 90.524
+    },
+    "G20": {
+      "start": 90.524,
+      "end": 95.558
+    },
+    "G21": {
+      "start": 95.558,
+      "end": 100.592
+    },
+    "G22": {
+      "start": 100.592,
+      "end": 104.624
+    },
+    "G23": {
+      "start": 104.624,
+      "end": 108.656
+    },
+    "G24": {
+      "start": 108.656,
+      "end": 112.688
+    },
+    "BLACK_HEARTBEAT": {
+      "start": 112.688,
+      "end": 113.688
+    },
+    "G25": {
+      "start": 113.688,
+      "end": 119.725
+    },
+    "G26": {
+      "start": 119.725,
+      "flash_end": 122.125,
+      "end": 125.98
+    },
+    "G27": {
+      "start": 125.98,
+      "end": 131.014
+    },
+    "G28": {
+      "start": 131.014,
+      "end": 137.051
+    },
+    "G29": {
+      "start": 137.051,
+      "end": 143.088
+    },
+    "G30": {
+      "start": 143.088,
+      "end": 149.672
+    },
+    "BLACK_10YR": {
+      "start": 149.672,
+      "end": 150.881
+    },
+    "G31": {
+      "start": 150.881,
+      "end": 155.916
+    },
+    "G32": {
+      "start": 155.466,
+      "end": 160.5
+    },
+    "END_CARD": {
+      "start": 160.5,
+      "end": 163.709
+    }
+  },
+  "subtitles": [
+    {
+      "id": "L01",
+      "type": "VO",
+      "start": 2.15,
+      "end": 6.49,
+      "dur": 4.34,
+      "tempo": 0.94,
+      "zh": "在神崎家，一切都按精确的尺寸运转。",
+      "en": "In the Kanzaki house, everything moves to exact tolerances."
+    },
+    {
+      "id": "L02",
+      "type": "VO",
+      "start": 10.005,
+      "end": 16.88,
+      "dur": 6.875,
+      "tempo": 0.96,
+      "zh": "缩小芯片，把算力推高数十倍——只为把战线推回去。",
+      "en": "We shrank the wafer and multiplied the compute—all to push the front line back."
+    },
+    {
+      "id": "L03",
+      "type": "VO",
+      "start": 20.429,
+      "end": 25.649,
+      "dur": 5.22,
+      "tempo": 1.0,
+      "zh": "可越是完美的计算——越厌恶人的温度。",
+      "en": "Yet the more flawless the calculation—the more it despises human warmth."
+    },
+    {
+      "id": "L04",
+      "type": "SYNC_JA",
+      "start": 27.113,
+      "end": 31.213,
+      "zh": "又是次品。——不过，透着光看挺美的吧。",
+      "en": "Another reject. —Still, catch the light right, and it's beautiful, isn't it?"
+    },
+    {
+      "id": "L05",
+      "type": "VO",
+      "start": 39.132,
+      "end": 43.469,
+      "dur": 4.337,
+      "tempo": 0.95,
+      "zh": "工厂淘汰的废片，他替我把棱角磨圆了。",
+      "en": "He smoothed the edges of a shard the factory threw away."
+    },
+    {
+      "id": "L06",
+      "type": "VO",
+      "start": 47.15,
+      "end": 50.83,
+      "dur": 3.68,
+      "tempo": 0.97,
+      "zh": "只有那片黄昏，停留在战争之外。",
+      "en": "Only that twilight stood outside the war."
+    },
+    {
+      "id": "L07",
+      "type": "SYNC_JA",
+      "start": 52.084,
+      "end": 56.984,
+      "zh": "我们把芯片做小，不是为了让战争膨胀十倍。",
+      "en": "We didn't shrink the chip to swell the war tenfold."
+    },
+    {
+      "id": "L08",
+      "type": "SYNC_JA",
+      "start": 58.021,
+      "end": 62.771,
+      "zh": "机器已经停不下来了。——那至少，刀刃落在哪里，由我来决定。",
+      "en": "The machine won't stop anymore. —Then at least let me decide where the blade falls."
+    },
+    {
+      "id": "L09",
+      "type": "VO",
+      "start": 70.442,
+      "end": 81.142,
+      "dur": 10.7,
+      "tempo": 1.0,
+      "zh": "2035年，浮岛外海120公里。三方混战，海下露出了被掩盖的钢铁。",
+      "en": "2035, 120 km off the Floating Island. Three powers collided—and hidden steel surfaced beneath the sea."
+    },
+    {
+      "id": "L10",
+      "type": "VO",
+      "start": 82.992,
+      "end": 87.714,
+      "dur": 4.722,
+      "tempo": 1.08,
+      "zh": "所有人都在高喊“我们没有输”，只把真相沉入海底。",
+      "en": "Everyone shouted \"we did not lose\"—and sank only the truth."
+    },
+    {
+      "id": "L11",
+      "type": "RADIO",
+      "start": 90.874,
+      "end": 95.374,
+      "zh": "（广播）昨夜凌晨，一辆轿车在沿岸国道冲出路肩，已按单方打滑事故结案……",
+      "en": "(Radio) Before dawn on the coastal highway, a sedan left the shoulder. Ruled a single-vehicle skid..."
+    },
+    {
+      "id": "L12",
+      "type": "VO",
+      "start": 97.858,
+      "end": 103.054,
+      "dur": 5.196,
+      "tempo": 0.97,
+      "zh": "哪怕一名工程师就此消失，生产线也没有停下一秒。",
+      "en": "Even when one engineer vanished, the line never paused for a second."
+    },
+    {
+      "id": "L13",
+      "type": "VO",
+      "start": 105.024,
+      "end": 109.724,
+      "dur": 4.7,
+      "tempo": 1.0,
+      "zh": "残缺的解析数据。——既然如此，便由我的意志成为牢笼。",
+      "en": "Incomplete analysis data. —Then let my will become its cage."
+    },
+    {
+      "id": "L14",
+      "type": "VO",
+      "start": 114.038,
+      "end": 119.365,
+      "dur": 5.327,
+      "tempo": 1.04,
+      "zh": "2038年。它总能算出正面碾碎一切的“最优解”。",
+      "en": "2038. It always calculates the optimal frontal crush."
+    },
+    {
+      "id": "L15",
+      "type": "VO",
+      "start": 122.245,
+      "end": 125.327,
+      "dur": 3.082,
+      "tempo": 0.98,
+      "zh": "——但扣下扳机的，是我。",
+      "en": "—Yet the hand on the trigger is mine."
+    },
+    {
+      "id": "L16",
+      "type": "SYNC_JA",
+      "start": 127.23,
+      "end": 129.93,
+      "zh": "撕开侧翼。留出退路。",
+      "en": "Open the flank. Secure the withdrawal corridor."
+    },
+    {
+      "id": "L17",
+      "type": "VO",
+      "start": 136.101,
+      "end": 142.832,
+      "dur": 6.731,
+      "tempo": 1.04,
+      "zh": "避其锋芒，一舰不留地撤入海雾。这就是“幽灵”的战法。",
+      "en": "Slip the blade, bring every hull back into the fog. That is how Ghost fights."
+    },
+    {
+      "id": "L18",
+      "type": "VO",
+      "start": 143.488,
+      "end": 148.698,
+      "dur": 5.21,
+      "tempo": 1.0,
+      "zh": "只要机器的算式里，还能留住一点人的温度。",
+      "en": "As long as a trace of human warmth survives inside the machine's equation."
+    }
+  ]
+}

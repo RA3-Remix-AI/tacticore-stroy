@@ -1,0 +1,40 @@
+{
+  "project": "HammerCutV2_Act1_Stills",
+  "flow_project_url": "https://flow.google.com/project/0cb093d1-59ec-4a2c-ba1a-64ab43c8da72",
+  "version": "v2-cinematic",
+  "model": "Nano Banana (Flow default, 0 credits)",
+  "aspect_ratio": "16:9",
+  "note": "Generated directly inside Google Flow to avoid local upload timeout; S02 and S04 use reference_previous for strict unit continuity.",
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "轨道 AI 卫星 · 散热翼微距",
+      "reference_previous": false,
+      "prompt": "Extreme close-up 35mm anamorphic cinematic film frame in low Earth orbit: a colossal heavy-industrial Soviet orbital AI compute satellite seen along its backlit dark charcoal armored steel lattice truss. In the crisp foreground, massive dark matte-black thermal radiator wing panels are unfolding on heavy hydraulic hinges with faint crimson heat glow along the manifold joints and a weathered muted red star insignia riveted to the hull. Stretching outward in midground are dark blue photovoltaic solar wing arrays catching harsh white orbital sunlight, with razor-thin faint crimson inter-satellite laser beams linking to distant sister satellites against pitch-black space. Far below, the glowing limb of Earth is blanketed in dark brooding storm clouds. Grounded Wandering Earth 2 aerospace engineering realism, razor-sharp mechanical detail, hard sunlight rim light, deep space shadows, subtle 35mm film grain."
+    },
+    {
+      "id": "S02",
+      "title": "轨道卫星集群 · 穿云俯冲视角",
+      "reference_previous": true,
+      "prompt": "Dramatic high-angle downward 35mm anamorphic cinematic film frame continuing from the same heavy-industrial Soviet orbital AI compute satellite cluster: the camera pitches steeply 90 degrees downward past the weathered dark charcoal lower steel truss and unfolded dark radiator wings of the satellite in the upper foreground, looking straight down past two sister Soviet compute satellites linked by faint crimson laser beams toward the massive curving Earth below covered in swirling cold-gray storm cloud banks, creating an intense vertigo-inducing orbital dive perspective toward the cloud tops. Grounded Wandering Earth 2 sci-fi cinematography, hard white sunlight reflecting off riveted steel, deep black space contrast, subtle 35mm film grain."
+    },
+    {
+      "id": "S03",
+      "title": "高空破云 · RA3 米格单机贴镜特写",
+      "reference_previous": false,
+      "prompt": "Dynamic close aerial tracking 35mm anamorphic film frame breaking out just beneath a turbulent cold-gray storm cloud ceiling: a single heavy Soviet MiG fighter jet inspired by Red Alert 3—angular twin-engine heavy interceptor fuselage, forward-canted intake ducts, weathered slate-gray riveted metal skin with muted dark crimson wing stripes, worn red star markings, and heavy underwing anti-air missile pods—banking steeply right past the camera lens. White aerodynamic condensation vapor trails stream off the sharp wing roots and leading edges, faint orange-blue heat shimmer glowing behind the twin exhaust nozzles against dark brooding storm clouds far above an unseen ocean. Gritty 1917 and Top Gun photorealistic live-action military cinema, high contrast desaturated steel-gray sky, authentic rain droplets and riveted weathering, 35mm film grain."
+    },
+    {
+      "id": "S04",
+      "title": "米格双机编队 · 加力俯冲入低云",
+      "reference_previous": true,
+      "prompt": "Dramatic rear-quarter aerial pursuit 35mm anamorphic film frame following a tight formation of two identical weathered slate-gray Red Alert 3 Soviet MiG fighter jets with crimson trim and red star markings diving steeply downward into a lower layer of dense dark storm rain clouds. Glowing orange-blue afterburner exhaust plumes and shimmering heat distortion trail directly toward the camera as the jets slice downward through misty cloud wisps, while far below through a narrow tear in the dark gray storm cloud deck, the ominous shadowy outline of an enormous armored airship looms faintly in the rain fog. Gritty 1917 live-action aerial war cinema, desaturated slate-gray and cold steel tones, authentic motion haze, 35mm film grain."
+    },
+    {
+      "id": "S05",
+      "title": "低空巨物 · RA3 基洛夫空艇鲨鱼嘴压境特写",
+      "reference_previous": false,
+      "prompt": "Monumental low-angle close-up 35mm anamorphic film frame emerging out of driving storm rain clouds over a dark turbulent ocean: the colossal Soviet Kirov Airship inspired by Red Alert 3—an enormous weathered olive-gray and dark crimson armored rigid blimp hull reinforced with riveted steel ribs, featuring the iconic fierce painted red-and-white shark-mouth grin across its massive blunt nose, weathered red star insignia, heavy underslung armored bomb-bay gondola, and roaring side-mounted turbo-prop engines spinning fast and venting dark exhaust smoke with warm orange glow. The terrifying heavy-industrial colossus looms directly overhead dwarfing the stormy dark gray sea far below, raindrops streaming off wet riveted armor plates. Wandering Earth mega-industrial scale meets 1917 gritty war realism, cold stormy overcast light with warm orange engine reflections, deep atmospheric fog, 35mm film grain."
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "project_dir": "/Users/kelovp/flow-mcp-out/GhostCutV1_Full29",
+  "total_jobs": 29,
+  "estimated_credits": 432,
+  "jobs": [
+    {
+      "shot_id": "G01",
+      "scene": "scene-01",
+      "job_id": "944388a4",
+      "status": "running"
+    },
+    {
+      "shot_id": "G02",
+      "scene": "scene-02",
+      "job_id": "40204f0d",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G03",
+      "scene": "scene-03",
+      "job_id": "73dd7ca7",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G04",
+      "scene": "scene-04",
+      "job_id": "83295c53",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G05",
+      "scene": "scene-05",
+      "job_id": "1548e568",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G06",
+      "scene": "scene-06",
+      "job_id": "bbba7e45",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G08",
+      "scene": "scene-07",
+      "job_id": "b46c493e",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G09",
+      "scene": "scene-08",
+      "job_id": "a1010f0f",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G10",
+      "scene": "scene-09",
+      "job_id": "6ab73fb7",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G11",
+      "scene": "scene-10",
+      "job_id": "4f62e6af",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G13",
+      "scene": "scene-11",
+      "job_id": "76a32d0d",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G14",
+      "scene": "scene-12",
+      "job_id": "13517c94",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G15",
+      "scene": "scene-13",
+      "job_id": "eb00e019",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G16",
+      "scene": "scene-14",
+      "job_id": "16b81caa",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G17",
+      "scene": "scene-15",
+      "job_id": "c7f94d2a",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G18",
+      "scene": "scene-16",
+      "job_id": "0b345209",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G19",
+      "scene": "scene-17",
+      "job_id": "55ba4121",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G20",
+      "scene": "scene-18",
+      "job_id": "2f2ae87c",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G21",
+      "scene": "scene-19",
+      "job_id": "9fa65d68",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G22",
+      "scene": "scene-20",
+      "job_id": "fcbe4164",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G23",
+      "scene": "scene-21",
+      "job_id": "6580ac38",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G24",
+      "scene": "scene-22",
+      "job_id": "10d16f35",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G25",
+      "scene": "scene-23",
+      "job_id": "79a092ab",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G26",
+      "scene": "scene-24",
+      "job_id": "5d83b23c",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G27",
+      "scene": "scene-25",
+      "job_id": "a04d5a94",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G28",
+      "scene": "scene-26",
+      "job_id": "20136d14",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G29",
+      "scene": "scene-27",
+      "job_id": "3892fe6d",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G31",
+      "scene": "scene-28",
+      "job_id": "baf9156c",
+      "status": "queued"
+    },
+    {
+      "shot_id": "G32",
+      "scene": "scene-29",
+      "job_id": "de3e1059",
+      "status": "queued"
+    }
+  ]
+}

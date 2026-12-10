@@ -1,0 +1,752 @@
+{
+  "project": "ghost-cut-v1",
+  "title": "GHOST / Kanzaki Rin — Narrative Teaser Pre-Production Asset Generation Prompts",
+  "version": "1.0",
+  "model": "Nano Banana",
+  "canon_baseline": "/Users/kelovp/Work/tacticore-stroy/docs/story-bible.md (v0.9)",
+  "global_style_anchors": [
+    "Photorealistic live-action 35mm/65mm theatrical sci-fi war cinema aesthetic (Ghost in the Shell industrial tactility x Shin Godzilla austere framing x Oppenheimer restrained natural film grain and shadow density)",
+    "Empire of the Rising Sun grounded Japanese military-industrial design language: matte ceramic white, graphite charcoal, restrained oxidized crimson trim, rare 589nm warm amber working light",
+    "Disciplined negative space, practical lighting, believable weathered physical textures, strict avoidance of anime, stylized cartoon rendering, cyberpunk neon, or exaggerated samurai costumes",
+    "Zero AI-rendered readable text, zero fake kanji/kana/English letters, zero UI gibberish, zero logos, zero watermarks"
+  ],
+  "reused_assets_verified": {
+    "CHR_RIN_YOUNG": [
+      "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/young.png"
+    ],
+    "CHR_RIN_ACTIVE": [
+      "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png",
+      "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/active.png",
+      "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/motion.mp4",
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_GHOST_COMMAND_START-x-ghost-command-start.jpg"
+    ],
+    "CHR_RIN_VETERAN": [
+      "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/veteran-r2.png"
+    ],
+    "PRP_NANO_CHIP_IMPLANT": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_CHIP_INSERT-x-chip-insert.jpg"
+    ],
+    "VEH_CRIMSON_FIN": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_CRIMSON-crimson-fin-v1.png",
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-crimson-start.png"
+    ],
+    "VEH_GIGA_AIR": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_GIGA_AIR-giga-air-v2.png",
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-ambush-start.png"
+    ],
+    "VEH_GIGA_SEA": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_GIGA_SEA-giga-sea-v1.png"
+    ],
+    "VEH_SOVIET_FLEET": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_DREADNOUGHT-d23-dreadnought.jpg",
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_IRON_SEA-iron-fortress-sea-v1.png"
+    ],
+    "VEH_ALLIED_DESTROYER": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_ASSAULT_DESTROYER_R2-d23-assault-destroyer-r2.jpg"
+    ],
+    "ENV_NANOFAB_COLD": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/BG_NANOFAB-bg-nanofab-v2.png"
+    ],
+    "ENV_FLOATING_SEA_2035": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-ambush-start.png",
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/REEF_INTACT_START-reef-intact-start-v1.png",
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/S_REEF-reef-reveal-v1.png"
+    ]
+  },
+  "generation_tasks": [
+    {
+      "asset_id": "CHR_RIN_YOUNG_CIVILIAN",
+      "category": "character",
+      "name": "神崎凛（22岁·宅邸/长堤极简常服态三视图）",
+      "status": "DERIVED_FROM_EXISTING",
+      "priority": "P0",
+      "aspect_ratio": "3:2",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_rin_young_civilian_turnaround.png",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/young.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png"
+      ],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S02",
+        "S04",
+        "S05",
+        "S12"
+      ],
+      "consistency_locks": [
+        "100% same East Asian facial bone structure, dark eyes, and short asymmetrical pure-black bob as CHR_RIN_YOUNG (age 22, no grey hair, no wrinkles)",
+        "Zero temple optical sensor, zero cybernetics, zero military armor or insignia (pre-implantation civilian state)",
+        "Right cheek strand of short hair loose enough to be tucked behind the ear in S05",
+        "Architectural minimalist Japanese aristocratic civilian coat in deep graphite wool over charcoal fine turtleneck and tailored dark trousers"
+      ],
+      "negative_constraints": [
+        "no temple sensor or glowing amber implant",
+        "no military armor, tactical cloak, or weapons",
+        "no text, no labels, no typography, no panel borders, no watermark",
+        "no anime style, no glamorous idol makeup, no kimono"
+      ],
+      "prompt": "High-resolution 3:2 landscape character turnaround sheet for photorealistic live-action cinema production reference. Preserve the exact same East Asian woman facial identity, delicate angular bone structure, sharp calm dark eyes, slim athletic build, and short asymmetrical pure-black bob hairstyle with small tied-back section from the reference images, depicted at apparent age 22 with clear youthful skin, no age lines, no grey hair, and completely unobstructed face with NO temple sensor and NO cybernetic hardware. Dress her in restrained minimalist aristocratic modern Japanese civilian attire: a finely knitted charcoal-black fitted turtleneck under an architectural tailored dark graphite wool mid-length overcoat with matte black ceramic concealed buttons, slim tailored dark slate trousers, and simple matte black leather flat ankle boots; one discreet dark brushed-steel wristwatch on the left wrist. One soft loose strand of black hair falls slightly near her right cheek and ear. Exactly THREE full-body orthographic depictions of this same woman side by side from left to right: exact FRONT view, exact LEFT SIDE profile (nose pointing left), and exact BACK view. Neutral relaxed A-pose, hands empty, feet level on the same ground plane, identical scale and proportions across all three views, head to soles fully visible with balanced spacing. Seamless neutral light grey studio cyclorama backdrop, soft even diffused cinema lighting showing realistic wool weave, knit texture, natural skin pores, and hair strands; no colored rim light, no scenery, no props, no three-quarter angles. Clean image with ZERO text, zero captions, zero labels, zero logos, zero UI, zero watermark. Realistic 35mm theatrical film look, not anime, not cartoon."
+    },
+    {
+      "asset_id": "CHR_YU_ENGINEER",
+      "variant": "cleanroom",
+      "category": "character",
+      "name": "悠（24–26岁·青年制程工程师·无尘室防静电服态三视图）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "3:2",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_yu_engineer_cleanroom_turnaround.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S04",
+        "S12"
+      ],
+      "consistency_locks": [
+        "East Asian male semiconductor process engineer, age 24-26, lean grounded build (~177cm), gentle yet resolute gaze, natural soft dark hair",
+        "Signature ultra-thin titanium-grey metal-rimmed rounded-rectangular eyeglasses (exact frame geometry locked for civilian state and S08 broken glasses prop)",
+        "Matte pale cool-grey ESD cleanroom bunny suit with fine graphite conductive grid weave, soft cleanroom hood tucked back or open around forehead leaving face and glasses fully visible, pale grey nitrile gloves, white ESD boot covers",
+        "Zero printed text, barcodes, or company logos on the suit or lanyard"
+      ],
+      "negative_constraints": [
+        "no thick hipster glasses or sunglasses",
+        "no face-obscuring respirator mask or opaque visor",
+        "no anime aesthetic, no pop-idol styling, no exaggerated sci-fi spacesuit",
+        "no readable text, no name badge letters, no labels, no watermark"
+      ],
+      "prompt": "High-resolution 3:2 landscape character turnaround sheet for photorealistic live-action sci-fi war cinema. Original fictional East Asian young man named Yu, apparent age 25, a humble-born semiconductor nanolithography process engineer. Lean natural physique, thoughtful warm yet quietly resolute dark eyes, clean jawline, subtle natural fatigue under eyes, neat slightly tousled dark black hair visible at forehead. He wears signature ultra-thin titanium-grey metal-framed rounded-rectangular eyeglasses with delicate nose pads. He wears an authentic industrial semiconductor cleanroom anti-static ESD full-body coverall in matte pale cool-grey technical fabric woven with ultra-fine subtle graphite conductive grid lines, concealed front zipper, snug cuffs, a soft cleanroom cap covering the back of the head without obscuring his face or hairline, a clean surgical fabric mask lowered neatly beneath his chin so his entire face and calm expression are clearly readable, thin pale-grey nitrile cleanroom gloves, and white anti-static over-boots; one blank matte dark-grey clip pocket at the chest with zero text or symbols. Exactly THREE full-body orthographic views of this identical man side by side from left to right: exact FRONT view, exact LEFT SIDE profile (nose pointing left), and exact BACK view. Neutral relaxed A-pose, hands empty, feet level on identical ground plane, matched body scale, head to soles fully visible. Neutral light grey seamless studio backdrop, even diffused white cinema studio illumination, authentic photographic fabric folds, realistic skin texture, natural metallic eyeglass reflections, no colored rim light, no props, no scenery. Strictly ZERO text, zero labels, zero captions, zero logos, zero barcode, zero watermark. Grounded 35mm theatrical film realism, not anime, not CGI cartoon."
+    },
+    {
+      "asset_id": "CHR_YU_ENGINEER",
+      "variant": "civilian",
+      "category": "character",
+      "name": "悠（24–26岁·青年制程工程师·滨海长堤/雨夜常服态三视图）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "3:2",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_yu_engineer_civilian_turnaround.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_yu_engineer_cleanroom_turnaround.png"
+      ],
+      "scenes": [
+        "S05",
+        "S06",
+        "S12"
+      ],
+      "consistency_locks": [
+        "100% identical face, hairline, skin tone, lean physique, and ultra-thin titanium-grey metal-rimmed rounded-rectangular eyeglasses as CHR_YU_ENGINEER cleanroom turnaround",
+        "Modest grounded civilian wardrobe: weathered dark charcoal cotton windproof mid-length trench coat with subtle natural creases, washed pale cool-grey cotton button-down shirt, practical dark slate trousers, worn dark brown-grey leather lace-up boots",
+        "Zero luxury branding, zero military gear, conveys working-class academic sincerity in contrast to Kanzaki aristocracy"
+      ],
+      "negative_constraints": [
+        "no change to eyeglasses frame shape or metal thickness",
+        "no luxury designer coat or military uniform",
+        "no anime look, no stylized hair, no readable text, no labels, no watermark"
+      ],
+      "prompt": "High-resolution 3:2 landscape character turnaround sheet for photorealistic live-action sci-fi drama. Exact same East Asian young man aged 25, identical facial structure, warm resolute dark eyes, neat slightly tousled short black hair, lean build, and the exact same ultra-thin titanium-grey metal-rimmed rounded-rectangular eyeglasses. Dressed in understated humble civilian rain-ready clothing for a coastal evening: a slightly worn practical dark charcoal-grey matte cotton windproof mid-length trench coat with collar turned slightly up and authentic natural fabric creases, worn open over a simple washed pale cool-grey cotton collared shirt, straight-cut dark slate workwear trousers, and lived-in dark charcoal-brown leather lace-up ankle boots. Hands bare and empty, natural realistic skin tone. Exactly THREE full-body orthographic depictions side by side from left to right: exact FRONT view, exact LEFT SIDE profile (nose pointing left), and exact BACK view. Neutral relaxed A-pose, identical height and ground line, head to boots fully visible, consistent garment seams and creases across all three views. Seamless neutral light grey studio background, soft even white cinema studio light, natural fabric weave and realistic skin texture, no dramatic color cast, no scenery, no props, no three-quarter angles. Strictly ZERO text, zero labels, zero captions, zero logos, zero watermark. Live-action 35mm film realism."
+    },
+    {
+      "asset_id": "PRP_WAFER_RAW",
+      "category": "prop",
+      "name": "琥珀色废晶圆片（初代刚切割测试态·微距设定）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_wafer_raw_macro.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S04"
+      ],
+      "consistency_locks": [
+        "Irregular pentagonal cleaved silicon/SiC test wafer scrap (~38mm x 26mm x 1.2mm): one subtle curved original wafer arc edge and four sharp straight diamond-saw cleaved edges",
+        "Semi-translucent golden-amber substrate etched with razor-sharp microscopic square photolithography micro-circuit diffraction grids",
+        "Crisp unpolished newly cut edges with tiny realistic cleavage facets, NO drilled hole and NO cord yet",
+        "Illuminated by authentic 589nm yellow-room warm amber backlight showing warm translucent glow"
+      ],
+      "negative_constraints": [
+        "no drilled hole, no string, no necklace chain, no jewelry bezel",
+        "no fantasy glowing crystal or sci-fi hologram",
+        "no readable text, no serial numbers, no etched letters, no watermark"
+      ],
+      "prompt": "Extreme 100mm macro cinema prop design photograph, 16:9 widescreen, 35mm film grain. A single freshly cleaved industrial rejected semiconductor nanolithography test wafer fragment resting on a dark matte graphite anti-static lab mat inside a 589nm yellow-light photolithography cleanroom. Physical scale approximately 38mm by 26mm and 1.2mm thick: an irregular five-sided geometric shard retaining one gentle curved arc of the original circular wafer along one side and four crisp razor-sharp straight cleaved edges from an industrial dicing saw, with microscopic raw beveled cleavage sheen and NO drilled hole and NO cord. The semi-translucent amber-gold silicon carbide wafer surface displays hyper-fine microscopic square lithographic die-grid diffraction patterns that catch warm 589nm amber practical backlight, refracting subtle golden-honey and faint iridescent optical sheen across its mirror-clean face. Shallow depth of field, tactile clinical realism, dark negative space around the subject, Oppenheimer and Ghost in the Shell cinematic prop photography. Strictly no text, no etched serial numbers, no symbols, no jewelry mounting, no glowing fantasy magic, no watermark."
+    },
+    {
+      "asset_id": "PRP_WAFER_CHARM",
+      "category": "prop",
+      "name": "琥珀色废晶圆挂坠（手工磨平锐角穿细黑绳态·微距设定）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_wafer_charm_macro.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_wafer_raw_macro.png"
+      ],
+      "scenes": [
+        "S05",
+        "S09",
+        "S12"
+      ],
+      "consistency_locks": [
+        "Exact same irregular pentagonal wafer fragment silhouette (~38mm x 26mm) and microscopic square lithographic grid texture as PRP_WAFER_RAW",
+        "All four sharp cleaved corners have been carefully hand-sanded down into smooth translucent frosted-chamfer edges safe to hold in a bare palm",
+        "One neat 2mm precision hole drilled near the upper narrower edge, threaded with a simple 1.5mm matte black braided waxed cord tied in a modest flat knot",
+        "Warm coastal twilight amber rim light against cool damp concrete slate backdrop"
+      ],
+      "negative_constraints": [
+        "no metal jewelry clasp, no gold chain, no ornate pendant frame",
+        "no sharp jagged raw corners",
+        "no readable text, no engraved characters, no fantasy glow, no watermark"
+      ],
+      "prompt": "Extreme 100mm macro cinema prop design photograph, 16:9 widescreen, 35mm theatrical film grain. The exact same irregular five-sided amber semiconductor rejected wafer fragment (~38mm x 26mm, one gentle original curved wafer arc and four straight sides with fine microscopic square photolithography circuit grid diffraction lines), now lovingly hand-modified into a simple personal keepsake: every sharp cleaved corner and edge has been hand-sanded smooth into softly rounded, slightly frosted translucent bevels so it cannot cut skin. A single tiny clean 2mm hole is drilled near the top edge, threaded with a humble, slim 1.5mm matte black tightly braided waxed cord tied in a simple utilitarian knot. Placed on damp dark grey coastal concrete with soft late-dusk amber sunlight grazing across the wafer surface, illuminating its warm 589nm amber-honey translucent core and fine micro-circuit sheen against cool overcast twilight shadows. Authentic handmade tactile sincerity, shallow depth of field, zero jewelry metal clasps or luxury fittings. Strictly no text, no etched letters or numbers, no fantasy aura, no watermark."
+    },
+    {
+      "asset_id": "PRP_WAFER_WORN",
+      "category": "prop",
+      "name": "琥珀色废晶圆片（十年后包浆磨圆磨损态·微距设定）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_wafer_worn_macro.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_wafer_charm_macro.png"
+      ],
+      "scenes": [
+        "S15"
+      ],
+      "consistency_locks": [
+        "Same heirloom irregular five-sided amber wafer charm after 13 years of constant handling (2035 to 2048)",
+        "Edges completely smoothed and rounded like sea-worn amber glass; surface bears subtle micro-scratches and softened hazy patina over the faint surviving microscopic circuit grid",
+        "Thin matte black braided cord is visibly frayed, faded to dusty charcoal grey, and softened by years of wear",
+        "Resting inside the palm of a weathered dark-charcoal tactical reconnaissance glove under cool rainy overcast Pacific daylight while still glowing faintly with internal warm amber refraction"
+      ],
+      "negative_constraints": [
+        "no pristine mirror-new polished surface",
+        "no fresh glossy black rope or metal jewelry",
+        "no glowing magic particles, no text, no numbers, no watermark"
+      ],
+      "prompt": "Extreme 100mm macro cinema prop close-up photograph, 16:9 widescreen, fine 35mm film grain. Thirteen years later in 2048: the exact same irregular five-sided amber rejected semiconductor wafer charm resting quietly inside the open palm of a weathered, crease-worn dark charcoal-grey tactical leather-and-fabric reconnaissance glove. A decade of thumb rubbing has worn all its edges completely round and smooth like sea-tumbled glass, with a delicate patina of fine micro-scratches slightly hazing the faint surviving microscopic photolithography grid underneath. Through the drilled top hole runs the same thin black braided cord, now visibly softened, faded to dusty grey-black, and slightly frayed along its fibers. Cool diffused rainy Pacific coastal overcast light falls softly across the wet dark glove texture, yet the worn wafer still catches and refracts one fragile, enduring warm 589nm amber glow from its translucent core. Poetic restrained quietness, razor-sharp focus on the worn wafer and glove grain, soft rain-mist bokeh background. Strictly no text, no numbers, no logos, no supernatural sparkles, no watermark."
+    },
+    {
+      "asset_id": "PRP_GLASSES_BROKEN",
+      "category": "prop",
+      "name": "碎裂细金属框眼镜（暴雨深夜柏油水洼倒映暗红尾灯·微距）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_glasses_broken_macro.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_yu_engineer_cleanroom_turnaround.png"
+      ],
+      "scenes": [
+        "S08"
+      ],
+      "consistency_locks": [
+        "Exact same ultra-thin titanium-grey metal-rimmed rounded-rectangular eyeglasses worn by CHR_YU_ENGINEER",
+        "Left lens spiderweb-shattered with cracks catching wet light; right temple arm snapped off and bent at the hinge",
+        "Half-submerged in a shallow rainwater puddle on coarse dark wet coastal asphalt during heavy night rain",
+        "Puddle and shattered glass reflect distant out-of-focus deep crimson taillight bokeh; ZERO blood, ZERO violence, stark tragic restraint"
+      ],
+      "negative_constraints": [
+        "no blood, no gore, no human body parts, no police tape",
+        "no thick plastic frames or sunglasses",
+        "no text, no road markings with letters, no watermark"
+      ],
+      "prompt": "Ground-level low-angle 85mm macro cinema still, 16:9 widescreen, 35mm night anamorphic film grain. A pair of ultra-thin titanium-grey metal-framed rounded-rectangular eyeglasses lies broken and half-submerged in a shallow dark rainwater puddle on coarse wet black coastal mountain asphalt during a torrential midnight rainstorm. The left glass lens is severely spiderweb-cracked, the right metal temple arm is snapped off at the hinge and resting slightly askew beside the frame. Heavy raindrops strike the dark puddle, forming crisp concentric ripples. Across the glossy black wet asphalt and fractured lens reflects a lonely, distant, soft out-of-focus deep crimson car taillight smear cutting through cold blue-black rain shadows. Stark, haunting, understated tragic minimalism; absolutely NO blood, NO gore, NO debris clutter, NO police lights. Strictly zero text, zero logos, zero watermark."
+    },
+    {
+      "asset_id": "PRP_NANO_CHIP_IMPLANT",
+      "category": "prop",
+      "name": "神崎家封装纳米算力芯片（S10 融合舱接口滑入锁死微距）",
+      "status": "DERIVED_FROM_EXISTING",
+      "priority": "P0",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_nano_chip_implant_macro.png",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_CHIP_INSERT-x-chip-insert.jpg"
+      ],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S01",
+        "S09",
+        "S10"
+      ],
+      "consistency_locks": [
+        "Direct visual continuity with X_CHIP_INSERT-x-chip-insert.jpg, refined into Kanzaki Empire ceramic-white and graphite precision nano-chip packaging (~18mm x 14mm x 2.5mm)",
+        "Mirror-smooth microscopic amber-gold contact pins sliding cleanly into a clinical cold-white and brushed-titanium precision locking socket",
+        "Mechanical micro-latch engaging with surgical cold precision; zero blood, zero organic tendrils, zero cyberpunk glowing veins",
+        "Strict framing symmetry allowing visual match-cut with S01 cleanroom robotic gripper dropping a chip"
+      ],
+      "negative_constraints": [
+        "no blood, no flesh penetration, no exposed brain or organic wires",
+        "no neon cyan sci-fi holograms or anime energy beams",
+        "no etched brand logos, no serial numbers, no readable text, no watermark"
+      ],
+      "prompt": "Extreme 100mm clinical macro cinema photograph, 16:9 widescreen, 65mm film clarity with subtle grain. Inspired by the precision mechanical chip insertion of the reference image: an ultra-precision Kanzaki Empire encapsulated nano-compute chip module (approximately 18mm by 14mm) crafted from satin ceramic-white aluminum-nitride casing with razor-beveled matte graphite shielding edges and a row of microscopic warm amber-gold precision contact pins. Held firmly by slender brushed-titanium sterile micro-actuators, the chip glides halfway into a recessed cold-white and gunmetal precision locking interface bay inside a clinical medical fusion pod, with machined steel micro-latches closing cleanly around its rim. Cold sterile 5600K clinical overhead lighting reflects sharply off machined metal tolerances and ceramic facets, contrasted only by the tiny warm amber glint of the gold contacts. Utterly sterile, industrial, cold-blooded institutional precision; absolutely NO blood, NO skin or organic tissue, NO glowing neon wires, NO horror imagery. Strictly zero serial numbers, zero printed letters, zero logos, zero UI overlays, zero watermark."
+    },
+    {
+      "asset_id": "ENV_KANZAKI_MANOR_EAVES",
+      "category": "environment",
+      "name": "神崎老宅深色木檐与阴雨青石庭院（S01 开场建场图）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_kanzaki_manor_eaves.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S01"
+      ],
+      "consistency_locks": [
+        "Austere dark charred-cedar traditional Japanese manor overhanging eaves and neat dark charcoal ceramic roof tiles",
+        "Single rhythmic stream of clear rainwater droplets falling vertically near center-axis from a dark tile tip toward a dark wet bluestone courtyard puddle below (match-cut axis for S01 robotic gripper)",
+        "Restrained cold overcast slate-blue palette (6200K), manicured stark wet garden stones and distant black pine silhouettes in quiet drizzle",
+        "Empty contemplative establishing frame with zero people"
+      ],
+      "negative_constraints": [
+        "no bright red temple lanterns, no cherry blossoms, no tourist Kyoto postcards",
+        "no people, no text, no watermark, no stylized painting look"
+      ],
+      "prompt": "Cinematic live-action establishing frame, 16:9 widescreen, 50mm prime lens, 35mm theatrical film grain. Exterior corner of the austere ancestral Kanzaki estate on a cold overcast rainy morning. In the upper frame, deep overhanging eaves of dark charred cedar timber and precisely aligned matte dark-slate Japanese ceramic roof tiles extend horizontally; at the center-right axis, crisp clear rainwater droplets gather and fall vertically in a steady geometric line from the lowest roof tile tip toward a dark wet bluestone courtyard slab and shallow rippling puddle below. In the softly defocused background, severely manicured dark gravel, rain-soaked mossy boulders, and shadowed black pine silhouettes dissolve into cool coastal rain mist. Desaturated slate-blue and charcoal palette (6200K), solemn aristocratic silence, architectural precision evoking a cold glasshouse of discipline. No people, no bright warm lanterns, no cherry blossoms, no fantasy elements, no text, no watermark."
+    },
+    {
+      "asset_id": "ENV_KANZAKI_CORRIDOR",
+      "category": "environment",
+      "name": "神崎家玻璃长廊（左侧和室长桌 ↔ 右侧滨海纳米工厂与雾港）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_kanzaki_corridor.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S02"
+      ],
+      "consistency_locks": [
+        "High-ceilinged modern-traditional Japanese cliffside architectural glass corridor creating a stark left/right power dichotomy",
+        "Left side: dark timber vertical lattices, recessed tatami-and-dark-wood conference alcove with a long low dark lacquered table and faint dim warm interior shadow",
+        "Right side: massive floor-to-ceiling frameless rain-streaked glass wall overlooking a coastal valley containing colossal white-ceramic Kanzaki nano-fab industrial complexes and a fog-shrouded Empire naval harbor with distant grey warships",
+        "Polished dark slate corridor floor reflecting both the cold industrial horizon and dark timber geometry; empty space along the center-right glass ready to place CHR_RIN_YOUNG_CIVILIAN"
+      ],
+      "negative_constraints": [
+        "no cyberpunk neon billboards, no holograms, no anime sky",
+        "no people in this environment master plate",
+        "no readable signage on factory buildings, no text, no watermark"
+      ],
+      "prompt": "Wide architectural cinematic environment concept photograph, 16:9 widescreen, 28mm anamorphic live-action lens, 35mm film texture. Interior of the elevated cliffside glass gallery corridor inside the Kanzaki family estate on an overcast rainy day. Strong architectural split composition: on the left side, austere dark charred-wood vertical screen lattices open partially onto a shadowy traditional tatami reception room containing a long low dark-lacquered timber table with faint muted warm indirect lighting; on the right side, a towering floor-to-ceiling frameless rain-streaked glass curtain wall overlooks a misty coastal industrial basin far below, revealing monumental minimalist ceramic-white and graphite Kanzaki semiconductor nanofabrication plants, clean exhaust plumes, and beyond them an Empire of the Rising Sun naval harbor shrouded in sea fog with faint distant grey warship silhouettes. Rain-slicked dark basalt stone floor spans the long corridor, mirroring the cold slate daylight. Cold aristocratic industrial hegemony, Shin Godzilla and Blade Runner 2049 architectural gravity. Empty environment master plate with no people, no neon signs, no factory logos, no text, no watermark."
+    },
+    {
+      "asset_id": "ENV_NANOFAB_AMBER",
+      "category": "environment",
+      "name": "纳米实验室 589nm 黄光防曝光隔离窗区（S04 唯一暖色空间）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_nanofab_amber.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S04",
+        "S09",
+        "S12"
+      ],
+      "consistency_locks": [
+        "Authentic semiconductor photolithography Yellow Room (589nm UV-filtered amber lighting) separated from a sterile cold blue-white viewing corridor by a thick heavy-framed radiation/cleanroom observation glass wall",
+        "Razor-sharp color temperature divide across the glass pane: warm 2500K pure amber sanctuary inside vs. sterile 6200K pale blue-white corridor outside",
+        "Inside yellow room: brushed stainless steel wafer inspection bench, sealed wafer carrier cassettes, precision optical microscope and cleanroom ceiling HEPA vents",
+        "Subtle glass reflections and vertical brushed-steel mullion providing clear physical staging for fingertips meeting across the glass in S04"
+      ],
+      "negative_constraints": [
+        "no glowing sci-fi holographic screens, no floating data charts",
+        "no people in this empty environment master plate",
+        "no safety warning signs with readable letters, no text, no watermark"
+      ],
+      "prompt": "Cinematic live-action sci-fi environment master plate, 16:9 widescreen, 35mm prime lens, authentic theatrical film grain. An industrial semiconductor nanolithography laboratory divided diagonally by a thick, crystal-clear cleanroom observation glass partition framed in brushed dark steel. The foreground observation corridor on the left is bathed in cold, sterile 6200K pale blue-white fluorescent lighting with white ceramic walls and dark anti-static flooring. Directly beyond the glass wall on the right lies the photolithography exposure-protected Yellow Room, drenched entirely in authentic, rich, warm 589nm amber-gold cleanroom illumination. Inside the warm amber zone stand precision stainless-steel inspection benches, compact matte-white wafer carrier boxes, delicate optical lithographic testing rigs, and HEPA filtered ceiling grids. Subtle natural reflections ghost across the heavy glass pane, emphasizing both emotional warmth and physical separation. Empty environment reference with no people, grounded industrial realism, zero sci-fi holograms, zero wall signage text, zero labels, zero watermark."
+    },
+    {
+      "asset_id": "ENV_COASTAL_SEAWALL",
+      "category": "environment",
+      "name": "雨后黄昏滨海混凝土长堤与远海雾中升阳舰队（S05 主场景）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_coastal_seawall.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S05"
+      ],
+      "consistency_locks": [
+        "Long weathered industrial grey concrete coastal seawall promenade stretching into perspective after rain, lined with dark wet tetrapod wave-breakers along the seaward edge",
+        "Shallow mirror-like rain puddles across the concrete walkway catching a restrained ribbon of golden-amber sunset light breaking beneath heavy lead-grey storm clouds",
+        "Far across the calm dark Pacific swell, hazy fog partially veils the austere grey-and-white silhouettes of an anchored Empire of the Rising Sun naval fleet",
+        "Bittersweet fragile quiet before war; zero people in master plate"
+      ],
+      "negative_constraints": [
+        "no saturated postcard orange-pink sunset or anime clouds",
+        "no bustling harbor cranes or tourist railings with signs",
+        "no people, no text, no watermark"
+      ],
+      "prompt": "Cinematic wide establishing photograph, 16:9 widescreen, 35mm anamorphic lens, subtle 35mm film grain. A long, straight, weathered dark-grey concrete coastal seawall and breakwater embankment in Japan immediately after a passing rainstorm at late dusk. The wide flat concrete walkway glistens with broad shallow rainwater puddles; along its right ocean edge sit heavy, rain-darkened concrete tetrapod wave-breakers meeting slow dark slate-blue Pacific swells. Overhead, thick brooding charcoal storm clouds part along a narrow horizon slit, spilling one restrained, poignant band of muted 2700K amber twilight across the water and reflecting warmly in the wet concrete puddles. Far out in the lingering grey sea mist along the horizon, the solemn, understated silhouettes of several distant Empire of the Rising Sun naval warships lie quietly at anchor, barely legible through haze. Melancholic fragile serenity overshadowed by approaching war. Empty master environment plate with no people, no modern city billboards, no text, no watermark."
+    },
+    {
+      "asset_id": "ENV_MANOR_RAIN_VERANDA",
+      "category": "environment",
+      "name": "2035 浮岛 2.0 阅兵出征前夜老宅雨廊与远海探照灯（S06 主场景）",
+      "status": "DERIVED_FROM_EXISTING",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_manor_rain_veranda.png",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-parade-master.png"
+      ],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S06"
+      ],
+      "consistency_locks": [
+        "Elevated coastal dark-wood engawa rain veranda of the Kanzaki estate at night during a driving downpour (2035 eve of Floating Island 2.0 parade)",
+        "Left/veranda interior: restrained dim warm-amber wooden-lattice paper eaves lanterns casting soft pools onto rain-misted dark timber planks",
+        "Right/open night horizon: torrential cold blue-black rain curtain opening over the dark bay toward the colossal distant silhouette of the Empire Floating Island 2.0 mobilization fleet with piercing cold-white vertical searchlight beams slicing into the storm clouds (matching d23-parade-master.png mood)",
+        "Dramatic warm-vs-cold diagonal threshold for Rin and Yu's ideological parting"
+      ],
+      "negative_constraints": [
+        "no festive fireworks, no bright red festival banners, no anime lighting",
+        "no people in this environment master plate",
+        "no readable text, no logos, no watermark"
+      ],
+      "prompt": "Cinematic night exterior-interior threshold establishing shot, 16:9 widescreen, 35mm theatrical film grain, dramatic chiaroscuro. On the stormy night before the 2035 naval mobilization, the open dark-cedar wooden rain veranda (engawa) of the high coastal Kanzaki estate faces the dark ocean. Along the left sheltered veranda corridor, a row of understated traditional recessed wooden-lattice eaves lanterns emits a muted, fragile warm 2600K amber glow onto rain-dampened dark timber floorboards and stone steps. Immediately past the roof drip line on the right, heavy sheets of cold silver-blue rain pour down into the black coastal garden and bay; far out across the stormy night sea, inspired by the monumental fleet mobilization scale of the reference image, the colossal ominous silhouette of the Empire Floating Island 2.0 fortress and massed naval armada looms through rain fog as multiple stark cold-white high-powered searchlight beams stab upward into the low storm clouds. Unforgettable visual contrast between fragile human shelter and titanic cold war machinery. Empty environment master plate, no people, no fireworks, no festive colors, no text, no watermark."
+    },
+    {
+      "asset_id": "ENV_COASTAL_HIGHWAY_NIGHT",
+      "category": "environment",
+      "name": "暴雨深夜滨海盘山公路与黑海悬崖护栏（S08 主场景）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_coastal_highway_night.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S08"
+      ],
+      "consistency_locks": [
+        "Desolate winding two-lane Japanese coastal mountain cliff highway at midnight under torrential rain",
+        "Slick gleaming pitch-black wet asphalt curving sharply around a sheer rock cliff face on the left",
+        "Weathered cold-grey corrugated steel highway guardrails lining the right edge, dropping directly into a pitch-black foggy ocean abyss",
+        "Sparse lonely distant pale streetlamps through driving rain sheets; ominous cold silence before the car veers off"
+      ],
+      "negative_constraints": [
+        "no readable highway signs, no Japanese road text or numbers",
+        "no cars or people in this empty environment master plate",
+        "no cyberpunk city skyline, no exaggerated lightning bolts, no watermark"
+      ],
+      "prompt": "Cinematic nocturnal thriller location plate, 16:9 widescreen, 35mm anamorphic lens, rich dark shadow detail and fine film grain. A desolate, narrow winding two-lane coastal mountain cliff highway in Japan past midnight during a violent rainstorm. Glossy rain-lashed black asphalt sweeps sharply around a dark wet volcanic rock cliff wall on the left; along the right precipice runs a weathered galvanized cold-grey corrugated steel guardrail with a sudden drop into an abyss of pitch-black ocean and rolling white sea fog far below. Heavy wind-driven rain streaks through the hazy cone of two sparse, lonely distant pale-sodium highway lamps. Bleak, isolated, cold blue-black atmosphere of quiet political erasure. Empty road master plate with no vehicles, no people, no painted road lettering, no readable traffic signs, no city neon, no watermark."
+    },
+    {
+      "asset_id": "ENV_FUSION_CHAMBER",
+      "category": "environment",
+      "name": "2035–2038 升阳冷白秘密医疗/融合舱（S10 主场景）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_fusion_chamber.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S10"
+      ],
+      "consistency_locks": [
+        "Austere, sterile, ultra-minimalist Empire of the Rising Sun secret clinical neural-fusion chamber (2035-2038)",
+        "Curved matte ceramic-white modular wall panels with razor-precise graphite service seams and diffused 5600K surgical overhead light strips",
+        "Central reclined minimalist ceramic-and-graphite ergonomic medical cradle chair positioned beneath a slender, restrained brushed-titanium precision chip-docking micro-arm",
+        "Zero gore, zero horror medical tubes, zero green liquid tanks, zero cluttered wires—cold institutional perfection"
+      ],
+      "negative_constraints": [
+        "no blood, no surgical gore, no green liquid clone tanks, no tangled cables",
+        "no holographic screens with gibberish text or anime control rooms",
+        "no people in this environment master plate, no logos, no watermark"
+      ],
+      "prompt": "Cinematic sci-fi architectural interior master plate, 16:9 widescreen, 28mm precision live-action lens, subtle 65mm film grain. Inside a classified Empire of the Rising Sun clinical AI-human fusion chamber (circa 2036-2038). An austere circular room enclosed by sweeping matte ceramic-white architectural wall shells joined by razor-fine dark graphite structural seams, illuminated by soft shadowless 5600K cold-white diffused ceiling light bays. At the exact center stands a single reclined, minimalist ergonomic medical cradle upholstered in matte charcoal technical fabric over ceramic-white structural supports; poised quietly above its headrest is a sleek, highly refined ceramic-and-brushed-titanium micro-precision robotic alignment arm designed for nano-chip docking. Seamless pale epoxy floor reflecting the sterile white light. Cold, clinical, utterly silent institutional restraint reminiscent of Kubrick and Ex Machina rather than horror sci-fi: strictly NO blood, NO liquid stasis tanks, NO exposed dangling hoses, NO flickering monitors, NO people, NO readable text, NO logos, NO watermark."
+    },
+    {
+      "asset_id": "ENV_OBS_POST_2038",
+      "category": "environment",
+      "name": "2038 幽灵前沿观察哨（无人空景建场参考图）",
+      "status": "DERIVED_FROM_EXISTING",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_obs_post_2038_empty.png",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/source.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_GHOST_COMMAND_START-x-ghost-command-start.jpg"
+      ],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S03",
+        "S11",
+        "S12",
+        "S14"
+      ],
+      "consistency_locks": [
+        "100% faithful architectural and lighting match to the military observation post backdrop of ghost/source.png and X_GHOST_COMMAND_START",
+        "Dark charcoal and desaturated olive-slate brutalist concrete-and-steel elevated naval observation post with cantilevered steel catwalk, slanted armored rain-streaked viewing bays, and recessed dark tactical chart console plinth",
+        "Dual-key practical lighting locked to source.png: cool silver-blue moonlight ambient fill from the misty stormy ocean outside + restrained warm 2600K amber practical rim light from an interior recessed strip on the right rear",
+        "Empty environment plate with zero people for clean camera blocking and S11/S12/S14 continuity"
+      ],
+      "negative_constraints": [
+        "no people, no commander figure",
+        "no bright explosions directly outside the window",
+        "no holographic sci-fi displays, no readable wall markings, no text, no watermark"
+      ],
+      "prompt": "Cinematic military sci-fi environment master plate, 16:9 widescreen, 35mm live-action film grain. Empty interior-to-exterior establishing shot of the exact elevated coastal military observation post seen behind the commander in the reference images, year 2038. Brutalist dark charcoal steel and weathered desaturated olive-grey reinforced concrete architecture featuring a narrow cantilevered metal observation catwalk, heavy slanted blast-window frames open to the wind and fine sea rain, and a low matte-graphite recessed tactical console pedestal to one side. Beyond the wide viewing bay stretches a dark misty stormy night ocean with layered distant coastal flanking channels and faint hazy naval silhouettes far below in heavy sea fog. Strictly replicate the signature lighting of the reference images: cool desaturated moonlight blue-grey ambient fill spilling in from the storm sea, balanced by one subtle, restrained warm amber practical work-light rim skimming along the dark concrete and steel edges from the right rear. Atmospheric depth, fine drifting haze, tactile damp metal and concrete, zero people, zero busy explosions, zero glowing UI panels, zero text, zero logos, zero watermark."
+    },
+    {
+      "asset_id": "PRP_WEST_DATA_TERMINAL",
+      "category": "prop",
+      "name": "2038 战术海图与西区加密数据终端（红线抹断改绘琥珀航线）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_west_data_terminal_concept.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S10",
+        "S12"
+      ],
+      "consistency_locks": [
+        "Heavy military-grade matte graphite anodized aluminum tactical chart display inset into the 2038 observation post console, damp edge patina",
+        "Low-glare deep navy-black minimalist vector naval bathymetry map with crisp muted grey island contours and depth lines ONLY",
+        "Narrative graphic climax: one harsh cold-crimson straight frontal assault vector is visibly severed and fading mid-path, replaced by a calm, razor-sharp 589nm warm amber curved flanking arc sweeping around coastal island shadows with a clear secondary amber extraction/retreat route",
+        "ZERO text, ZERO coordinates, ZERO letters, ZERO numbers, ZERO game HUD icons"
+      ],
+      "negative_constraints": [
+        "no readable text, no letters, no digits, no coordinate numbers, no fake kanji",
+        "no floating 3D holograms, no cyan sci-fi clutter, no game minimap icons",
+        "no watermark, no hands blocking the display"
+      ],
+      "prompt": "Over-the-shoulder angled 50mm cinema prop detail photograph, 16:9 widescreen, 35mm film grain. A rugged military-grade recessed naval tactical chart display mounted in a dark matte-graphite machined aluminum bezel inside a dimly lit rain-mist observation post, year 2038. The low-glare deep obsidian-slate glass screen displays an extraordinarily minimalist, crisp monochrome vector maritime bathymetry chart consisting solely of subtle thin dark-grey ocean depth contour lines and geometric coastal reef outlines. Across the dark sea chart, one stark, rigid cold-crimson straight assault trajectory line is visibly broken, severed, and dimming into dashed static mid-way toward a cluster of geometric target markers; overriding it, a calm, luminous 589nm warm amber-gold continuous vector arc curves cleanly around the shadowed flank of the outer reefs, splitting cleanly into an unmistakable amber flanking strike curve and a clear open-sea amber retreat corridor. Subtle screen dust, faint rain-mist reflection on the glass bezel, cool moonlight grazing the dark anodized metal frame. Strictly ZERO text, ZERO letters, ZERO numbers, ZERO coordinate labels, ZERO icons, ZERO floating holograms, ZERO sci-fi clutter, ZERO watermark."
+    },
+    {
+      "asset_id": "ENV_VETERAN_GALLERY_2048",
+      "category": "environment",
+      "name": "2048 十年后阴雨海边极简日式长廊与无尽太平洋雾海（S15 主场景）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_veteran_gallery_2048.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S15"
+      ],
+      "consistency_locks": [
+        "Visual architectural bookend echoing S01 ENV_KANZAKI_MANOR_EAVES, transformed into an open, quiet, weathered coastal sanctuary ten years later (~2048)",
+        "Minimalist contemporary Japanese architectural concrete and weathered dark-cedar semi-open seaside gallery corridor with low overhanging eaves dripping gentle rain",
+        "Unobstructed open end framing an endless, quiet overcast grey-white Pacific Ocean dissolving completely into thick silver sea fog—ZERO warships, ZERO factories, ZERO military structures",
+        "Meditative cold silver-grey overcast light (6000K), poetic stillness and vast negative space"
+      ],
+      "negative_constraints": [
+        "no warships, no naval harbors, no industrial factories, no weapons",
+        "no bright sunlight or dramatic sunset, no people in this master plate",
+        "no text, no watermark, no anime clouds"
+      ],
+      "prompt": "Cinematic wide architectural establishing frame, 16:9 widescreen, 35mm prime lens, serene 35mm theatrical film grain. Ten years after the war (~2048): a minimalist contemporary Japanese seaside open-air gallery corridor built from smooth rain-darkened architectural board-formed grey concrete and weathered dark cedar timber posts. From the low straight eaves, delicate quiet rain droplets fall past the threshold onto damp pale stone. The austere geometric framing of the sheltered corridor leads the eye straight out toward a vast, utterly empty expanse of calm lead-grey Pacific Ocean merging seamlessly into endless silver-white coastal rain fog, with no horizon line left visible. Absolute absence of warships, factories, or machinery—only architecture, soft rain, time, and sea mist. Cool desaturated overcast daylight (6000K), poetic quietness echoing the opening manor eaves in solemn closure. Empty environment plate with no people, no text, no watermark."
+    },
+    {
+      "asset_id": "CHR_KANZAKI_ELDERS",
+      "category": "character",
+      "name": "神崎家族长辈群像（中远景压迫背影与侧影设定）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P2",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/chr_kanzaki_elders_concept.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [
+        "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_kanzaki_corridor.png"
+      ],
+      "scenes": [
+        "S02"
+      ],
+      "consistency_locks": [
+        "3 to 4 senior Kanzaki family patriarchs/elders (ages 60-75) seen strictly from behind or deep three-quarter back silhouette in medium-wide distance—NEVER full frontal face close-ups",
+        "Central elder in austere dark indigo-black matte silk-linen traditional Japanese kimono; flanking elders in immaculately tailored charcoal-black three-piece business suits with silver-grey hair",
+        "Motionless sculptural posture around a long low dark-wood table inside the shadowy left side of the Kanzaki corridor, projecting cold institutional weight without cartoonish villainy"
+      ],
+      "negative_constraints": [
+        "no close-up faces, no exaggerated evil sneers or cartoonish villains",
+        "no ornate golden samurai robes or katana swords",
+        "no anime aesthetic, no text, no watermark"
+      ],
+      "prompt": "Cinematic medium-wide character staging concept frame, 16:9 widescreen, 50mm live-action lens, 35mm film grain. Inside the shadowy traditional dark-timber reception alcove beside the Kanzaki glass corridor, three senior Japanese aristocratic family elders (aged 60 to 75) sit motionless around a long low dark-lacquered wooden table, photographed strictly from behind and deep obscured side-rear silhouettes so their faces remain unreadable in shadow. The central elder wears an austere, matte midnight-indigo traditional woven kimono with zero gaudy embroidery; two elders flanking him wear sharply tailored charcoal-black modern business suits with neatly combed silver-grey hair and aged hands resting calmly on the polished dark wood. Cold overcast grey light spills across their shoulders from the distant tall glass windows on the right, emphasizing cold dynastic permanence and suffocating quiet authority rather than melodrama. Grounded live-action political thriller cinematography (Shin Godzilla and Succession visual restraint). Strictly no close-up frontal faces, no samurai armor, no swords, no text, no watermark."
+    },
+    {
+      "asset_id": "PRP_PETITION_DOC",
+      "category": "prop",
+      "name": "受潮折皱技术/反战联名卷宗（S06 物理纸纹道具设定）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P2",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_petition_doc_prop.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S06"
+      ],
+      "consistency_locks": [
+        "Thin sheaf of ~12 heavy off-white/pale-grey archival paper pages bound at the top-left corner with a matte black steel binder clip",
+        "Heavily creased, gripped hard in the center, corners dampened and darkened by rain mist",
+        "Page surface shows ONLY extremely soft, completely illegible out-of-focus pale horizontal grey print-line textures and faint blurred red-ink seal smudges near the lower margin—strictly NO readable text, pseudo-kanji, or letters"
+      ],
+      "negative_constraints": [
+        "no readable text, no fake Japanese characters, no English letters, no numbers",
+        "no crisp pristine clean stationery, no modern tablet screen",
+        "no logos, no watermark"
+      ],
+      "prompt": "Close-up 85mm cinema prop still life photograph, 16:9 widescreen, 35mm night film grain. A heavily creased, rain-dampened stack of roughly twelve off-white matte archival document sheets bound at the upper corner by a utilitarian matte-black steel binder clip, resting on rain-misted dark cedar veranda wood. The paper bears deep vertical grip creases from being clutched tightly in a fist, with darkened damp raindrop spots along its curled lower edges. Across the shallow-focus paper surface are only extremely faint, softly blurred, completely abstract pale-grey horizontal line textures and tiny unfocused muted-crimson ink seal impressions along the bottom margin—strictly impossible to read as any language or alphabet. Lit half by dim warm 2600K veranda lantern glow on one side and cold blue rain reflection on the other. Tactile physical paper fiber realism, solemn dramatic weight. Strictly ZERO readable letters, ZERO pseudo-kanji, ZERO numbers, ZERO logos, ZERO watermark."
+    },
+    {
+      "asset_id": "PRP_LAB_SEAL",
+      "category": "prop",
+      "name": "清空无尘室工位与纸质保密白封条（S09 道具设定）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P2",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/prp_lab_seal_prop.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S09"
+      ],
+      "consistency_locks": [
+        "Completely emptied brushed stainless-steel cleanroom lab workbench and under-counter cabinet drawer where Yu used to work; only faint dust/wear outlines show where instruments once stood",
+        "One crisp 5cm-wide matte thick white paper security seal strip pasted diagonally across the stainless drawer seam and tabletop edge",
+        "Paper seal carries ONLY minimalist thin oxidized-crimson border lines and one small blurred circular red geometric stamp—strictly ZERO text, pseudo-characters, or numbers",
+        "Bathed in stark cold 6200K fluorescent cleanroom light (amber warmth completely extinguished)"
+      ],
+      "negative_constraints": [
+        "no readable text, no fake kanji, no English words, no serial numbers, no barcodes",
+        "no crime scene yellow tape, no clutter or personal items remaining",
+        "no watermark"
+      ],
+      "prompt": "Austere 50mm live-action cinema prop detail photograph, 16:9 widescreen, 35mm film grain. Inside a cold, silent semiconductor cleanroom workstation stripped completely bare: a brushed stainless-steel laboratory desk and flush steel cabinet drawers sit utterly empty, with only the faintest pale scuff outline on the cold metal showing where testing instruments once rested. Pasted firmly at a stark diagonal across the drawer seam and tabletop lip is a 5cm-wide strip of thick matte-white official paper security seal tape, textured with real paper fibers and crisp adhered edges, bearing only two ultra-thin muted dark-crimson border lines and a single small unfocused circular crimson ink seal impression in the center—completely devoid of any text, characters, numbers, or barcodes. Cold sterile 6200K pale blue-white overhead fluorescent light reflects flatly off the empty stainless steel, evoking chilling institutional erasure after someone has vanished. Strictly zero readable letters, zero pseudo-kanji, zero yellow police tape, zero watermark."
+    },
+    {
+      "asset_id": "VEH_EMPIRE_RECON_BOAT",
+      "category": "vehicle",
+      "name": "2035 升阳侧翼高速侦察艇（青年凛甲板视点参考）",
+      "status": "DERIVED_FROM_EXISTING",
+      "priority": "P2",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/veh_empire_recon_boat_deck.png",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/R_RAZOR-razor-cruiser.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_CRIMSON-crimson-fin-v1.png"
+      ],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S05",
+        "S07"
+      ],
+      "consistency_locks": [
+        "Inherits exact Empire of the Rising Sun white-ceramic / matte-graphite / restrained dark-crimson naval industrial language from R_RAZOR-razor-cruiser.png and U_CRIMSON-crimson-fin-v1.png",
+        "Forward open reconnaissance deck and sharply tapered pointed bow POV where 22-year-old Rin stands during the 2035 Floating Island 120km ambush",
+        "Low faceted satin ceramic-white armored bulwarks with thin crimson trim line, wet dark-graphite anti-slip grated steel deck, compact low-profile wet sensor radomes and practical grab rails",
+        "Violent ocean spray and torrential rain across the bow facing a dark storm-swept battle horizon with distant burning naval silhouettes"
+      ],
+      "negative_constraints": [
+        "no oni faces, no samurai horns, no floating hover deck, no glowing energy cannons",
+        "no people in this vehicle deck master plate",
+        "no hull numbers, no painted letters, no UI overlays, no watermark"
+      ],
+      "prompt": "Dramatic first-person naval deck cinematic concept photograph, 16:9 widescreen, 28mm wide live-action lens, 35mm film grain. View looking forward across the rain-lashed semi-open reconnaissance observation deck and sharply tapered pointed bow of a 2035 Empire of the Rising Sun high-speed coastal reconnaissance vessel, directly inheriting the ceramic-white segmented armor, matte-graphite structural steel, and restrained dark-crimson trim language of the reference vessels. Wet dark-graphite anti-slip metal deck grating and low faceted satin ceramic-white armored gunwales angle cleanly toward the knife-like bow; compact waterproof dark-grey optical masts, steel safety stanchions, and tiny recessed amber deck step lights glisten under torrential rain and exploding white bow spray. Ahead stretches a violent dark storm ocean at 120km off Floating Island under bruised gunmetal clouds, with distant indistinct flashes of naval artillery and smoke plumes far across the waves. Pure grounded naval-industrial realism, believable hydrodynamics and wet metal. No people, no oni masks, no samurai ornaments, no glowing plasma guns, no hull numbers, no text, no watermark."
+    },
+    {
+      "asset_id": "VEH_CIVILIAN_SEDAN",
+      "category": "vehicle",
+      "name": "升阳本土冷峻深色民用轿车（S08 暴雨盘山公路载具设定）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P2",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/veh_civilian_sedan_concept.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S08"
+      ],
+      "consistency_locks": [
+        "Grounded 2030s near-future Japanese four-door utilitarian executive/civilian sedan in rain-slicked deep slate-black/dark graphite finish",
+        "Crisp restrained Japanese industrial bodywork with clean geometric creases, ordinary road tires, realistic rain-streaked glass",
+        "Piercing cold-white slim horizontal LED headlights cutting dense rain sheets and narrow deep-crimson rear taillight bar",
+        "Blank dark license plate recess—strictly ZERO plate numbers, ZERO car brand logos, ZERO cyberpunk modifications"
+      ],
+      "negative_constraints": [
+        "no hovering wheels, no neon underglow, no sci-fi supercar styling",
+        "no readable license plate characters or real-world car brand emblems",
+        "no visible driver face, no text, no watermark"
+      ],
+      "prompt": "Cinematic night automotive concept still, 16:9 widescreen, 50mm live-action lens, 35mm film grain. A grounded 2030s near-future Japanese four-door civilian sedan photographed in a low three-quarter front-side view on a rain-slicked dark coastal mountain road at night. Finished in austere wet deep slate-black matte-satin paint, the car features understated crisp Japanese industrial body lines, realistic rubber tires kicking up wet road mist, dark tinted rain-beaded windows concealing any occupants, and completely blank unmarked dark license plate plates with zero brand emblems. Its slim, sharp cold-white LED high-beam headlights slice dramatically forward through pouring rain sheets and sea fog, while a faint deep-crimson narrow taillight edge glows on the wet asphalt behind it. Believable contemporary-plus-ten-years automotive realism (Shin Godzilla and Drive My Car tonal restraint), zero flying wheels, zero neon trim, zero sports spoilers, zero text, zero numbers, zero logos, zero watermark."
+    },
+    {
+      "asset_id": "ENV_HOMEFRONT_STREET",
+      "category": "environment",
+      "name": "升阳本土雨夜宣传巨幕街头与雨伞人潮（S08 蒙太奇场景）",
+      "status": "DERIVED_FROM_EXISTING",
+      "priority": "P2",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_homefront_street.png",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/E_PROFIT_V3-e-profit-v3.png"
+      ],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S08"
+      ],
+      "consistency_locks": [
+        "Oppressive cold rainy-night Empire homefront metropolitan boulevard inspired by the austere propaganda/military-industrial atmosphere of E_PROFIT_V3-e-profit-v3.png",
+        "Dense stream of silent commuters beneath dark charcoal and translucent plastic umbrellas crowding wet concrete sidewalks",
+        "Towering brutalist wet concrete skyscraper facades carrying massive stark cold-white and oxidized-crimson architectural LED screens displaying ONLY abstract graphic geometry: a stark crimson disc motif and a relentlessly climbing jagged crimson financial/industrial graph line",
+        "ZERO readable kanji, kana, English slogans, or stock ticker numbers (all editorial broadcast captions will be composited in post-production)"
+      ],
+      "negative_constraints": [
+        "no readable Japanese or English text, no neon shop signs, no cyberpunk pink/cyan clutter",
+        "no identifiable close-up faces in the crowd",
+        "no anime aesthetics, no numbers, no watermark"
+      ],
+      "prompt": "Cinematic wide urban night establishing shot, 16:9 widescreen, 28mm anamorphic lens, 35mm theatrical film grain. Inspired by the oppressive military-industrial homefront mood of the reference image: a rain-drenched modern Japanese metropolitan avenue in the Empire of the Rising Sun, year 2035. Along the wide glistening black sidewalks, a dense anonymous river of silent commuters moves under dark charcoal and translucent rain umbrellas, all photographed from behind or low obscured angles. Rising above the damp brutalist dark-concrete high-rises are monumental flat architectural LED broadcast screens glowing solely in stark cold clinical white, graphite black, and oxidized crimson—displaying strictly non-verbal abstract propaganda graphics: a stark minimalist crimson geometric disc alongside a steep, mercilessly rising jagged crimson industrial output graph line, with ZERO text, ZERO kanji, ZERO letters, and ZERO numbers. Cold white and muted crimson reflections bleed across the rain-slicked black asphalt street. Austere, Orwellian wartime exhaustion, strictly zero colorful cyberpunk neon, zero shop signage text, zero logos, zero watermark."
+    },
+    {
+      "asset_id": "ENV_STORM_SEA_2038",
+      "category": "environment",
+      "name": "2038 暴雨夜海侧翼怒涛与海雾战区（S03/S11/S13 海洋基准）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P2",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/ghost-cut-v1/assets/env_storm_sea_2038.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S03",
+        "S11",
+        "S13"
+      ],
+      "consistency_locks": [
+        "Wave-skimming low camera perspective just two meters above violent pitch-black Pacific storm swells at night (year 2038)",
+        "Driving diagonal silver-grey rain sheets, violent white wind-whipped sea spray, and dense low-lying cold sea fog banks creating tactical flanking concealment",
+        "Far across the stormy mist, faint cold searchlight beams and blurred dark silhouettes of massive enemy capital warships establish vast maritime scale",
+        "Empty ocean combat environment plate calibrated to composite or seed VEH_CRIMSON_FIN hydrofoil flanking runs"
+      ],
+      "negative_constraints": [
+        "no daytime blue ocean, no cartoonish huge glowing explosions",
+        "no sci-fi energy shields or laser beams",
+        "no text, no UI, no watermark"
+      ],
+      "prompt": "Cinematic low-altitude wave-skimming maritime plate, 16:9 widescreen, 28mm wide live-action lens, 35mm theatrical night film grain. Year 2038, open North Pacific at night during a ferocious maritime gale. The camera hovers barely two meters above churning pitch-black ocean swells capped with shredded pale sea foam as wind-driven diagonal rain sheets lash the water surface. Thick banks of heavy cold slate-grey sea fog roll low across the waves on the left and right flanks, carving dark pockets of concealment. Deep inside the distant mist wall along the horizon, the massive dark grey silhouettes of distant naval warships are barely perceptible beneath two sweeping pale cold-white searchlight beams diffusing into the rain clouds. Cold gunmetal-blue and ink-black palette with believable ocean physics, spray droplets, and ominous naval tension. Empty sea-battle master plate ready for high-speed hydrofoil strike craft sequences; zero close foreground ships, zero explosions, zero sci-fi lasers, zero text, zero watermark."
+    }
+  ]
+}

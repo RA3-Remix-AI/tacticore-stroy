@@ -1,0 +1,90 @@
+{
+  "project": "HammerCutV1_Videos",
+  "version": "v1",
+  "created_at": "2026-12-04",
+  "editing_strategy": "1917 hidden-cut continuous long take: each 8s shot locks its approved H01-H10 keyframe as first_frame to preserve exact RA3/Remix unit geometry and Commander Hammer's likeness, while ending on a natural physical wipe/occlusion (storm cloud, hull shadow, ocean splash, underwater burst, artillery smoke, blast door shadow) for seamless invisible joins.",
+  "audio_policy": "Environmental diegetic SFX only (jet roar, turbine hum, ocean swells, muffled sonar/bubbles, artillery fire, tank treads, bunker hum); zero spoken dialogue and zero on-screen text so standalone Russian veteran voiceover and Flash Point BGM mix cleanly in post.",
+  "total_planned_seconds": 80,
+  "shots": [
+    {
+      "id": "H01",
+      "title": "轨道 AI 推理卫星 → 穿云俯冲",
+      "duration_seconds": 8,
+      "first_frame": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H01-orbit-satellite.jpg",
+      "exit_transition": "camera dives rapidly into dense gray-white storm cloud deck filling the frame",
+      "prompt": "One continuous 8-second 35mm anamorphic tracking shot starting directly from the first frame. 0.0-3.5s: camera glides smoothly along the backlit steel lattice truss past the massive Soviet orbital AI compute satellite as its dark thermal radiator wings finish unfolding smoothly and faint crimson inter-satellite laser beams pulse steadily toward distant satellites. 3.5-8.0s: camera pitches steeply downward past the lower hull and accelerates in a sweeping high-speed orbital dive toward the curving Earth below, plunging directly into thick dense cold-gray storm clouds that completely fill the frame by 8.0s. Grounded Wandering Earth aerospace realism, hard orbital sunlight, deep space shadows, subtle film grain. Diegetic low orbital hum shifting into rushing atmospheric wind, no dialogue, no music."
+    },
+    {
+      "id": "H02",
+      "title": "高空 · 米格战机特写俯冲",
+      "duration_seconds": 8,
+      "first_frame": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H02-mig-fighter.jpg",
+      "exit_transition": "camera drops through turbulent low gray cloud mist beneath the jets",
+      "prompt": "One continuous 8-second 35mm anamorphic aerial tracking shot starting directly from the first frame. 0.0-4.5s: camera races right alongside the pair of weathered Red Alert 3 Soviet MiG fighter jets roaring straight forward beneath the turbulent overcast storm deck, heat haze shimmering from their twin exhausts and white condensation vapor streaming off the angular wing edges while the jets bank slightly downward in tight formation. 4.5-8.0s: the MiG fighters accelerate ahead out of frame as the camera banks downward through their roaring jet wash and plunges cleanly into a thick layer of dark gray rain clouds below, filling the frame with misty gray cloud cover at 8.0s. Gritty 1917 live-action aerial cinema, desaturated cold steel-gray palette, natural motion blur, subtle film grain. Thunderous jet engine roar and rushing wind only, no dialogue, no music."
+    },
+    {
+      "id": "H03",
+      "title": "低空 · 基洛夫空艇巨影下压",
+      "duration_seconds": 8,
+      "first_frame": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H03-kirov-airship.jpg",
+      "exit_transition": "massive dark hull belly sweeps over the top of frame descending toward sea mist",
+      "prompt": "One continuous 8-second 35mm anamorphic low-angle aerial tracking shot starting directly from the first frame. 0.0-5.0s: camera glides steadily forward and downward beneath the colossal riveted bow and shark-mouth nose of the Red Alert 3 Soviet Kirov Airship pushing relentlessly through driving rain and storm fog; its massive turbo-prop propellers spin powerfully, dark exhaust trails billow from the stern, and rain streams off the wet crimson and olive steel plates. 5.0-8.0s: camera sweeps closely past the underslung armored gondola and plunges steeply downward out from under the towering dark hull shadow toward the churning stormy gray sea and dense sea mist below. Monumental Wandering Earth industrial scale, cold overcast storm lighting with warm orange engine reflections, 35mm film grain. Heavy low-frequency airship turbine drone, propeller thrum, and howling rain only, no dialogue, no music."
+    },
+    {
+      "id": "H04",
+      "title": "海面 · 无畏级战舰与潜艇入水",
+      "duration_seconds": 8,
+      "first_frame": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H04-dreadnought-fleet.jpg",
+      "exit_transition": "camera follows the diving Akula sub and plunges directly beneath a dark foaming wave",
+      "prompt": "One continuous 8-second 35mm anamorphic low sea-skimming tracking shot starting directly from the first frame. 0.0-5.0s: camera skims violently just meters above churning dark North Pacific swells past the massive weathered Red Alert 3 Soviet Dreadnought battleship plowing straight ahead through heavy spray, its three angled V4 rocket bays gleaming wet under ominous smoke while dark escort ships hold formation behind it. 5.0-8.0s: camera pushes rapidly forward toward the partially submerged Akula submarine diving in the foreground wave trough, pitching downward to plunge directly beneath the crashing foaming sea surface as dark water and turbulent bubbles engulf the lens at 8.0s. Gritty 1917 and Dunkirk naval realism, cold slate-gray light, salt spray on the lens, 35mm film grain. Crashing ocean waves, deep ship horn resonance, and water submersion rush only, no dialogue, no music."
+    },
+    {
+      "id": "H05",
+      "title": "水下潜航 → 破水登岸",
+      "duration_seconds": 8,
+      "first_frame": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H05-akula-underwater.jpg",
+      "exit_transition": "camera surges upward breaking violently through white coastal surf spray",
+      "prompt": "One continuous 8-second 35mm anamorphic underwater tracking shot starting directly from the first frame. 0.0-5.0s: camera glides smoothly forward alongside the sleek angular dark hull and red-striped dorsal fin of the Red Alert 3 Soviet Akula submarine slicing straight through cold dark teal-green depths; its twin stern propellers churn dense silver cavitation bubble streams while stormy surface light shafts ripple down through the water ahead. 5.0-8.0s: camera overtakes the submarine bow and surges rapidly upward toward the bright churning ocean surface, bursting violently upward through white boiling surf spray and ocean foam that washes across the lens at 8.0s. High-contrast deep-sea thriller realism, authentic underwater caustics and bubbles, subtle film grain. Muffled deep underwater propeller thrum, subtle sonar ping, and explosive splash emergence only, no dialogue, no music."
+    },
+    {
+      "id": "H06",
+      "title": "滩头交火 · 钢铁堡垒 vs 升阳浮岛堡垒",
+      "duration_seconds": 8,
+      "first_frame": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H06-iron-vs-giga.jpg",
+      "exit_transition": "camera sweeps forward-left through thick drifting artillery smoke toward coastal trench line",
+      "prompt": "One continuous 8-second 35mm anamorphic ground-level war tracking shot starting directly from the first frame. 0.0-5.5s: camera pushes relentlessly forward across the wet black rocky beachhead under storm skies as the colossal four-legged Soviet Iron Fortress braced on the left fires heavy recoiling orange artillery salvos across the stormy bay; far across the churning sea on the right, the towering Empire Floating Giga-Fortress looms through mist returning incandescent blue-white energy bolts and missile arcs that erupt in seawater geysers. 5.5-8.0s: camera drives rapidly forward and slightly left past the towering steel leg of the Iron Fortress straight into a dense wall of rolling dark artillery smoke billowing over the coastal embankment at 8.0s. Gritty 1917 battlefield realism, wet armor reflections, natural handheld micro-vibration from blasts, 35mm film grain. Heavy thunderous artillery fire, distant energy discharges, and roaring coastal wind only, no dialogue, no music."
+    },
+    {
+      "id": "H07",
+      "title": "海岸战壕重装 · 天启坦克 & 铁锤坦克",
+      "duration_seconds": 8,
+      "first_frame": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H07-tanks-trench.jpg",
+      "exit_transition": "camera drops low past mud-splattered armor tracks into a dark muddy trench gap",
+      "prompt": "One continuous 8-second 35mm anamorphic low-angle 1917-style tracking shot starting directly from the first frame. 0.0-5.5s: camera tracks steadily forward right beside the mud-caked quad treads of the massive Red Alert 3 Soviet Apocalypse Tank rumbling straight ahead through shell craters and thick coastal mud, its twin mammoth barrels firing a thunderous orange salvo with crisp recoil; alongside it on the smoky ridge, the Soviet Hammer Tank advances steadily over churned earth with barbed wire and distant orange explosions glowing through the overcast gloom. 5.5-8.0s: camera drops lower alongside the roaring steel hull and sweeps cleanly down into the edge of a deep mud-walled frontline trench veiled in drifting gray battlefield smoke at 8.0s. Desaturated olive-charcoal war cinematography, authentic mud spray and smoke physics, 35mm film grain. Clanking heavy tank tracks, diesel rumble, and booming cannon fire only, no dialogue, no music."
+    },
+    {
+      "id": "H08",
+      "title": "战壕一线群像 · 动员兵/防空步兵/娜塔莎 → 入掩体门",
+      "duration_seconds": 8,
+      "first_frame": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H08-infantry-trench.jpg",
+      "exit_transition": "camera glides straight through the open steel blast door into dim crimson bunker interior",
+      "prompt": "One continuous 8-second 35mm anamorphic handheld eye-level 1917 trench tracking shot starting directly from the first frame. 0.0-3.0s: camera moves briskly straight forward down the narrow rain-misted muddy Soviet trench past weathered Conscripts in wool greatcoats and ushanka helmets firing rifles over sandbagged parapets as shell casings eject. 3.0-5.5s: camera glides past the heavily armored Flak Trooper on wooden duckboards firing his heavy flak cannon skyward with sharp orange muzzle flashes, then passes Soviet sniper Natasha sighting calmly down her anti-materiel rifle beside the concrete bunker wall. 5.5-8.0s: camera pushes uninterrupted straight through the heavy open steel bunker blast door as the cold gray outdoor rain gives way to dark steel shadows and dim crimson interior warning light filling the frame at 8.0s. Gritty continuous war film cinematography, 35mm film grain. Rifle shots, flak cannon thump, footsteps in mud, and muffled echoing bunker steel acoustics only, no dialogue, no music."
+    },
+    {
+      "id": "H09",
+      "title": "地下战略指挥部 · 集中式 AI 核心机房中轴前推",
+      "duration_seconds": 8,
+      "first_frame": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H09-ai-core-chamber.jpg",
+      "exit_transition": "camera pushes smoothly through the glowing circular armored bulkhead into the red-lit command deck",
+      "prompt": "One continuous 8-second 35mm anamorphic stabilized forward tracking shot starting directly from the first frame. 0.0-5.5s: camera glides smoothly and relentlessly straight down the symmetrical steel-grating catwalk through the cavernous subterranean Soviet strategic AI core chamber; towering matte-black liquid-cooled compute monoliths flank both sides, thousands of deep crimson status LEDs ripple steadily in synchronized data waves, cold white coolant vapor drifts slowly across the wet reflective concrete floor, and heavy overhead amber lamps cast dramatic industrial shadows. 5.5-8.0s: camera accelerates slightly and passes cleanly straight through the open circular armored blast bulkhead at the far end of the corridor into the warm dark-red glow of the inner command deck beyond. Monumental Wandering Earth brutalist sci-fi scale, deep crimson and graphite shadows, 35mm film grain. Deep sub-bass server cooling hum, pressurized coolant hiss, and heavy metallic reverb only, no dialogue, no music."
+    },
+    {
+      "id": "H10",
+      "title": "总控指挥室 · 铁锤（维克托·莫罗佐夫）定格",
+      "duration_seconds": 8,
+      "first_frame": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H10-hammer-command.jpg",
+      "exit_transition": "slow disciplined push-in locking tightly on Commander Hammer's steady gaze for final hard cut to black",
+      "prompt": "One continuous 8-second 35mm anamorphic slow cinematic push-in starting directly from the first frame. 0.0-4.5s: inside the dimly lit subterranean Soviet master command room, camera pushes slowly and steadily forward over the dark tactical map table toward Commander Viktor Morozov (HAMMER), strictly preserving his exact face, age, scar above the eyebrow, dark graphite armor coat, muted oxblood shoulder plates, and radio headset; subtle atmospheric haze drifts across the faint background consoles as red-orange rim light catches his shoulder armor. 4.5-8.0s: Morozov takes one slow controlled breath, firms his gloved hand slightly on the tactical table, lifts his chin a few degrees, and locks a steady, disciplined, uncompromising gaze directly into the camera lens as the slow push-in comes to a rock-solid hold at 8.0s. Gritty Flash Point (2007) military thriller portraiture, natural skin texture, high contrast, 35mm film grain. Quiet subterranean command room room-tone and faint distant tactical radio static only, zero speech, no lip movement, no music."
+    }
+  ]
+}

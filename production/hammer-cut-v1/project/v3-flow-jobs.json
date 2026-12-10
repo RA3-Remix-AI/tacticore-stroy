@@ -1,0 +1,130 @@
+{
+  "output_dir": "/Users/kelovp/flow-mcp-out/HammerCutV3_Epic",
+  "jobs": [
+    {
+      "id": "eb628f17",
+      "scene": "scene-01",
+      "status": "running"
+    },
+    {
+      "id": "5f6e36a2",
+      "scene": "scene-02",
+      "status": "queued"
+    },
+    {
+      "id": "37f99d88",
+      "scene": "scene-03",
+      "status": "queued"
+    },
+    {
+      "id": "570ef3cf",
+      "scene": "scene-04",
+      "status": "queued"
+    },
+    {
+      "id": "9b1593b8",
+      "scene": "scene-05",
+      "status": "queued"
+    },
+    {
+      "id": "bc36721c",
+      "scene": "scene-06",
+      "status": "queued"
+    },
+    {
+      "id": "07fd41fe",
+      "scene": "scene-07",
+      "status": "queued"
+    },
+    {
+      "id": "af7bcd7e",
+      "scene": "scene-08",
+      "status": "queued"
+    },
+    {
+      "id": "53a4c34f",
+      "scene": "scene-09",
+      "status": "queued"
+    },
+    {
+      "id": "21c82b85",
+      "scene": "scene-10",
+      "status": "queued"
+    },
+    {
+      "id": "1a098777",
+      "scene": "scene-11",
+      "status": "queued"
+    },
+    {
+      "id": "30e16818",
+      "scene": "scene-12",
+      "status": "queued"
+    },
+    {
+      "id": "5eb634c9",
+      "scene": "scene-13",
+      "status": "queued"
+    },
+    {
+      "id": "ce49994e",
+      "scene": "scene-14",
+      "status": "queued"
+    },
+    {
+      "id": "0ecf8a39",
+      "scene": "scene-15",
+      "status": "queued"
+    },
+    {
+      "id": "8d09b702",
+      "scene": "scene-16",
+      "status": "queued"
+    },
+    {
+      "id": "d878c71a",
+      "scene": "scene-17",
+      "status": "queued"
+    },
+    {
+      "id": "df18d91f",
+      "scene": "scene-18",
+      "status": "queued"
+    },
+    {
+      "id": "7d914f84",
+      "scene": "scene-19",
+      "status": "queued"
+    },
+    {
+      "id": "e5622675",
+      "scene": "scene-20",
+      "status": "queued"
+    },
+    {
+      "id": "bb88dce1",
+      "scene": "scene-21",
+      "status": "queued"
+    },
+    {
+      "id": "a8bc3b24",
+      "scene": "scene-22",
+      "status": "queued"
+    },
+    {
+      "id": "938fc89e",
+      "scene": "scene-23",
+      "status": "queued"
+    },
+    {
+      "id": "6a3f2f28",
+      "scene": "scene-24",
+      "status": "queued"
+    },
+    {
+      "id": "37409ec0",
+      "scene": "scene-25",
+      "status": "queued"
+    }
+  ]
+}

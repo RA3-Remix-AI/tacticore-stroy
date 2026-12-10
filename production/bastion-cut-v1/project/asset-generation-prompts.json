@@ -1,0 +1,691 @@
+{
+  "project": "bastion-cut-v1",
+  "title": "BASTION: THE DAM / Evelyn Carter — Narrative Teaser Pre-Production Asset Generation Prompts",
+  "version": "1.0",
+  "model": "Nano Banana 2.1",
+  "max_reference_images_per_task": 3,
+  "canon_baseline": "/Users/kelovp/Work/tacticore-stroy/docs/story-bible.md (v0.9)",
+  "global_style_anchors": [
+    "Photorealistic live-action 35mm/65mm theatrical war-drama cinema aesthetic (Andor grounded political-industrial tactility x Sicario austere shadow density and tense composition x Dune monumental brutalist concrete scale)",
+    "Allied industrial color script: cold cyan-blue weathered industrial concrete and storm slate x cryo icy-white clinical technology x sole warm-gold emotional anchor (weathered brass mechanical chronometer, valley candlelight, distant town lights)",
+    "Grounded physical materials, authentic rain/fog/patina, believable near-future Allied heavy hardware with zero superpowers, zero magical blue energy shields, zero anime or cartoon rendering, zero cyberpunk neon clutter, zero gore",
+    "Strictly ZERO AI-rendered readable text, zero watch dial numerals, zero English or Chinese letters, zero signage slogans, zero UI gibberish, zero company logos, zero watermarks"
+  ],
+  "reused_assets_verified": {
+    "CHR_CARTER_YOUNG": [
+      "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/turnarounds/v1/young.png"
+    ],
+    "CHR_CARTER_ACTIVE": [
+      "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+      "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/turnarounds/v1/active.png",
+      "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/motion.mp4",
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_BASTION_COMMAND_START-x-bastion-command-start.jpg"
+    ],
+    "CHR_CARTER_VETERAN": [
+      "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/turnarounds/v1/veteran-r2.png"
+    ],
+    "ENV_DEEPSEA_CLUSTER": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/BG_DEEPSEA-bg-deepsea-v2.png",
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_DEEPSEA_FLOW-x-deepsea-flow.jpg"
+    ],
+    "VEH_ZEUS_AIRSHIP": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_ZEUS-zeus-air-v1.png"
+    ],
+    "VEH_ALLIED_DESTROYER": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_ASSAULT_DESTROYER_R2-d23-assault-destroyer-r2.jpg"
+    ],
+    "VEH_COLD_PRISM": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_COLD-cold-prism-v1.png"
+    ],
+    "VEH_FUTURE_TANK": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_FUTURE_TANK-d23-future-tank.jpg"
+    ],
+    "VEH_GIGA_AIR": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_GIGA_AIR-giga-air-v2.png"
+    ],
+    "VEH_IRON_SEA": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_IRON_SEA-iron-fortress-sea-v1.png"
+    ],
+    "VEH_SOVIET_DREADNOUGHT": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_DREADNOUGHT-d23-dreadnought.jpg"
+    ],
+    "ENV_FLOATING_REEF_2035": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-ambush-start.png",
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-crossfire-start-r2.png",
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/REEF_INTACT_START-reef-intact-start-v1.png",
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/S_REEF-reef-reveal-v1.png",
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-evac-start.png"
+    ],
+    "PRP_NEURAL_CHIP_IMPLANT": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_CHIP_INSERT-x-chip-insert.jpg"
+    ],
+    "PRP_LAB_DATA_CASE": [
+      "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_DATA_CASE-d23-data-case.jpg"
+    ]
+  },
+  "generation_tasks": [
+    {
+      "asset_id": "CHR_MARCUS_ENGINEER",
+      "category": "character",
+      "name": "马库斯（42岁·市政电网/水利工程师·三视图）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "3:2",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_marcus_engineer_turnaround.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S02",
+        "S03",
+        "S08"
+      ],
+      "consistency_locks": [
+        "Mature Black or deep-brown-skinned civilian municipal power-grid and hydro-dam engineer, apparent age 42, sturdy broad working build (~181cm), gentle yet steadfast eyes",
+        "Close-cropped natural black hair with subtle grey flecks at temples and neatly trimmed short salt-and-pepper beard stubble",
+        "Lived-in heavy dark-brown matte cotton canvas work jacket worn open over a washed slate-grey brushed flannel work shirt, rugged dark charcoal utility work trousers with worn brown leather belt, scuffed dark brown leather lace-up work boots",
+        "Strictly civilian laborer authenticity: zero weapons, zero military insignia, zero sci-fi armor or cybernetics"
+      ],
+      "negative_constraints": [
+        "no weapons, no military patches, no futuristic armor or glowing tech",
+        "no glamorous fashion styling, no anime or CGI cartoon look",
+        "no text, no labels, no panel borders, no logos, no watermark"
+      ],
+      "prompt": "High-resolution 3:2 landscape character turnaround sheet for photorealistic live-action cinema production reference. Original fictional Black male civilian municipal power-grid and hydroelectric dam engineer, apparent age 42, grounded sturdy broad-shouldered physique, warm deep-brown skin with natural weathering, gentle yet resolute dark eyes, closely cropped natural black hair with subtle silver flecks at the temples, and neatly trimmed short stubble with faint grey strands. He wears authentic blue-collar civilian workwear: a broken-in heavyweight dark earthy-brown matte cotton canvas chore jacket with natural elbow creases and brass snap buttons worn open over a practical washed heather-grey cotton flannel button-up shirt, durable dark charcoal twill work trousers with a weathered brown leather belt, and scuffed dark-brown leather lace-up work boots with subtle concrete dust on the soles. Bare calloused hands empty. Zero weapons, zero military badges, zero sci-fi gear or cybernetics. Exactly THREE full-body orthographic depictions of this identical man side by side from left to right: exact FRONT view, exact LEFT SIDE profile (nose pointing left), and exact BACK view. Neutral relaxed A-pose, feet level on the same ground line, matched height and proportions across all three views, head to boots fully visible with clean even spacing. Seamless neutral light grey studio cyclorama backdrop, soft diffused white studio lighting showing authentic canvas weave, flannel texture, leather scuffs, and skin pores; no colored rim light, no scenery, no props, no three-quarter angles. Strictly ZERO text, zero captions, zero labels, zero logos, zero watermark. Grounded 35mm live-action film realism (Andor and Sicario naturalistic wardrobe)."
+    },
+    {
+      "asset_id": "CHR_MAYA_CHILD",
+      "category": "character",
+      "name": "玛雅（9岁·卡特与马库斯之女·三视图）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "3:2",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_maya_child_turnaround.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S09"
+      ],
+      "consistency_locks": [
+        "Photorealistic 9-year-old Black girl, daughter of Evelyn Carter and Marcus, warm brown skin, authentic natural child facial features and quiet observant expression",
+        "Natural neat short braided hair / protective short twists gathered simply with plain dark-navy cloth ties, no flashy accessories",
+        "Modest working-class everyday clothing: slightly cozy heavy chunky-knit dark navy wool crewneck sweater with softly rolled cuffs, practical faded dark grey-blue denim jeans, worn dark slate canvas lace-up sneakers",
+        "100% grounded live-action documentary realism: zero cartoon proportions, zero doll-like polish, zero military or sci-fi accessories"
+      ],
+      "negative_constraints": [
+        "no cartoon or anime eyes, no stylized 3D Pixar look, no commercial catalog posing",
+        "no military uniform, no sci-fi gadgets, no glowing props, no bright neon colors",
+        "no text, no labels, no graphic prints on sweater, no logos, no watermark"
+      ],
+      "prompt": "High-resolution 3:2 landscape character turnaround sheet for photorealistic live-action theatrical film reference. Original fictional 9-year-old Black girl, daughter of an Allied officer and a dam engineer, with warm brown skin, authentic natural childhood proportions, calm observant dark brown eyes, and natural neat short braided hair and protective twists tied plainly with simple dark navy fabric bands. Dressed in humble, realistic everyday working-family autumn clothing: a substantial dark navy-blue chunky-knit wool crewneck sweater with subtle cozy knit texture and slightly turned cuffs, straight-cut worn dark grey-indigo denim jeans, and practical lived-in dark charcoal lace-up canvas sneakers. Hands empty and relaxed, completely natural unposed demeanor. Zero military patches, zero sci-fi items, zero brand logos or sweater graphics. Exactly THREE full-body orthographic depictions of this exact same 9-year-old girl side by side from left to right: exact FRONT view, exact LEFT SIDE profile (nose pointing left), and exact BACK view. Neutral relaxed A-pose, feet level on the same ground plane, identical child scale and proportions across all three views, head to shoes fully visible with balanced margins. Seamless neutral light grey studio cyclorama backdrop, soft even diffused white cinema studio illumination showing realistic knit yarn fibers, denim seams, and natural skin texture; no colored lighting, no props, no scenery, no three-quarter angles. Strictly ZERO text, zero labels, zero captions, zero logos, zero watermark. Authentic 35mm live-action dramatic realism, never cartoon or stylized."
+    },
+    {
+      "asset_id": "CHR_CARTER_2035_BRIDGE",
+      "category": "character",
+      "name": "伊芙琳·卡特（42岁·2035植入前舰桥常服态·三视图）",
+      "status": "DERIVED_FROM_EXISTING",
+      "priority": "P0",
+      "aspect_ratio": "3:2",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_carter_2035_bridge_turnaround.png",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/turnarounds/v1/active.png"
+      ],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S04",
+        "S05",
+        "S06",
+        "S10"
+      ],
+      "consistency_locks": [
+        "Exact same Black woman facial identity, dignified bone structure, warm brown skin, and strong composed posture as bastion/source.png and bastion/turnarounds/v1/active.png, portrayed 3 years earlier at apparent age 42",
+        "Short tightly curled natural hair with only restrained early silver flecks (less silver than age 45 active state)",
+        "Pre-implantation 2035 Allied naval bridge service uniform: crisp tailored dark navy-blue flame-retardant field jacket and matching tactical trousers under a streamlined matte slate-blue lightweight modular utility vest, thin black leather gloves, practical black non-slip deck boots",
+        "STRICT PRE-IMPLANTATION LOCK: NO heavy fortified shoulder pauldrons, NO long armored command greatcoat, NO glowing blue neural implant ports or temple lights"
+      ],
+      "negative_constraints": [
+        "no heavy bulky shoulder armor or long fortified command coat",
+        "no glowing blue cybernetic lights, no neural ports, no temple sensors",
+        "no weapons, no text, no rank letters, no name tags, no labels, no watermark",
+        "no anime or stylized CGI"
+      ],
+      "prompt": "High-resolution 3:2 landscape character turnaround sheet for photorealistic live-action sci-fi war cinema reference. Preserve the exact same mature Black woman facial identity, dignified bone structure, warm brown skin, calm evaluating eyes, and strong composed military posture from the reference images, depicted three years earlier in 2035 at apparent age 42 with short tightly curled natural black hair showing only sparse early silver flecks. Completely natural pre-implantation human officer: ZERO neural implant lights, ZERO glowing blue tech accents, ZERO temple hardware. Dress her in a streamlined grounded 2035 Allied warship bridge service uniform: a crisp tailored deep navy-blue high-collar durable field jacket worn beneath a compact, lightweight matte slate-blue tactical bridge utility vest with clean functional pouches and matte dark hardware, NO heavy shoulder armor pauldrons and NO long armored coat; tailored deep navy tactical field trousers, simple matte black belt, slim black leather work gloves, and rugged black matte non-slip naval deck boots. Plain understated silver geometric collar pin only—zero readable text or letters. Exactly THREE full-body orthographic views of this exact same woman side by side from left to right: exact FRONT view, exact LEFT SIDE profile (nose pointing left), and exact BACK view. Neutral relaxed A-pose, hands empty, feet level on the same ground plane, identical scale and proportions across all three views, head to boots fully visible. Seamless neutral light grey studio cyclorama backdrop, soft even diffused white studio illumination showing authentic heavy cotton-nylon fabric weave, stitching, and realistic skin texture; no dramatic color rim light, no props, no scenery, no three-quarter angles. Strictly ZERO text, zero labels, zero captions, zero logos, zero watermark. Photorealistic 35mm cinema reference."
+    },
+    {
+      "asset_id": "CHR_CARTER_HOME_UNIFORM",
+      "category": "character",
+      "name": "伊芙琳·卡特（43岁·2036居家军便服态·三视图）",
+      "status": "DERIVED_FROM_EXISTING",
+      "priority": "P0",
+      "aspect_ratio": "3:2",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_carter_home_uniform_turnaround.png",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/turnarounds/v1/active.png"
+      ],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S08",
+        "S09"
+      ],
+      "consistency_locks": [
+        "100% identical Black woman facial identity, bone structure, warm brown skin, and short tightly curled hair with sparse early silver flecks as bastion/source.png, portrayed at apparent age 43 in 2036",
+        "Off-duty domestic state after removing coat and armor: fitted fine-gauge deep navy-blue ribbed merino wool turtleneck sweater, clean dark charcoal-slate straight-cut service trousers with simple black canvas webbing belt, low-profile dark matte leather service shoes",
+        "Bare hands without gloves, quiet restrained emotional fatigue around the eyes",
+        "STRICT PRE-IMPLANTATION LOCK: zero armor plates, zero insignia, zero glowing blue neural lights or tech hardware"
+      ],
+      "negative_constraints": [
+        "no tactical vest, no armored coat, no shoulder pads, no military medals",
+        "no glowing blue implant lights, no headphones, no gloves",
+        "no glamorous evening wear or makeup, no anime style",
+        "no text, no labels, no borders, no logos, no watermark"
+      ],
+      "prompt": "High-resolution 3:2 landscape character turnaround sheet for photorealistic live-action cinema production reference. Preserve the exact same Black woman facial identity, dignified bone structure, warm brown skin, calm weathered gaze, and short tightly curled dark hair with subtle early silver flecks from the reference images, depicted at apparent age 43 in 2036, wearing zero makeup and showing quiet human exhaustion. Completely pre-implantation and out of armor: ZERO cybernetics, ZERO glowing blue lights, ZERO tactical armor or insignia. She is dressed in understated off-duty home attire after taking off her military coat: a well-made fine-gauge deep navy-blue fitted wool turtleneck sweater with subtle natural garment folds, simple straight-cut dark charcoal military-issue garrison trousers held by a plain matte black webbing belt, and understated worn black leather low-ankle service boots. Bare hands relaxed and empty. Exactly THREE full-body orthographic depictions of this exact same woman side by side from left to right: exact FRONT view, exact LEFT SIDE profile (nose pointing left), and exact BACK view. Neutral relaxed A-pose, feet level on the same ground plane, identical scale across all three views, head to shoes fully visible with balanced spacing. Seamless neutral light grey studio cyclorama backdrop, soft even diffused white studio lighting revealing fine merino wool knit texture, trouser twill, and realistic natural skin pores; no colored rim lighting, no scenery, no props, no three-quarter angles. Strictly ZERO text, zero labels, zero captions, zero logos, zero watermark. Grounded 35mm theatrical film realism."
+    },
+    {
+      "asset_id": "CHR_COMMS_OFFICER_2035",
+      "category": "character",
+      "name": "2035 盟军舰桥通讯中尉（26岁·白人男性·人物设定三视图）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "3:2",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_comms_officer_2035_concept.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S05"
+      ],
+      "consistency_locks": [
+        "Young Caucasian male Allied naval communications lieutenant, apparent age 26, lean tense build, neat short side-parted light-brown hair, strained earnest expression (distinct visual silhouette and contrast opposite Evelyn Carter)",
+        "Grounded 2035 Allied navy bridge watch uniform: fitted dark navy-blue standing-collar naval service jacket and straight dark navy trousers, matte dark utility belt, black naval deck boots, NO heavy combat armor",
+        "Single-ear matte charcoal-black tactical naval communications headset with slender articulated boom microphone worn cleanly over his left ear",
+        "Zero readable name tapes, zero text badges, zero sci-fi visors or glowing HUD eyepieces"
+      ],
+      "negative_constraints": [
+        "no sci-fi helmet, no glowing visor, no heavy body armor, no weapons",
+        "no readable text on uniform, no name tag letters, no flags with text",
+        "no anime or stylized CGI, no labels, no watermark"
+      ],
+      "prompt": "High-resolution 3:2 landscape character turnaround sheet for photorealistic live-action military drama reference. Original fictional Caucasian male Allied naval bridge communications lieutenant, apparent age 26, lean athletic posture, pale weathered complexion, neat military-trimmed light brown hair parted cleanly, focused slightly tense expression of a junior bridge officer under combat pressure. He wears a single-ear matte charcoal-black military naval tactical communications headset with a slim flexible boom microphone curving cleanly toward his cheek. Dressed in a grounded 2035 Allied navy bridge watch uniform: tailored deep navy-blue standing-collar utilitarian naval duty jacket with matte dark metallic fasteners and plain dark shoulder tabs (zero text, zero name tape), matching straight-cut deep navy service trousers, matte black webbing belt with a compact clipped radio pack at the hip, and polished-yet-worn black leather naval deck boots. Bare hands empty, no weapons, no bulky armor, no glowing sci-fi visors. Exactly THREE full-body orthographic views of this exact same officer side by side from left to right: exact FRONT view, exact LEFT SIDE profile (nose pointing left), and exact BACK view. Neutral relaxed A-pose, feet level on identical ground plane, matched proportions, head to soles fully visible. Seamless neutral light grey studio cyclorama backdrop, soft diffused white studio illumination showing crisp wool-cotton uniform twill, matte headset plastic and steel detail, and realistic skin texture; no colored rim light, no props, no background scenery, no three-quarter angles. Strictly ZERO text, zero labels, zero captions, zero logos, zero watermark. Realistic 35mm live-action film look."
+    },
+    {
+      "asset_id": "PRP_CHRONO_INTACT",
+      "category": "prop",
+      "name": "黄铜机械测时计·状态1（2023完好无裂纹·微距设定）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_chrono_intact_macro.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S02"
+      ],
+      "consistency_locks": [
+        "Solid brushed heirloom brass mechanical pocket chronometer / industrial engineering stopwatch (~52mm diameter): heavy round brass case with warm lived-in handling patina and tiny authentic surface micro-scratches, knurled cylindrical top pusher crown at 12 o'clock with thick brass bow ring, small secondary reset pusher at 2 o'clock",
+        "PRISTINE INTACT domed mineral crystal glass with ZERO cracks or chips (2023 State 1 baseline)",
+        "Warm matte ivory-cream enamel dial featuring ONLY crisp black pure geometric radial tick marks (long primary indices and fine sub-second ticks), one upper geometric sub-dial with pure tick marks, and slender blued-black steel mechanical hands",
+        "ABSOLUTE ZERO TEXT / ZERO NUMERALS LOCK: no Arabic numbers, no Roman numerals, no brand words, no gibberish markings anywhere on dial or case"
+      ],
+      "negative_constraints": [
+        "no numbers, no digits, no Roman numerals, no brand name text, no letters anywhere on watch face",
+        "no cracked glass, no broken hands, no digital LCD screen, no glowing sci-fi rings",
+        "no modern wristwatch strap, no fantasy ornate filigree, no watermark"
+      ],
+      "prompt": "Extreme 100mm macro cinema prop hero photograph, 16:9 widescreen, 35mm theatrical film grain. Year 2023 warm golden dusk light. Resting at a slight three-quarter angle atop a sunlit weathered pale-grey concrete dam parapet ledge is a heavy, heirloom industrial mechanical pocket chronometer stopwatch machined from solid brushed warm brass (~52mm diameter). The brass case shows honest everyday pocket-wear warmth and fine micro-scratches, topped with a stout knurled cylindrical start-stop crown and thick solid brass hanging bow at 12 o'clock plus a small machined brass side reset pusher at 2 o'clock. Its domed clear mineral glass crystal is completely INTACT, clean, and UNCRACKED, catching a soft warm golden-amber sunset reflection. Beneath the clear glass sits a warm matte ivory-cream dial marked EXCLUSIVELY with razor-sharp black pure geometric radial hash tick lines (longer primary index lines and finer graduation ticks around the perimeter and inside one small upper circular sub-dial) and slender matte black-steel mechanical hands—with STRICTLY ZERO numbers, ZERO digits, ZERO Roman numerals, ZERO letters, and ZERO brand words anywhere on the dial. Shallow depth of field, warm 2600K golden evening sunlight grazing the textured concrete and warm brass edge against soft cool blue-grey twilight shadow behind. Tactile live-action cinema realism (Andor and Oppenheimer prop craftsmanship), zero digital elements, zero text, zero watermark."
+    },
+    {
+      "asset_id": "PRP_CHRONO_CRACKED",
+      "category": "prop",
+      "name": "黄铜机械测时计·状态2（2036–2038右上角对角裂纹运转态·微距）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_chrono_cracked_macro.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_chrono_intact_macro.png"
+      ],
+      "scenes": [
+        "S01",
+        "S07",
+        "S08",
+        "S09",
+        "S12"
+      ],
+      "consistency_locks": [
+        "100% identical heirloom brushed brass mechanical pocket chronometer case, knurled 12 o'clock crown, brass bow ring, 2 o'clock reset pusher, matte ivory dial, pure black geometric tick marks, and black steel hands as PRP_CHRONO_INTACT",
+        "STATE 2 CONTINUITY MARKER: one sharp, unmistakable thin diagonal hairline crack slicing cleanly across the upper-right quadrant of the domed mineral glass crystal (glinting faintly in side light, glass intact in frame, NOT shattered to pieces)",
+        "Slightly deeper edge dings and darker brass tarnish from years of wartime carry, yet the mechanical sweep hand remains crisp and actively running",
+        "Dramatic color-script lighting: cool cyan-blue slate shadow on one side contrasting with a single warm golden candlelight / brass reflection anchor"
+      ],
+      "negative_constraints": [
+        "no numbers, no digits, no Roman numerals, no letters, no brand text on dial",
+        "no shattered missing glass shards, no rusty ruined decay yet, no digital elements",
+        "no watermark, no UI overlay"
+      ],
+      "prompt": "Extreme 100mm macro cinema prop photograph, 16:9 widescreen, 35mm theatrical film grain. Years 2036–2038. The exact same heirloom solid brushed-brass industrial mechanical pocket chronometer stopwatch from the earlier intact state (~52mm diameter, knurled 12 o'clock cylindrical crown with brass hanging bow, small 2 o'clock reset pusher, matte warm ivory dial marked strictly with pure black geometric radial tick lines and one upper geometric sub-dial, slender black-steel hands, ZERO numerals and ZERO text). Resting on a dark weathered wooden table edge in dim blackout lighting: the brass bezel now shows subtle wartime nicks and slightly darker honest patina, and across the UPPER-RIGHT QUADRANT of the domed mineral glass crystal runs ONE crisp, slender, unmistakable diagonal hairline crack catching a delicate silver-gold refraction line—yet the crystal holds together and the fine mechanical hands visibly tick onward. Dual-temperature cinema lighting: cold muted cyan-blue night ambient shadow across the left side of the frame, met by a solitary warm 2400K golden-amber candlelight reflection gleaming across the scratched brass rim and diagonal glass crack. Ultra-shallow depth of field, authentic macro dust motes and brushed metal grain, strictly zero numbers, zero letters, zero logos, zero watermark."
+    },
+    {
+      "asset_id": "PRP_CHRONO_STOPPED",
+      "category": "prop",
+      "name": "黄铜机械测时计·状态3（2050s氧化包浆停走·静置大坝石栏微距）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_chrono_stopped_macro.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_chrono_cracked_macro.png"
+      ],
+      "scenes": [
+        "S13"
+      ],
+      "consistency_locks": [
+        "100% identical heirloom brass mechanical pocket chronometer geometry and the EXACT SAME slender diagonal hairline crack in the upper-right quadrant of the glass crystal as PRP_CHRONO_CRACKED",
+        "STATE 3 AGING (2050s, 20+ years later): heavy deep dark-bronze oxidation patina and subtle aged verdigris crevices around the knurled crown and bezel seams, with worn muted gold brass peeking along thumb-rubbed edges; faint age haze inside crystal; mechanical hands completely STOPPED and still",
+        "Resting quietly alone atop a rough rain-weathered grey concrete dam overlook parapet stone ledge with tiny damp lichen specks",
+        "Softly defocused twilight valley far below in the background with a few fragile warm distant golden town bokeh lights emerging through cool slate-blue dusk mist"
+      ],
+      "negative_constraints": [
+        "no numbers, no digits, no Roman numerals, no letters, no brand words on dial",
+        "no shiny brand-new brass, no people or hands in frame",
+        "no glowing fantasy light, no text, no watermark"
+      ],
+      "prompt": "Extreme 100mm macro cinema still, 16:9 widescreen, fine 35mm theatrical film grain. The 2050s, more than twenty years later. Resting quietly and alone atop the rough, rain-weathered grey concrete parapet ledge of a monumental valley dam overlook is the exact same heirloom brass mechanical pocket chronometer stopwatch, preserving the identical knurled 12 o'clock crown, brass hanging bow, 2 o'clock pusher, pure black geometric tick-marked ivory dial (strictly ZERO numbers and ZERO text), and the exact same slender diagonal hairline crack across the upper-right quadrant of its domed crystal. Decades of time have deeply oxidized the heavy brass body into dark aged bronze patina with faint muted verdigris tucked inside the crown grooves and soft dulled golden edges rubbed smooth by years of handling; slight vintage haze softens the aged dial where the black-steel mechanical hands sit completely still and stopped. Coarse weathered concrete grain and fine damp moss specks fill the crisp foreground plane; far beyond the parapet edge, the deeply out-of-focus twilight valley falls away into cool slate-blue dusk mist speckled with faint, fragile warm-gold distant town bokeh lights. Elegiac quiet stillness, zero hands or people, zero numbers, zero letters, zero logos, zero watermark."
+    },
+    {
+      "asset_id": "PRP_GRID_LEDGERS",
+      "category": "prop",
+      "name": "马库斯旧皮公文包与纸质电网负荷曲线图表（无可读文字·微距）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_grid_ledgers_macro.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S03",
+        "S07",
+        "S08"
+      ],
+      "consistency_locks": [
+        "Heavily worn dark brown full-grain leather municipal engineer's satchel/briefcase with tarnished brass buckles and softened creased flap lying half-open on a dark matte wood/stone surface",
+        "Several folded, dog-eared off-white engineering graph-paper power-grid load chart sheets spread beside it, bearing authentic paper creases and faint damp rain spots",
+        "Paper surface shows ONLY pure non-verbal visual data: fine pale blue-grey millimeter coordinate grid squares, a sharp rising dark-blue/black jagged line graph (military load spike), and a plummeting hand-drawn red-pencil jagged line graph (civilian grid drop) with hand-sketched graphite circle marks",
+        "ABSOLUTE ZERO TEXT LOCK: zero readable English/Chinese words, zero axis numbers, zero titles, zero stamped letters or fake handwriting script"
+      ],
+      "negative_constraints": [
+        "no readable text, no letters, no axis numbers, no typed headings, no fake handwriting gibberish",
+        "no digital tablets, no laptops, no glowing holograms",
+        "no brand logos, no watermark"
+      ],
+      "prompt": "High-detail overhead three-quarter 85mm macro cinema prop photograph, 16:9 widescreen, 35mm theatrical film grain. Resting on a dark weathered wood table surface under moody low-key directional light: a heavily lived-in, scuffed dark walnut-brown full-grain leather engineer's briefcase with dull tarnished brass buckles and deeply creased leather straps lies half unlatched on the left. Spilling out across the right and center are folded, creased cream-white technical engineering coordinate graph-paper load charts with slightly curled edges and faint dried rainwater rings. Printed and hand-plotted onto the paper are STRICTLY non-verbal geometric data visuals: crisp fine pale-slate millimeter grid squares overlaid by a steep climbing jagged dark-ink trend curve contrasting starkly against a sharply plunging red-pencil load line with loose hand-drawn graphite circle annotations. Absolutely ZERO readable letters, ZERO words, ZERO numbers along the axes, ZERO titles, and ZERO stamps or gibberish handwriting. Naturalistic low-key cinema lighting combining soft cool slate ambient fill with a subtle warm amber tungsten/candle side grazing across the paper fibers and worn leather grain. Tactile Andor and Sicario documentary realism, zero digital screens, zero text, zero watermark."
+    },
+    {
+      "asset_id": "PRP_CRYO_POD_CHILD_HAND",
+      "category": "prop",
+      "name": "2035地下撤离坞低温转运舱霜窗与幼童小手掌（极克制微距）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_cryo_pod_child_hand_macro.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S06"
+      ],
+      "consistency_locks": [
+        "Heavy industrial brushed silver-white aluminum cryogenic transport pod chamber wall with recessed dark-graphite rubber pressure gaskets, stainless latches, and fine crystalline frost/condensation beads",
+        "Thick inset rounded-rectangular armored observation glass window coated in dense opaque icy-white cryo frost, with a narrow half-inch swath of frost slowly thawing and sliding downward",
+        "Pressed softly from INSIDE against the cold foggy glass behind the thawing gap is ONE unmistakable, fragile, very small young child's open palm and tiny fingers—muted, misty, backlit by faint pale icy-blue interior glow",
+        "Restrained dramatic tension: subtle faint crimson emergency-alarm specular reflection grazing the brushed silver metal bevel outside; ZERO blood, ZERO gore, ZERO monster horror face, ZERO readable text or company name"
+      ],
+      "negative_constraints": [
+        "no blood, no gore, no horror movie monster face, no green slime, no exposed medical tubes or wires pierced into flesh",
+        "no readable text, no serial numbers, no corporation logos or hazard lettering",
+        "no anime style, no cartoon hand, no watermark"
+      ],
+      "prompt": "Intimate 85mm macro cinema still, 16:9 widescreen, 35mm theatrical film grain. Inside a chaotic 2035 underground coastal evacuation dock: a close-up of the heavy brushed silver-white machined aluminum hull of an industrial cryogenic transport pod, sealed with thick matte charcoal rubber gaskets and heavy stainless latches, its chilled metal skin dusted with delicate frost crystals and glistening condensation droplets. Set into the metallic chamber wall is a thick, recessed rounded-rectangular double-pane frosted observation window heavily coated in cold white cryo-frost. Near the upper half of the glass, a half-inch band of dense frost has just begun to thaw and slide downward—and pressed gently from the inside against the cold misted glass is the unmistakable, fragile, translucent silhouette of ONE tiny young child's small palm and slender fingers, softly illuminated from within by pale icy-white cryo illumination. Outside, a restrained grazing reflection of distant pulsing red-white evacuation alarm light glints faintly along the cold brushed aluminum rim. Profoundly restrained, chillingly humane dramatic cinema suspense (Sicario and Children of Men emotional gravity): strictly ZERO blood, ZERO gore, ZERO frightening face visible, ZERO medical horror tubes, ZERO readable serial numbers, ZERO corporate logos, ZERO text, ZERO watermark."
+    },
+    {
+      "asset_id": "PRP_ALLIED_HOLO_TABLE",
+      "category": "prop",
+      "name": "2038大坝露台全息战术沙盘（纯冷青蓝峡谷线框+左侧红区·无人无字）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P0",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_allied_holo_table_concept.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S01",
+        "S11"
+      ],
+      "consistency_locks": [
+        "Heavy-duty weather-sealed Allied military tactical holographic projection table (matte dark charcoal-navy steel casing, beveled armor corners, physical machined rotary dials) standing EMPTY on a misty concrete dam command terrace",
+        "Clean austere optical 3D wireframe terrain projection hovering concisely above the matte glass deck: crisp cold cyan-blue topographic contour lines modeling a steep rock canyon, a monumental concrete dam wall, a winding valley river, and two critical river bridges",
+        "On the LEFT flank of the holographic valley approaches, a tense muted crimson-red threat sector polygon and geometric directional thrust wedges indicate heavy enemy advance; behind the dam sit orderly pale cyan-blue layered defensive arcs and reserve blocks",
+        "STRICTLY EMPTY (zero people or hands around the table) and ZERO readable text, zero coordinate digits, zero floating HUD gibberish"
+      ],
+      "negative_constraints": [
+        "no people, no soldiers, no hands touching table",
+        "no text labels, no letters, no numbers, no floating UI menus or circular sci-fi gibberish",
+        "no rainbow cyberpunk neon, no cartoonish glowing explosions, no watermark"
+      ],
+      "prompt": "Cinematic 50mm live-action military prop and tactical set-piece concept still, 16:9 widescreen, 35mm theatrical film grain. Standing completely unattended on a cold misty concrete command overlook terrace at dawn is a heavy-duty weather-sealed Allied military tactical holographic sandtable—built from matte dark slate-navy armored steel with bolted bevels, physical mechanical switches, and a dark recessed optical glass projection plate. Rising cleanly above the glass plate is an austere, restrained volumetric 3D optical wireframe topographic model rendered in crisp cold cyan-blue light: sharp contour elevation lines tracing a steep gorge, a monumental arched hydroelectric dam structure, a deep winding valley river, and two narrow valley crossing bridges. Along the LEFT canyon approach zone, stark muted crimson-red geometric threat sectors and angular advance vector wedges press steadily toward the outer bridge, countered behind the dam by disciplined layered cold cyan-blue defensive line arcs and reserve position blocks. Strictly non-verbal pure cartographic geometry: ZERO text, ZERO labels, ZERO coordinate numbers, ZERO floating HUD rings or UI gibberish. Fine morning fog drifts softly through the dark background terrace; zero humans or hands anywhere in frame. Grounded Andor and Dune military industrial aesthetics, zero neon clutter, zero watermark."
+    },
+    {
+      "asset_id": "ENV_VALLEY_DAM_2038",
+      "category": "environment",
+      "name": "2038黎明大雾巨型峡谷混凝土水坝要塞与泄洪道（继承source.png·无人空镜）",
+      "status": "DERIVED_FROM_EXISTING",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_dam_2038.png",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/bastion/source.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_BASTION_COMMAND_START-x-bastion-command-start.jpg"
+      ],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S01",
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "consistency_locks": [
+        "EMPTY architectural establishing plate (STRICTLY ZERO PEOPLE, remove Evelyn Carter completely; inherit ONLY the fortified concrete dam/command-station architectural language, slate-olive concrete towers, angular buttresses, and cool cyan-blue/subtle warm practical lighting from source.png and X_BASTION_COMMAND_START)",
+        "Monumental brutalist Allied fortified hydroelectric concrete dam spanning a steep dark granite river canyon, massive deep spillway chutes, fortified angular concrete watchtowers, and an elevated wide concrete parapet walkway along the dam crest",
+        "Year 2038 pre-dawn atmosphere: dense freezing blue-grey valley fog swirling up from the roaring misty spillway abyss, subtle cold cyan-blue perimeter marker lights and sparse muted off-white floodlights embedded in rain-streaked concrete",
+        "Calibrated as master architectural geometry anchor for ENV_VALLEY_DAM_2023_DUSK chained dusk conversion"
+      ],
+      "negative_constraints": [
+        "no people, no soldiers, no commander silhouette, no crowds",
+        "no active explosions or laser beams, no magical energy shield domes",
+        "no readable signage, no painted numbers on concrete, no anime look, no watermark"
+      ],
+      "prompt": "Monumental wide 28mm anamorphic live-action cinema establishing plate, 16:9 widescreen, 65mm theatrical film texture and subtle grain. STRICTLY EMPTY ENVIRONMENT PLATE WITH ZERO PEOPLE—inherit ONLY the heavy dark charcoal-olive brutalist concrete architecture, fortified angular command towers, and restrained cool cyan-blue practical military lighting language from the reference backgrounds, with NO characters anywhere in frame. Spanning a sheer dark granite mountain gorge at freezing pre-dawn in 2038 stands a colossal Allied fortified concrete hydroelectric dam fortress: towering angled concrete buttresses, deep recessed spillway channels plunging into churning dense cold blue-grey canyon mist below, heavy concrete control pylons with austere recessed cool cyan-blue perimeter guide strips and sparse muted warm-white industrial bulkhead lamps. In the lower foreground-to-midground, a broad weathered concrete dam-crest walkway and thick stone-concrete parapet railing overlook the misty downstream river gorge shrouded in pale pre-war dawn fog. Vast Dune-like brutalist scale fused with Andor weathered concrete realism—rain stains, expansion joints, steel drainage grates, cold damp air. Zero humans, zero explosions, zero sci-fi forcefields, zero readable text or painted numbers, zero watermark."
+    },
+    {
+      "asset_id": "ENV_VALLEY_DAM_2023_DUSK",
+      "category": "environment",
+      "name": "2023晴朗暖金黄昏大坝观景廊道与山谷万家灯火（引用2038大坝·无人空镜）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_dam_2023_dusk.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [
+        "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_dam_2038.png"
+      ],
+      "scenes": [
+        "S02",
+        "S13"
+      ],
+      "consistency_locks": [
+        "SAME exact monumental concrete canyon hydroelectric dam, control towers, spillway geometry, and broad foreground concrete stone-parapet overlook walkway as ENV_VALLEY_DAM_2038, rewound fifteen years earlier to peaceful 2023",
+        "Clear crisp autumn golden-hour dusk sky transitioning from warm glowing 2700K sunset amber along the distant horizon into serene deep twilight blue overhead",
+        "Far below along the winding canyon river floor, a peaceful thriving civilian valley town has just switched on thousands of tiny, warm golden-amber household window lights and quiet streetlamps—the visual embodiment of what Carter fights to protect",
+        "STRICTLY EMPTY plate with ZERO humans, zero wartime barricades, zero fog blackout, zero text"
+      ],
+      "negative_constraints": [
+        "no people, no silhouettes, no soldiers, no military vehicles or smoke",
+        "no cyberpunk neon city, no futuristic skyscrapers in the humble valley town",
+        "no text, no signage, no watermark"
+      ],
+      "prompt": "Monumental wide 28mm anamorphic live-action cinema establishing plate, 16:9 widescreen, 65mm theatrical film texture. STRICTLY EMPTY ENVIRONMENT PLATE WITH ZERO PEOPLE. The exact same colossal concrete canyon hydroelectric dam, twin angled concrete towers, spillway structure, and broad concrete stone-parapet overlook promenade as the 2038 fortress dam—but depicted fifteen years earlier during a clear, peaceful autumn dusk in 2023, free of heavy war fortifications and freezing battle fog. Warm 2700K golden-amber late-sunset light washes softly across the weathered concrete parapet wall and textured granite canyon cliffs beneath a serene deep slate-blue twilight sky. Stretching out far below along the calm winding river valley lies a humble, thriving peacetime civilian valley town, its quiet neighborhoods glowing with hundreds of warm golden household window lights and soft amber streetlamps sparkling against the deepening evening shadows. Deeply nostalgic, grounded photographic cinema beauty (Sicario and Dune atmospheric clarity): crisp air, authentic civil-engineering concrete textures, warm-gold versus twilight-blue harmony. Strictly zero people, zero military turrets or explosions, zero neon signs, zero readable text, zero watermark."
+    },
+    {
+      "asset_id": "ENV_VALLEY_TOWN_BLACKOUT",
+      "category": "environment",
+      "name": "2034停电山谷居民区与远山常亮冷蓝军工冷却塔（无人空镜）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_valley_town_blackout.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S03"
+      ],
+      "consistency_locks": [
+        "Elevated hillside wide vista overlooking the humble valley residential town during a bleak 2034 winter night rolling blackout",
+        "Lower and middle frame: dense rows of modest two-story civilian houses, dark dead streetlamps, and silent empty roads plunged into near-total pitch blackness—only two or three tiny isolated windows flicker faintly with dim orange candlelight",
+        "Upper-right distant mountain ridge: massive Allied military-industrial cryo-cooling towers, heavy high-voltage electrical transmission pylons, and power substations blazing relentlessly with stark cold cyan-blue and icy-white floodlights, casting eerie cold blue vapor plumes against low winter clouds",
+        "STRICTLY EMPTY plate: zero people, zero moving traffic headlights, zero readable billboards or text"
+      ],
+      "negative_constraints": [
+        "no people, no cars, no brightly lit civilian streets",
+        "no cyberpunk neon signs, no glowing sci-fi beams shooting into the sky",
+        "no text, no letters, no watermark"
+      ],
+      "prompt": "Bleak wide 32mm anamorphic live-action night establishing plate, 16:9 widescreen, 35mm theatrical film grain. STRICTLY EMPTY ENVIRONMENT PLATE WITH ZERO PEOPLE AND ZERO CARS. Captured from an elevated rocky ridge overlooking a quiet working-class valley town on a freezing overcast winter night in 2034 during a severe municipal power blackout. Across the entire lower and middle valley floor, hundreds of modest clapboard and brick residential houses, quiet lanes, and unlit streetlights lie plunged in cold dark slate-black shadow, save for two or three tiny scattered windows showing the faintest pinprick of warm orange candlelight. In brutal visual contrast, crowning the dark mountain ridgeline in the UPPER-RIGHT distance stands a sprawling Allied military-industrial complex of massive hyperbolic cryo-cooling towers, heavy steel high-voltage transmission towers marching down the ridge, and armored power substations blazing relentlessly with blinding cold cyan-blue and sterile icy-white industrial floodlights, illuminating plumes of chilled white steam rising into the low overcast clouds. Stark socio-political cinema realism (Sicario and Andor visual storytelling), profound darkness versus cold industrial wattage. Strictly zero people, zero vehicles, zero text, zero signage, zero watermark."
+    },
+    {
+      "asset_id": "ENV_CARTER_KITCHEN_CANDLE",
+      "category": "environment",
+      "name": "2036停电夜卡特家烛光木质厨房餐厅（无人空镜）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_carter_kitchen_candle.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S08",
+        "S09"
+      ],
+      "consistency_locks": [
+        "Modest, authentic working-family wooden kitchen and dining room during a 2036 rainy blackout night—all electric ceiling lights dead",
+        "CENTER foreground-to-midground: a sturdy weathered solid-wood dining table holding two plain melting white pillar candles set on simple saucers, casting the room's sole warm 2300K golden-amber practical illumination across scratched wood grain and empty wooden chairs",
+        "BACKGROUND LEFT: a dimly lit adjoining living-room corner with a worn dark fabric sofa draped casually with a plain folded knit wool blanket",
+        "RIGHT WALL WINDOW: dark wooden-framed glass window streaked with night rain droplets, looking out into the black valley toward the tiny distant cold cyan-blue glow of the military-industrial towers on the far ridge",
+        "STRICTLY EMPTY interior plate with ZERO people, zero modern futuristic kitchen gadgets, zero readable wall calendars or text"
+      ],
+      "negative_constraints": [
+        "no people, no silhouettes, no pets",
+        "no glowing electric kitchen appliances, no futuristic smart displays, no luxury designer furniture",
+        "no readable text on calendars, jars, or wall frames, no watermark"
+      ],
+      "prompt": "Intimate 35mm live-action cinema interior establishing plate, 16:9 widescreen, rich natural 35mm low-light film grain. STRICTLY EMPTY INTERIOR PLATE WITH ZERO PEOPLE. Inside Evelyn Carter's modest, lived-in working-class family wooden kitchen and dining room during a rainy 2036 blackout night—all overhead electric lights completely off. Centered in the frame stands a sturdy, scratch-worn solid oak dining table with empty simple wooden chairs; two ordinary stubby white wax candles burning steadily on plain ceramic saucers cast the room's only warm 2300K golden-amber practical glow across the quiet table surface, faded ceramic mugs, and wood paneling. Recessed into soft warm-dark shadow in the LEFT BACKGROUND sits a humble living area with a worn muted-grey fabric couch draped neatly with a folded dark wool throw blanket. Along the RIGHT wall, a dark timber-framed window beaded with cold night raindrops looks out across the pitch-black valley toward the faint, distant cold cyan-blue pinpoint glare of military-industrial cooling towers perched on the far mountain ridge. Extraordinary Barry Lyndon and Andor natural candlelight cinematography, intimate human warmth besieged by distant cold blue steel. Strictly zero people, zero glowing screens, zero readable text on containers or walls, zero watermark."
+    },
+    {
+      "asset_id": "ENV_ALLIED_BRIDGE_2035",
+      "category": "environment",
+      "name": "2035暴雨夜盟军巡洋舰舰桥内部（继承交火氛围·无人空镜）",
+      "status": "DERIVED_FROM_EXISTING",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_allied_bridge_2035.png",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-crossfire-start-r2.png"
+      ],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S05"
+      ],
+      "consistency_locks": [
+        "EMPTY 2035 Allied naval cruiser armored bridge interior during the raging midnight Pacific storm battle (STRICTLY ZERO PEOPLE)",
+        "LEFT SIDE: expansive inward-slanted heavy armored ballistic bridge windows lashed by torrential driving rain and sea spray, revealing pitch-black storm swells and distant orange-amber naval artillery fires burning across the horizon (matching d23-crossfire-start-r2.png atmosphere)",
+        "INTERIOR CENTER-TO-RIGHT: utilitarian dark navy-grey steel bulkheads, overhead cable conduits, heavy physical toggle consoles, and recessed matte tactical display screens glowing with muted cold cyan-blue abstract radar sweeps and crisp pulsing crimson-red weapons-hold / lock warning indicator lamps",
+        "STRICTLY ZERO readable letters, numbers, screen text, or labeled buttons"
+      ],
+      "negative_constraints": [
+        "no officers, no sailors, no people or silhouettes anywhere on the bridge",
+        "no readable text, no English words, no HUD numbers, no holograms floating mid-air",
+        "no Star Trek clean white spaceship look, no neon cyberpunk colors, no watermark"
+      ],
+      "prompt": "Tense 32mm anamorphic live-action naval war-film interior plate, 16:9 widescreen, 35mm low-light film grain. STRICTLY EMPTY BRIDGE INTERIOR WITH ZERO PEOPLE. Inside the armored command bridge of an Allied naval cruiser during the ferocious 2035 midnight Pacific storm battle, matching the chaotic storm-lit ocean fire ambiance of the reference image. Spanning the entire LEFT wall are massive inward-angled thick armored ballistic observation windows streaked with lashing diagonal rain and ocean spray; beyond the wet glass lie pitch-black storm waves and distant flickering orange-amber naval combat fires and smoke across the rainy horizon. Inside the tight utilitarian warship bridge on the CENTER and RIGHT stand rugged bolted dark navy-slate steel bulkheads, overhead armored cable conduits, worn rubber non-slip deck matting, and heavy physical console banks fitted with backlit tactile switches and dark recessed monitors emitting cool cyan-blue abstract geometric radar sweep arcs alongside stark pulsing crimson-red fire-lock warning indicator lamps. Rain-dappled cold cyan instrument glow clashes with faint distant orange battle reflections across wet glass and brushed steel. Authentic Greyhound and Andor gritty naval realism; strictly zero crew members, zero readable letters or numbers on any screen or panel, zero watermark."
+    },
+    {
+      "asset_id": "ENV_REEF_SUB_DOCK_2035",
+      "category": "environment",
+      "name": "2035岛礁地下秘密撤离坞洞库（继承撤离氛围·无人空镜）",
+      "status": "DERIVED_FROM_EXISTING",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_reef_sub_dock_2035.png",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/images/d23-evac-start.png"
+      ],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S06"
+      ],
+      "consistency_locks": [
+        "EMPTY clandestine subterranean reinforced-concrete sea-cave evacuation dock hidden inside the steel-walled camouflaged reef island, 2035 (STRICTLY ZERO PEOPLE)",
+        "Cavernous dripping dark-grey poured concrete arched ceiling, massive rusted-and-painted steel structural trusses, flooded wet concrete quay edge, swirling battle-damage grey smoke and low white cryo-vent mist",
+        "Strobe-like harsh crimson-red and stark clinical cold-white emergency bulkhead alarm lamps cutting through thick smoke and reflecting off dark rippling seawater",
+        "RIGHT SIDE: a sleek austere brushed silver-grey FutureTech high-speed armored evacuation boat moored tightly against dark rubber quay fenders, with a few sealed metallic cryo transport crates waiting on the wet dock—ZERO company logos, ZERO readable markings or text"
+      ],
+      "negative_constraints": [
+        "no soldiers, no scientists, no people anywhere on dock or boat",
+        "no company names, no subsidiary logos, no painted wall numbers or warning text",
+        "no bright cartoon explosions, no anime look, no watermark"
+      ],
+      "prompt": "Dramatic wide 28mm anamorphic live-action cinema establishing plate, 16:9 widescreen, 35mm theatrical film grain. STRICTLY EMPTY ENVIRONMENT PLATE WITH ZERO PEOPLE. Deep inside a clandestine subterranean military-biotech sea-cave evacuation dock concealed beneath a camouflaged Pacific reef island during the chaotic 2035 battle, echoing the urgent wet industrial atmosphere of the reference image. Massive dripping dark-grey reinforced concrete vault arches and heavy steel overhead gantry beams tower above a slick rain-and-seawater-soaked concrete pier. Thick plumes of battle-induced grey smoke and low trailing icy-white cryogenic pipe vapor roll across the dock, pierced by harsh alternating crimson-red and stark cold-white emergency hazard bulkhead lights reflecting wildly across the dark churning indoor basin water. Moored along the RIGHT concrete quay against heavy black rubber bumpers sits an austere, low-slung brushed silver-grey armored FutureTech high-speed evacuation craft with sleek utilitarian naval lines and cold running lights; several sealed matte-silver metallic transport cases sit abandoned near the wet bollards. Claustrophobic, high-stakes Andor and Sicario industrial espionage realism; strictly zero people, zero corporate logos, zero painted numbers or text anywhere on walls, crates, or hull, zero watermark."
+    },
+    {
+      "asset_id": "ENV_SENATE_STEPS_RAIN",
+      "category": "environment",
+      "name": "2036暴雨清晨市政/参议院大楼花岗岩石阶（无字警戒带与无牌黑车·无人空镜）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_senate_steps_rain.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S07"
+      ],
+      "consistency_locks": [
+        "EMPTY 2036 torrential rain dawn exterior of a solemn neoclassical brutalist grey granite civic/senate courthouse building and its monumental wide stone staircase (STRICTLY ZERO PEOPLE)",
+        "Driving cold silver rain sheeting over dark rain-blackened granite steps, shallow rippling rainwater puddles pooling along the broad landings",
+        "Two taut bands of PLAIN BLANK matte yellow perimeter barrier tape (STRICTLY ZERO PRINTED WORDS OR LETTERS) stretched across stainless steel temporary stanchions partway up the steps",
+        "RIGHT SIDE in cold pale grey morning rain mist: the ominous blurred silhouettes of TWO unmarked matte-black executive government sedans parked quietly at the curb with dim pale headlights",
+        "Restrained political-thriller dread: ZERO blood, ZERO bodies, ZERO police flashing neon circus, ZERO carved building inscriptions or license plates"
+      ],
+      "negative_constraints": [
+        "no people, no police officers, no journalists, no dead bodies, no blood",
+        "no readable text on yellow barrier tape, no 'POLICE' or 'CAUTION' lettering, no carved words on stone facade, no license plate numbers",
+        "no sunny sky, no bright flashing neon lights, no watermark"
+      ],
+      "prompt": "Austere wide 35mm live-action political-thriller establishing plate, 16:9 widescreen, 35mm overcast theatrical film grain. STRICTLY EMPTY ENVIRONMENT PLATE WITH ZERO PEOPLE. A freezing, torrential-rain dawn in 2036 at the monumental wide grey-granite steps of an imposing neoclassical civic senate building. Heavy cold silver rain lashes down onto wet, darkened granite stairs and broad stone landings, creating glossy puddles rippled by raindrops beneath towering fluted stone columns rising into flat leaden-grey fog. Stretched tightly between plain dark metal stanchions across the lower-middle staircase are two bands of completely BLANK, UNPRINTED weathered yellow hazard barrier tape—STRICTLY ZERO printed letters or words anywhere on the tape. Partially obscured in the pale cold rain mist along the curbside on the RIGHT sit the menacing, softened silhouettes of two unmarked matte-black four-door government executive sedans with blank dark license plates and faint dim amber-white parking lights. Cold desaturated steel-blue and wet granite palette infused with Sicario and Michael Clayton quiet institutional dread: strictly zero people, zero bodies, zero blood, zero carved building inscriptions, zero readable text, zero logos, zero watermark."
+    },
+    {
+      "asset_id": "ENV_FUSION_LAB_ALLIED",
+      "category": "environment",
+      "name": "2037盟军机密融合中心（冷白无影灯光与冰蓝光纤接入椅·无人空镜）",
+      "status": "DERIVED_FROM_EXISTING",
+      "priority": "P1",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_fusion_lab_allied.png",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/X_CHIP_INSERT-x-chip-insert.jpg"
+      ],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S10"
+      ],
+      "consistency_locks": [
+        "EMPTY 2037 top-secret Allied neural-commander fusion laboratory calibrated to the clean clinical precision of X_CHIP_INSERT-x-chip-insert.jpg (STRICTLY ZERO PEOPLE)",
+        "Minimalist sterile architecture: matte cold-white composite acoustic wall panels, hairline dark-slate stainless structural seams, diffused shadowless 5800K overhead surgical light strips, seamless pale grey epoxy floor",
+        "CENTER focal point: an austere precision ergonomic neural-interface chair in brushed titanium, matte white casing, and dark navy-slate leather upholstery, topped by a sleek articulated clinical headrest rig trailing slender, neatly bundled icy-cyan optical fiber conduits emitting a faint refined cryo-blue glow",
+        "RIGHT WALL: a tall vertical translucent frosted armored observation window dimly hinting at a shadowed viewing gallery beyond; DEEP BACKGROUND: a dark recessed matte-graphite modular archive/record wall of pure geometric grid panels with zero text",
+        "STRICTLY ZERO blood, zero green liquid tanks, zero messy cyberpunk wires, zero readable text"
+      ],
+      "negative_constraints": [
+        "no patients, no doctors, no people or shadows behind glass",
+        "no blood, no surgical gore, no green liquid tubes, no dirty horror lab clutter",
+        "no readable text, no monitor letters, no wall numbers, no logos, no watermark"
+      ],
+      "prompt": "Symmetrical 32mm anamorphic live-action sci-fi cinema interior plate, 16:9 widescreen, crisp 65mm clinical film texture. STRICTLY EMPTY LABORATORY PLATE WITH ZERO PEOPLE. Inside a classified 2037 Allied military neural-fusion center, harmonizing with the pristine precision hardware aesthetic of the reference image. An expansive, eerily quiet minimalist chamber clad in matte cold-white composite panels with razor-clean dark-slate expansion joints and recessed shadowless 5800K overhead clinical light bands reflecting softly across a spotless pale-grey seamless floor. Positioned dead-center on a low circular steel plinth sits an ultra-precise ergonomic neural-interface chair crafted from brushed titanium, matte cold-white housing, and dark navy-charcoal technical leather; suspended cleanly above its headrest is an articulated micro-precision optical docking arm feeding slender, orderly bundles of fine translucent icy-cyan fiber-optic cables glowing faintly with restrained cool cryo-blue light. Along the RIGHT wall runs a tall floor-to-ceiling frosted semi-translucent ballistic observation window concealing a dark empty observation gallery beyond. Across the deep far background stands a shadowy matte dark-graphite modular archival record wall composed purely of silent dark geometric panels. Chilling institutional perfection (Andor Imperial clinical minimalism meets Ex Machina): strictly zero people, zero blood, zero fluid tanks, zero messy wires, zero readable text or labels, zero watermark."
+    },
+    {
+      "asset_id": "ENV_HOMEFRONT_PLAZA_2035",
+      "category": "environment",
+      "name": "2035战后灰雨都市广场与暖光无字宣传巨屏（无人空镜）",
+      "status": "NEW_ASSET_REQUIRED",
+      "priority": "P2",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_homefront_plaza_2035.png",
+      "reference_images": [],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S07"
+      ],
+      "consistency_locks": [
+        "EMPTY post-2035 battle Allied metropolitan civic plaza under heavy grey drizzle and flat overcast winter sky (STRICTLY ZERO PEOPLE)",
+        "Monumental wet dark-grey brutalist stone and concrete government-commercial buildings framing an expansive rain-slicked paved stone plaza below",
+        "UPPER-LEFT building facade: a towering architectural LED propaganda screen glowing brightly with hollow artificial warm-gold and warm-white celebratory fireworks bursts and grand abstract geometric triumphal silhouettes—STRICTLY ZERO TEXT, ZERO SLOGANS, ZERO LETTERS, ZERO FLAGS WITH TEXT",
+        "LOWER HALF: completely deserted glistening wet grey stone plaza pavement holding wide shallow rainwater reflections that smear the hollow warm-gold screen light across cold dreary concrete"
+      ],
+      "negative_constraints": [
+        "no people, no crowds, no umbrellas, no cars",
+        "no readable slogans, no English letters, no numbers, no logos, no commercial shop signs",
+        "no cyberpunk neon pink/purple clutter, no sunny cheerfulness, no watermark"
+      ],
+      "prompt": "Wide 28mm anamorphic live-action urban cinema establishing plate, 16:9 widescreen, 35mm overcast theatrical film grain. STRICTLY EMPTY URBAN PLAZA PLATE WITH ZERO PEOPLE AND ZERO VEHICLES. An austere Allied metropolitan civic plaza on a dreary, rain-soaked grey afternoon following the 2035 Floating Island battle. Monumental damp dark-grey brutalist concrete and limestone office towers rise into low oppressive leaden rain clouds. Mounted high across the dark facade on the UPPER-LEFT dominates an enormous flat architectural LED propaganda screen broadcasting a hollow, overly bright warm-gold and ivory celebratory spectacle: glowing golden bursts of fireworks blooming over monumental abstract non-verbal geometric architectural silhouettes—STRICTLY ZERO text, ZERO slogans, ZERO letters, ZERO numbers, and ZERO emblems anywhere on the screen. Below spreads a vast, desolate, rain-slicked dark granite cobblestone plaza covered in thin sheets of rainwater that reflect faint stretched smears of artificial warm gold across the cold, bleak slate-grey stone. Haunting Orwellian wartime exhaustion (Andor Coruscant/Ferrix architectural gravity and Children of Men rainy urban realism); strictly zero people, zero street signage text, zero cyberpunk neon clutter, zero watermark."
+    },
+    {
+      "asset_id": "VEH_ALLIED_CRYOCOPTER",
+      "category": "vehicle",
+      "name": "盟军冰冻直升机（重工业写实RA3概念设定·16:9侧前方视角）",
+      "status": "DERIVED_FROM_EXISTING",
+      "priority": "P2",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/veh_allied_cryocopter_concept.png",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_COLD-cold-prism-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_ZEUS-zeus-air-v1.png"
+      ],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S04",
+        "S11"
+      ],
+      "consistency_locks": [
+        "Grounded heavy-industrial live-action military reimagining of the RA3 Allied Cryocopter, sharing exact hull paint, matte deep navy-blue composite armor, brushed cold-silver aluminum plating, and cryo-cooling hardware language from U_COLD and U_ZEUS",
+        "Dynamic front three-quarter side hovering angle: heavy twin tilt-rotor / coaxial multi-blade armored rotor assemblies, stout turbine intakes, dark tinted armored cockpit canopy, bolted cryogenic coolant tanks along the fuselage flanks",
+        "Chin-mounted precision faceted cryo-beam emitter assembly with insulated stainless liquid-coolant pipes venting authentic wispy pale icy-cyan condensation frost mist into the cold damp air",
+        "Austere overcast foggy mountain/sky atmospheric backdrop; NO cartoonish blue laser beam firing, NO painted hull numbers, letters, or faction logos"
+      ],
+      "negative_constraints": [
+        "no toy-like plastic game proportions, no cartoon bright blue paint, no glowing sci-fi forcefield",
+        "no active cartoonish freeze beam shooting, no text, no serial letters, no squadron logos",
+        "no anime style, no watermark"
+      ],
+      "prompt": "Photorealistic live-action military hardware concept photograph, 16:9 widescreen, 50mm cinema lens, 35mm theatrical film grain. Grounded heavy-industrial reimagining of an Allied Cryocopter tactical rotorcraft, directly inheriting the matte deep navy-blue composite armor, weathered brushed cold-silver aluminum hull plating, and dark-graphite mechanical engineering details of the reference Allied vehicles. Captured in a dramatic low front three-quarter hovering view against cold overcast misty grey valley skies: a rugged, weighty military rotorcraft featuring powerful twin armored tilt-rotor / heavy coaxial multi-blade rotor systems in subtle motion blur, armored turbine exhaust cowlings, dark low-glare faceted cockpit glass, and bolted external insulated cryogenic liquid-coolant pressure tanks along its flanks. Suspended beneath the nose sits a heavy precision-machined multi-prism cryogenic emitter assembly wrapped in frosted stainless coolant lines; delicate, realistic wisps of pale icy-cyan condensation frost vapor trail cleanly from its side radiator vents into the cold damp air. Authentic rain streaks, rivet lines, soot wear, and believable aerospace physics (Sicario military aviation gravity meets Dune ornithopter mechanical credibility). Strictly zero cartoon glow, zero firing laser beams, zero painted text, zero serial numbers, zero logos, zero watermark."
+    },
+    {
+      "asset_id": "VEH_ALLIED_RESERVE_ARMOR",
+      "category": "vehicle",
+      "name": "盟军预备装甲连（守护者坦克/多管防空步战）与重型倾斜翼运输机（16:9工业设定）",
+      "status": "DERIVED_FROM_EXISTING",
+      "priority": "P2",
+      "aspect_ratio": "16:9",
+      "output_file": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/veh_allied_reserve_armor_concept.png",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/D23_FUTURE_TANK-d23-future-tank.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/delivery/local-v2.3.2/package/references/U_COLD-cold-prism-v1.png"
+      ],
+      "chained_reference_dependencies": [],
+      "scenes": [
+        "S12"
+      ],
+      "consistency_locks": [
+        "Grounded heavy-industrial Allied reserve armor & extraction formation matching the utilitarian navy-slate and weathered cold-silver alloy design language of D23_FUTURE_TANK and U_COLD",
+        "Foreground-to-midground on a rain-damp misty concrete mountain staging apron: low-slung heavy angled-armor Allied Guardian main battle tanks (deep navy-slate and muted cold-silver composite hull, single heavy rifled cannon barrel, mud-splattered steel treads) alongside compact wheeled multi-tube anti-air Multigunner IFVs (armored six-wheel chassis, compact missile/autocannon turret)",
+        "Background staging pad: a massive heavy twin-engine tilt-wing Allied tactical evacuation transport aircraft resting with rotors/props angled ready for takeoff amidst low dawn fog",
+        "Authentic lived-in military grit (mud, wet steel, weld seams, dim cold running lights); strictly ZERO soldiers standing in foreground, ZERO hull serial letters/numbers, ZERO magical energy shields"
+      ],
+      "negative_constraints": [
+        "no toy proportions, no clean shiny CGI showroom paint, no glowing energy shields or sci-fi laser turrets",
+        "no close-up identifiable soldiers, no text, no hull numbers, no painted letters or insignia",
+        "no anime aesthetic, no explosions, no watermark"
+      ],
+      "prompt": "Epic wide 35mm live-action military hardware formation concept photograph, 16:9 widescreen, 35mm theatrical film grain. Grounded heavy-industrial Allied reserve armored company and evacuation airlift staging in pre-dawn mountain mist, strictly matching the utilitarian deep navy-slate and weathered brushed cold-silver alloy material language of the reference Allied vehicles. Positioned cleanly across a rain-slicked dark concrete mountain staging apron: in the foreground and midground, three low-slung, heavily sloped-armor Allied Guardian main battle tanks with single long heavy conventional main cannons, reactive armor blocks, and mud-splattered steel tracks stand ready beside two rugged six-wheeled Multigunner anti-air infantry fighting vehicles fitted with compact angular multi-tube launcher pods. Parked behind them on the misty upper apron looms a massive, utilitarian dark navy-and-silver heavy tilt-wing Allied evacuation transport aircraft with oversized twin wing-mounted turboprop nacelles angled upward and rear ramp sealed, pale cold-white taxi beacons cutting softly through dense blue-grey canyon dawn fog. Authentic military engineering realism—weld seams, tow shackles, rainwater puddles, exhaust haze, believable heavy tonnage. Strictly zero identifiable people in frame, zero magical blue forcefields, zero hull numbers, zero painted letters, zero logos, zero watermark."
+    }
+  ]
+}

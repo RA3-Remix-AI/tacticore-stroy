@@ -1,0 +1,352 @@
+[
+  {
+    "id": "K00",
+    "title": "轨道卫星散热翼微距",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K00.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 752282,
+    "sha256": "821b6a08eebdd93d532e3456df9ff97f4edc824664c6dc4b9b88292e3af78fe6"
+  },
+  {
+    "id": "K01",
+    "title": "轨道卫星集群俯冲起点",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K01.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 800538,
+    "sha256": "c0bcf76b7822e68bc95d1158e2799621be1d68a3cfd13cc9f12a430d9aa46bc2"
+  },
+  {
+    "id": "K02",
+    "title": "FPV 垂直冲入风暴云顶(桥)",
+    "is_new_bridge": true,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K02.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 792329,
+    "sha256": "3cd83f123343d499dc7b62c4093e7c1d0bc4d59906481b7365b49f9176254b51"
+  },
+  {
+    "id": "K03",
+    "title": "破云底见米格翼尖掠镜(桥)",
+    "is_new_bridge": true,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K03.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 692449,
+    "sha256": "7e2ad9de45efcdfb7bc7deadb0b18ce8a7b54baaa98ef577719a788911a6c888"
+  },
+  {
+    "id": "K04",
+    "title": "RA3 米格大编队空战群像",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K04.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 735155,
+    "sha256": "af27b4426d1bf5ebf1778cb9b70ec820c3f1d0fd67499e377d3e821e73679aab"
+  },
+  {
+    "id": "K05",
+    "title": "米格双机加力俯冲入低云",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K05.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 760819,
+    "sha256": "d62ba2c3ef1369cd5f972f8caacc3e01dd2f69a58b7731af369b9d7d782c68da"
+  },
+  {
+    "id": "K06",
+    "title": "6 艘 RA3 基洛夫大编队压城",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K06.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 747900,
+    "sha256": "c94d3a74250d9acb39a98fd5ccaca590a2d3a4b900a9b67686fdc98d76d05b08"
+  },
+  {
+    "id": "K07",
+    "title": "基洛夫领舰鲨鱼嘴近景",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K07.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 735508,
+    "sha256": "74fde3245e2d9e29fe0def60a4eb48a34648eb11fb3d39dea8b89d48f7249501"
+  },
+  {
+    "id": "K08",
+    "title": "基洛夫艇腹下俯瞰怒海舰队(桥)",
+    "is_new_bridge": true,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K08.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 836489,
+    "sha256": "45cc191ba081177a009813784c04af492ac796db06bf6c954eea6269e29bd5e3"
+  },
+  {
+    "id": "K09",
+    "title": "4 艘无畏舰集群 V4 导弹齐射",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K09.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 783485,
+    "sha256": "166106c81b2c59080c81bddbac3629b988730cfad7199b441b6ffadd7a57a60f"
+  },
+  {
+    "id": "K10",
+    "title": "无畏领舰贴浪 V4 点火擦舷",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K10.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 761407,
+    "sha256": "2369346b5711de0d11170fbe8961b7964bf8aa6da0440795df9718132c3baefd"
+  },
+  {
+    "id": "K11",
+    "title": "3 艘阿库拉潜艇战火急潜",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K11.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 813863,
+    "sha256": "ea99eec592e478015ea91dccf7074282968fc9e6ab78cc0807a2488b2e56b570"
+  },
+  {
+    "id": "K12",
+    "title": "破浪扎海气泡临界瞬态(桥)",
+    "is_new_bridge": true,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K12.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 895892,
+    "sha256": "bcb377dda799f711e9d5393536f904293d0a33a3a0639b7ee58fd483d035903a"
+  },
+  {
+    "id": "K13",
+    "title": "深海阿库拉狼群齐射鱼雷",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K13.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 714552,
+    "sha256": "dc2f478274f7c310ce5ba2d66eadabb4bb2f2e31ed135ce7e7eef0c1f3a7f372"
+  },
+  {
+    "id": "K14",
+    "title": "水下 45° 贴鱼雷冲向海面天光(桥)",
+    "is_new_bridge": true,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K14.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 1013917,
+    "sha256": "5aa337b658865e18679960a802cd1d0239f1cb5bd853c8b5068cc60358221785"
+  },
+  {
+    "id": "K15",
+    "title": "炮火抢滩破水冲出巨浪",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K15.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 954837,
+    "sha256": "8b4b5880c62d745cbd3e5762f87c712e61f8d876c87e799d6b6923d89045a700"
+  },
+  {
+    "id": "K16",
+    "title": "滩头总攻大群像 钢铁堡垒 vs 升阳浮岛",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K16.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 900126,
+    "sha256": "5137e94450da8ba66d495d79c3c7fe40856a9360dbc7be3b3f364ec4ea8eb330"
+  },
+  {
+    "id": "K17",
+    "title": "Remix 四足钢铁堡垒齐射仰拍",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K17.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 822481,
+    "sha256": "650a0a9250b17c52a8f3cd69a8daf46f76d17126f653c1abf18e1a8cc1da086d"
+  },
+  {
+    "id": "K18",
+    "title": "升阳帝国浮岛堡垒跨海反击",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K18.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 793803,
+    "sha256": "1a5417980152123c54971ce6259084f6ab6b7eed2c0ef7eb6891e14b848f3eb4"
+  },
+  {
+    "id": "K19",
+    "title": "炮火黑烟掠过防线切入装甲(桥)",
+    "is_new_bridge": true,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K19.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 714904,
+    "sha256": "829fe795798223e30be1bfd8c908889e6bcc6c52422dc99b4dc0e7b70b997d90"
+  },
+  {
+    "id": "K20",
+    "title": "8 辆 RA3 天启坦克洪流冲锋",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K20.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 837053,
+    "sha256": "ed145c5045f262811c18d5f468e3d36defc398a412da0dd2c754b4986d24e76b"
+  },
+  {
+    "id": "K21",
+    "title": "5 辆 RA3 铁锤坦克集群突击",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K21.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 846330,
+    "sha256": "b742cee31f8dc2893a622fb0f2ad9f23857d0a13722dfd1cb82296b7d820edae"
+  },
+  {
+    "id": "K22",
+    "title": "FPV 泥坡俯冲切入狭长战壕口(桥)",
+    "is_new_bridge": true,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K22.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 839675,
+    "sha256": "5d3b4199f4b58792c3a3ba3982a33d65ac9f5003720cc6a31e145246c947eaa6"
+  },
+  {
+    "id": "K23",
+    "title": "绵延战壕 15+ 动员兵死战",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K23.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 853721,
+    "sha256": "e5b2a763ddb5bbeacdc727b3ab796b41c2e887581cd0f45b4337226a84f3b828"
+  },
+  {
+    "id": "K24",
+    "title": "6 名防空步兵密集对空火网",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K24.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 852219,
+    "sha256": "73479b533f4b2ff9c34d518bb61debdaaed40bbd92ec017b554e54f5007a5833"
+  },
+  {
+    "id": "K25",
+    "title": "娜塔莎掩体狙击+红光防爆门",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K25.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 870185,
+    "sha256": "13c34c8171052736b5fcb337a4cfb00dd2d2c215b628fb95ef379af6c2369538"
+  },
+  {
+    "id": "K26",
+    "title": "防爆钢门阈值冷雨切深红",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K26.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 915941,
+    "sha256": "5d4d42fd8bd2e92446263aba85d49a3703fab20e31fc9d00693060d047b3f275"
+  },
+  {
+    "id": "K27",
+    "title": "地下集中式苏联 AI 核心机房建立",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K27.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 836549,
+    "sha256": "32585c1f1986219244a600f08c6669cb86a9fd72d29106feb0765bcf96030daa"
+  },
+  {
+    "id": "K28",
+    "title": "AI 核心中轴逼近圆形气密闸门",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K28.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 824137,
+    "sha256": "4a5ac71c3795ee18edbb77511e05fdb39a8b1dfd74a04b97de61614e2d6b3533"
+  },
+  {
+    "id": "K29",
+    "title": "地下三层 50+ 参谋战略指挥大厅",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K29.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 976067,
+    "sha256": "4ca204528e4dbe1c935dec1f4fdce89162be6b607e2396c622290455117b8319"
+  },
+  {
+    "id": "K30",
+    "title": "逼近态势墙下开启的总控大门(桥)",
+    "is_new_bridge": true,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K30.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 1119472,
+    "sha256": "cd88fab8aa3a3557d6d9487ddd28ca080203305a190f9de88d44d8d191e40e1f"
+  },
+  {
+    "id": "K31",
+    "title": "推门骤静 总控室宽景见铁锤孤影(桥)",
+    "is_new_bridge": true,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K31.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 794825,
+    "sha256": "a5769bb75574fde0cb2e6e89813634a0e58c252575f10aaeafc0cd622a64cc4c"
+  },
+  {
+    "id": "K32",
+    "title": "铁锤暗红肩甲与按实战术台特写",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K32.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 719492,
+    "sha256": "250c16a1b38e76d0d734a771c77854222587da9dc3424f0f491e0e5f4e202675"
+  },
+  {
+    "id": "K33",
+    "title": "铁锤正面中景冷硬抬眼",
+    "is_new_bridge": false,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K33.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 701744,
+    "sha256": "333cc2d53a35ce752261ac33169d52a6df2e40aef0f22a7bbb7127b8ffc1a41b"
+  },
+  {
+    "id": "K34",
+    "title": "铁锤近景特写 眉骨旧伤双眸定格(新)",
+    "is_new_bridge": true,
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/v4-chain/K34.jpg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 780665,
+    "sha256": "b68795b13fe9cbc31a6bb21acb05e25657478b76cb74188cc9da548b6f6375ee"
+  }
+]

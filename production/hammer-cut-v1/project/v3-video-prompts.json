@@ -1,0 +1,187 @@
+{
+  "version": "v3.0-epic-battle",
+  "created_at": "2026-12-05",
+  "model": "Omni 1.2 Flash",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "total_shots": 25,
+  "total_seconds": 89,
+  "estimated_credits": 267,
+  "shots": [
+    {
+      "id": "B01",
+      "file": "B01-orbit-satellite.jpg",
+      "duration": 3,
+      "max_credits": 12,
+      "prompt": "One continuous 3-second 35mm anamorphic tracking shot starting directly from the first frame. 0.0-3.0s: camera glides smoothly sideways along the backlit dark charcoal steel lattice truss of the Soviet orbital AI compute satellite as its massive matte-black thermal radiator wings finish unfolding cleanly on hydraulic hinges with faint crimson heat glow pulsing at the joints and razor-thin crimson inter-satellite laser links gleaming across deep space above storm-covered Earth. Wandering Earth 2 aerospace realism, crisp sunlight rim light, subtle film grain. Low orbital mechanical hum and hydraulic lock resonance only, no dialogue, no music."
+    },
+    {
+      "id": "B02",
+      "file": "B02-orbit-constellation.jpg",
+      "duration": 3,
+      "max_credits": 12,
+      "prompt": "One continuous 3-second 35mm anamorphic orbital dive shot starting directly from the first frame. 0.0-3.0s: camera pitches sharply downward past the foreground satellite's steel truss and plunges at breathless speed straight through the vast web of crimson laser-linked Soviet compute satellites toward the curving Earth below, diving directly into swirling cold-gray storm cloud tops that fill the frame by 3.0s. Wandering Earth 2 sci-fi realism, subtle film grain. Deep orbital hum accelerating into rushing stratospheric wind only, no dialogue, no music."
+    },
+    {
+      "id": "B03",
+      "file": "B03-mig-squadron-battle.jpg",
+      "duration": 4,
+      "max_credits": 15,
+      "prompt": "One continuous 4-second 35mm anamorphic aerial combat tracking shot starting directly from the first frame. 0.0-4.0s: breaking beneath the dark storm cloud ceiling, camera races furiously alongside the massive squadron of Red Alert 3 Soviet MiG fighter jets roaring through intense aerial combat; the banking foreground MiG tears past the lens with streaming white wingtip vapor as wingmen weave through detonating black anti-aircraft flak bursts, streaking white missile trails, and flashing orange tracer fire against brooding storm clouds. Gritty 1917 live-action aerial war cinema, 35mm film grain. Roaring jet turbines, crisp flak detonations, and rushing wind only, no dialogue, no music."
+    },
+    {
+      "id": "B04",
+      "file": "B04-mig-dive-flak.jpg",
+      "duration": 3,
+      "max_credits": 12,
+      "prompt": "One continuous 3-second 35mm anamorphic diving aerial pursuit shot starting directly from the first frame. 0.0-3.0s: camera chases hard behind the diving Red Alert 3 Soviet MiG fighters with blazing orange-blue twin afterburners plunging steeply downward through rain, black flak bursts, and rising tracer streaks, diving straight into a dense deck of dark storm clouds that momentarily swallows the frame by 3.0s. Gritty 1917 aerial war cinema, 35mm film grain. Thunderous jet afterburners and howling storm rain only, no dialogue, no music."
+    },
+    {
+      "id": "B05",
+      "file": "B05-kirov-armada-combat.jpg",
+      "duration": 4,
+      "max_credits": 15,
+      "prompt": "One continuous 4-second 35mm anamorphic war-epic aerial shot starting directly from the first frame. 0.0-4.0s: camera glides forward into the terrifying wedge armada of six colossal Red Alert 3 Soviet Kirov Airships pushing relentlessly out of dark storm rain clouds over a burning sea; streams of upward anti-aircraft tracers and fiery flak bursts erupt around their wet riveted armored hulls while dense clusters of heavy iron bombs pour steadily downward from their underslung bomb bays into the smoky battlefield below. Wandering Earth 2 colossal scale meets 1917 grit, 35mm film grain. Heavy droning airship engines, flak explosions, and driving storm rain only, no dialogue, no music."
+    },
+    {
+      "id": "B06",
+      "file": "B06-kirov-bow-closeup.jpg",
+      "duration": 4,
+      "max_credits": 15,
+      "prompt": "One continuous 4-second 35mm anamorphic sweeping low-angle aerial tracking shot starting directly from the first frame. 0.0-2.5s: camera sweeps closely beneath the colossal wet riveted shark-mouth bow and crimson armored ribs of the lead Kirov Airship as turbo-prop engines roar in the driving rain and warm orange exhaust billows astern. 2.5-4.0s: camera plunges steeply downward past the underslung armored gondola out from beneath the towering dark hull shadow straight toward the stormy gray sea below. Monumental industrial realism, 35mm film grain. Low-frequency turbine roar, propeller thrum, and howling storm wind only, no dialogue, no music."
+    },
+    {
+      "id": "B07",
+      "file": "B07-fleet-v4-barrage.jpg",
+      "duration": 4,
+      "max_credits": 15,
+      "prompt": "One continuous 4-second 35mm anamorphic wide naval combat tracking shot starting directly from the first frame. 0.0-4.0s: camera skims swiftly forward across crashing cold-gray North Pacific swells through the massive Soviet naval battle fleet; four Red Alert 3 Dreadnought battleships and dark escort warships plow relentlessly through heavy spray while over a dozen giant V4 ballistic rockets roar skyward on blinding white-orange flame plumes and thick billowing smoke trails amid towering shell-impact seawater geysers. Gritty 1917 and Dunkirk naval war epic, 35mm film grain. Deafening V4 rocket ignitions, crashing waves, and naval artillery thunder only, no dialogue, no music."
+    },
+    {
+      "id": "B08",
+      "file": "B08-dreadnought-v4-launch.jpg",
+      "duration": 4,
+      "max_credits": 15,
+      "prompt": "One continuous 4-second 35mm anamorphic low sea-skimming tracking shot starting directly from the first frame. 0.0-4.0s: camera races furiously past the wet dark-steel bow and crimson-trimmed hull of the lead Red Alert 3 Soviet Dreadnought smashing through giant crashing swells as a massive V4 rocket blasts powerfully skyward out of its angled launch bay on blinding orange-white fire, dense exhaust smoke and salt spray sweeping violently across the armored deck and lens. Gritty 1917 naval war cinema, 35mm film grain. Roaring rocket ignition, slamming ocean waves, and deep steel hull rumble only, no dialogue, no music."
+    },
+    {
+      "id": "B09",
+      "file": "B09-akula-wolfpack-dive.jpg",
+      "duration": 3,
+      "max_credits": 12,
+      "prompt": "One continuous 3-second 35mm anamorphic sea-level combat tracking shot starting directly from the first frame. 0.0-1.8s: camera drives rapidly forward across the smoky battle-torn sea straight toward the wolfpack of three dark-charcoal Red Alert 3 Soviet Akula submarines diving steeply side-by-side beneath crashing foaming swells while distant warships trade shellfire. 1.8-3.0s: camera pitches downward directly into the churning foaming submarine wake and plunges underwater as dark waves and dense bubbles engulf the lens at 3.0s. Gritty naval thriller cinema, 35mm film grain. Crashing surf, distant gunfire, and explosive underwater submersion rush only, no dialogue, no music."
+    },
+    {
+      "id": "B10",
+      "file": "B10-akula-torpedo-salvo.jpg",
+      "duration": 4,
+      "max_credits": 15,
+      "prompt": "One continuous 4-second 35mm anamorphic underwater combat tracking shot starting directly from the first frame. 0.0-4.0s: camera surges forward through cold dark teal-green depths alongside the wolfpack of three angular dark-charcoal Red Alert 3 Soviet Akula submarines charging in attack formation; churning twin stern propellers stream dense silver cavitation bubbles as six heavy torpedoes streak rapidly ahead on glowing white bubble trails toward the distant rocky coast while stormy surface light shafts tremble from explosions above. Realistic military thriller cinematography, subtle film grain. Muffled deep underwater turbine hum, rushing torpedo cavitation, and distant dull underwater concussions only, no dialogue, no music."
+    },
+    {
+      "id": "B11",
+      "file": "B11-combat-surf-breach.jpg",
+      "duration": 4,
+      "max_credits": 15,
+      "prompt": "One continuous 4-second 35mm anamorphic amphibious emergence tracking shot starting directly from the first frame. 0.0-2.0s: camera bursts violently upward out of boiling teal-gray coastal surf spray as seawater sheets off the lens, revealing the blazing smoke-choked rocky black-sand landing zone erupting with towering seawater geysers and orange shell explosions. 2.0-4.0s: camera charges rapidly forward across the wet rocky surf line past advancing armored silhouettes through flying spray, rain, and glowing embers toward the roaring battle line ahead. Raw Saving Private Ryan and 1917 landing realism, 35mm film grain. Explosive splash emergence, roaring surf, incoming shell whistles, and thunderous beachhead explosions only, no dialogue, no music."
+    },
+    {
+      "id": "B12",
+      "file": "B12-coastal-battle-ensemble.jpg",
+      "duration": 4,
+      "max_credits": 15,
+      "prompt": "One continuous 4-second 35mm anamorphic ultra-wide combined-arms war tracking shot starting directly from the first frame. 0.0-4.0s: camera glides steadily forward across the storm-lashed black rocky coastline as colossal four-legged Remix Soviet T4 Iron Fortresses, Soviet heavy tanks, and entrenched coastal troops unleash blinding orange artillery barrages across the bay while the looming Empire Floating Giga-Fortress across the foggy sea fires a searing incandescent blue-white plasma beam and swarms of smoking missiles sending gigantic seawater geysers skyward. Apocalyptic Wandering Earth 2 scale meets 1917 battlefield grit, 35mm film grain. Thunderous combined artillery salvos, roaring energy beam, and crashing coastal explosions only, no dialogue, no music."
+    },
+    {
+      "id": "B13",
+      "file": "B13-iron-fortress-salvo.jpg",
+      "duration": 3,
+      "max_credits": 12,
+      "prompt": "One continuous 3-second 35mm anamorphic heroic low-angle battlefield shot starting directly from the first frame. 0.0-3.0s: camera pushes slightly upward beside the colossal four-legged Soviet T4 Iron Fortress braced firmly on wet coastal rocks as its towering heavy artillery turret fires a deafening recoiling triple-barrel orange barrage across the stormy bay, blast shockwaves shaking rain droplets off dark riveted armor and billowing thick black smoke rightward. Gritty 1917 heavy-mech realism, 35mm film grain. Massive recoiling artillery thunder, hydraulic leg groan, and howling coastal wind only, no dialogue, no music."
+    },
+    {
+      "id": "B14",
+      "file": "B14-empire-giga-counterfire.jpg",
+      "duration": 3,
+      "max_credits": 12,
+      "prompt": "One continuous 3-second 35mm anamorphic dramatic battlefield shot starting directly from the first frame. 0.0-2.0s: across the stormy bay, the towering Empire Floating Giga-Fortress looms through sea fog firing blinding incandescent blue-white energy bolts and arcs of smoke-trailing missiles slamming into the churning ocean in towering white water plumes. 2.0-3.0s: a dense wall of dark rolling artillery smoke and glowing embers sweeps rapidly across the foreground, completely filling the frame at 3.0s. Gritty 1917 sci-fi war cinema, 35mm film grain. Deep energy discharge roar, whistling missiles, and booming impacts only, no dialogue, no music."
+    },
+    {
+      "id": "B15",
+      "file": "B15-apocalypse-horde-charge.jpg",
+      "duration": 4,
+      "max_credits": 15,
+      "prompt": "One continuous 4-second 35mm anamorphic low-angle 1917 tracking shot starting directly from the first frame. 0.0-4.0s: camera tracks relentlessly forward right beside the mud-churning quad caterpillar treads of the charging battalion of eight Red Alert 3 Soviet Apocalypse Tanks rolling across shell-cratered mud and barbed wire; the foreground lead Apocalypse Tank and sister tanks fire thunderous blazing orange twin-barrel salvos with crisp heavy recoil as mud splatters, smoke rolls across the ridge, and silhouetted infantry push forward behind the steel tide. Raw 1917 war cinema, 35mm film grain. Deafening heavy diesel engines, clanking steel treads, and booming twin cannon fire only, no dialogue, no music."
+    },
+    {
+      "id": "B16",
+      "file": "B16-hammer-tank-platoon.jpg",
+      "duration": 4,
+      "max_credits": 15,
+      "prompt": "One continuous 4-second 35mm anamorphic low-angle armored tracking shot starting directly from the first frame. 0.0-2.8s: camera tracks swiftly alongside the five Red Alert 3 Soviet Hammer Tanks surging across the cratered muddy coastal ridge through rolling smoke and splintered timber; the lead tank blasts a fiery orange main-cannon shot with sharp recoil while a midground Hammer Tank fires a crackling crimson-orange industrial leech-beam across the haze. 2.8-4.0s: camera drops smoothly downward off the muddy embankment straight down into the dark smoke-veiled frontline trench below. Gritty 1917 war cinema, 35mm film grain. Heavy tank rumble, cannon crack, electric beam crackle, and mud impacts only, no dialogue, no music."
+    },
+    {
+      "id": "B17",
+      "file": "B17-trench-conscripts-swarm.jpg",
+      "duration": 4,
+      "max_credits": 15,
+      "prompt": "One continuous 4-second 35mm anamorphic eye-level handheld 1917 trench tracking shot starting directly from the first frame. 0.0-4.0s: camera charges briskly forward down the endless muddy rain-soaked Soviet frontline trench past packed rows of weathered Red Alert 3 Conscripts in heavy wool greatcoats and ushanka-lined helmets firing relentless bursts over wet sandbags; orange muzzle flashes light rain-streaked faces, brass casings eject into the rain, and incoming enemy shells detonate just beyond the parapet blasting fountains of black mud and sparks into the storm sky. Unflinching 1917 continuous-take realism, 35mm film grain. Intense sustained rifle fire, whistling shells, muddy explosions, and sloshing boots only, no dialogue, no music."
+    },
+    {
+      "id": "B18",
+      "file": "B18-flak-trooper-firewall.jpg",
+      "duration": 4,
+      "max_credits": 15,
+      "prompt": "One continuous 4-second 35mm anamorphic eye-level handheld 1917 trench tracking shot starting directly from the first frame. 0.0-4.0s: camera glides briskly forward along muddy wooden duckboards past the battery line of six heavily armored Red Alert 3 Soviet Flak Troopers standing on raised trench platforms aiming their massive industrial flak cannons skyward and unleashing a thunderous, blinding wall of dense orange-red tracer fire and black airburst explosions tearing straight up into the dark stormy rain clouds, vivid orange fire flashing across wet iron armor. Gritty documentary war cinema, 35mm film grain. Rhythmic heavy flak cannon thumps, shell ejections, and driving storm rain only, no dialogue, no music."
+    },
+    {
+      "id": "B19",
+      "file": "B19-natasha-bunker-firefight.jpg",
+      "duration": 3,
+      "max_credits": 12,
+      "prompt": "One continuous 3-second 35mm anamorphic handheld 1917 trench tracking shot starting directly from the first frame. 0.0-3.0s: camera moves briskly forward down the fortified bunker trench past Red Alert 3 elite sniper Natasha steadying her massive anti-materiel sniper rifle beside the concrete embrasure as she fires one thunderous scorching shot with crisp recoil while two weathered Soviet Conscripts return covering fire behind sandbags; camera pushes straight past Natasha's shoulder aiming directly toward the open heavy steel bunker blast door glowing deep crimson ahead. Gritty war film realism, 35mm film grain. One crisp deafening sniper crack, covering rifle bursts, and storm rain only, no dialogue, no music."
+    },
+    {
+      "id": "B20",
+      "file": "B20-bunker-blast-door.jpg",
+      "duration": 3,
+      "max_credits": 12,
+      "prompt": "One continuous 3-second 35mm anamorphic forward threshold glide shot starting directly from the first frame. 0.0-3.0s: camera pushes rapidly and smoothly straight through the open massive bolted steel Soviet bunker blast door, leaving the cold gray outdoor storm rain completely behind as thick steel door edges sweep past the sides of frame and the camera glides deep into the oppressive dark crimson subterranean interior bathed in heavy industrial red warning glow and drifting cold mist. Gritty Wandering Earth 2 and 1917 production design, 35mm film grain. Outdoor gunfire instantaneously muffling into echoing heavy steel acoustics and deep subterranean electrical hum only, no dialogue, no music."
+    },
+    {
+      "id": "B21",
+      "file": "B21-ai-core-chamber.jpg",
+      "duration": 3,
+      "max_credits": 12,
+      "prompt": "One continuous 3-second 35mm anamorphic stabilized forward tracking shot starting directly from the first frame. 0.0-3.0s: camera glides smoothly forward down the central steel-grating catwalk of the colossal subterranean Soviet AI core chamber as thousands of tiny crimson status LEDs ripple steadily down towering matte-black liquid-cooled compute monoliths, cold white coolant vapor drifts slowly across wet reflective concrete, and overhead amber industrial lamps cast deep brutalist shadows. Monumental Wandering Earth 2 sci-fi scale, 35mm film grain. Deep sub-bass server room resonance and steady liquid cooling hum only, no dialogue, no music."
+    },
+    {
+      "id": "B22",
+      "file": "B22-ai-core-bulkhead.jpg",
+      "duration": 3,
+      "max_credits": 12,
+      "prompt": "One continuous 3-second 35mm anamorphic strict central-axis forward tracking shot starting directly from the first frame. 0.0-3.0s: camera glides rapidly straight down the steel-grating catwalk between towering crimson-lit black AI compute monoliths and swirling coolant vapor, passing cleanly right through the colossal open circular armored steel blast bulkhead at the far end as thick circular steel edges frame the transition into the warm dark-red command hall threshold beyond. Monumental Wandering Earth 2 sci-fi realism, 35mm film grain. Rhythmic server cooling pulse, pressurized coolant hiss, and echoing metallic reverb only, no dialogue, no music."
+    },
+    {
+      "id": "B23",
+      "file": "B23-strategic-command-hall.jpg",
+      "duration": 4,
+      "max_credits": 15,
+      "prompt": "One continuous 4-second 35mm anamorphic stabilized central-axis tracking shot starting directly from the first frame. 0.0-4.0s: camera glides swiftly forward down the central steel-grating aisle of the monumental three-tier subterranean Soviet Strategic Operations Command Center packed with over fifty uniformed duty officers working intensely at glowing amber-and-crimson radar consoles in hazy dim air; ahead, the colossal crimson-and-graphite illuminated strategic battle map wall pulses subtly while the camera pushes relentlessly straight toward and through the centered dark-red armored blast doorway beneath it. Wandering Earth 2 underground control center epic scale, 35mm film grain. Hushed urgent command-room hum, rhythmic radar pings, subtle relay clicks, and muffled boots on steel grating only, no intelligible speech, no music."
+    },
+    {
+      "id": "B24",
+      "file": "B24-hammer-back-hand.jpg",
+      "duration": 3,
+      "max_credits": 12,
+      "prompt": "One continuous 3-second 35mm anamorphic slow orbital tracking shot starting directly from the first frame. 0.0-3.0s: inside the suddenly hushed, smoky subterranean master command room, camera glides smoothly forward and arcs low around the broad oxblood-red armored shoulder of Commander Viktor Morozov (HAMMER); his black-gloved right hand presses firmly down onto the edge of the dimly illuminated dark-red tactical map table as intense red-orange rim light sweeps across his dark graphite armor coat and atmospheric dust drifts slowly through deep charcoal shadows. Gritty Flash Point (2007) military thriller cinematography, 35mm film grain. Quiet tense subterranean command room stillness and faint distant tactical radio static only, no dialogue, no music."
+    },
+    {
+      "id": "B25",
+      "file": "B25-hammer-portrait.jpg",
+      "duration": 4,
+      "max_credits": 15,
+      "prompt": "One continuous 4-second 35mm anamorphic slow disciplined cinematic push-in starting directly from the first frame. 0.0-2.4s: camera pushes slowly and steadily forward over the dark tactical map table toward rugged 43-year-old Soviet Commander Viktor Morozov (HAMMER), strictly preserving his exact face, eyebrow scar, close-cropped graying dark hair, dark graphite armor coat, and muted oxblood-red shoulder plates as smoky haze drifts faintly across dark background consoles. 2.4-4.0s: Morozov takes one slow controlled breath, lifts his chin just a few degrees, and locks a cold, steady, uncompromising iron-willed gaze straight into the camera lens as the slow push-in comes to a rock-solid hold at 4.0s. Gritty Flash Point military thriller portraiture, natural skin texture, high contrast, 35mm film grain. Hushed subterranean room-tone and a single faint distant radio click only, zero speech, no lip movement, no music."
+    }
+  ]
+}

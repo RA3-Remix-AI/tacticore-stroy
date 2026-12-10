@@ -1,0 +1,122 @@
+[
+  {
+    "id": "H01",
+    "title": "轨道 AI 推理卫星",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H01-orbit-satellite.jpg",
+    "rel_path": "production/hammer-cut-v1/assets/keyframes-v1/H01-orbit-satellite.jpg",
+    "artifact_path": "/Users/kelovp/.gemini/antigravity/brain/06ea24ec-70f9-4d21-b897-5ae2f686a64e/h01_orbit_satellite_v2_1796398161021.jpg",
+    "codec": "mjpeg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 752282,
+    "sha256": "821b6a08eebdd93d532e3456df9ff97f4edc824664c6dc4b9b88292e3af78fe6"
+  },
+  {
+    "id": "H02",
+    "title": "高空 · 米格战机特写",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H02-mig-fighter.jpg",
+    "rel_path": "production/hammer-cut-v1/assets/keyframes-v1/H02-mig-fighter.jpg",
+    "artifact_path": "/Users/kelovp/.gemini/antigravity/brain/06ea24ec-70f9-4d21-b897-5ae2f686a64e/h02_mig_fighter_1796398112772.jpg",
+    "codec": "mjpeg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 657883,
+    "sha256": "d712b976a2cc00ba3ac433112a4757e50da3adfc2ee70a5beaa486a0391d4535"
+  },
+  {
+    "id": "H03",
+    "title": "低空 · 基洛夫空艇特写",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H03-kirov-airship.jpg",
+    "rel_path": "production/hammer-cut-v1/assets/keyframes-v1/H03-kirov-airship.jpg",
+    "artifact_path": "/Users/kelovp/.gemini/antigravity/brain/06ea24ec-70f9-4d21-b897-5ae2f686a64e/h03_kirov_airship_closeup_v2_1796398136947.jpg",
+    "codec": "mjpeg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 735508,
+    "sha256": "74fde3245e2d9e29fe0def60a4eb48a34648eb11fb3d39dea8b89d48f7249501"
+  },
+  {
+    "id": "H04",
+    "title": "海面 · 无畏级战舰与潜艇编队",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H04-dreadnought-fleet.jpg",
+    "rel_path": "production/hammer-cut-v1/assets/keyframes-v1/H04-dreadnought-fleet.jpg",
+    "artifact_path": "/Users/kelovp/.gemini/antigravity/brain/06ea24ec-70f9-4d21-b897-5ae2f686a64e/h04_dreadnought_fleet_v3_1796398182241.jpg",
+    "codec": "mjpeg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 817550,
+    "sha256": "9955524994412fc903b00e7223f4a23f6d4137ba1abad1f0d07ad94ed3a1f4e7"
+  },
+  {
+    "id": "H05",
+    "title": "水下 · 阿库拉潜艇潜航",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H05-akula-underwater.jpg",
+    "rel_path": "production/hammer-cut-v1/assets/keyframes-v1/H05-akula-underwater.jpg",
+    "artifact_path": "/Users/kelovp/.gemini/antigravity/brain/06ea24ec-70f9-4d21-b897-5ae2f686a64e/h05_akula_underwater_v2_1796398141154.jpg",
+    "codec": "mjpeg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 698985,
+    "sha256": "dbe512e123553cf270373462aa8660be37f989b9979a10ff15ccd5868001e95c"
+  },
+  {
+    "id": "H06",
+    "title": "滩头交火 · 钢铁堡垒 vs 升阳浮岛堡垒",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H06-iron-vs-giga.jpg",
+    "rel_path": "production/hammer-cut-v1/assets/keyframes-v1/H06-iron-vs-giga.jpg",
+    "artifact_path": "/Users/kelovp/.gemini/antigravity/brain/06ea24ec-70f9-4d21-b897-5ae2f686a64e/h06_iron_vs_giga_1796398154506.jpg",
+    "codec": "mjpeg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 900672,
+    "sha256": "1a34a8d6095b760bb73015a1ab7803d664241bfe5aa36a0dc0a3c0fcf30e9bc0"
+  },
+  {
+    "id": "H07",
+    "title": "海岸战壕重装 · 天启坦克 & 铁锤坦克",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H07-tanks-trench.jpg",
+    "rel_path": "production/hammer-cut-v1/assets/keyframes-v1/H07-tanks-trench.jpg",
+    "artifact_path": "/Users/kelovp/.gemini/antigravity/brain/06ea24ec-70f9-4d21-b897-5ae2f686a64e/h07_tanks_trench_1796398145420.jpg",
+    "codec": "mjpeg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 816336,
+    "sha256": "7625422deb40f999a0186528d112f6a8f3a67594666ae875de999b9630e1f00b"
+  },
+  {
+    "id": "H08",
+    "title": "战壕一线群像 · 动员兵/防空步兵/娜塔莎",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H08-infantry-trench.jpg",
+    "rel_path": "production/hammer-cut-v1/assets/keyframes-v1/H08-infantry-trench.jpg",
+    "artifact_path": "/Users/kelovp/.gemini/antigravity/brain/06ea24ec-70f9-4d21-b897-5ae2f686a64e/h08_infantry_trench_1796398188938.jpg",
+    "codec": "mjpeg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 807220,
+    "sha256": "d5a29a5e9c82d8999955d7a9f27e7f993e47855305bc62229ba22221218f83be"
+  },
+  {
+    "id": "H09",
+    "title": "地下战略指挥部 · 集中式 AI 核心机房",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H09-ai-core-chamber.jpg",
+    "rel_path": "production/hammer-cut-v1/assets/keyframes-v1/H09-ai-core-chamber.jpg",
+    "artifact_path": "/Users/kelovp/.gemini/antigravity/brain/06ea24ec-70f9-4d21-b897-5ae2f686a64e/h09_ai_core_chamber_notext_1796398159516.jpg",
+    "codec": "mjpeg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 836549,
+    "sha256": "32585c1f1986219244a600f08c6669cb86a9fd72d29106feb0765bcf96030daa"
+  },
+  {
+    "id": "H10",
+    "title": "总控指挥室 · 铁锤（维克托·莫罗佐夫）",
+    "path": "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/assets/keyframes-v1/H10-hammer-command.jpg",
+    "rel_path": "production/hammer-cut-v1/assets/keyframes-v1/H10-hammer-command.jpg",
+    "artifact_path": "/Users/kelovp/.gemini/antigravity/brain/06ea24ec-70f9-4d21-b897-5ae2f686a64e/h10_hammer_command_1796398147532.jpg",
+    "codec": "mjpeg",
+    "width": 1376,
+    "height": 768,
+    "bytes": 701744,
+    "sha256": "333cc2d53a35ce752261ac33169d52a6df2e40aef0f22a7bbb7127b8ffc1a41b"
+  }
+]

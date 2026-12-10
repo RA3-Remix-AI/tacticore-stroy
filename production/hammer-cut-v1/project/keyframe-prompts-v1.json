@@ -1,0 +1,99 @@
+{
+  "project": "HammerCutV1_Keyframes",
+  "version": "v1",
+  "created_at": "2026-12-04",
+  "model": "Nano Banana (Flow default, 0 credits)",
+  "aspect_ratio": "16:9",
+  "scenes": [
+    {
+      "id": "H01",
+      "title": "轨道 AI 推理卫星",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/bg-orbit-v2.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/expansion-v2.2/x-orbit-folded.jpg"
+      ],
+      "prompt": "A massive heavy-industrial Soviet orbital AI compute satellite in low Earth orbit, matching the reference satellite hull with weathered dark charcoal armor plates, painted muted red star insignia, vast unfolded dark thermal radiator wings glowing faintly at the joints, and blue photovoltaic solar arrays catching harsh white sunlight. Subtle faint crimson inter-satellite laser links stretch toward sister satellites in the distance. Wide cinematic 35mm anamorphic film frame positioned close along the backlit steel truss looking down past the satellite toward the curving Earth covered in dense brooding storm clouds below. Photorealistic military sci-fi cinematography in the style of The Wandering Earth, crisp hard orbital rim light, deep pitch-black space shadows, subtle 35mm film grain, grounded aerospace engineering realism."
+    },
+    {
+      "id": "H02",
+      "title": "高空 · 米格战机特写",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/references/soviet-ra3/mig-fighter-concept.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/references/soviet-ra3/mig-fighter-game.png"
+      ],
+      "prompt": "A pair of Soviet MiG fighter jets faithfully matching the reference Red Alert 3 MiG silhouette—twin-engine heavy angular fuselage, weathered slate-gray metal skin with dark crimson accents and worn red star wing markings, underwing missile pods—screaming in tight formation just beneath a turbulent storm cloud deck. Dynamic close aerial tracking shot right off the lead jet's nose and intakes, condensation vapor streaming off the leading edges, jet exhaust shimmering against dense cold-gray overcast clouds far above a dark ocean. Photorealistic live-action military cinema in the gritty style of 1917 and Top Gun, desaturated cold steel-gray sky with muted red highlights, high contrast, tactile riveted metal weathering, authentic motion haze, 35mm anamorphic film grain."
+    },
+    {
+      "id": "H03",
+      "title": "低空 · 基洛夫空艇特写",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/references/soviet-ra3/kirov-airship-game.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/references/soviet-ra3/kirov-airship-main.png"
+      ],
+      "prompt": "A colossal Soviet Kirov Airship faithfully matching the reference Red Alert 3 design—enormous weathered olive-gray and dark crimson armored blimp hull with the iconic painted shark-mouth grin on the blunt nose, heavy riveted steel fins, underslung armored gondola, and spinning turbo-prop engines venting dark exhaust—looming out of low rain clouds over a stormy sea. Sweeping low-angle close-up gliding past the massive armored bow and underside belly, dwarfing the horizon with terrifying heavy-industrial scale like The Wandering Earth. Photorealistic military sci-fi cinematography, cold stormy overcast light with warm orange engine glow reflecting off wet riveted metal plates, deep atmospheric fog, raindrops in the air, 35mm anamorphic film grain."
+    },
+    {
+      "id": "H04",
+      "title": "海面 · 无畏级战舰与潜艇编队",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/dreadnought-concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/dreadnought-game.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/references/soviet-ra3/akula-sub-concept.png"
+      ],
+      "prompt": "A heavy Soviet Dreadnought battleship faithfully matching the reference Red Alert 3 design—broad weathered dark-steel hull with red-painted trim and three prominent angled V4 rocket launch bays along the deck—plowing relentlessly through violent cold-gray North Pacific swells, flanked by dark Soviet escort warships in formation. In the foreground foaming trough, a sleek dark Akula attack submarine partially submerged is diving beneath the waves with white churning wake. Low sea-skimming cinematic tracking shot just meters above churning dark waves, salt spray catching the lens. Photorealistic naval war film cinematography in the style of 1917 and Dunkirk, cold overcast slate sky, heavy wet steel reflections, ominous distant horizon smoke, 35mm film grain."
+    },
+    {
+      "id": "H05",
+      "title": "水下 · 阿库拉潜艇潜航",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/references/soviet-ra3/akula-sub-concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/references/soviet-ra3/akula-sub-game.png"
+      ],
+      "prompt": "Underwater view of a Soviet Akula attack submarine faithfully matching the reference Red Alert 3 silhouette—angular dark charcoal pressure hull, sharp dorsal fin with muted red Soviet stripe, forward twin torpedo doors, and churning twin propellers—gliding rapidly through cold dark teal-green ocean depths beneath a turbulent storm-lit surface. Close underwater cinematic tracking shot alongside the hull, dense trails of silver cavitation bubbles, volumetric god-rays piercing down through choppy ocean water from the bright stormy surface above toward a dimly visible rocky shoreline ahead. Photorealistic military thriller cinematography, cold deep-sea teal shadows, high-contrast caustic light, gritty documentary realism, subtle film grain."
+    },
+    {
+      "id": "H06",
+      "title": "滩头交火 · 钢铁堡垒 vs 升阳浮岛堡垒",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/iron-fortress-land-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-sea-v1.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/units/giga-air-v2.png"
+      ],
+      "prompt": "A brutal coastal beachhead battle under a dark smoky storm sky: on the rugged rocky shoreline in the foreground-left, the colossal Soviet T4 Iron Fortress faithfully matching the first reference—massive multi-tracked dark-steel armored juggernaut with heavy Soviet gun batteries and crimson accents—stands braced on the coast unleashing blazing orange artillery barrages. Out across the churning gray sea on the right horizon, the towering Empire of the Rising Sun Floating Giga-Fortress faithfully matching the second and third references looms through sea mist and smoke, returning incandescent blue-white energy fire and missile trails. Wide dramatic ground-level war cinematography bursting out of surf spray onto wet black sand, billowing black smoke, muzzle flashes illuminating wet armor, gritty 1917 battlefield realism, 35mm anamorphic film grain."
+    },
+    {
+      "id": "H07",
+      "title": "海岸战壕重装 · 天启坦克 & 铁锤坦克",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/references/soviet-ra3/apocalypse-tank-concept.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/references/soviet-ra3/hammer-tank-concept.png"
+      ],
+      "prompt": "Muddy war-torn coastal defensive line and anti-tank trenches under heavy overcast skies: in the close left foreground, a massive Soviet Apocalypse Tank faithfully matching the first reference—quad-tracked heavy armored behemoth with twin mammoth cannon barrels and weathered olive-charcoal steel plating with muted red markings—rumbles forward churning thick mud. Beside it along the smoke-filled ridge, a Soviet Hammer Tank faithfully matching the second reference—low-slung heavy assault tank with its distinctive main cannon and secondary leech-beam turret arm—advances through shell craters and barbed wire. Low-angle gritty 1917 continuous-take tracking perspective right beside the mud-caked tank treads, flying dirt, drifting artillery smoke, desaturated olive-gray palette with hot orange distant explosions, photorealistic 35mm film grain."
+    },
+    {
+      "id": "H08",
+      "title": "战壕一线群像 · 动员兵、防空步兵、娜塔莎",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/references/canon-v2.3/conscript-concept-large.jpg",
+        "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/references/soviet-ra3/flak-trooper-game.png",
+        "/Users/kelovp/Work/tacticore-stroy/production/hammer-cut-v1/references/soviet-ra3/natasha-concept.png"
+      ],
+      "prompt": "Inside a cramped muddy reinforced Soviet frontline trench echoing 1917 cinematography: in the foreground, weathered Soviet Conscripts matching the first reference in thick wool greatcoats, fur-trimmed ushanka helmets, and rifles fire from sandbagged firing steps; just behind them on a wooden duckboard platform, a heavily armored Soviet Flak Trooper matching the second reference in dark helmet and bulky iron plate aims a heavy flak cannon upward into the smoky sky; further down the trench beside a concrete bunker blast door, Soviet commando Natasha matching the third reference—dark tactical jacket, long dark hair, calm intense focus—sights through a high-powered anti-materiel sniper rifle. Eye-level handheld tracking shot moving forward down the narrow muddy trench toward the open steel bunker blast door glowing with dim red interior light ahead. Photorealistic war film cinematography, overcast cold mud and steel tones contrasting with warm red bunker doorway light, rain mist, 35mm film grain."
+    },
+    {
+      "id": "H09",
+      "title": "地下战略指挥部 · 集中式苏联 AI 核心机房",
+      "reference_images": [],
+      "prompt": "Inside a cavernous subterranean Soviet strategic AI core chamber deep underground, blending The Wandering Earth mega-industrial scale with stark brutalist Soviet concrete and steel architecture. Towering monolith banks of matte-black liquid-cooled compute racks and thick bundled cooling conduits rise on both sides of a central steel catwalk, illuminated by thousands of pulsing deep crimson status LEDs, heavy overhead amber industrial work lamps, and drifting cold coolant vapor. At the far end of the symmetrical central corridor stands an open armored blast bulkhead leading deeper into the glowing dark-red command deck. Slow centered forward tracking shot down the steel catwalk, stark brutalist symmetry, dramatic deep crimson and cold graphite shadows, wet concrete floor reflections, photorealistic military sci-fi cinema, 35mm anamorphic film grain."
+    },
+    {
+      "id": "H10",
+      "title": "总控指挥室 · 铁锤（维克托·莫罗佐夫）",
+      "reference_images": [
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/source.png",
+        "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/turnarounds/v1/active.png"
+      ],
+      "prompt": "Inside a dimly lit subterranean Soviet master command room, waist-up cinematic portrait of Commander Viktor Morozov (callsign HAMMER) faithfully matching the exact face, build, age, and wardrobe of the reference images: a rugged 43-year-old male Soviet officer with broad shoulders, close-cropped dark hair graying slightly at the temples, angular heavy brow, short rough stubble, subtle old scar above his eyebrow, and a steady disciplined forceful gaze looking directly toward the camera. He wears the exact layered dark graphite assault officer coat over weathered chest armor, dark high collar, muted oxblood-red reinforced shoulder plates, practical radio headset, and tactical gloves, with one gloved hand resting firmly on a dark tactical map table in the foreground. Warm off-white practical key light sculpting his eyes and weathered face, intense red-orange rim light along his dark armor shoulders, deep charcoal shadows, faint smoky command consoles and tactical displays in the dark background. Photorealistic live-action military thriller cinematography in the gritty tone of Flash Point (2007), high contrast, natural skin texture, 35mm anamorphic film grain."
+    }
+  ]
+}
