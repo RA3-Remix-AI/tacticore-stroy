@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CN,Hiragino Sans GB,34,&H00F6F9FC,&H000000FF,&H00080C10,&H64000000,0,0,0,0,100,100,1,0,1,2.0,1.0,2,80,80,62,1
+Style: EN,Helvetica Neue,22,&H00CBD5E1,&H000000FF,&H00080C10,&H64000000,0,0,0,0,100,100,0.4,0,1,1.5,0.8,2,80,80,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:14.61,0:00:18.31,CN,,0,0,0,,莫罗佐夫：卡特，我们在浪费时间！直接冲过浓雾！
+Dialogue: 0,0:00:14.61,0:00:18.31,EN,,0,0,0,,Morozov: Carter, we're wasting time! Punch straight through the fog!
+Dialogue: 0,0:00:21.16,0:00:24.76,CN,,0,0,0,,卡特：不行，莫罗佐夫，雷达彻底失灵了。
+Dialogue: 0,0:00:21.16,0:00:24.76,EN,,0,0,0,,Carter: Negative, Morozov. Radar is completely blind.
+Dialogue: 0,0:00:24.78,0:00:28.31,CN,,0,0,0,,卡特：全舰压速，派一架侦察机进雾探路。
+Dialogue: 0,0:00:24.78,0:00:28.31,EN,,0,0,0,,Carter: All ships hold speed—launch one recon jet into the fog.
+Dialogue: 0,0:00:34.07,0:00:36.22,CN,,0,0,0,,猎鹰一号：已进入雾墙，能见度归零。
+Dialogue: 0,0:00:34.07,0:00:36.22,EN,,0,0,0,,Falcon 1: Inside the fog wall. Zero visibility.
+Dialogue: 0,0:00:36.27,0:00:38.57,CN,,0,0,0,,猎鹰一号：雷达屏幕一切正常……
+Dialogue: 0,0:00:36.27,0:00:38.57,EN,,0,0,0,,Falcon 1: Zero visibility, scope is clear...
+Dialogue: 0,0:00:41.77,0:00:43.62,CN,,0,0,0,,猎鹰一号：等等——那究竟是什么鬼东西？！
+Dialogue: 0,0:00:41.77,0:00:43.62,EN,,0,0,0,,Falcon 1: Wait—what the hell is it?!
+Dialogue: 0,0:00:44.42,0:00:48.09,CN,,0,0,0,,通讯官：猎鹰一号，收到请回答！猎鹰一号，请回答！
+Dialogue: 0,0:00:44.42,0:00:48.09,EN,,0,0,0,,Comms: Falcon 1, do you copy? Falcon 1, respond!
+Dialogue: 0,0:00:50.54,0:00:51.56,CN,,0,0,0,,卡特：太安静了……
+Dialogue: 0,0:00:50.54,0:00:51.56,EN,,0,0,0,,Carter: It's too quiet...
+Dialogue: 0,0:00:55.31,0:00:56.96,CN,,0,0,0,,卡特：全体人员，一级战备！
+Dialogue: 0,0:00:55.31,0:00:56.96,EN,,0,0,0,,Carter: All hands, battle stations!
+Dialogue: 0,0:01:00.54,0:01:03.15,CN,,0,0,0,,神崎凛：全舰，一齐射击！
+Dialogue: 0,0:01:00.54,0:01:03.15,EN,,0,0,0,,Kanzaki Rin: All ships—open fire!
+Dialogue: 0,0:02:01.89,0:02:03.34,CN,,0,0,0,,卡特：最高司令部零号密令……
+Dialogue: 0,0:02:01.89,0:02:03.34,EN,,0,0,0,,Carter: High Command Priority Zero.
+Dialogue: 0,0:02:03.35,0:02:04.92,CN,,0,0,0,,卡特：放弃侧翼，立即脱离战斗。
+Dialogue: 0,0:02:03.35,0:02:04.92,EN,,0,0,0,,Carter: Abandon the flank. Disengage.
+Dialogue: 0,0:02:11.84,0:02:13.82,CN,,0,0,0,,莫罗佐夫：向盟军——开火！
+Dialogue: 0,0:02:11.84,0:02:13.82,EN,,0,0,0,,Morozov: Target the Allies—open fire!
+Dialogue: 0,0:02:42.61,0:02:45.29,CN,,0,0,0,,神崎凛：全员，立刻强行突入！
+Dialogue: 0,0:02:42.61,0:02:45.29,EN,,0,0,0,,Kanzaki Rin: All units—breach immediately!
+Dialogue: 0,0:02:46.84,0:02:49.29,CN,,0,0,0,,莫罗佐夫：娜塔莎，强攻巨门！
+Dialogue: 0,0:02:46.84,0:02:49.29,EN,,0,0,0,,Morozov: Natasha, storm the gate!
+Dialogue: 0,0:02:49.82,0:02:51.70,CN,,0,0,0,,卡特：谭雅，立刻破门！
+Dialogue: 0,0:02:49.82,0:02:51.70,EN,,0,0,0,,Carter: Tanya, breach that gate!
+Dialogue: 0,0:03:44.87,0:03:46.37,CN,,0,0,0,,总科学家：放下武器。
+Dialogue: 0,0:03:44.87,0:03:46.37,EN,,0,0,0,,Chief Scientist: Put your weapons down.
+Dialogue: 0,0:03:46.38,0:03:47.75,CN,,0,0,0,,总科学家：看看玻璃后面是什么。
+Dialogue: 0,0:03:46.38,0:03:47.75,EN,,0,0,0,,Chief Scientist: Look behind the glass.
+Dialogue: 0,0:03:47.89,0:03:49.31,CN,,0,0,0,,总科学家：这里没有武器。
+Dialogue: 0,0:03:47.89,0:03:49.31,EN,,0,0,0,,Chief Scientist: There is no weapon here.
+Dialogue: 0,0:03:49.79,0:03:50.94,CN,,0,0,0,,总科学家：只有孩子。
+Dialogue: 0,0:03:49.79,0:03:50.94,EN,,0,0,0,,Chief Scientist: Only children.
+Dialogue: 0,0:03:50.95,0:03:52.44,CN,,0,0,0,,总科学家：你们谁也别想带走他们。
+Dialogue: 0,0:03:50.95,0:03:52.44,EN,,0,0,0,,Chief Scientist: None of you are taking them.
