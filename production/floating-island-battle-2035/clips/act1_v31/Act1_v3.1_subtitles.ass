@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cinema,PingFang SC,40,&H00F2F4F7,&H000000FF,&H000B0F14,&H64000000,0,0,0,0,100,100,1.2,0,1,2.2,1.2,2,120,120,152,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:21.25,0:00:26.45,Cinema,,0,0,0,,莫罗佐夫：卡特，我们在浪费时间。直接冲过浓雾！
+Dialogue: 0,0:00:29.50,0:00:33.00,Cinema,,0,0,0,,卡特：不行，莫罗佐夫，雷达全盲。
+Dialogue: 0,0:00:33.05,0:00:36.55,Cinema,,0,0,0,,卡特：全舰压速，派一架侦察机进雾。
+Dialogue: 0,0:00:45.85,0:00:50.25,Cinema,,0,0,0,,猎鹰一号：已进入雾墙，能见度零，屏幕干净。
+Dialogue: 0,0:00:53.50,0:00:55.28,Cinema,,0,0,0,,猎鹰一号：等等，那他妈是——
+Dialogue: 0,0:00:56.07,0:00:59.67,Cinema,,0,0,0,,通讯官：猎鹰一号，收到请回答！猎鹰一号，请回答！
+Dialogue: 0,0:01:02.17,0:01:03.32,Cinema,,0,0,0,,卡特：太安静了……
+Dialogue: 0,0:01:04.22,0:01:05.19,Cinema,,0,0,0,,卡特：全体一级战备——
