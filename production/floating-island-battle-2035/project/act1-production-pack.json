@@ -1,0 +1,153 @@
+{
+  "act": 1,
+  "title": "第一幕｜暗涌：距浮岛 120 KM (0:00.0–0:45.0)",
+  "total_cuts": 26,
+  "total_master_clips": 17,
+  "model_target": "Flow Omni 1.2 Flash 720p 16:9 (24fps, 3 cr/s)",
+  "estimated_base_credits": 222,
+  "clips": [
+    {
+      "id": "M01",
+      "duration_sec": 4,
+      "cuts": ["C001"],
+      "keyframe": "keyframes/act1/M01_empire_fog_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "NO SUBTITLES, NO TEXT ON SCREEN. 35mm anamorphic IMAX military film footage starting directly from the first frame. Slow steady aerial helicopter dolly forward over cold dark overcast Pacific ocean waves. A massive weathered dirty ceramic-steel and muted crimson Empire naval armada led by two 125m Shogun Battleships, flanking 76m Naginata Cruisers, and the colossal 240m multi-petal sea-mode Giga-Fortress silently steams right-to-left into a thick rolling wall of pitch-black storm fog, carving long white wakes across choppy grey-black water. Heavy mist drifts across the fleet, cold weapons, zero firing, zero neon glow. Realistic wet ocean physics, zero text. Natural deep diesel hum, cold wind, crashing ocean surf only, no music."
+    },
+    {
+      "id": "M02",
+      "duration_sec": 4,
+      "cuts": ["C002"],
+      "keyframe": "keyframes/act1/M02_storm_reef_start.png",
+      "previs_ref": "previs/pv01_dual_lane_armada.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "NO SUBTITLES, NO TEXT ON SCREEN. 35mm anamorphic Battleship-style low water-level camera starting directly from the first frame, skimming fast 2 meters above violent dark stormy Pacific waves. In the left foreground, the wet weathered matte haze-grey stealth wave-piercing bow, 1.1m steel guardrails, anchor chains, and cold 155mm stealth turret of the 65m Allied Assault Destroyer slice powerfully forward through heavy dark swells spraying translucent sheets of white ocean mist across the camera lens. Across stormy water on the right horizon, the massive jagged 600m natural black volcanic sea reef looms in driving rain illuminated by stark natural white storm lightning. Zero plastic, zero neon, zero text. Loud storm waves slapping hull, howling wind, distant low thunder only, no music."
+    },
+    {
+      "id": "M03",
+      "duration_sec": 4,
+      "cuts": ["C003"],
+      "keyframe": "keyframes/act1/M03_dual_armada_start.png",
+      "previs_ref": "previs/pv01_dual_lane_armada.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "NO SUBTITLES, NO TEXT ON SCREEN. One continuous 4-second 35mm anamorphic IMAX elevated aerial helicopter tracking shot starting directly from the first frame, gliding smoothly parallel left-to-right over a vast violent dark stormy Pacific Ocean with fine micro-rippled dark swells and heavy diagonal driving rain. Two clearly separated naval lanes advance steadily toward the distant jagged 600m black volcanic sea reef in upper-right storm mist: upper-left lane led by the authentic colossal 155m olive-and-crimson Soviet T4 Iron Fortress riding LOW and half-submerged at the waterline like a heavy Battleship-style sea leviathan with its splayed armored pontoon legs plowing violently through churning white surf and throwing deep wide trailing wakes while its THREE massive long hexagonal-muzzle forward main artillery gun barrels project forward-right (strictly NO tall walking stilts), flanked by two smoking 115m riveted olive-steel Soviet Dreadnoughts; lower-right lane across wide open stormy water led by the weathered matte haze-grey 138m Allied Stealth Aircraft Carrier and two matte haze-grey 65m Stealth Assault Destroyers throwing fine white bow spray; high in upper-left storm clouds the colossal 195m weathered gunmetal twin-prow Allied T4 Zeus Warship glides silently with cold weapons and dark exhaust mist, zero neon, zero downward beam. Heavy atmospheric rain haze, monumental naval tonnage. Deep storm wind and muffled distant marine diesel rumble only, no music."
+    },
+    {
+      "id": "M04",
+      "duration_sec": 4,
+      "cuts": ["C004"],
+      "keyframe": "keyframes/act1/M04_iron_fortress_sea_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "NO SUBTITLES, NO TEXT ON SCREEN. One continuous 4-second 35mm anamorphic Pacific-Rim-scale live-action handheld shot starting directly from the first frame, filmed from the pitching wet stern deck of a tiny Soviet patrol boat in lower-left foreground where two tiny silhouetted sailors grip a 1.1m steel railing gazing steeply up in awe. Towering across fine-rippled stormy dark Pacific water and bleeding off both edges of the frame, the colossal 155m 40,000-ton Soviet T4 Iron Fortress lumbers inexorably forward with monumental slow physical inertia—its THREE gigantic long hexagonal-muzzle forward main artillery gun barrels projecting massively overhead across the stormy sky, four diagonal flank cannon barrels and twin top red-tipped rocket pods silhouetted in driving rain, cascading fine white seawater waterfalls pouring off its towering riveted armored hull and six colossal spider legs while distant fighter specks bank through heavy rain haze overhead. Pre-battle advance only, zero firing. Deep seismic steel groan, roaring wind, and heavy crashing ocean spray only, no music."
+    },
+    {
+      "id": "M05",
+      "duration_sec": 5,
+      "cuts": ["C005", "C017", "C018"],
+      "keyframe": "keyframes/act1/M05_morozov_bridge_start.png",
+      "audio_mode": "VO_SILENT_FACE",
+      "flow_prompt": "35mm anamorphic live-action naval thriller shot inside a dark riveted-steel Soviet flagship bridge lit by dim crimson CIC instruments and cold storm lightning from rain-streaked angled windows on the right. Young Russian officer Viktor Morozov (pure human, NO forehead/temple implant, lips strictly closed, zero speaking) lowers his binoculars with grim mistrust gazing right-downward, then abruptly snaps his head up toward the right window as urgent crimson emergency alarm lamps begin flashing across the wet steel walls and blurred sonar screens pulse behind him. Subtle ship pitch, handheld tension, silent closed lips, zero text. Distant muffled storm, sudden harsh Soviet klaxon alarm."
+    },
+    {
+      "id": "M06",
+      "duration_sec": 4,
+      "cuts": ["C006"],
+      "keyframe": "keyframes/act1/M06_natasha_dreadnought_start.png",
+      "audio_mode": "VO_SILENT_FACE",
+      "flow_prompt": "35mm anamorphic live-action war cinema shot on the vast pitching, rain-lashed steel main deck of a colossal 115m Soviet Dreadnought. Close 3m camera on Russian sniper Natasha Volkova kneeling calmly behind a human-scale 1.2m wet riveted steel deck bulwark and stanchion railing, lips firmly closed and silent, calmly sighting her heavy sniper rifle right into dark empty storm mist while colossal skyscraper-scale Soviet superstructure and towering 12m angled V4 rocket silos loom 40 meters behind her in rain haze. Pre-battle vigilance ONLY: NO firing, NO active red laser beam, NO explosions, NO burning ships. Subtle deck pitch, photorealistic water spray, zero text. Heavy rain on steel deck, wind, crisp metallic rifle bolt click."
+    },
+    {
+      "id": "M07",
+      "duration_sec": 4,
+      "cuts": ["C007"],
+      "keyframe": "keyframes/act1/M07_pioneer_cruise_start.png",
+      "previs_ref": "previs/pv05_pioneer_apoc_epic.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "NO SUBTITLES, NO TEXT ON SCREEN. 35mm anamorphic low-altitude aerial tracking shot starting directly from the first frame, following two massive weathered olive-drab 32m Soviet Pioneer quad-ducted tiltrotor heavy transports flying steadily left-to-right 30 meters above stormy dark Pacific waves, each stably sling-carrying an 11m quad-tracked Soviet Apocalypse Tank underneath on four taut heavy steel hoist cables at exact 2.9:1 scale. Pure transport cruise before battle: all suspended tank turrets stay locked straight forward with cold dark barrels, NO firing, NO muzzle flashes, NO explosions. Escort weathered 22m Twinblade coaxial gunships fly calmly on the left flank. Quad-ducted rotors blast wide chaotic white sea-spray downwash clouds across dark waves below. Heavy low-frequency quad-rotor thump and storm wind only, no music."
+    },
+    {
+      "id": "M08",
+      "duration_sec": 5,
+      "cuts": ["C008", "C070"],
+      "keyframe": "keyframes/act1/M08_zeus_air_armada_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "NO SUBTITLES, NO TEXT ON SCREEN. One continuous 5-second 35mm anamorphic Dune-and-Battleship-scale extreme low-angle aerial awe shot starting directly from the first frame, gazing steeply upward from above fine-rippled stormy Pacific swells where a weathered matte haze-grey 65m Allied Stealth Assault Destroyer cuts through dark water below. Tearing slowly and inexorably left-to-right out of dense lead-grey Pacific storm cloud banks with staggering battleship mass, the colossal 195m weathered matte gunmetal twin-prow Allied T4 Zeus Warship glides forward with heavy monumental inertia, microscopic warm-lit armored bridge slits glinting through driving rain as its side VTOL thruster pods vent dark steam and exhaust haze (strictly ZERO blue neon glow, ZERO downward UFO beam, weapons cold); two matte gunmetal 46m Harbinger flying-wing gunships and a 24m Paladin tilt-rotor escort steadily in formation beneath its immense shadow. Deep sub-bass atmospheric turbine rumble and howling storm wind only, no music."
+    },
+    {
+      "id": "M09",
+      "duration_sec": 4,
+      "cuts": ["C009", "C071"],
+      "keyframe": "keyframes/act1/M09_tanya_carrier_deck_start.png",
+      "audio_mode": "VO_SILENT_FACE",
+      "flow_prompt": "NO SUBTITLES, NO TEXT ON SCREEN. 35mm anamorphic live-action naval thriller shot starting directly from the first frame, filmed from 3.5 meters away on the wide wet dark non-skid steel forecastle deck of our weathered matte haze-grey 65m Allied Stealth Assault Destroyer slicing through stormy Pacific swells. Fierce 1.74m commando Tanya Adams (wet dark tactical vest, rugged dark brushed-steel Chrono Belt with no glowing neon light, twin pistols held low-ready, lips strictly closed) stands firmly beside a real human-scale 1.1m steel deck guardrail and heavy anchor chains while the destroyer's towering faceted matte haze-grey 155mm stealth turret, warm-lit bridge slits, and matte grey phased-array radar mast rise massively behind her; across 250m of stormy dark ocean on the left background, the weathered matte haze-grey 138m Allied Stealth Aircraft Carrier launches matte dark-grey stealth UCAV drones off its wet deck through thick white catapult steam into driving rain. Subtle ship roll, driving rain, zero text. Ocean spray, catapult steam hiss, jet roar only, no music."
+    },
+    {
+      "id": "M10",
+      "duration_sec": 5,
+      "cuts": ["C010", "C016", "C019", "C078"],
+      "keyframe": "keyframes/act1/M10_carter_bridge_start.png",
+      "audio_mode": "VO_SILENT_FACE",
+      "flow_prompt": "35mm anamorphic live-action naval drama shot inside a cold wet-steel Allied destroyer bridge lit by subdued steel-blue instruments and angled rain-lashed armored windows on the left-front. Commander Evelyn Carter (42-year-old dignified Black female officer, NO futuristic neural implant, lips strictly closed, zero speaking) stands gripping a steel handrail watching the stormy horizon; raindrops on the thick bridge glass suddenly vibrate rapidly from distant infrasound tremors, and Carter's eyes sharpen alertly toward the distant right storm clouds as emergency crimson bridge lights begin pulsing. Slow steady push-in, zero text or readable displays. Muffled rain, sudden glass vibration hum, crisp sonar ping."
+    },
+    {
+      "id": "M11",
+      "duration_sec": 4,
+      "cuts": ["C011", "C015"],
+      "keyframe": "keyframes/act1/M11_dolphins_sonar_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "35mm anamorphic low water-level action shot in choppy dark stormy Pacific swells. Three realistic 3m Allied War Dolphins wearing rugged silver-blue dorsal sonic harnesses breach dynamically out of a dark wave, then abruptly wheel sharply toward the misty right horizon as a floating naval sonar buoy nearby shudders violently and concentric high-frequency infrasound ripples spread rapidly across the dark water surface. Driving rain, sharp ocean droplets, zero text. Underwater hydrophone ping, high-pitched dolphin warning clicks, ominous deep sub-bass vibration."
+    },
+    {
+      "id": "M12",
+      "duration_sec": 5,
+      "cuts": ["C012", "C014"],
+      "keyframe": "keyframes/act1/M12_rin_recon_deck_start.png",
+      "audio_mode": "VO_SILENT_FACE",
+      "flow_prompt": "35mm anamorphic live-action naval thriller medium close-up on the pitching wet steel deck of an Empire forward reconnaissance boat in pouring Pacific storm rain. Young 22-year-old Kanzaki Rin (wet black asymmetrical short hair, dark charcoal Empire recon uniform, NO futuristic temple implant, lips strictly closed, zero speaking, NO commanding gesture) grips a cold wet steel railing with one hand and slowly lowers her naval rangefinder with the other, gazing calmly left toward distant approaching fleet silhouettes in the mist as cold ocean spray sweeps across foreground. Subtle handheld boat pitch, zero text. Driving storm rain, crashing waves, faint muffled Japanese radio static."
+    },
+    {
+      "id": "M13",
+      "duration_sec": 4,
+      "cuts": ["C013"],
+      "keyframe": "keyframes/act1/M13_yuriko_shogun_deck_start.png",
+      "audio_mode": "VO_SILENT_FACE",
+      "flow_prompt": "35mm anamorphic prestige sci-fi live-action shot from low deck level 4.5 meters in front of Yuriko Omega on the vast 25m-wide wet armored foredeck of a colossal 125m porcelain-white and crimson Empire Shogun Battleship, lined with tiny human-scale 1.1m guardrails and gigantic anchor chains while the skyscraper-sized triple cannon turret and towering 35m tiered pagoda bridge loom 50 meters behind her in pouring storm haze. Tiny 1.62m Japanese psionic operative Yuriko Omega floats eerily motionless 1.5 meters above the wide deck, lips strictly closed and expression pale and cold, wet hair gently lifting from static; inside a subtle 2-meter spherical aura around her, hundreds of storm raindrops hang completely frozen motionless mid-air while heavy rain continues falling normally outside the sphere. Slow hypnotic push-in, zero text. Eerie low-frequency static hum muting the surrounding storm."
+    },
+    {
+      "id": "M14",
+      "duration_sec": 4,
+      "cuts": ["C020", "C024"],
+      "keyframe": "keyframes/act1/M14_giga_sea_emerge_start.png",
+      "previs_ref": "previs/pv02_giga_ambush_salvo.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "NO SUBTITLES, NO TEXT ON SCREEN. One continuous 4-second 35mm anamorphic Godzilla-scale ultra-low water-level awe shot starting directly from the first frame, filming past a weathered 76m Empire Naginata Cruiser in lower-left foreground across fine-rippled dark stormy Pacific swells. Crushing inexorably out of a pitch-black rolling storm fog wall with titanic slow inertia, the monstrous 240m weathered dirty ceramic-steel and muted crimson Empire sea-mode T4 Giga-Fortress (canonical horned mechanical samurai-kabuto crest and tall twin-banner naval mast piercing the dark storm clouds) towers 3.15x wider than the Naginata—hundreds of microscopic warm deck portholes glinting across its multi-story petals as thick white seawater waterfalls pour off 25-meter flanks and deep recessed dark mechanical reactor louvers glow faintly cold steel-cyan toward pre-fire charge. Zero firing yet, zero cartoon neon. Earth-shaking low-frequency seismic turbine roar and rising deep resonant hum only, no music."
+    },
+    {
+      "id": "M15",
+      "duration_sec": 5,
+      "cuts": ["C021", "C022", "C025"],
+      "keyframe": "keyframes/act1/M15_giga_air_charge_start.png",
+      "previs_ref": "previs/pv02_giga_ambush_salvo.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "NO SUBTITLES, NO TEXT ON SCREEN. 35mm anamorphic dramatic low-angle shot starting directly from the first frame, gazing steeply upward into torn dark lead-grey Pacific storm clouds. The colossal 110m weathered dirty ceramic-steel and muted crimson airborne mechanical samurai-oni head of the Empire T4 Giga-Fortress (detached floating head ONLY with horned crest and twin-banner naval mast, NO body or limbs) descends menacingly out of the rain clouds facing slightly left above tiny distant Empire warships on dark swells far below; its recessed eye slits flare sharp white-amber and the blinding incandescent white-hot plasma condenser core inside its open mechanical jaw contracts intensely with steam vapor and realistic lightning arcs across wet steel toward critical firing overload. Slow intimidating push-in, zero text. Escalating resonant turbine charge peaking toward sudden breathless silence only, no music."
+    },
+    {
+      "id": "M16",
+      "duration_sec": 4,
+      "cuts": ["C023"],
+      "keyframe": "keyframes/act1/M16_empire_fleet_line_start.png",
+      "previs_ref": "previs/pv02_giga_ambush_salvo.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "35mm anamorphic Battleship-style low water-level panning shot sweeping right-to-left along a massive Empire ambush battleline cutting through dark stormy Pacific waves: two towering 125m Shogun Battleships and three razor-prowed 76m Naginata Cruisers simultaneously swing heavy triple turrets toward the left horizon and pop open armored missile and torpedo hatch bays in synchronized military precision, white sea spray exploding over their bows. Heavy steel hydraulics, thunder, roaring waves, zero text."
+    },
+    {
+      "id": "M17",
+      "duration_sec": 5,
+      "cuts": ["C026", "C076"],
+      "keyframe": "keyframes/act1/M17_giga_total_salvo_start.png",
+      "previs_ref": "previs/pv02_giga_ambush_salvo.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "NO SUBTITLES, NO TEXT ON SCREEN. Real-time 24fps high-shutter-speed 1/1000s combat cinematography starting directly from the first frame (STRICTLY NO slow-motion): blistering rocket velocity and violent shockwave camera impact tremor. From high storm clouds upper-right, the 110m weathered dirty ceramic-steel airborne Giga-Fortress head (strictly less than half the width of the 240m Sea Giga-Fortress below) unleashes a blinding photorealistic incandescent white-hot thermal plasma annihilation beam diagonally downward-left across the stormy Pacific sky erupting in a massive steam explosion on the horizon, while the colossal 240m Sea Giga-Fortress and flanking 125m Shogun Battleships below fire dozens of blazing fiery orange-white arcing long-range rockets trailing thick dark-grey smoke right-to-left through driving rain, lighting up the dark ocean swells. Deafening apocalyptic energy blast and roaring multi-rocket salvo only, no music."
+    }
+  ]
+}

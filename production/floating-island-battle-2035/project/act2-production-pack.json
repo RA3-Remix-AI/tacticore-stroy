@@ -1,0 +1,332 @@
+{
+  "act": 2,
+  "title": "第二幕｜天火降临 × 逆天空援 (0:45.0–1:50.0)",
+  "total_cuts": 52,
+  "total_master_clips": 26,
+  "reused_act1_clips": [
+    "M05",
+    "M08",
+    "M09",
+    "M10",
+    "M17"
+  ],
+  "model_target": "Flow Omni 1.2 Flash 720p 16:9 (24fps, 3 cr/s)",
+  "estimated_base_credits": 345,
+  "clips": [
+    {
+      "id": "M18",
+      "duration_sec": 4,
+      "cuts": [
+        "C027",
+        "C028"
+      ],
+      "keyframe": "keyframes/act2/M18_dreadnought_counterfire_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic Battleship-style low water-level action shot in violent dark Pacific storm swells. Colossal 100m white water plumes erupt violently beside the wet camera lens as blinding cyan plasma detonations engulf a Soviet escort ship; through the crashing spray, a 115m dark olive-steel Soviet Dreadnought pitches hard and unleashes roaring orange-flamed V4 rockets and heavy deck cannons left-to-right into the storm. Heavy shockwave camera tremor, water slapping lens, zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M19_NANO",
+      "duration_sec": 5,
+      "cuts": [
+        "C029",
+        "C030",
+        "C075"
+      ],
+      "keyframe": "keyframes/act2/M19_empire_nano_protocol_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic IMAX naval sci-fi combat shot across stormy Pacific waves. On the right, a porcelain-white and crimson 125m Empire Shogun Battleship activates dozens of tiny point-defense drones projecting a glowing hexagonal honeycomb nano-shield that deflects incoming Soviet shells in rippling cyan-orange geometric shockwaves, while a ferocious swirling silver-and-crimson metallic Nano Storm cloud sweeps right-to-left across the dark waves shredding steel hulls into flying sparks and metallic dust. Realistic storm rain, zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M20",
+      "duration_sec": 5,
+      "cuts": [
+        "C031",
+        "C033"
+      ],
+      "keyframe": "keyframes/act2/M20_iron_fortress_hit_start.png",
+      "previs_ref": "previs/pv03_iron_fortress_assault.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic low water-level tracking shot of the 155m Soviet T4 Iron Fortress plowing left-to-right through crashing dark waves with its three massive long hexagonal-muzzle forward main artillery gun barrels recoiling and firing furiously forward while unable to elevate against overhead plunging air strikes. Suddenly three heavy Empire high-angle missiles slam consecutively down onto its upper dorsal armor, erupting in towering orange-black fireballs and ripping open a mechanical leg hydraulic line spraying dark oil and sparks into the sea. Violent shockwave shake, zero text. [MEGALOPHOBIA T4 SCALE: fine micro-rippled ocean texture (NEVER giant cartoon splash blobs), multi-story lit hull portholes/catwalks, heavy atmospheric rain haze veiling distant flanks, monumental slow hull inertia contrasted against blistering fast weapons fire.]",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M21",
+      "duration_sec": 4,
+      "cuts": [
+        "C032"
+      ],
+      "keyframe": "keyframes/act2/M21_topdown_dive_missiles_start.png",
+      "previs_ref": "previs/pv03_iron_fortress_assault.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic dramatic high-angle 60-degree downward tracking POV plunging through dark stormy Pacific rain clouds alongside a barrage of blazing Empire missiles and high-altitude cyan energy bolts diving steeply down toward the unmistakable six-legged silhouette of the 155m Soviet Iron Fortress crawling across dark storm waves far below. Rapid downward acceleration, rain streaks whipping past camera, zero text. [MEGALOPHOBIA T4 SCALE: fine micro-rippled ocean texture (NEVER giant cartoon splash blobs), multi-story lit hull portholes/catwalks, heavy atmospheric rain haze veiling distant flanks, monumental slow hull inertia contrasted against blistering fast weapons fire.]",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M22",
+      "duration_sec": 5,
+      "cuts": [
+        "C034",
+        "C035"
+      ],
+      "keyframe": "keyframes/act2/M22_morozov_remix_order_start.png",
+      "audio_mode": "NATIVE_SYNC_1",
+      "native_dialogue_ru": "Протокол «Ремикс»! Воздушный корпус — в атаку!",
+      "flow_prompt": "35mm anamorphic handheld live-action naval combat thriller shot inside the shuddering, spark-filled dark crimson Soviet flagship CIC bridge during heavy bombardment. Young Russian officer Viktor Morozov (pure human, NO forehead implant, NO cybernetics) grabs a heavy black corded military handset and barks urgently in Russian with fierce determination (0.4s closed-lip breath buffer at start and end, NO background music): 'Протокол Ремикс! Воздушный корпус — в атаку!' Sparks shower from ceiling cables, crimson klaxon lights flash across his sweat-and-rain streaked face, zero text."
+    },
+    {
+      "id": "M23_A",
+      "duration_sec": 4,
+      "cuts": [
+        "C036"
+      ],
+      "keyframe": "keyframes/act2/M23_mig31_cloud_dive_start.png",
+      "previs_ref": "previs/pv04_mig31_midway_dive.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic Midway-style high-altitude aerial action shot at 3000 meters above a boiling dark Pacific storm cloud deck. Six dark grey-olive 19m Soviet MiG-31 twin-tail interceptors bank sharply in unison left-to-right and roll over into a steep 65-degree vertical combat dive plunging straight down into the black storm clouds with white condensation vapor trailing off wingtips. Roaring twin afterburners, dramatic clouds, zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M24_B",
+      "duration_sec": 5,
+      "cuts": [
+        "C037",
+        "C042"
+      ],
+      "keyframe": "keyframes/act2/M24_mig31_cockpit_pov_start.png",
+      "previs_ref": "previs/pv04_mig31_midway_dive.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic Midway-style intense inside-cockpit POV looking forward past the Soviet MiG-31 pilot's gloved hand on the throttle and rain-streaked canopy glass plunging steeply downward out of dense grey storm clouds. Suddenly the burning stormy Pacific ocean and the massive porcelain-white Empire battleship line rush rapidly larger below as glowing flak bursts bloom ahead; the gloved thumb slams down on the red firing trigger and four white-smoke air-to-air missiles streak off the wings downward. Heavy buffeting vibration, zero readable HUD text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M25_C",
+      "duration_sec": 4,
+      "cuts": [
+        "C038"
+      ],
+      "keyframe": "keyframes/act2/M25_seawing_skywing_launch_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic low water-level dynamic action shot in dark stormy Pacific waves. Three sleek porcelain-white and crimson 15m Empire Sea-Wing submersible craft burst explosively upward out of crashing swells shedding waterfalls of spray, rapidly folding wings upward into airborne Sky-Wing interceptor mode climbing toward the stormy sky while a half-submerged Sea-Wing below fires bright cyan anti-air plasma beams upward. Crisp ocean spray, zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M26_D",
+      "duration_sec": 5,
+      "cuts": [
+        "C039",
+        "C041",
+        "C074"
+      ],
+      "keyframe": "keyframes/act2/M26_mig31_wingtip_flak_start.png",
+      "previs_ref": "previs/pv04_mig31_midway_dive.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic Midway-style wingtip-mounted rigid exterior camera bolted to a diving 19m Soviet MiG-31 fighter plunging steeply through a suffocating wall of pitch-black Empire flak clouds and bright orange shrapnel bursts. Sparks whip past the riveted wing leading edge; a wingman MiG-31 flying close on the right takes a direct flak hit erupting in orange flame and tumbling away trailing thick black smoke while the hero fighter holds steady downward dive toward warships far below. Intense airframe vibration, zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M27_E",
+      "duration_sec": 4,
+      "cuts": [
+        "C040",
+        "C043"
+      ],
+      "keyframe": "keyframes/act2/M27_tengu_dogfight_kill_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic high-speed aerial dogfight tracking shot through stormy rain clouds. Sleek white-and-crimson 12m Empire Jet Tengu fighters whip right-to-left firing streams of golden autocannon tracers into the storm, before two incoming white-smoke Soviet air-to-air missiles slam directly into two Jet Tengus blasting them apart into violent orange-black mid-air fireballs scattering flaming metal debris through the rain. Rapid handheld telephoto chase, zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M28",
+      "duration_sec": 4,
+      "cuts": [
+        "C044"
+      ],
+      "keyframe": "keyframes/act2/M28_mig31_skim_iron_fortress_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic low-angle hero pass shot from near stormy dark Pacific waves. A 19m Soviet MiG-31 roaring out of its dive pulls up violently less than 25 meters directly over the burning, smoke-wreathed carapace of the colossal 155m Soviet sea-mode Iron Fortress, white wingtip vortices slicing cleanly through thick black smoke plumes as twin orange afterburners scream upward into storm clouds. Deafening jet flyby shockwave, zero text. [MEGALOPHOBIA T4 SCALE: fine micro-rippled ocean texture (NEVER giant cartoon splash blobs), multi-story lit hull portholes/catwalks, heavy atmospheric rain haze veiling distant flanks, monumental slow hull inertia contrasted against blistering fast weapons fire.]",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M29",
+      "duration_sec": 4,
+      "cuts": [
+        "C045",
+        "C046"
+      ],
+      "keyframe": "keyframes/act2/M29_natasha_laser_lock_start.png",
+      "source_ref_promote": "REF_HERO_SOV_natasha.png",
+      "audio_mode": "VO_SILENT_FACE",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic live-action war cinema shot on the pitching, rain-lashed steel deck of a Soviet Dreadnought amid burning distant naval combat and towering V4 missile racks behind. Russian sniper hero Natasha Volkova (lips firmly closed, intense icy focus) kneels steadily behind the wet riveted bulkhead, squeezes her rifle's target-designator switch, and projects a razor-sharp glowing crimson laser targeting beam straight out into the driving Pacific storm toward an enemy ship. Crisp rain droplets, photorealistic tension, zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M30",
+      "duration_sec": 4,
+      "cuts": [
+        "C047",
+        "C048"
+      ],
+      "keyframe": "keyframes/act2/M30_laser_naginata_kill_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic dynamic telephoto action shot across stormy Pacific waves. A razor-thin crimson sniper targeting laser cuts left-to-right through driving rain pinning dead-center on the sleek white-and-crimson bridge of an advancing 76m Empire Naginata Cruiser; half a second later a barrage of diving Soviet MiG-31 rockets slams squarely onto the laser dot, obliterating the cruiser's superstructure in a colossal orange fireball and flying steel fragments. Heavy impact camera tremor, zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M31_VX",
+      "duration_sec": 4,
+      "cuts": [
+        "C049"
+      ],
+      "keyframe": "keyframes/act2/M31_chopper_vx_ambush_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic low-altitude aerial predator shot skimming 30 meters above dark stormy Pacific waves. Five angular porcelain-white and crimson 16m Empire Chopper-VX attack helicopters swoop aggressively right-to-left out of black smoke, nose cannons tracking and wing pods firing dense salvos of blazing orange-tailed anti-air missiles straight toward the left horizon. Whipping rain, rapid rotor blur, zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M32",
+      "duration_sec": 5,
+      "cuts": [
+        "C050",
+        "C055"
+      ],
+      "keyframe": "keyframes/act2/M32_pioneer_ambush_hover_start.png",
+      "previs_ref": "previs/pv05_pioneer_apoc_epic.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic heroic low-water tracking shot looking slightly up into pouring storm rain. A colossal 32m Soviet Pioneer quad-ducted heavy tiltrotor transport helicopter carrying an 11m four-tracked Soviet Apocalypse Tank suspended underneath on four taut heavy steel hoist cables dodges incoming crimson flak bursts and locks into a ferocious full-power battle hover 25 meters above dark Pacific waves, its four roaring ducted fans blasting a gigantic 40-meter swirling white circular spray ring across the black sea while a hostile 76m Empire Naginata Cruiser closes in on the right. Intense storm lighting, zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M33_TB",
+      "duration_sec": 4,
+      "cuts": [
+        "C051",
+        "C052"
+      ],
+      "keyframe": "keyframes/act2/M33_twinblade_escort_clash_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic intense close-range helicopter gunship duel in driving Pacific storm rain. Two rugged olive-green 22m Soviet Twinblade heavy gunships bank fiercely left-to-right across the foreground firing roaring dual chin autocannons and rocket pods against incoming white Empire Chopper-VX interceptors; an enemy missile strikes the rear Twinblade's tail boom erupting in orange fire and dark smoke as it veers hard off course leaving the heavy transport lane exposed. Violent handheld rotor wash, zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M34",
+      "duration_sec": 4,
+      "cuts": [
+        "C053",
+        "C054"
+      ],
+      "keyframe": "keyframes/act2/M34_apoc_cables_turret_turn_start.png",
+      "previs_ref": "previs/pv05_pioneer_apoc_epic.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic tight mechanical action tracking shot suspended in violent storm winds 25 meters above churning black Pacific waves. Four thick braided steel hoist cables strain taut vibrating beneath the Pioneer transport's belly, holding the massive 60-ton olive-steel 11m Soviet Apocalypse Tank in mid-air; defying physics in pouring rain, the dangling tank's armored turret grinds heavily around 75 degrees toward the lower-right enemy ship while its twin massive 125mm cannon barrels depress sharply into firing lock. Heavy steel gears, sparks of rain spray, zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M35",
+      "duration_sec": 5,
+      "cuts": [
+        "C056",
+        "C058"
+      ],
+      "keyframe": "keyframes/act2/M35_apoc_midair_fire_hero_start.png",
+      "previs_ref": "previs/pv05_pioneer_apoc_epic.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic IMAX iconic centerpiece hero shot with brief 0.5s slow-motion impact beat! Suspended 25 meters above a gigantic 40-meter swirling white rotor-wash sea ring beneath the hovering 32m Soviet Pioneer quad-ducted transport, the dangling 11m Apocalypse Tank FIRES ITS TWIN 125MM CANNONS MID-AIR downward-right! Two colossal blinding orange-white muzzle fireballs and crisp concentric vapor shockwave rings explode from the twin barrels, violently kicking the entire 60-ton suspended tank 15 degrees backward on its four bowed steel hoist cables while the Pioneer's four roaring ducted turbines fight the monstrous recoil and stay airborne! Blazing glowing shells streak across the storm rain toward the right horizon. Epic shockwave camera shake, zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M36",
+      "duration_sec": 4,
+      "cuts": [
+        "C057"
+      ],
+      "keyframe": "keyframes/act2/M36_naginata_topdown_kill_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic Battleship-style low water-level destruction shot in dark stormy Pacific swells. Two blazing 125mm heavy armor-piercing shells streak steeply down from upper-left straight into the thin dorsal deck of a racing 76m white-and-crimson Empire Naginata Cruiser; a split second later its internal torpedo magazine detonates in a catastrophic blinding white-orange pillar of flame cracking the entire steel hull cleanly in half amidst towering sea spray. Heavy shockwave shake, zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M37",
+      "duration_sec": 4,
+      "cuts": [
+        "C059",
+        "C060"
+      ],
+      "keyframe": "keyframes/act2/M37_yuriko_psionic_awaken_start.png",
+      "audio_mode": "VO_SILENT_FACE",
+      "flow_prompt": "35mm anamorphic prestige sci-fi live-action push-in on the rain-lashed forward deck of an Empire Shogun Battleship. Floating 1.5 meters above the wet steel deck with giant triple cannons behind, young Japanese psionic operative Yuriko Omega (lips strictly closed, pale emotionless face) calmly lifts her cold dark eyes toward an incoming streak of fiery orange artillery light in the left sky; hundreds of frozen raindrops hovering inside her 2-meter sphere shudder simultaneously as shimmering violet-cyan spatial distortion ripples surge outward. Hypnotic slow-motion rain refraction, zero text."
+    },
+    {
+      "id": "M38",
+      "duration_sec": 4,
+      "cuts": [
+        "C061",
+        "C062"
+      ],
+      "keyframe": "keyframes/act2/M38_yuriko_shell_deflect_start.png",
+      "audio_mode": "VO_SILENT_FACE",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic high-speed wide action shot across the rain-swept bow of a 125m Empire Shogun Battleship. A blazing orange-white Soviet heavy cannon shell screams from left toward the hovering figure of Yuriko Omega, hits an invisible shimmering cyan-violet telekinetic distortion barrier 10 meters in front of her, bends sharply along an impossible glowing arc, and slams violently into the dark Pacific waves beside the ship erupting a colossal 60-meter white water column while water cascades freeze cleanly around Yuriko's unblinking silhouette. Zero text.",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M39",
+      "duration_sec": 4,
+      "cuts": [
+        "C063",
+        "C064"
+      ],
+      "keyframe": "keyframes/act2/M39_giga_beam_kill_iron_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic apocalyptic wide battle shot from high stormy clouds looking diagonally down toward the dark burning Pacific. The colossal 110m floating mechanical samurai head of the Empire Air Giga-Fortress unleashes a blinding 10-meter-wide cyan-white annihilation energy beam straight downward-left through driving rain, piercing dead-center through the dorsal reactor core of the scarred 155m Soviet sea-mode Iron Fortress below in a blinding flash of blue plasma and vaporized seawater. Violent light bloom and tremor, zero text. [MEGALOPHOBIA T4 SCALE: fine micro-rippled ocean texture (NEVER giant cartoon splash blobs), multi-story lit hull portholes/catwalks, heavy atmospheric rain haze veiling distant flanks, monumental slow hull inertia contrasted against blistering fast weapons fire.]",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M40",
+      "duration_sec": 4,
+      "cuts": [
+        "C065"
+      ],
+      "keyframe": "keyframes/act2/M40_iron_fortress_internal_blast_start.png",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic intense close-range destruction shot on the battered 155m Soviet sea-mode Iron Fortress in stormy dark swells. Blinding white-orange internal magazine explosions burst sequentially out of every riveted armor seam and viewport across its olive-green hull, blowing its heavy red-star domed roof armor spinning high into the rainy night sky amid choking black smoke and flying incandescent steel plates. Brutal handheld shockwave shake, zero text. [MEGALOPHOBIA T4 SCALE: fine micro-rippled ocean texture (NEVER giant cartoon splash blobs), multi-story lit hull portholes/catwalks, heavy atmospheric rain haze veiling distant flanks, monumental slow hull inertia contrasted against blistering fast weapons fire.]",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M41",
+      "duration_sec": 4,
+      "cuts": [
+        "C066"
+      ],
+      "keyframe": "keyframes/act2/M41_iron_fortress_capsize_start.png",
+      "previs_ref": "previs/pv06_iron_capsize_zeus.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "35mm anamorphic Battleship-style low water-level tragic spectacle backing slowly away across stormy swells. The colossal 155m multi-thousand-ton Soviet sea-mode Iron Fortress—wreathed in roaring orange flames and black oil smoke—rolls heavily and inexorably 35 degrees onto its starboard flank with titanic slow physical inertia, lifting three colossal dripping armored mechanical legs helplessly above the dark churning waves as seawater pours into its ruptured hull. Heavy cinematic tonnage, zero text. [MEGALOPHOBIA T4 SCALE: fine micro-rippled ocean texture (NEVER giant cartoon splash blobs), multi-story lit hull portholes/catwalks, heavy atmospheric rain haze veiling distant flanks, monumental slow hull inertia contrasted against blistering fast weapons fire.]"
+    },
+    {
+      "id": "M42",
+      "duration_sec": 4,
+      "cuts": [
+        "C067",
+        "C073"
+      ],
+      "keyframe": "keyframes/act2/M42_iron_fortress_sink_wave_start.png",
+      "previs_ref": "previs/pv06_iron_capsize_zeus.mp4",
+      "audio_mode": "PURE_ACTION_SFX",
+      "flow_prompt": "Real-time 24fps high-shutter-speed 1/1000s combat cinematography (STRICTLY NO slow-motion, NO floaty drifting projectiles): blistering supersonic missile/shell velocity, violent instantaneous recoil snap, crisp muzzle shockwave rings. 35mm anamorphic ultra-low water-level wide catastrophe shot. The burning capsized 155m Soviet Iron Fortress crashes sideways into the black Pacific Ocean, throwing up a monstrous 10-meter wall of boiling white surf and dense steam clouds surging straight toward the wet camera lens as the shattered red-star steel leviathan slides beneath the stormy abyss. Realistic liquid physics, zero text. [MEGALOPHOBIA T4 SCALE: fine micro-rippled ocean texture (NEVER giant cartoon splash blobs), multi-story lit hull portholes/catwalks, heavy atmospheric rain haze veiling distant flanks, monumental slow hull inertia contrasted against blistering fast weapons fire.]",
+      "post_speed_hint": "1.6x-2.2x kinetic ramp + 1-2f impact flash + 18Hz damped camera tremor on firing/impact cuts"
+    },
+    {
+      "id": "M43",
+      "duration_sec": 5,
+      "cuts": [
+        "C068",
+        "C069",
+        "C072"
+      ],
+      "keyframe": "keyframes/act2/M43_morozov_blood_betrayal_start.png",
+      "audio_mode": "VO_SILENT_FACE",
+      "flow_prompt": "35mm anamorphic handheld live-action war drama shot inside the shattered, rain-swept Soviet flagship bridge lit by flickering orange firelight from outside. A violent exterior shockwave cracks the armored bridge glass and throws young Viktor Morozov (pure human, NO temple implant, lips strictly closed, zero speaking) hard against a riveted steel stanchion; blood trickles down his rain-wet forehead from a fresh brow cut as he grips the railing, wipes the blood aside, and stares slowly left-upward toward the Allied air lane with chilling dawning fury reflecting orange flames in his eyes. Zero text."
+    }
+  ]
+}

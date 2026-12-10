@@ -1,0 +1,433 @@
+{
+  "spec": {
+    "resolution": "1920x1080",
+    "aspect_ratio": "16:9",
+    "format": "PNG",
+    "colorspace": "sRGB",
+    "naming": "REF_<CATEGORY>_<CODE>_<slug>.png",
+    "zero_original_units": true
+  },
+  "count": 42,
+  "assets": [
+    {
+      "ref_id": "REF_UNIT_SOV01_iron_fortress_sea",
+      "category": "unit",
+      "faction": "soviet",
+      "scale_meters": 155.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_SOV01_iron_fortress_sea.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/sov_t4_iron_fortress_sea_storm.png",
+      "size_bytes": 2895707,
+      "sha256_16": "7045097eec0a6a72"
+    },
+    {
+      "ref_id": "REF_UNIT_SOV01b_iron_fortress_sub",
+      "category": "unit",
+      "faction": "soviet",
+      "scale_meters": 155.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_SOV01b_iron_fortress_sub.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/sov_t4_iron_fortress_underwater.png",
+      "size_bytes": 3282675,
+      "sha256_16": "60104fab1e48939b"
+    },
+    {
+      "ref_id": "REF_UNIT_SOV02_pioneer_apoc_airfire",
+      "category": "unit",
+      "faction": "soviet",
+      "scale_meters": 32.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_SOV02_pioneer_apoc_airfire.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/sov_pioneer_apocalypse_airfire.png",
+      "size_bytes": 2632478,
+      "sha256_16": "f7f64fdfbf1fc9bd"
+    },
+    {
+      "ref_id": "REF_UNIT_SOV03_twinblade_escort",
+      "category": "unit",
+      "faction": "soviet",
+      "scale_meters": 22.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_SOV03_twinblade_escort.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/sov_twinblade_apocalypse_airfire.png",
+      "size_bytes": 2919456,
+      "sha256_16": "07564444e8472a1a"
+    },
+    {
+      "ref_id": "REF_UNIT_SOV04_dreadnought",
+      "category": "unit",
+      "faction": "soviet",
+      "scale_meters": 115.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_SOV04_dreadnought.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/sov_dreadnought.png",
+      "size_bytes": 2725764,
+      "sha256_16": "fe6f04eacf7ac7c4"
+    },
+    {
+      "ref_id": "REF_UNIT_SOV05_mig31_squadron",
+      "category": "unit",
+      "faction": "soviet",
+      "scale_meters": 19.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_SOV05_mig31_squadron.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/sov_mig31_squadron.png",
+      "size_bytes": 2559077,
+      "sha256_16": "ba720e060c9e8769"
+    },
+    {
+      "ref_id": "REF_UNIT_SOV06_akula_sub",
+      "category": "unit",
+      "faction": "soviet",
+      "scale_meters": 62.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_SOV06_akula_sub.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/sov_akula_sub.png",
+      "size_bytes": 2608796,
+      "sha256_16": "df3904400163ce98"
+    },
+    {
+      "ref_id": "REF_UNIT_SOV07_desolater_bomber",
+      "category": "unit",
+      "faction": "soviet",
+      "scale_meters": 28.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_SOV07_desolater_bomber.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/proto_sov_toxic_flame_airstrike.png",
+      "size_bytes": 3060183,
+      "sha256_16": "34582bf4933e8aa1"
+    },
+    {
+      "ref_id": "REF_UNIT_ALL01_zeus_warship",
+      "category": "unit",
+      "faction": "allied",
+      "scale_meters": 195.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_ALL01_zeus_warship.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_t4_zeus_warship.png",
+      "size_bytes": 3214092,
+      "sha256_16": "8facc060e32f64e8"
+    },
+    {
+      "ref_id": "REF_UNIT_ALL02_aircraft_carrier",
+      "category": "unit",
+      "faction": "allied",
+      "scale_meters": 138.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_ALL02_aircraft_carrier.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_aircraft_carrier.png",
+      "size_bytes": 2924089,
+      "sha256_16": "e8bbf15ec10ebd51"
+    },
+    {
+      "ref_id": "REF_UNIT_ALL03_assault_destroyer",
+      "category": "unit",
+      "faction": "allied",
+      "scale_meters": 65.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_ALL03_assault_destroyer.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_assault_destroyer.png",
+      "size_bytes": 2275971,
+      "sha256_16": "15d4eb81e4484b92"
+    },
+    {
+      "ref_id": "REF_UNIT_ALL04_paladin",
+      "category": "unit",
+      "faction": "allied",
+      "scale_meters": 24.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_ALL04_paladin.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_paladin_antimissile.png",
+      "size_bytes": 2726824,
+      "sha256_16": "900ebd531959ebe8"
+    },
+    {
+      "ref_id": "REF_UNIT_ALL05_hurricane",
+      "category": "unit",
+      "faction": "allied",
+      "scale_meters": 16.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_ALL05_hurricane.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_hurricane_recon.png",
+      "size_bytes": 2545144,
+      "sha256_16": "c3c85d8ad9b061ca"
+    },
+    {
+      "ref_id": "REF_UNIT_ALL06_hydrofoil",
+      "category": "unit",
+      "faction": "allied",
+      "scale_meters": 26.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_ALL06_hydrofoil.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_hydrofoil.png",
+      "size_bytes": 2822371,
+      "sha256_16": "34dc8828c0fff72c"
+    },
+    {
+      "ref_id": "REF_UNIT_ALL07_cryocopter",
+      "category": "unit",
+      "faction": "allied",
+      "scale_meters": 21.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_ALL07_cryocopter.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_cryocopter.png",
+      "size_bytes": 3544436,
+      "sha256_16": "75d7949c75b13b8c"
+    },
+    {
+      "ref_id": "REF_UNIT_ALL08_harbinger_gunship",
+      "category": "unit",
+      "faction": "allied",
+      "scale_meters": 46.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_ALL08_harbinger_gunship.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_harbinger_gunship.png",
+      "size_bytes": 2601082,
+      "sha256_16": "34b98b72b59b6da1"
+    },
+    {
+      "ref_id": "REF_UNIT_ALL09_war_dolphins",
+      "category": "unit",
+      "faction": "allied",
+      "scale_meters": 3.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_ALL09_war_dolphins.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_dolphin_pod.png",
+      "size_bytes": 2889528,
+      "sha256_16": "4bebcd52b96f549f"
+    },
+    {
+      "ref_id": "REF_UNIT_ALL10_cryo_legionnaire",
+      "category": "unit",
+      "faction": "allied",
+      "scale_meters": 2.15,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_ALL10_cryo_legionnaire.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/allied_cryo_legionnaire.png",
+      "size_bytes": 3215385,
+      "sha256_16": "b110c05eff059eef"
+    },
+    {
+      "ref_id": "REF_UNIT_EMP01_giga_sea",
+      "category": "unit",
+      "faction": "empire",
+      "scale_meters": 240.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_EMP01_giga_sea.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/emp_t4_giga_fortress_sea.png",
+      "size_bytes": 3561263,
+      "sha256_16": "8ff6eaac74356a8a"
+    },
+    {
+      "ref_id": "REF_UNIT_EMP02_giga_air",
+      "category": "unit",
+      "faction": "empire",
+      "scale_meters": 110.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_EMP02_giga_air.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/emp_t4_giga_fortress_air.png",
+      "size_bytes": 2946188,
+      "sha256_16": "e7d01320efb69375"
+    },
+    {
+      "ref_id": "REF_UNIT_EMP03_shogun_battleship",
+      "category": "unit",
+      "faction": "empire",
+      "scale_meters": 125.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_EMP03_shogun_battleship.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/emp_shogun_battleship.png",
+      "size_bytes": 2787286,
+      "sha256_16": "2c767d2b15a7016b"
+    },
+    {
+      "ref_id": "REF_UNIT_EMP04_naginata_cruiser",
+      "category": "unit",
+      "faction": "empire",
+      "scale_meters": 76.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_EMP04_naginata_cruiser.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/emp_naginata_cruiser.png",
+      "size_bytes": 2735260,
+      "sha256_16": "92e71d215b238194"
+    },
+    {
+      "ref_id": "REF_UNIT_EMP05_seawing_skywing",
+      "category": "unit",
+      "faction": "empire",
+      "scale_meters": 15.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_EMP05_seawing_skywing.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/emp_seawing_skywing.png",
+      "size_bytes": 3017507,
+      "sha256_16": "d13209e98cc3cffd"
+    },
+    {
+      "ref_id": "REF_UNIT_EMP06_tengu_dual",
+      "category": "unit",
+      "faction": "empire",
+      "scale_meters": 12.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_EMP06_tengu_dual.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/emp_tengu_jet_mecha.png",
+      "size_bytes": 2963247,
+      "sha256_16": "8728ee00e5a17736"
+    },
+    {
+      "ref_id": "REF_UNIT_EMP07_chopper_vx",
+      "category": "unit",
+      "faction": "empire",
+      "scale_meters": 16.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_UNIT_EMP07_chopper_vx.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/emp_chopper_vx.png",
+      "size_bytes": 2679890,
+      "sha256_16": "08b21dcf82c8e14a"
+    },
+    {
+      "ref_id": "REF_HERO_SOV_natasha",
+      "category": "hero",
+      "faction": "soviet",
+      "scale_meters": 1.75,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_HERO_SOV_natasha.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/hero_sov_natasha.png",
+      "size_bytes": 2866717,
+      "sha256_16": "ff53dd9a469b223b"
+    },
+    {
+      "ref_id": "REF_HERO_ALL_tanya",
+      "category": "hero",
+      "faction": "allied",
+      "scale_meters": 1.74,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_HERO_ALL_tanya.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/hero_allied_tanya.png",
+      "size_bytes": 3030060,
+      "sha256_16": "0da1105b7c8d7d8b"
+    },
+    {
+      "ref_id": "REF_HERO_EMP_yuriko",
+      "category": "hero",
+      "faction": "empire",
+      "scale_meters": 1.62,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_HERO_EMP_yuriko.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/hero_emp_yuriko.png",
+      "size_bytes": 2846956,
+      "sha256_16": "c787a3a64b729b4d"
+    },
+    {
+      "ref_id": "REF_PROTO_ALL_cryo_strike",
+      "category": "protocol",
+      "faction": "allied",
+      "scale_meters": 40.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_PROTO_ALL_cryo_strike.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/proto_allied_cryo_strike.png",
+      "size_bytes": 2670531,
+      "sha256_16": "deeef0026de5e68d"
+    },
+    {
+      "ref_id": "REF_PROTO_SOV_toxic_flame",
+      "category": "protocol",
+      "faction": "soviet",
+      "scale_meters": 100.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_PROTO_SOV_toxic_flame.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/proto_sov_toxic_flame_airstrike.png",
+      "size_bytes": 3060183,
+      "sha256_16": "34582bf4933e8aa1"
+    },
+    {
+      "ref_id": "REF_PROTO_SOV_orbital_drop",
+      "category": "protocol",
+      "faction": "soviet",
+      "scale_meters": 120.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_PROTO_SOV_orbital_drop.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/proto_sov_orbital_satellite.png",
+      "size_bytes": 2999061,
+      "sha256_16": "92be0073623dbdc9"
+    },
+    {
+      "ref_id": "REF_PROTO_EMP_nano_storm",
+      "category": "protocol",
+      "faction": "empire",
+      "scale_meters": 125.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_PROTO_EMP_nano_storm.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/units/proto_emp_nano_storm.png",
+      "size_bytes": 3185927,
+      "sha256_16": "f45c587ce1dd15e1"
+    },
+    {
+      "ref_id": "REF_CHR_morozov_2035",
+      "category": "character",
+      "faction": "soviet",
+      "scale_meters": 1.84,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_CHR_morozov_2035.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/hammer/turnarounds/v1/young-r2.png",
+      "size_bytes": 2138245,
+      "sha256_16": "d9c443f1402db53b"
+    },
+    {
+      "ref_id": "REF_CHR_carter_2035",
+      "category": "character",
+      "faction": "allied",
+      "scale_meters": 1.74,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_CHR_carter_2035.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_carter_2035_bridge_turnaround.png",
+      "size_bytes": 2081907,
+      "sha256_16": "77c00095f574ad2f"
+    },
+    {
+      "ref_id": "REF_CHR_rin_2035",
+      "category": "character",
+      "faction": "empire",
+      "scale_meters": 1.66,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_CHR_rin_2035.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/assets/commanders/ghost/turnarounds/v1/young.png",
+      "size_bytes": 2078824,
+      "sha256_16": "4e73a145f661d346"
+    },
+    {
+      "ref_id": "REF_ENV_reef_intact",
+      "category": "environment",
+      "faction": "neutral",
+      "scale_meters": 600.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_ENV_reef_intact.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/scenes/reef-intact-start-v1.png",
+      "size_bytes": 2936006,
+      "sha256_16": "8039df265d286233"
+    },
+    {
+      "ref_id": "REF_ENV_reef_steel_exposed",
+      "category": "environment",
+      "faction": "allied",
+      "scale_meters": 600.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_ENV_reef_steel_exposed.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v1/assets/scenes/reef-reveal-v1.png",
+      "size_bytes": 2900620,
+      "sha256_16": "8c8d83cae55a7946"
+    },
+    {
+      "ref_id": "REF_ENV_allied_bridge_2035",
+      "category": "environment",
+      "faction": "allied",
+      "scale_meters": 12.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_ENV_allied_bridge_2035.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_allied_bridge_2035.png",
+      "size_bytes": 3696244,
+      "sha256_16": "1acd43f10a668f8d"
+    },
+    {
+      "ref_id": "REF_ENV_sub_dock_2035",
+      "category": "environment",
+      "faction": "allied",
+      "scale_meters": 35.0,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_ENV_sub_dock_2035.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/env_reef_sub_dock_2035.png",
+      "size_bytes": 3662347,
+      "sha256_16": "cd0f0b37335c97ed"
+    },
+    {
+      "ref_id": "REF_PRP_cryo_child_hand",
+      "category": "prop",
+      "faction": "allied",
+      "scale_meters": 1.2,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_PRP_cryo_child_hand.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/prp_cryo_pod_child_hand_macro.png",
+      "size_bytes": 3597663,
+      "sha256_16": "ae99cb797d61208a"
+    },
+    {
+      "ref_id": "REF_PRP_data_case",
+      "category": "prop",
+      "faction": "allied",
+      "scale_meters": 1.8,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_PRP_data_case.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/intro-cg-v2/assets/detail-v2.3/d23-data-case.jpg",
+      "size_bytes": 2131987,
+      "sha256_16": "f90fab0aa4f6f79c"
+    },
+    {
+      "ref_id": "REF_CHR_comms_allied_2035",
+      "category": "character",
+      "faction": "allied",
+      "scale_meters": 1.76,
+      "path": "/Users/kelovp/Work/tacticore-stroy/production/floating-island-battle-2035/assets/refs_16x9_1920x1080/REF_CHR_comms_allied_2035.png",
+      "source": "/Users/kelovp/Work/tacticore-stroy/production/bastion-cut-v1/assets/chr_comms_officer_2035_concept.png",
+      "size_bytes": 2191262,
+      "sha256_16": "04da2466f3b7227d"
+    }
+  ]
+}

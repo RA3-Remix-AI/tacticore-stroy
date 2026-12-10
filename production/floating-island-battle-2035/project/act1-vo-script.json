@@ -1,0 +1,54 @@
+{
+  "act": 1,
+  "duration_sec": 45.0,
+  "audio_architecture": "All Act 1 human faces are VO_SILENT_FACE (strictly closed lips in video); all 3 dialogue cues are layered in post with authentic faction military radio bandpass EQ (300Hz-3.2kHz + subtle static/squelch).",
+  "cues": [
+    {
+      "id": "VO_A1_01",
+      "cut": "C005",
+      "time_in": 10.0,
+      "max_dur": 1.8,
+      "lang": "ru-RU",
+      "speaker": "Young Viktor Morozov (Soviet CIC — low distrustful radio)",
+      "text": "Союзники держат дистанцию...",
+      "zh_sub": "盟军正在刻意保持距离……",
+      "en_sub": "The Allies are keeping their distance...",
+      "voice_dir": "Deep, guarded young Russian naval commander baritone, quiet suspicion under storm hum."
+    },
+    {
+      "id": "VO_A1_02",
+      "cut": "C014",
+      "time_in": 26.6,
+      "max_dur": 1.7,
+      "lang": "ja-JP",
+      "speaker": "Anonymous Empire Flagship Tactical Command (NOT Kanzaki Rin)",
+      "text": "目標、百二十キロ海域に進入。――撃て。",
+      "zh_sub": "目标进入 120 公里海域。——开火。",
+      "en_sub": "Targets entered the 120 km perimeter. — Open fire.",
+      "voice_dir": "Cold, disciplined male Japanese naval fleet commander over crisp encrypted radio, decisive pause before '撃て'."
+    },
+    {
+      "id": "VO_A1_03",
+      "cut": "C017",
+      "time_in": 30.4,
+      "max_dur": 1.1,
+      "lang": "ru-RU",
+      "speaker": "Soviet CIC Radar Officer (urgent alarm radio)",
+      "text": "Сверхдальняя цель!",
+      "zh_sub": "超远程目标！",
+      "en_sub": "Extreme-range contact!",
+      "voice_dir": "Sharp, urgent young Russian radar operator yelling over blaring Soviet battle klaxon."
+    }
+  ],
+  "title_cards": [
+    {
+      "id": "CARD_A1_01",
+      "cut": "C001",
+      "time_in": 0.4,
+      "time_out": 3.0,
+      "zh": "2035 · 距升阳浮岛 120 公里",
+      "en": "2035 · 120 KM OFF FLOATING ISLAND",
+      "render": "Headless Chrome 4K Retina PNG overlay"
+    }
+  ]
+}
